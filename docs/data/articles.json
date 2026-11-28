@@ -1,5 +1,71 @@
 [
   {
+    "id": 332891,
+    "title_en": "[국내유가] 휘발유 리터당 1854원…전 품목 소폭 하락",
+    "title_ko": "[국내유가] 휘발유 리터당 1854원…전 품목 소폭 하락",
+    "summary_ko": "한국석유공사 오피넷이 29일 공개한 자료에 따르면 국내 주유소 휘발유 평균 판매가격은 리터당 1854원으로 집계됐다.\n\n이날 공개된 데이터에 따르면 휘발유는 리터당 1853.52원으로 전일 대비 0.02원 내렸다. 경유는 리터당 1840.48원으로 전일보다 0.27원 하락했고, LPG 부탄은 리터당 1178.14원으로 전일 대비 0.02원 떨어졌다. 세 유종 모두 전일 대비 소폭의 내림세를 기록했다.\n\n최근 국제유가는 글로벌 경제 불확실성과 수급 요인 등이 복합적으로 작용하며 등락을 거듭하고 있다. 국내 제품 가격은 국제유가 변동이",
+    "url": "internal://opinet_price_2026-11-29",
+    "source": "NewsFinal",
+    "category": "경제",
+    "subcategory": "국내유가",
+    "region": "global",
+    "country": "한국",
+    "country_flag": "🇰🇷",
+    "score": 1,
+    "created_at": "2026-11-29 05:11",
+    "countries": [
+      "한국"
+    ],
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/opinet_2026_11_29_pid10228001.jpg",
+    "view_count": 0,
+    "first_published_at": "2026-11-29T05:11:00",
+    "update_log": [
+      {
+        "timestamp": "2026-11-29 05:11",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": {
+      "date": "2026-11-29",
+      "prices": {
+        "B027": {
+          "diff": -0.02,
+          "name": "휘발유",
+          "price": 1853.52
+        },
+        "B034": {
+          "diff": -0.76,
+          "name": "고급휘발유",
+          "price": 2332.51
+        },
+        "C004": {
+          "diff": 0.02,
+          "name": "실내등유",
+          "price": 1567.76
+        },
+        "D047": {
+          "diff": -0.27,
+          "name": "경유",
+          "price": 1840.48
+        },
+        "K015": {
+          "diff": -0.02,
+          "name": "LPG(부탄)",
+          "price": 1178.14
+        }
+      }
+    },
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": true
+  },
+  {
     "id": 332890,
     "title_en": "[기업 분석] 우버, 13.9% 매출 성장과 자율주행 사업 확대",
     "title_ko": "[기업 분석] 우버, 13.9% 매출 성장과 자율주행 사업 확대",
