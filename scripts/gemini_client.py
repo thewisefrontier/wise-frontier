@@ -87,6 +87,22 @@ def _flush_usage() -> None:
 
 atexit.register(_flush_usage)
 
+# 2026-11-29 사용자 지시("낭비 줄이기"): gemini_usage_daily엔 모델·키별 합계만 있고 어느 스크립트가 쓰는지 없어
+# 하루 약 4,400건의 소비처를 알 수 없었다. 프로세스가 끝날 때 스크립트별 호출·429를 로그 한 줄로 남긴다.
+_local_counts: dict = defaultdict(lambda: [0, 0])
+
+
+def _print_usage_summary() -> None:
+    if not _local_counts:
+        return
+    import sys
+    script = os.path.basename(sys.argv[0] or "?") if sys.argv else "?"
+    parts = [f"{m}={v[0]}(429:{v[1]})" for m, v in sorted(_local_counts.items())]
+    print(f"[Gemini 사용 요약] {script} " + " ".join(parts))
+
+
+atexit.register(_print_usage_summary)
+
 
 def _log_usage(model: str, key_index: int, outcome: str,
                prompt_tokens: int = 0, completion_tokens: int = 0, total_tokens: int = 0) -> None:
@@ -95,6 +111,8 @@ def _log_usage(model: str, key_index: int, outcome: str,
         return
     day = datetime.now(timezone.utc).astimezone(_PACIFIC).date().isoformat()
     field = {"success": "success", "429": "e429", "503": "e503"}.get(outcome, "other")
+    if outcome in ("success", "429"):
+        _local_counts[model][0 if outcome == "success" else 1] += 1
     with _usage_lock:
         c = _usage_buf.setdefault((day, model, key_index), defaultdict(int))
         c[field] += 1
@@ -326,6 +344,37 @@ class GeminiClient:
         # 모델별 키의 마지막 호출 시각 — 가장 오래 쉰 키부터 골라 쓰는 페이싱과
         # 분당 한도 예방에 함께 쓰인다(아래 call()의 정렬 기준).
         self._last_call_at = defaultdict(dict)
+        self._preloaded = False
+
+    def _preload_exhausted(self) -> None:
+        """오늘(태평양) 이미 하루 한도(RPD 500)에 닿은 lite 키를 사용량 표로 미리 알아 제외한다.
+        2026-11-29: 프로세스마다 소진된 키를 429로 한 번씩 다시 확인하느라(하루 1,200건 넘는 429, 모델·키마다 한 번씩
+        시간도 허비) 낭비가 컸다. 조회 실패는 무시 — 기존처럼 429로 확인한다."""
+        self._preloaded = True
+        if not _USAGE_SUPABASE_URL or not _USAGE_SUPABASE_KEY:
+            return
+        _flush_usage()
+        try:
+            today = datetime.now(timezone.utc).astimezone(_PACIFIC).date().isoformat()
+            res = requests.get(
+                f"{_USAGE_SUPABASE_URL}/rest/v1/gemini_usage_daily",
+                headers={"apikey": _USAGE_SUPABASE_KEY, "Authorization": f"Bearer {_USAGE_SUPABASE_KEY}"},
+                params={"select": "model,key_index,success_calls", "date": f"eq.{today}",
+                        "model": "eq.gemini-3.5-flash-lite"},
+                timeout=5,
+            )
+            if res.status_code not in (200, 206):
+                return
+            n = 0
+            for row in res.json():
+                idx = (row.get("key_index") or 0) - 1
+                if 0 <= idx < len(self.api_keys) and (row.get("success_calls") or 0) >= RPD_LITE - 5:
+                    self._exhausted_keys[_quota_pool(row["model"])][idx] = True
+                    n += 1
+            if n:
+                print(f"  [Gemini] 오늘 일일 한도에 닿은 gemini-3.5-flash-lite 키 {n}개는 미리 제외")
+        except Exception:
+            pass
 
     def _is_available(self, model: str, idx: int) -> bool:
         v = self._exhausted_keys[_quota_pool(model)].get(idx)
@@ -341,6 +390,8 @@ class GeminiClient:
         if not self.api_keys:
             print("[ERROR] GEMINI_API_KEY 없음")
             return None
+        if not self._preloaded:
+            self._preload_exhausted()
 
         parts = [{"text": prompt}]
         if image_bytes:
