@@ -1,5 +1,46 @@
 [
   {
+    "id": 332940,
+    "title_en": "남아시아, 최저 9도에서 최고 32도 기온 분포",
+    "title_ko": "남아시아, 최저 9도에서 최고 32도 기온 분포",
+    "summary_ko": "29일(현지시간) 예보된 남아시아 주요국의 다음주(월~금) 날씨 데이터에 따르면, 지역 전체 최저기온은 9°C, 최고기온은 32°C의 분포를 보일 것으로 예상된다. 국가별 주간 기온 범위는 인도 최고 23°C·최저 12°C, 방글라데시 최고 29°C·최저 17°C, 파키스탄 최고 22°C·최저 11°C, 스리랑카 최고 32°C·최저 23°C, 네팔 최고 21°C·최저 9°C를 기록할 것으로 보인다.\n\n이 가운데 파키스탄과 스리랑카 두 국가에서는 비 소식이 동반될 것으로 예상된다. 그 외 인도, 방글라데시, 네팔 지역의 구체적인 강수",
+    "url": "internal://weather_group_남아시아_weekly20261129",
+    "source": "NewsFinal",
+    "category": "날씨",
+    "subcategory": "weather_group_남아시아_weekly20261129",
+    "region": "south_asia",
+    "country": "남아시아",
+    "country_flag": "",
+    "score": 1,
+    "created_at": "2026-11-29 08:54",
+    "countries": [
+      "인도",
+      "방글라데시",
+      "파키스탄",
+      "스리랑카",
+      "네팔"
+    ],
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/weather_20261129_pid4608641_india.jpg",
+    "view_count": 0,
+    "first_published_at": "2026-11-29T08:54:00",
+    "update_log": [
+      {
+        "timestamp": "2026-11-29 08:54",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": null,
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": true
+  },
+  {
     "id": 332878,
     "title_en": "네타냐후, 이스라엘 차기 정부 구성 위해 아젠코트와 연정 제안",
     "title_ko": "네타냐후, 야샤르당 아젠코트에 순번제 연정 제안…정국 교착 타개 나설까",
@@ -3221,47 +3262,6 @@
     "update_log": [
       {
         "timestamp": "2026-11-28 09:25",
-        "note": "최초 게시"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": null,
-    "image_credit": null,
-    "continuation_of_id": null,
-    "summary_3lines_en": null,
-    "investment_idea_en": null,
-    "noindex": true
-  },
-  {
-    "id": 332186,
-    "title_en": "남아시아, 스리랑카 비 소식…주말 주요국 날씨",
-    "title_ko": "남아시아, 스리랑카 비 소식…주말 주요국 날씨",
-    "summary_ko": "28일(현지시간) 남아시아 주요국들의 주말 날씨 예보에 따르면, 각국의 수도는 토요일과 일요일 사이에 서로 다른 기상 상태를 보일 것으로 전망된다.\n\n인도 수도는 토요일에 흐린 날씨 속 최고 24°C·최저 14°C를 기록할 것으로 보이며, 일요일에는 맑은 가운데 최고 23°C·최저 13°C를 나타낼 것으로 예상된다. 방글라데시 수도는 토요일과 일요일 모두 맑을 것으로 보이며, 최고기온은 토요일 28°C에서 일요일 29°C로 오르고 최저기온은 19°C를 유지할 것으로 전망된다. 파키스탄 수도는 토요일 맑은 날씨 속 최고 21°C·최저",
-    "url": "internal://weather_group_남아시아_weekend20261128",
-    "source": "NewsFinal",
-    "category": "날씨",
-    "subcategory": "weather_group_남아시아_weekend20261128",
-    "region": "south_asia",
-    "country": "남아시아",
-    "country_flag": "",
-    "score": 1,
-    "created_at": "2026-11-28 08:54",
-    "countries": [
-      "인도",
-      "방글라데시",
-      "파키스탄",
-      "스리랑카",
-      "네팔"
-    ],
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/weather_20261128_pid6156123_india.jpg",
-    "view_count": 0,
-    "first_published_at": "2026-11-28T08:54:00",
-    "update_log": [
-      {
-        "timestamp": "2026-11-28 08:54",
         "note": "최초 게시"
       }
     ],
