@@ -1,5 +1,330 @@
 [
   {
+    "id": 333611,
+    "title_en": "[기업 분석] 타깃, 매장 중심 풀필먼트 전략과 최근 실적 분석",
+    "title_ko": "[기업 분석] 타깃, 매장 중심 풀필먼트 전략과 최근 실적 분석",
+    "summary_ko": "[사업]\n- 타깃은 미국 시장에서 자사의 오프라인 매장을 디지털 주문의 풀필먼트 허브로 활용하는 방식을 유지하고 있다.\n- 이 회사는 내셔널 브랜드와 자체 브랜드의 조화를 통해 고객에게 서비스를 제공하고 있다.\n- 타깃은 물리적 장소를 활용해 당일 배송 및 픽업 서비스를 지원하는 매장 중심 풀필먼트 전략을 개척했다.\n- 애플과 스타벅스 같은 유명 브랜드와의 숍인숍 파트너십을 유지하고 있다.\n\n[최근 실적]\n- 타깃의 2026년 10월 31일 마감 기준 12개월 동안의 매출은 1095억 달러였으며, 이는 이전 기간에 비해 4% 증가한",
+    "url": "internal://company_analysis_20261130_target",
+    "source": "NewsFinal",
+    "category": "산업·기업",
+    "subcategory": "company_analysis_20261130_target",
+    "region": "global",
+    "country": "",
+    "country_flag": "",
+    "score": 149,
+    "created_at": "2026-11-30 05:11",
+    "countries": null,
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/company_analysis_20261130_target_pid3040029.jpg",
+    "view_count": 0,
+    "first_published_at": null,
+    "update_log": [
+      {
+        "timestamp": "2026-11-30 05:11",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": {
+      "company": "Target",
+      "src_ids": [
+        3726551
+      ]
+    },
+    "image_credit": "이미지 출처: Pixabay (기사 내용과 직접 관련 없는 예시 이미지)",
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": false
+  },
+  {
+    "id": 333610,
+    "title_en": "[국내유가] 휘발유 리터당 1854원…보합세 유지",
+    "title_ko": "[국내유가] 휘발유 리터당 1854원…보합세 유지",
+    "summary_ko": "한국석유공사 오피넷이 30일 공개한 자료에 따르면 국내 주유소 휘발유 평균 판매가격은 리터당 1854원으로 집계됐다. 이번 집계치는 전일 대비 소폭 하락한 수치를 기록하며 숨 고르기 장세를 나타냈다.\n\n경유 판매가격은 리터당 1840.49원으로 전일 대비 내림세를 보였으며, LPG 부탄은 리터당 1178.17원으로 전일 대비 소폭 올랐다. 휘발유와 경유는 내림세를 나타낸 반면 LPG는 상승세를 기록하며 유종별로 엇갈린 흐름을 보였다.\n\n최근 국내 유가는 국제유가 변동성과 환율 추이가 시차를 두고 반영되는 과정을 거치고 있다. 국제석",
+    "url": "internal://opinet_price_2026-11-30",
+    "source": "NewsFinal",
+    "category": "경제",
+    "subcategory": "국내유가",
+    "region": "global",
+    "country": "한국",
+    "country_flag": "🇰🇷",
+    "score": 1,
+    "created_at": "2026-11-30 05:11",
+    "countries": [
+      "한국"
+    ],
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/opinet_2026_11_30_pid4674441.jpg",
+    "view_count": 0,
+    "first_published_at": "2026-11-30T05:11:00",
+    "update_log": [
+      {
+        "timestamp": "2026-11-30 05:11",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": {
+      "date": "2026-11-30",
+      "prices": {
+        "B027": {
+          "diff": -0.06,
+          "name": "휘발유",
+          "price": 1853.59
+        },
+        "B034": {
+          "diff": -0.33,
+          "name": "고급휘발유",
+          "price": 2331.63
+        },
+        "C004": {
+          "diff": -0.03,
+          "name": "실내등유",
+          "price": 1567.79
+        },
+        "D047": {
+          "diff": -0.05,
+          "name": "경유",
+          "price": 1840.49
+        },
+        "K015": {
+          "diff": 0.03,
+          "name": "LPG(부탄)",
+          "price": 1178.17
+        }
+      }
+    },
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": true
+  },
+  {
+    "id": 333609,
+    "title_en": "[오늘의 해킹] 영국 연금·복지부 사이버 공격으로 온라인 시스템 전면 중단",
+    "title_ko": "[오늘의 해킹] 영국 연금·복지부 사이버 공격으로 온라인 시스템 전면 중단",
+    "summary_ko": "[영국 연금·복지부, 사이버 공격으로 온라인 시스템 전면 중단]\n- 영국 연금·복지부(DWP)는 연금 및 복지 시스템을 오프라인으로 전환하게 만든 사이버 사고가 무단 접근 시도에 의한 해킹 공격임을 확인했다.\n- 온라인 복지 및 연금 서비스가 중단되었으며, 11월 28일 기준 관련 서비스의 오프라인 상태가 지속되었다.\n- 복지부 장관은 11월 26일 밤과 27일 사이에 사고 관련 보고를 받았으며 DWP 시스템에 비인가 접근 시도가 있었다고 밝혔다.\n- 영국 정부는 수혜자들의 일부 지급 지연 보고에도 불구하고 일반적인 지급은 계속될 ",
+    "url": "internal://hacking_digest_20261130",
+    "source": "NewsFinal",
+    "category": "IT·과학",
+    "subcategory": "hacking_digest_20261130",
+    "region": "global",
+    "country": "",
+    "country_flag": "",
+    "score": 10,
+    "created_at": "2026-11-30 05:10",
+    "countries": null,
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/hacking_digest_20261130_pid5017973.jpg",
+    "view_count": 0,
+    "first_published_at": null,
+    "update_log": [
+      {
+        "timestamp": "2026-11-30 05:10",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": {
+      "used_titles": [
+        "DWP confirms cyber attack forced it to take pension and benefits systems offline - BBC",
+        "DWP confirms confirms cyber attack forced it to take pension and benefits systems offline",
+        "UK pensions department confirms cyber attack",
+        "UK pensions department says cyberattack hit services, payments unaffected - Reuters",
+        "Cyberattack hits UK department with largest government budget",
+        "British government confirms cyberattack on welfare department, systems pulled offline as precaution",
+        "DWP will make millions of payments on Monday despite cyber attack taking systems offline, minister pledges",
+        "UK cyberattack leaves millions unable to access pension and benefit services",
+        "다나와 해킹, 일부 회원 이름·아이디·전화번호 유출 확인",
+        "다나와 해킹으로 정보 유출…사흘 만에 PC 가격 조회만 재개",
+        "다나와 해킹으로 회원 개인정보 유출…서비스 순차 재개",
+        "사흘간 먹통 된 다나와…\"해킹에 개인정보 유출\" - 머니투데이",
+        "[단독] 교인 7만 명 규모 평강제일교회 해킹…개인정보·신앙·건강 민감정보까지 유출",
+        "평강제일교회 해킹…교인 민감정보까지 유출",
+        "개인정보 유출 사고 겪은 평강제일교회 해킹 피해 확인",
+        "[단독] 어린이 화상영어 나오나우 해킹…해커, 수업 예약 무단 취소하고 잔여 수업 횟수도 변경",
+        "[단독] 한국도서관협회 홈페이지 해킹 정황…회원 개인정보 3,283건 유출 추정, CI까지 포함",
+        "[단독] 삼프로TV 운영사, 석 달 만에 또 개인정보 유출…무단 접근 보름 뒤 확인",
+        "[이슈] 행안부, 업무메일 300여 계정 해킹 당해…민원인도 유출 통지 받았나",
+        "과학기술인공제회, 서버 보안 취약점 악용 해킹으로 회원 개인정보 유출",
+        "원주 단구지구 개인정보 유출 논란 재점화⋯행정사무조사 채택 여부 주목"
+      ]
+    },
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": false
+  },
+  {
+    "id": 333608,
+    "title_en": "Disney Fairies",
+    "title_ko": "[오늘의 책] 고전 판타지의 상상력을 현대적 세계관으로 확장한 『디즈니 페어리즈』",
+    "summary_ko": "『디즈니 페어리즈』(Disney Fairies)는 1953년 개봉한 애니메이션 영화 속 캐릭터 팅커 벨(Tinker Bell)을 중심으로 새로운 세계관을 확장해 대중적인 주목을 받아 온 미디어 기획이다. 제임스 M. 배리(J. M. Barrie)가 남긴 원작 소설의 한정적인 요정 설정을 크게 넓혀 2005년부터 어린이 도서와 애니메이션 영화 등 다채로운 콘텐츠로 이어졌다.\n\n고전 문학의 자산을 현대적인 미디어 시리즈로 재탄생시켜 오늘날까지 수많은 독자와 관객에게 요정 세계의 매력을 전하고 있다.\n\n작품의 세계관은 아기가 처음 웃을 ",
+    "url": "internal://literature_Q2734172",
+    "source": "NewsFinal",
+    "category": "문화·예술",
+    "subcategory": "오늘의책",
+    "region": "global",
+    "country": "미국",
+    "country_flag": "🇺🇸",
+    "score": 1,
+    "created_at": "2026-11-30 05:08",
+    "countries": [
+      "미국"
+    ],
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/literature_q2734172.jpg",
+    "view_count": 0,
+    "first_published_at": "2026-11-30T05:08:00",
+    "update_log": [
+      {
+        "timestamp": "2026-11-30 05:08",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": {
+      "enwiki": "Disney Fairies",
+      "kowiki": "디즈니 페어리즈",
+      "source": "recent",
+      "wikidata": "Q2734172"
+    },
+    "image_credit": "이미지 출처: Wikimedia Commons · David Shankbone · CC BY-SA 3.0",
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": false
+  },
+  {
+    "id": 333607,
+    "title_en": "[오늘의 AI 소식] 소프트웨어 개발 분야의 생성형 AI 도입 기회와 부작용 연구 발표",
+    "title_ko": "[오늘의 AI 소식] 소프트웨어 개발 분야의 생성형 AI 도입 기회와 부작용 연구 발표",
+    "summary_ko": "[소프트웨어 개발 분야의 생성형 AI 도입 기회와 부작용 연구 발표]\n- 비즈니스 정보 시스템 엔지니어링 저널에 관련 연구가 11월 29일에 발표됐다.\n- 대화형 코딩 보조 도구가 산출물을 가속화하고 개념적 아이디어를 자극하는 것으로 나타났다.\n- 자동화된 출력에 대한 무분별한 의존이 개발자의 역량 저하와 코드 동질화를 유발한다.\n- 협업적 사회적 자본의 침식 등 구조적 과제가 수반되는 것으로 조사됐다.\n\n[엔비디아 GPU의 생성형 AI 핵심 부상 요인 분석]\n- CUDA 소프트웨어와 알렉스넷의 발전이 엔비디아 GPU를 생성형 AI",
+    "url": "internal://ai_digest_20261130",
+    "source": "NewsFinal",
+    "category": "IT·과학",
+    "subcategory": "ai_digest_20261130_crypto",
+    "region": "global",
+    "country": "",
+    "country_flag": "",
+    "score": 36,
+    "created_at": "2026-11-30 05:03",
+    "countries": null,
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/ai_digest_20261130_pid7187166.jpg",
+    "view_count": 0,
+    "first_published_at": null,
+    "update_log": [
+      {
+        "timestamp": "2026-11-30 05:03",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": {
+      "used_titles": [
+        "Software Developer Study Reveals Generative AI Opportunities and Pitfalls Across Teams - Bioengineer.org",
+        "Generative AI Accelerates Circuit Design While Reinforcement Learning Leads Optimization Efficiency - Bioengineer.org",
+        "Programmers With High AI Literacy Rely Less on Flawed Generative Code - Bioengineer.org",
+        "Is Palantir Stock a Buy After Poland Signed a Deal to Use Its AI Software Across Its Military?",
+        "What are AI chips, and what's so special about Nvidia's?",
+        "What are AI chips, and what's so special about Nvidia's? - PBS",
+        "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption",
+        "Bitcoin in Focus as Cryptographers Unite Amid AI Breakthrough Rumors",
+        "Not Nvidia. Not AMD. This Is the Artificial Intelligence (AI) Chip Stock I'd Buy Before 2027.",
+        "Trump advocates replacing term \"Artificial Intelligence\" with \"Superintelligence\"",
+        "EU Targets €50B Fund for AI and Quantum to Close Gap With US and China",
+        "College Board says hackers likely used AI to access student accounts",
+        "As AI Solves More Math Problems, Experts Wonder if AI Labs are Sitting on Cryptography-Related Findings"
+      ]
+    },
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": false
+  },
+  {
+    "id": 333605,
+    "title_en": "[데일리 다이제스트] 글로벌 안보 불안 심화와 테러·재난 위기 고조",
+    "title_ko": "[데일리 다이제스트] 글로벌 안보 불안 심화와 테러·재난 위기 고조",
+    "summary_ko": "[글로벌 빅테크 규제 갈등 및 인프라 보안 위협]\n- 오픈AI는 애플이 채용 관행을 통해 직원들을 가두고 경쟁사 기술 개발을 방해했다고 주장하며 캘리포니아 연방 법원에 맞소송을 제기했다.\n- 미 공군의 클라우드 컴퓨팅 플랫폼인 클라우드 원이 시스템 업그레이드 과정에서 해커들의 공격을 받아 민감 데이터 유출 우려 속 조사에 착수했다.\n- 미국과 이스라엘의 군사 작전 개시 이후 이란군이 스페이스X의 위성 인터넷 서비스인 스타링크를 군사 작전에 무단 활용한 사실이 드러났다.\n\n[아프리카 및 남아시아의 안보 불안과 무장 세력 테러]\n- 우",
+    "url": "internal://digest_20261130",
+    "source": "NewsFinal",
+    "category": "다이제스트",
+    "subcategory": "digest_20261130",
+    "region": "global",
+    "country": "",
+    "country_flag": "",
+    "score": 63,
+    "created_at": "2026-11-30 05:02",
+    "countries": null,
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/digest_20261130_pid948442.jpg",
+    "view_count": 0,
+    "first_published_at": null,
+    "update_log": [],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": null,
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": true
+  },
+  {
+    "id": 333606,
+    "title_en": "Cupid (Amor)",
+    "title_ko": "[오늘의 그림] 요한 리스의 《큐피드》, 베네치아의 색채와 카라바조의 명암을 잇다",
+    "summary_ko": "요한 리스(Johann Liss)가 1630년경에 제작한 《큐피드(Cupid)》(아모르로도 알려짐)는 사랑의 신을 다룬 작품이다. 이 그림은 현재 클리블랜드 미술관에 소장되어 있다.\n\n이 작품은 베네치아의 과거 거장들인 티치아노, 틴토레토, 베로네세의 영향으로 풍부한 색채와 유연한 붓놀림을 보여준다. 동시에 깊은 명암의 대비는 카라바조의 화풍에 빚지고 있는 특징을 드러낸다. 큐피드가 직접적으로 시선을 던지는 모습과 포즈에 담긴 집중된 에너지는 관람객과의 강한 연결을 만들어낸다.\n\n작가 요한 리스는 17세기 독일의 주요 바로크 화가로",
+    "url": "internal://art_weekly_2026-11-30",
+    "source": "NewsFinal",
+    "category": "문화·예술",
+    "subcategory": "오늘의그림",
+    "region": "europe",
+    "country": "",
+    "country_flag": "",
+    "score": 1,
+    "created_at": "2026-11-30 05:02",
+    "countries": [
+      ""
+    ],
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/art_weekly_cupidamor.jpg",
+    "view_count": 0,
+    "first_published_at": "2026-11-30T05:02:00",
+    "update_log": [
+      {
+        "timestamp": "2026-11-30 05:02",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": null,
+    "image_credit": "이미지 출처: The Cleveland Museum of Art (CC0 퍼블릭 도메인)",
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": false
+  },
+  {
     "id": 333534,
     "title_en": "파키스탄 발루치스탄서 무장 괴한 피습으로 광부 11명 사망…정부 “테러 규탄”",
     "title_ko": "파키스탄 발루치스탄서 무장 괴한 피습으로 광부 11명 사망…정부 “테러 규탄”",
