@@ -64,3 +64,11 @@ out, dropped = d.dedup_sections(t, "[빗썸 유출]\n- a\n\n[어제 사건]\n- b
 assert dropped == ["[빗썸 유출]", "[어제 사건]"] and "[빗썸 추가 유출]" in out and "[KICC 해킹]" in out, (out, dropped)
 d._prev_cache.clear()
 print("OK4")
+
+# 사고 아님(X) 제외, "(원문 26일)" 태그 제거
+d.call_gemini = lambda *a, **k: "T1, T3\nX T2\n"
+out = d.group_events(t, [{"title_en": "a 해킹"}, {"title_en": "개정안 발의"}, {"title_en": "a 해킹 후속"}, {"title_en": "b 해킹"}])
+assert [c["title_en"] for c in out] == ["a 해킹", "b 해킹"], out
+body, tags = d.split_source_tags("[바이낸스 복구] (원문 26일)\n- a\n\n[FIFA 해킹] (원문 3, 7)\n- b")
+assert body.startswith("[바이낸스 복구]\n") and tags == {"[FIFA 해킹]": [3, 7]}, (body, tags)
+print("OK5")
