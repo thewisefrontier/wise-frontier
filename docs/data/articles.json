@@ -1,5 +1,44 @@
 [
   {
+    "id": 333660,
+    "title_en": "중앙아시아, 영하 12도 강추위와 영상 15도 온화함 공존",
+    "title_ko": "중앙아시아, 영하 12도 강추위와 영상 15도 온화함 공존",
+    "summary_ko": "30일(현지시간) 중앙아시아 주요국의 기온은 최저 영하 12도에서 최고 15도 사이의 분포를 보일 것으로 예상된다. 지역별로 기온 차이가 크게 나타나는 가운데, 카자흐스탄 아스타나는 최저 영하 12도, 최고 영하 7도를 기록하며 이번 조사 지역 중 가장 선선한 날씨를 보일 전망이다. 반면 우즈베키스탄 타슈켄트는 최고 15도, 최저 6도로 가장 높은 기온을 나타낼 것으로 보인다.\n\n키르기스스탄 비슈케크는 최고 8도, 최저 2도의 기온 분포를 보일 것으로 예상된다. 아스타나는 영하의 기온 속에서 0.1mm의 약한 눈이 내릴 것으로 보이",
+    "url": "internal://weather_group_중앙아시아_today20261130",
+    "source": "NewsFinal",
+    "category": "날씨",
+    "subcategory": "weather_group_중앙아시아_today20261130",
+    "region": "central_asia",
+    "country": "중앙아시아",
+    "country_flag": "",
+    "score": 1,
+    "created_at": "2026-11-30 09:25",
+    "countries": [
+      "카자흐스탄",
+      "우즈베키스탄",
+      "키르기스스탄"
+    ],
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/weather_20261130_pid323986_kazakhstan.jpg",
+    "view_count": 0,
+    "first_published_at": "2026-11-30T09:25:00",
+    "update_log": [
+      {
+        "timestamp": "2026-11-30 09:25",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": null,
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": true
+  },
+  {
     "id": 333657,
     "title_en": "남아시아, 콜롬보 32도 불볕더위…일교차 뚜렷",
     "title_ko": "남아시아, 콜롬보 32도 불볕더위…일교차 뚜렷",
@@ -750,46 +789,6 @@
     "noindex": true
   },
   {
-    "id": 333611,
-    "title_en": "[기업 분석] 타깃, 매장 중심 풀필먼트 전략과 최근 실적 분석",
-    "title_ko": "[기업 분석] 타깃, 매장 중심 풀필먼트 전략과 최근 실적 분석",
-    "summary_ko": "[사업]\n- 타깃은 미국 시장에서 자사의 오프라인 매장을 디지털 주문의 풀필먼트 허브로 활용하는 방식을 유지하고 있다.\n- 이 회사는 내셔널 브랜드와 자체 브랜드의 조화를 통해 고객에게 서비스를 제공하고 있다.\n- 타깃은 물리적 장소를 활용해 당일 배송 및 픽업 서비스를 지원하는 매장 중심 풀필먼트 전략을 개척했다.\n- 애플과 스타벅스 같은 유명 브랜드와의 숍인숍 파트너십을 유지하고 있다.\n\n[최근 실적]\n- 타깃의 2026년 10월 31일 마감 기준 12개월 동안의 매출은 1095억 달러였으며, 이는 이전 기간에 비해 4% 증가한",
-    "url": "internal://company_analysis_20261130_target",
-    "source": "NewsFinal",
-    "category": "산업·기업",
-    "subcategory": "company_analysis_20261130_target",
-    "region": "global",
-    "country": "",
-    "country_flag": "",
-    "score": 149,
-    "created_at": "2026-11-30 05:11",
-    "countries": null,
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/company_analysis_20261130_target_pid3040029.jpg",
-    "view_count": 0,
-    "first_published_at": null,
-    "update_log": [
-      {
-        "timestamp": "2026-11-30 05:11",
-        "note": "최초 게시"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": {
-      "company": "Target",
-      "src_ids": [
-        3726551
-      ]
-    },
-    "image_credit": "이미지 출처: Pixabay (기사 내용과 직접 관련 없는 예시 이미지)",
-    "continuation_of_id": null,
-    "summary_3lines_en": null,
-    "investment_idea_en": null,
-    "noindex": false
-  },
-  {
     "id": 333610,
     "title_en": "[국내유가] 휘발유 리터당 1854원…보합세 유지",
     "title_ko": "[국내유가] 휘발유 리터당 1854원…보합세 유지",
@@ -854,6 +853,50 @@
     "summary_3lines_en": null,
     "investment_idea_en": null,
     "noindex": true
+  },
+  {
+    "id": 333611,
+    "title_en": "[기업 분석] 타깃, 매장 중심 풀필먼트 전략과 최근 실적 분석",
+    "title_ko": "[기업 분석] 타깃, 매장 중심 풀필먼트 전략과 최근 실적 분석",
+    "summary_ko": "[사업]\n- 타깃은 미국 시장에서 자사의 오프라인 매장을 디지털 주문의 풀필먼트 허브로 활용하는 방식을 유지하고 있다.\n- 이 회사는 내셔널 브랜드와 자체 브랜드의 조화를 통해 고객에게 서비스를 제공하고 있다.\n- 타깃은 물리적 장소를 활용해 당일 배송 및 픽업 서비스를 지원하는 매장 중심 풀필먼트 전략을 개척했다.\n- 애플과 스타벅스 같은 유명 브랜드와의 숍인숍 파트너십을 유지하고 있다.\n\n[최근 실적]\n- 타깃의 2026년 10월 31일 마감 기준 12개월 동안의 매출은 1095억 달러였으며, 이는 이전 기간에 비해 4% 증가한",
+    "url": "internal://company_analysis_20261130_target",
+    "source": "NewsFinal",
+    "category": "산업·기업",
+    "subcategory": "company_analysis_20261130_target",
+    "region": "global",
+    "country": "",
+    "country_flag": "",
+    "score": 149,
+    "created_at": "2026-11-30 05:11",
+    "countries": null,
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/company_analysis_20261130_target_pid3040029.jpg",
+    "view_count": 0,
+    "first_published_at": null,
+    "update_log": [
+      {
+        "timestamp": "2026-11-30 05:11",
+        "note": "최초 게시"
+      },
+      {
+        "timestamp": "2026-11-30 09:13",
+        "note": "내용 업데이트"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": {
+      "company": "Target",
+      "src_ids": [
+        3726551
+      ]
+    },
+    "image_credit": "이미지 출처: Pixabay (기사 내용과 직접 관련 없는 예시 이미지)",
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": false
   },
   {
     "id": 333609,
@@ -939,6 +982,10 @@
       {
         "timestamp": "2026-11-30 05:08",
         "note": "최초 게시"
+      },
+      {
+        "timestamp": "2026-11-30 09:13",
+        "note": "내용 업데이트"
       }
     ],
     "byline": "뉴스파이널 편집국",
@@ -979,6 +1026,10 @@
       {
         "timestamp": "2026-11-30 05:03",
         "note": "최초 게시"
+      },
+      {
+        "timestamp": "2026-11-30 09:13",
+        "note": "내용 업데이트"
       }
     ],
     "byline": "뉴스파이널 편집국",
@@ -1062,6 +1113,10 @@
       {
         "timestamp": "2026-11-30 05:02",
         "note": "최초 게시"
+      },
+      {
+        "timestamp": "2026-11-30 09:13",
+        "note": "내용 업데이트"
       }
     ],
     "byline": "뉴스파이널 편집국",
@@ -1754,6 +1809,10 @@
       {
         "timestamp": "2026-11-30 00:35",
         "note": "최초 게시"
+      },
+      {
+        "timestamp": "2026-11-30 09:13",
+        "note": "내용 업데이트"
       }
     ],
     "byline": "뉴스파이널 편집국",
