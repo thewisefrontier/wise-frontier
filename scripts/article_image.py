@@ -68,6 +68,8 @@ _WIKI_TITLE_AVOID_WORDS = (
     # 있으면 제외한다.
     "chart", "graph", "diagram", "infographic", "statistics", "our world in data",
     "owid", "deaths in", "cases in", "map", "distribution of", "timeline of",
+    # 2026-11-30(id=333728 에볼라): "2026 DRC ebola outbreak comparison.jpg" 발병 추이 영문 그래프가 히어로로 붙음
+    "comparison",
     # 2026-10-25: JPEG로 올라온 그래프·표도 거른다(여론조사·선거 결과·점유율 계열)
     "opinion poll", "polling", "election results", "results of the", "vote share", "seat projection",
     "table of", "ranking of",
