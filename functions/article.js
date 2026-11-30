@@ -211,7 +211,7 @@ function buildWrapperHtml(a, related) {
 
   const _imgCredit = imageCreditLabel(a.image_url, a.image_credit);
   const heroHtml = a.image_url
-    ? `<img class="article-hero" src="${esc(a.image_url)}" alt="${esc(title)}" loading="lazy" style="width:100%;max-height:420px;object-fit:cover;border-radius:8px;margin:16px 0 8px;display:block;">` + (_imgCredit ? `<div style="font-size:12px;color:#888;margin:0 0 12px;text-align:right;">${esc(_imgCredit)}</div>` : '')
+    ? `<img class="article-hero" src="${esc(a.image_url)}" alt="${esc(title)}" loading="lazy" onload="if(this.naturalHeight>this.naturalWidth*1.1){this.style.cssText='width:auto;max-width:100%;max-height:560px;border-radius:8px;margin:16px auto 8px;display:block;'}" style="width:100%;max-height:420px;object-fit:cover;object-position:top;border-radius:8px;margin:16px 0 8px;display:block;">` + (_imgCredit ? `<div style="font-size:12px;color:#888;margin:0 0 12px;text-align:right;">${esc(_imgCredit)}</div>` : '')
     : '';
 
   return `
