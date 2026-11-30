@@ -740,7 +740,10 @@ def fetch_article_image(title: str, body: str, entity: str, call_gemini_fn) -> t
     건너뛰고 바로 Pixabay 경로로 간다(위 주석 참고).
     """
     _text = f"{title}\n{body}"
-    if entity and entity.lower() not in _WIKIMEDIA_UNRELIABLE_ENTITIES:
+    # 2026-11-30 사용자 지시(id=333728 에볼라 기사에 추이 그래프): 질병·감염병 기사는 커먼즈에 사진 대신 그래프·지도뿐이라
+    # 위키 단계(사건명·인물)를 건너뛰고 Pixabay 일반 사진으로 직행한다.
+    _disease = bool(re.search(r"에볼라|콜레라|감염병|전염병|바이러스|엠폭스|홍역|독감|팬데믹|역병|방역|확진|사망자|질병|질환|말라리아|뎅기|결핵|HIV|에이즈", title or ""))
+    if entity and not _disease and entity.lower() not in _WIKIMEDIA_UNRELIABLE_ENTITIES:
         wiki_url, wiki_credit = fetch_wikimedia_image(entity)
         if wiki_url and not photo_subject_ok(entity, _text):
             print(f"  ⛔ 사진 인물이 기사에 없음 → 위키 사진 제외: {entity}")
@@ -761,6 +764,12 @@ def fetch_article_image(title: str, body: str, entity: str, call_gemini_fn) -> t
 
     if not PIXABAY_API_KEY:
         return "", ""
+    if _disease:
+        # 사용자 지시: 검사·백신·주사 같은 흔한 의료 사진 풀에서 기사별 seed로 하나 고른다(Gemini 키워드 호출도 생략)
+        _pool = ["vaccine injection syringe", "medical test laboratory sample", "doctor patient hospital", "virus test tube laboratory", "health worker protective suit"]
+        _u = fetch_seeded_pixabay_image(_pool, sum(map(ord, title or "")), "disease")
+        if _u:
+            return _u, "이미지 출처: Pixabay (기사 내용과 직접 관련 없는 예시 이미지)"
     # 2026-11-18 사용자 제보(id=326605 로버트 패틴슨 007 낙점 기사에 빈 극장, id=326456 트럼프·시진핑·푸틴 3자
     # 회담에 회의실 직장인 스톡사진): 위 위키 단계는 entity(keyword_en) 하나로만 찾는데, keyword_en이 사건명
     # ("APEC Trilateral Summit")이거나 비어 있으면(재검증 경로 reverify_held는 "") 인물 사진을 못 찾고 여기로 온다.
@@ -777,7 +786,7 @@ def fetch_article_image(title: str, body: str, entity: str, call_gemini_fn) -> t
         return "", ""
     person, query = parse_person_and_keywords(kw)
     name, _, occ = person.partition("|")
-    if name and not photo_subject_ok(name, _text):
+    if name and (_disease or not photo_subject_ok(name, _text)):
         print(f"  ⛔ 사진 인물이 기사에 없음 → 위키 사진 제외: {name}")
         person, name = "", ""
     if name and name.lower() != (entity or "").lower():
