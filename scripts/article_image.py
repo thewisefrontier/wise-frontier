@@ -637,6 +637,95 @@ def parse_person_and_keywords(text: str) -> tuple:
     return person, query.replace(",", " ").strip()[:100]
 
 
+# ── 인물 사진 검증(2026-11-30) ─────────────────────────────────────────────
+# 실사고: id=331726 스페인 총선 기사에 본문에 없는 인물(아다 콜라우) 사진, id=331597 호주 빅토리아주 선거 기사는
+# 사진 없음. 원인 — 사진은 첫 게시 때 한 번만 고르고, ① 고른 사진의 인물이 기사에 나오는지 검사가 없었으며
+# ② 이후 갱신(병합)은 본문만 붙이고 사진은 다시 보지 않았다.
+_PERSON_INFO_CACHE: dict = {}
+
+
+def _strip_accents(t: str) -> str:
+    import unicodedata
+    return "".join(c for c in unicodedata.normalize("NFKD", t) if not unicodedata.combining(c))
+
+
+def _wiki_person_info(name: str):
+    """영어 위키백과·위키데이터로 (사람 여부 True/False/None=모름, 한글 문서 제목) 를 돌려준다. 결과는 캐시."""
+    if name in _PERSON_INFO_CACHE:
+        return _PERSON_INFO_CACHE[name]
+    res = (None, "")
+    try:
+        h = {"User-Agent": "NewsFinalBot/1.0 (+https://newsfinal.co.kr)"}
+        r = requests.get("https://en.wikipedia.org/w/api.php", headers=h, timeout=15, params={
+            "action": "query", "titles": name, "redirects": 1, "prop": "pageprops|langlinks",
+            "ppprop": "wikibase_item", "lllang": "ko", "format": "json"})
+        page = next(iter((r.json().get("query") or {}).get("pages", {}).values()), {})
+        qid = (page.get("pageprops") or {}).get("wikibase_item")
+        ko = ((page.get("langlinks") or [{}])[0].get("*") or "")
+        if qid:
+            w = requests.get("https://www.wikidata.org/w/api.php", headers=h, timeout=15, params={
+                "action": "wbgetentities", "ids": qid, "props": "claims", "format": "json"})
+            claims = ((w.json().get("entities") or {}).get(qid) or {}).get("claims") or {}
+            kinds = {((c.get("mainsnak") or {}).get("datavalue") or {}).get("value", {}).get("id")
+                     for c in claims.get("P31", [])}
+            res = (("Q5" in kinds), ko)
+    except Exception as e:
+        print(f"  ⚠️ 인물 여부 조회 실패({name}): {e}")
+        return (None, "")   # 실패는 캐시하지 않는다
+    _PERSON_INFO_CACHE[name] = res
+    return res
+
+
+def photo_subject_ok(name: str, text: str) -> bool:
+    """사진의 피사체 이름이 기사 글(제목+본문)에 나오는지. 사람이 아니거나 모르면 True(막지 않음).
+    사람이면 영어 성(姓) 또는 한글 위키 문서명의 마지막 낱말(성·이름 표기)이 글에 있어야 통과."""
+    name = (name or "").split("|")[0].strip()
+    if not name or not text:
+        return True
+    is_human, ko = _wiki_person_info(name)
+    if is_human is not True:
+        return True
+    low = _strip_accents(text).lower()
+    # 영어 이름 낱말(성·이름 4자 이상) 중 하나라도 글에 있으면 통과 — 한글 기사엔 "제시 윌슨(Jess Wilson)"처럼 병기가 흔하다
+    if any(len(w) >= 4 and w in low for w in (_strip_accents(x).lower() for x in name.split())):
+        return True
+    # 한글 위키 문서명의 낱말(괄호 설명 제외) 중 2글자 이상 하나라도, 아니면 붙여 쓴 전체 이름이 글에 있으면 통과
+    ko_words = re.sub(r"\(.*?\)", "", ko).split() if ko else []
+    if any(len(w) >= 2 and w in text for w in ko_words):
+        return True
+    if not ko_words:
+        return True   # 한글 위키 문서가 없으면 표기를 맞춰 볼 근거가 없다 — 막지 않는다
+    return "".join(ko_words) in text.replace(" ", "")
+
+
+def _subject_from_image_url(url: str) -> str:
+    """R2 파일명 'wiki_Ada_Colau(_날짜).jpg' → 'ada colau'. 위키 사진이 아니면 ''."""
+    m = re.search(r"/wiki_([^/]+?)(?:_\d{8})?\.[a-z]+$", url or "", re.I)
+    return m.group(1).replace("_", " ").strip().title() if m else ""
+
+
+def refresh_image_if_needed(art_id: int, title: str, body: str, call_gemini_fn) -> None:
+    """갱신(병합)된 기사의 사진을 다시 점검한다 — 사진이 없거나 위키 인물 사진의 인물이 글에 없으면 새로 고른다.
+    새로 못 찾으면 기존 사진은 그대로 둔다(이름 표기 차이 오탐 때문)."""
+    try:
+        r = requests.get(db._url(), headers=db._headers(), timeout=10,
+                         params={"select": "image_url,image_credit", "id": f"eq.{art_id}"})
+        row = (r.json() or [{}])[0] if r.status_code in (200, 206) else {}
+        old = row.get("image_url") or ""
+        if old and photo_subject_ok(_subject_from_image_url(old), f"{title}\n{body}"):
+            return
+        new_url, new_credit = fetch_article_image(title, body, "", call_gemini_fn)
+        if not new_url or new_url == old:
+            return   # 새로 못 찾으면 그대로 둔다(이름 표기 차이로 멀쩡한 사진이 오탐될 수 있어 자동 삭제는 하지 않음)
+        fields = {"image_url": new_url or "", "image_credit": new_credit or ""}
+        pr = requests.patch(f"{db._url()}?id=eq.{art_id}", headers=db._headers(), json=fields, timeout=15)
+        if pr.status_code in (200, 204):
+            db.mirror_article_update(art_id, fields)
+            print(f"  🖼️ [사진 재점검] id={art_id}: {old[-40:] or '(없음)'} → {new_url[-40:] or '(없음)'}")
+    except Exception as e:
+        print(f"  ⚠️ [사진 재점검] 실패 id={art_id}: {e}")
+
+
 def fetch_article_image(title: str, body: str, entity: str, call_gemini_fn) -> tuple:
     """기사 이미지를 찾는다. 반환: (image_url, image_credit).
 
@@ -648,8 +737,12 @@ def fetch_article_image(title: str, body: str, entity: str, call_gemini_fn) -> t
     단, entity가 _WIKIMEDIA_UNRELIABLE_ENTITIES에 있으면 위키미디어를
     건너뛰고 바로 Pixabay 경로로 간다(위 주석 참고).
     """
+    _text = f"{title}\n{body}"
     if entity and entity.lower() not in _WIKIMEDIA_UNRELIABLE_ENTITIES:
         wiki_url, wiki_credit = fetch_wikimedia_image(entity)
+        if wiki_url and not photo_subject_ok(entity, _text):
+            print(f"  ⛔ 사진 인물이 기사에 없음 → 위키 사진 제외: {entity}")
+            wiki_url = ""
         if wiki_url:
             # 2026-09-07 실사고(id=140160): 위키미디어 경로만 store_image()를
             # 거치지 않고 upload.wikimedia.org 원본 URL을 그대로 반환하고
@@ -682,6 +775,9 @@ def fetch_article_image(title: str, body: str, entity: str, call_gemini_fn) -> t
         return "", ""
     person, query = parse_person_and_keywords(kw)
     name, _, occ = person.partition("|")
+    if name and not photo_subject_ok(name, _text):
+        print(f"  ⛔ 사진 인물이 기사에 없음 → 위키 사진 제외: {name}")
+        person, name = "", ""
     if name and name.lower() != (entity or "").lower():
         # 위키백과 문서 대표 사진 우선(동명이인 구분), 없으면 커먼즈를 "이름 직업"으로 — 이름만으로 다시 찾으면
         # 동명이인으로 돌아간다(실측).
