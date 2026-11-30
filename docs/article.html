@@ -596,16 +596,6 @@ function cleanBody(text) {
           </ul>
         </div>` : ''}
 
-      ${publicUpdateLog(a.update_log).length > 0 ? `
-        <div style="margin:12px 0;border-left:3px solid var(--accent2);font-family:'IBM Plex Mono',monospace;font-size:11px;">
-          <div style="padding:6px 10px;font-weight:700;color:var(--accent2);border-bottom:1px solid var(--border);">업데이트 기록</div>
-          ${publicUpdateLog(a.update_log).reverse().map((l, i) => `
-            <div style="display:flex;gap:10px;padding:4px 10px;${i===0?'background:rgba(26,95,168,0.06);color:var(--text);font-weight:600;':'color:var(--muted);'}">
-              <span style="min-width:78px;flex-shrink:0;">${formatUpdateTime(l.timestamp)}</span>
-              <span>${window.esc(l.note || '업데이트')}</span>
-            </div>`).join('')}
-        </div>` : ''}
-
       ${a.image_url ? `<img class="article-hero" src="${window.esc(a.image_url)}" alt="${titleHtml}" loading="lazy" style="${
         /* 2026-09-27 사용자 지적("얼굴이 잘렸잖아") — "고전명화이야기"(art_weekly_writer.py)는
            세로로 긴 인물화·족자 원본이 많은데, 다른 기사와 같은 object-fit:cover +
@@ -629,6 +619,16 @@ function cleanBody(text) {
         <div style="margin:24px 0;padding:16px 18px;background:rgba(200,140,20,0.07);border-radius:8px;border-left:3px solid #c88c14;">
           <div style="font-weight:700;color:#c88c14;font-size:13px;margin-bottom:8px;">${lang === 'en' ? '💡 Investment Idea' : '💡 투자 아이디어'}</div>
           <div style="font-size:14px;line-height:1.8;color:var(--text);">${window.esc(investmentText).replace(/\\n|\n/g,'<br>')}</div>
+        </div>` : ''}
+
+      ${publicUpdateLog(a.update_log).length > 0 ? `
+        <div style="margin:24px 0 12px;border-left:3px solid var(--accent2);font-family:'IBM Plex Mono',monospace;font-size:11px;">
+          <div style="padding:6px 10px;font-weight:700;color:var(--accent2);border-bottom:1px solid var(--border);">업데이트 기록</div>
+          ${publicUpdateLog(a.update_log).reverse().map((l, i) => `
+            <div style="display:flex;gap:10px;padding:4px 10px;${i===0?'background:rgba(26,95,168,0.06);color:var(--text);font-weight:600;':'color:var(--muted);'}">
+              <span style="min-width:78px;flex-shrink:0;">${formatUpdateTime(l.timestamp)}</span>
+              <span>${window.esc(l.note || '업데이트')}</span>
+            </div>`).join('')}
         </div>` : ''}
 
       <div class="source-link">ⓒ NewsFinal <button onclick="shareArticle()" style="float:right;background:none;border:1px solid var(--border);border-radius:6px;padding:4px 12px;cursor:pointer;color:var(--text);font-size:12px;">🔗 공유</button></div>

@@ -186,7 +186,7 @@ function buildWrapperHtml(a, related) {
   // docs/article.html·docs/live.html·이 파일 3곳 복붙 드리프트 재발 계기로 통합).
   const _pubLog = publicUpdateLog(a.update_log);
   const updateLogHtml = _pubLog.length > 0 ? `
-      <div style="margin:12px 0;border-left:3px solid var(--accent2);font-family:'IBM Plex Mono',monospace;font-size:11px;">
+      <div style="margin:24px 0 12px;border-left:3px solid var(--accent2);font-family:'IBM Plex Mono',monospace;font-size:11px;">
         <div style="padding:6px 10px;font-weight:700;color:var(--accent2);border-bottom:1px solid var(--border);">업데이트 기록</div>
         ${[..._pubLog].reverse().map((l, i) => `
           <div style="display:flex;gap:10px;padding:4px 10px;${i === 0 ? 'background:rgba(26,95,168,0.06);color:var(--text);font-weight:600;' : 'color:var(--muted);'}">
@@ -223,13 +223,13 @@ ${tagsHtml}
       <h1 class="article-title">${esc(title)}</h1>
 ${metaHtml}
 ${s3Html}
-${updateLogHtml}
       ${heroHtml}
 
       <div class="article-body">
         ${bodyHtml}
       </div>
 ${investHtml}
+${updateLogHtml}
 
       <div class="source-link">ⓒ NewsFinal <button onclick="shareArticle()" style="float:right;background:none;border:1px solid var(--border);border-radius:6px;padding:4px 12px;cursor:pointer;color:var(--text);font-size:12px;">🔗 공유</button></div>
       <div id="issue-timeline">${relatedTimelineHtml(related, esc, a)}</div>`;
