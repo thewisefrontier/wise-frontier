@@ -783,8 +783,8 @@ def fetch_article_image(title: str, body: str, entity: str, call_gemini_fn) -> t
         # 동명이인으로 돌아간다(실측).
         lead = wikipedia_lead_file(name, occ)
         wiki_url, wiki_credit = fetch_wikimedia_image(name, file_title=lead) if lead else (None, None)
-        if not wiki_url:
-            wiki_url, wiki_credit = fetch_wikimedia_image(f"{name} {occ}" if occ else name)
+        # 2026-11-30 실사고(id=329168 브라질 보건 담당자 기사에 미 해군 수병 사진): 위키백과 문서가 없는 인물은
+        # 커먼즈 이름 검색이 동명이인을 집어온다 — 문서가 있는 인물만 위키 사진을 쓰고 아니면 Pixabay로 넘긴다.
         person = name
         if wiki_url:
             try:
