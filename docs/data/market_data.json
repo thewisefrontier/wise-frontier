@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-01 23:56",
+  "updated_at": "2026-12-02 00:21",
   "indices": [
     {
       "name": "S&P 500",
       "symbol": "^GSPC",
-      "price": 7398.07,
-      "change_pct": 1.38,
+      "price": 7359.55,
+      "change_pct": 0.85,
       "up": true
     },
     {
       "name": "나스닥",
       "symbol": "^IXIC",
-      "price": 24703.35,
-      "change_pct": 2.38,
+      "price": 24545.13,
+      "change_pct": 1.72,
       "up": true
     },
     {
       "name": "다우존스",
       "symbol": "^DJI",
-      "price": 50960.82,
-      "change_pct": 0.37,
-      "up": true
+      "price": 50760.73,
+      "change_pct": -0.03,
+      "up": false
     },
     {
       "name": "코스피",
@@ -39,8 +39,8 @@
     {
       "name": "JSE (남아공)",
       "symbol": "^J203.JO",
-      "price": 109033.84,
-      "change_pct": 0.19,
+      "price": 109155.8,
+      "change_pct": 0.3,
       "up": true
     },
     {
@@ -74,8 +74,8 @@
     {
       "name": "USD/NGN",
       "symbol": "USDNGN=X",
-      "price": 1358.75,
-      "change_pct": 0.2,
+      "price": 1358.5,
+      "change_pct": 0.18,
       "up": true
     },
     {
@@ -88,8 +88,8 @@
     {
       "name": "USD/ZAR",
       "symbol": "USDZAR=X",
-      "price": 17.4,
-      "change_pct": 0.3,
+      "price": 17.45,
+      "change_pct": 0.57,
       "up": true
     }
   ],
@@ -98,23 +98,23 @@
       {
         "name": "S&P 500",
         "symbol": "^GSPC",
-        "price": 7398.07,
-        "change_pct": 1.38,
+        "price": 7359.55,
+        "change_pct": 0.85,
         "up": true
       },
       {
         "name": "나스닥",
         "symbol": "^IXIC",
-        "price": 24703.35,
-        "change_pct": 2.38,
+        "price": 24545.13,
+        "change_pct": 1.72,
         "up": true
       },
       {
         "name": "다우존스",
         "symbol": "^DJI",
-        "price": 50960.82,
-        "change_pct": 0.37,
-        "up": true
+        "price": 50760.73,
+        "change_pct": -0.03,
+        "up": false
       }
     ],
     "kr": [
@@ -137,8 +137,8 @@
       {
         "name": "JSE (남아공)",
         "symbol": "^J203.JO",
-        "price": 109033.84,
-        "change_pct": 0.19,
+        "price": 109155.8,
+        "change_pct": 0.3,
         "up": true
       },
       {
@@ -174,8 +174,8 @@
       {
         "name": "USD/NGN",
         "symbol": "USDNGN=X",
-        "price": 1358.75,
-        "change_pct": 0.2,
+        "price": 1358.5,
+        "change_pct": 0.18,
         "up": true
       },
       {
@@ -188,8 +188,8 @@
       {
         "name": "USD/ZAR",
         "symbol": "USDZAR=X",
-        "price": 17.4,
-        "change_pct": 0.3,
+        "price": 17.45,
+        "change_pct": 0.57,
         "up": true
       }
     ]
