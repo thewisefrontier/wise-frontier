@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-01 23:46",
+  "updated_at": "2026-12-01 23:52",
   "indices": [
     {
       "name": "S&P 500",
       "symbol": "^GSPC",
-      "price": 7377.11,
-      "change_pct": 1.09,
+      "price": 7386.74,
+      "change_pct": 1.22,
       "up": true
     },
     {
       "name": "나스닥",
       "symbol": "^IXIC",
-      "price": 24583.25,
-      "change_pct": 1.88,
+      "price": 24644.61,
+      "change_pct": 2.13,
       "up": true
     },
     {
       "name": "다우존스",
       "symbol": "^DJI",
-      "price": 50893.45,
+      "price": 50892.75,
       "change_pct": 0.23,
       "up": true
     },
@@ -39,8 +39,8 @@
     {
       "name": "JSE (남아공)",
       "symbol": "^J203.JO",
-      "price": 109183.5,
-      "change_pct": 0.32,
+      "price": 109004.58,
+      "change_pct": 0.16,
       "up": true
     },
     {
@@ -88,8 +88,8 @@
     {
       "name": "USD/ZAR",
       "symbol": "USDZAR=X",
-      "price": 17.42,
-      "change_pct": 0.4,
+      "price": 17.4,
+      "change_pct": 0.32,
       "up": true
     }
   ],
@@ -98,21 +98,21 @@
       {
         "name": "S&P 500",
         "symbol": "^GSPC",
-        "price": 7377.11,
-        "change_pct": 1.09,
+        "price": 7386.74,
+        "change_pct": 1.22,
         "up": true
       },
       {
         "name": "나스닥",
         "symbol": "^IXIC",
-        "price": 24583.25,
-        "change_pct": 1.88,
+        "price": 24644.61,
+        "change_pct": 2.13,
         "up": true
       },
       {
         "name": "다우존스",
         "symbol": "^DJI",
-        "price": 50893.45,
+        "price": 50892.75,
         "change_pct": 0.23,
         "up": true
       }
@@ -137,8 +137,8 @@
       {
         "name": "JSE (남아공)",
         "symbol": "^J203.JO",
-        "price": 109183.5,
-        "change_pct": 0.32,
+        "price": 109004.58,
+        "change_pct": 0.16,
         "up": true
       },
       {
@@ -188,8 +188,8 @@
       {
         "name": "USD/ZAR",
         "symbol": "USDZAR=X",
-        "price": 17.42,
-        "change_pct": 0.4,
+        "price": 17.4,
+        "change_pct": 0.32,
         "up": true
       }
     ]
