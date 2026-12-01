@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 14:56",
+  "updated_at": "2026-12-01 15:27",
   "indices": [
     {
       "name": "S&P 500",
@@ -25,15 +25,15 @@
     {
       "name": "코스피",
       "symbol": "^KS11",
-      "price": 5307.92,
-      "change_pct": 7.98,
+      "price": 5298.56,
+      "change_pct": 7.79,
       "up": true
     },
     {
       "name": "코스닥",
       "symbol": "^KQ11",
-      "price": 741.43,
-      "change_pct": 4.58,
+      "price": 734.0,
+      "change_pct": 3.53,
       "up": true
     },
     {
@@ -67,8 +67,8 @@
     {
       "name": "PSEi (필리핀)",
       "symbol": "PSEI.PS",
-      "price": 5636.79,
-      "change_pct": 0.44,
+      "price": 5620.14,
+      "change_pct": 0.15,
       "up": true
     },
     {
@@ -88,8 +88,8 @@
     {
       "name": "USD/ZAR",
       "symbol": "USDZAR=X",
-      "price": 17.34,
-      "change_pct": -0.07,
+      "price": 17.33,
+      "change_pct": -0.09,
       "up": false
     }
   ],
@@ -121,15 +121,15 @@
       {
         "name": "코스피",
         "symbol": "^KS11",
-        "price": 5307.92,
-        "change_pct": 7.98,
+        "price": 5298.56,
+        "change_pct": 7.79,
         "up": true
       },
       {
         "name": "코스닥",
         "symbol": "^KQ11",
-        "price": 741.43,
-        "change_pct": 4.58,
+        "price": 734.0,
+        "change_pct": 3.53,
         "up": true
       }
     ],
@@ -165,8 +165,8 @@
       {
         "name": "PSEi (필리핀)",
         "symbol": "PSEI.PS",
-        "price": 5636.79,
-        "change_pct": 0.44,
+        "price": 5620.14,
+        "change_pct": 0.15,
         "up": true
       }
     ],
@@ -188,8 +188,8 @@
       {
         "name": "USD/ZAR",
         "symbol": "USDZAR=X",
-        "price": 17.34,
-        "change_pct": -0.07,
+        "price": 17.33,
+        "change_pct": -0.09,
         "up": false
       }
     ]
@@ -205,8 +205,8 @@
     "ACB": {
       "name": "Asia Commercial Joint Stock Bank",
       "symbol": "ACB.VN",
-      "price": 19600.0,
-      "change_pct": 0.26,
+      "price": 19650.0,
+      "change_pct": 0.51,
       "up": true
     }
   }
