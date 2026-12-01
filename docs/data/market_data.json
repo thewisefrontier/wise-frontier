@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 15:58",
+  "updated_at": "2026-12-01 16:24",
   "indices": [
     {
       "name": "S&P 500",
@@ -39,8 +39,8 @@
     {
       "name": "JSE (남아공)",
       "symbol": "^J203.JO",
-      "price": 108831.18,
-      "change_pct": 0.04,
+      "price": 109372.09,
+      "change_pct": 0.5,
       "up": true
     },
     {
@@ -53,23 +53,23 @@
     {
       "name": "SET (태국)",
       "symbol": "^SET.BK",
-      "price": 1465.18,
-      "change_pct": -0.37,
+      "price": 1464.03,
+      "change_pct": -0.45,
       "up": false
     },
     {
       "name": "IDX (인도네시아)",
       "symbol": "^JKSE",
-      "price": 5454.55,
+      "price": 5454.45,
       "change_pct": 1.12,
       "up": true
     },
     {
       "name": "PSEi (필리핀)",
       "symbol": "PSEI.PS",
-      "price": 5634.73,
-      "change_pct": 0.41,
-      "up": true
+      "price": 5568.44,
+      "change_pct": -0.78,
+      "up": false
     },
     {
       "name": "USD/NGN",
@@ -137,8 +137,8 @@
       {
         "name": "JSE (남아공)",
         "symbol": "^J203.JO",
-        "price": 108831.18,
-        "change_pct": 0.04,
+        "price": 109372.09,
+        "change_pct": 0.5,
         "up": true
       },
       {
@@ -151,23 +151,23 @@
       {
         "name": "SET (태국)",
         "symbol": "^SET.BK",
-        "price": 1465.18,
-        "change_pct": -0.37,
+        "price": 1464.03,
+        "change_pct": -0.45,
         "up": false
       },
       {
         "name": "IDX (인도네시아)",
         "symbol": "^JKSE",
-        "price": 5454.55,
+        "price": 5454.45,
         "change_pct": 1.12,
         "up": true
       },
       {
         "name": "PSEi (필리핀)",
         "symbol": "PSEI.PS",
-        "price": 5634.73,
-        "change_pct": 0.41,
-        "up": true
+        "price": 5568.44,
+        "change_pct": -0.78,
+        "up": false
       }
     ],
     "fx": [
@@ -198,8 +198,8 @@
     "ANTM": {
       "name": "Aneka Tambang Tbk",
       "symbol": "ANTM.JK",
-      "price": 2740.0,
-      "change_pct": 0.37,
+      "price": 2730.0,
+      "change_pct": 0.0,
       "up": true
     },
     "ACB": {
