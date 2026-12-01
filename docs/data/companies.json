@@ -2256,22 +2256,6 @@
     "updated_at": "2026-08-14 23:23"
   },
   {
-    "id": "singareni_collieries",
-    "name": "The Singareni Collieries Company Limited",
-    "name_ko": "싱가레니 콜리어리스",
-    "country": "인도",
-    "country_flag": "🌍",
-    "exchange": "NSE",
-    "ticker": "",
-    "sector": "에너지",
-    "description": "싱가레니 콜리어리스는 인도의 국영 탄광 및 에너지 기업으로, 주로 텔랑가나주에서 석탄 채굴 및 화력 발전 사업을 수행하고 있습니다. 1920년에 설립되었으며, 인도 남부 지역의 전력 공급과 산업 성장에 필수적인 에너지 자원을 안정적으로 공급하는 핵심적인 역할을 담당하고 있습니다. 인도 정부와 텔랑가나주 정부가 공동으로 소유하고 있는 대형 민간 및 공공 성격의 기업입니다.",
-    "founded_year": 1920,
-    "headquarters": "하이드라바드, 인도",
-    "website": null,
-    "is_published": true,
-    "updated_at": "2026-07-30 17:03"
-  },
-  {
     "id": "singareni_collieries_company",
     "name": "The Singareni Collieries Company Limited",
     "name_ko": "싱가레니 콜리어리스",
@@ -2286,6 +2270,22 @@
     "website": null,
     "is_published": true,
     "updated_at": "2026-08-08 01:12"
+  },
+  {
+    "id": "singareni_collieries",
+    "name": "The Singareni Collieries Company Limited",
+    "name_ko": "싱가레니 콜리어리스",
+    "country": "인도",
+    "country_flag": "🌍",
+    "exchange": "NSE",
+    "ticker": "",
+    "sector": "에너지",
+    "description": "싱가레니 콜리어리스는 인도의 국영 탄광 및 에너지 기업으로, 주로 텔랑가나주에서 석탄 채굴 및 화력 발전 사업을 수행하고 있습니다. 1920년에 설립되었으며, 인도 남부 지역의 전력 공급과 산업 성장에 필수적인 에너지 자원을 안정적으로 공급하는 핵심적인 역할을 담당하고 있습니다. 인도 정부와 텔랑가나주 정부가 공동으로 소유하고 있는 대형 민간 및 공공 성격의 기업입니다.",
+    "founded_year": 1920,
+    "headquarters": "하이드라바드, 인도",
+    "website": null,
+    "is_published": true,
+    "updated_at": "2026-07-30 17:03"
   },
   {
     "id": "tata_power",
@@ -4144,6 +4144,22 @@
     "updated_at": "2026-07-15 20:14"
   },
   {
+    "id": "pnj",
+    "name": "Phu Nhuan Jewelry Joint Stock Company",
+    "name_ko": "PNJ",
+    "country": "베트남",
+    "country_flag": "🇻🇳",
+    "exchange": "HOSE",
+    "ticker": "PNJ",
+    "sector": "귀금속 및 보석",
+    "description": "1988년에 설립된 베트남의 대표적인 상장 보석 및 장신구 제조·소매 기업이다. 현대적인 디자인과 전국적인 유통망을 바탕으로 베트남 소매 주얼리 시장에서 높은 점유율을 확보하고 있다. 투명한 경영과 브랜드 신뢰도로 현지 투자자들에게 잘 알려져 있다.",
+    "founded_year": 1988,
+    "headquarters": "호치민, 베트남",
+    "website": null,
+    "is_published": true,
+    "updated_at": "2026-12-01 17:46"
+  },
+  {
     "id": "sjc",
     "name": "Saigon Jewelry Company",
     "name_ko": "사이공 주얼리 컴퍼니",
@@ -4496,22 +4512,6 @@
     "updated_at": "2026-07-29 20:50"
   },
   {
-    "id": "clube_de_regatas_do_flamengo",
-    "name": "Clube de Regatas do Flamengo",
-    "name_ko": "플라멩구",
-    "country": "브라질",
-    "country_flag": "🌍",
-    "exchange": "B3",
-    "ticker": "",
-    "sector": "스포츠 및 엔터테인먼트",
-    "description": "1895년에 설립된 브라질의 대표적인 스포츠 클럽으로, 축구팀을 중심으로 운영되는 대형 민간 법인입니다. 브라질 내에서 가장 많은 팬층을 보유하고 있으며, 강력한 브랜드 파워를 바탕으로 마케팅 및 라이선스 사업을 전개합니다. 브라질 세리 A의 최상위권 구단으로서 높은 상업적 가치를 지닌 기업형 클럽입니다.",
-    "founded_year": 1895,
-    "headquarters": "리오데자네이루, 브라질",
-    "website": null,
-    "is_published": true,
-    "updated_at": "2026-11-22 16:15"
-  },
-  {
     "id": "flamengo",
     "name": "Clube de Regatas do Flamengo",
     "name_ko": "플라멩구",
@@ -4526,6 +4526,22 @@
     "website": null,
     "is_published": true,
     "updated_at": "2026-11-04 11:23"
+  },
+  {
+    "id": "clube_de_regatas_do_flamengo",
+    "name": "Clube de Regatas do Flamengo",
+    "name_ko": "플라멩구",
+    "country": "브라질",
+    "country_flag": "🌍",
+    "exchange": "B3",
+    "ticker": "",
+    "sector": "스포츠 및 엔터테인먼트",
+    "description": "1895년에 설립된 브라질의 대표적인 스포츠 클럽으로, 축구팀을 중심으로 운영되는 대형 민간 법인입니다. 브라질 내에서 가장 많은 팬층을 보유하고 있으며, 강력한 브랜드 파워를 바탕으로 마케팅 및 라이선스 사업을 전개합니다. 브라질 세리 A의 최상위권 구단으로서 높은 상업적 가치를 지닌 기업형 클럽입니다.",
+    "founded_year": 1895,
+    "headquarters": "리오데자네이루, 브라질",
+    "website": null,
+    "is_published": true,
+    "updated_at": "2026-11-22 16:15"
   },
   {
     "id": "compania_de_minas_buenaventura",
@@ -5408,22 +5424,6 @@
     "updated_at": null
   },
   {
-    "id": "bank_of_the_philippine_islands",
-    "name": "Bank of the Philippine Islands",
-    "name_ko": "필리핀 제도은행",
-    "country": "필리핀",
-    "country_flag": "🇵🇭",
-    "exchange": "PSE",
-    "ticker": "BPI",
-    "sector": "은행",
-    "description": "1851년에 설립된 필리핀의 선도적인 대형 민간 상업 은행이다. 개인 및 기업 금융, 자산 관리, 보험 등 종합적인 금융 서비스를 제공한다. 필리핀 금융 시장에서 높은 신뢰도와 탄탄한 시장 지위를 유지하고 있다.",
-    "founded_year": 1851,
-    "headquarters": "마닐라, 필리핀",
-    "website": null,
-    "is_published": true,
-    "updated_at": "2026-07-30 02:38"
-  },
-  {
     "id": "bank_of_the_philippines_islands",
     "name": "Bank of the Philippine Islands",
     "name_ko": "필리핀 제도은행",
@@ -5438,6 +5438,22 @@
     "website": null,
     "is_published": true,
     "updated_at": "2026-08-07 13:12"
+  },
+  {
+    "id": "bank_of_the_philippine_islands",
+    "name": "Bank of the Philippine Islands",
+    "name_ko": "필리핀 제도은행",
+    "country": "필리핀",
+    "country_flag": "🇵🇭",
+    "exchange": "PSE",
+    "ticker": "BPI",
+    "sector": "은행",
+    "description": "1851년에 설립된 필리핀의 선도적인 대형 민간 상업 은행이다. 개인 및 기업 금융, 자산 관리, 보험 등 종합적인 금융 서비스를 제공한다. 필리핀 금융 시장에서 높은 신뢰도와 탄탄한 시장 지위를 유지하고 있다.",
+    "founded_year": 1851,
+    "headquarters": "마닐라, 필리핀",
+    "website": null,
+    "is_published": true,
+    "updated_at": "2026-07-30 02:38"
   },
   {
     "id": "basel_tiles",
@@ -5470,6 +5486,22 @@
     "website": null,
     "is_published": true,
     "updated_at": null
+  },
+  {
+    "id": "cale88_foods_corporation",
+    "name": "Cale88 Foods Corporation",
+    "name_ko": "칼레88 푸즈 코퍼레이션",
+    "country": "필리핀",
+    "country_flag": "🇵🇭",
+    "exchange": "",
+    "ticker": "",
+    "sector": "식음료 및 무역",
+    "description": "필리핀에 기반을 둔 식품 및 무역 관련 민간 기업이다. 최근 관세국 수입업자 재등록 과정에서 제출된 서류 사진과 관련해 정치적 논란의 중심에 선 바 있다. 구체적인 설립 연도나 시장 내 상세한 재무 정보는 공개되어 있지 않다.",
+    "founded_year": null,
+    "headquarters": "마닐라, 필리핀",
+    "website": null,
+    "is_published": true,
+    "updated_at": "2026-12-01 17:44"
   },
   {
     "id": "gcash_gxchange",
