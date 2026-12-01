@@ -4512,22 +4512,6 @@
     "updated_at": "2026-07-29 20:50"
   },
   {
-    "id": "flamengo",
-    "name": "Clube de Regatas do Flamengo",
-    "name_ko": "플라멩구",
-    "country": "브라질",
-    "country_flag": "🌍",
-    "exchange": "B3",
-    "ticker": "",
-    "sector": "스포츠 및 엔터테인먼트",
-    "description": "1895년에 설립된 브라질의 명문 축구 클럽으로, 브라질 내에서 가장 많은 팬을 보유한 대형 스포츠 기업입니다. 축구팀 운영을 핵심 사업으로 하며, 스폰서십, 중계권, 머천다이징 등 다각화된 수익 모델을 가지고 있습니다. 브라질 축구 시장의 상업적 영향력이 매우 큰 구단 중 하나입니다.",
-    "founded_year": 1895,
-    "headquarters": "리오데자네이루, 브라질",
-    "website": null,
-    "is_published": true,
-    "updated_at": "2026-11-04 11:23"
-  },
-  {
     "id": "clube_de_regatas_do_flamengo",
     "name": "Clube de Regatas do Flamengo",
     "name_ko": "플라멩구",
@@ -4542,6 +4526,22 @@
     "website": null,
     "is_published": true,
     "updated_at": "2026-11-22 16:15"
+  },
+  {
+    "id": "flamengo",
+    "name": "Clube de Regatas do Flamengo",
+    "name_ko": "플라멩구",
+    "country": "브라질",
+    "country_flag": "🌍",
+    "exchange": "B3",
+    "ticker": "",
+    "sector": "스포츠 및 엔터테인먼트",
+    "description": "1895년에 설립된 브라질의 명문 축구 클럽으로, 브라질 내에서 가장 많은 팬을 보유한 대형 스포츠 기업입니다. 축구팀 운영을 핵심 사업으로 하며, 스폰서십, 중계권, 머천다이징 등 다각화된 수익 모델을 가지고 있습니다. 브라질 축구 시장의 상업적 영향력이 매우 큰 구단 중 하나입니다.",
+    "founded_year": 1895,
+    "headquarters": "리오데자네이루, 브라질",
+    "website": null,
+    "is_published": true,
+    "updated_at": "2026-11-04 11:23"
   },
   {
     "id": "compania_de_minas_buenaventura",
@@ -4864,22 +4864,6 @@
     "updated_at": "2026-11-22 16:15"
   },
   {
-    "id": "stoneco",
-    "name": "StoneCo Ltd.",
-    "name_ko": "스톤코",
-    "country": "브라질",
-    "country_flag": "🌍",
-    "exchange": "NASDAQ",
-    "ticker": "STNE",
-    "sector": "핀테크",
-    "description": "2012년에 설립된 브라질의 대표적인 핀테크 및 디지털 결제 기업으로, 가맹점을 위한 결제 처리 및 금융 소프트웨어 솔루션을 제공합니다. 최근 디지털 결제 자회사인 파가르미를 단일 앱으로 통합하는 등 플랫폼 경쟁력을 강화하고 있습니다. 브라질 내에서 중소상공인을 위한 핵심 금융 인프라로 자리 잡고 있습니다.",
-    "founded_year": 2012,
-    "headquarters": "상파울루, 브라질",
-    "website": null,
-    "is_published": true,
-    "updated_at": "2026-07-29 20:49"
-  },
-  {
     "id": "stone_co",
     "name": "StoneCo Ltd.",
     "name_ko": "스톤",
@@ -4894,6 +4878,22 @@
     "website": null,
     "is_published": true,
     "updated_at": "2026-07-22 23:37"
+  },
+  {
+    "id": "stoneco",
+    "name": "StoneCo Ltd.",
+    "name_ko": "스톤코",
+    "country": "브라질",
+    "country_flag": "🌍",
+    "exchange": "NASDAQ",
+    "ticker": "STNE",
+    "sector": "핀테크",
+    "description": "2012년에 설립된 브라질의 대표적인 핀테크 및 디지털 결제 기업으로, 가맹점을 위한 결제 처리 및 금융 소프트웨어 솔루션을 제공합니다. 최근 디지털 결제 자회사인 파가르미를 단일 앱으로 통합하는 등 플랫폼 경쟁력을 강화하고 있습니다. 브라질 내에서 중소상공인을 위한 핵심 금융 인프라로 자리 잡고 있습니다.",
+    "founded_year": 2012,
+    "headquarters": "상파울루, 브라질",
+    "website": null,
+    "is_published": true,
+    "updated_at": "2026-07-29 20:49"
   },
   {
     "id": "xp_inc",
@@ -6942,6 +6942,22 @@
     "website": null,
     "is_published": true,
     "updated_at": null
+  },
+  {
+    "id": "nigerian_exchange_group",
+    "name": "Nigerian Exchange Group",
+    "name_ko": "NGX 그룹",
+    "country": "나이지리아",
+    "country_flag": "🇳🇬",
+    "exchange": "NGX",
+    "ticker": "NGXGROUP",
+    "sector": "금융",
+    "description": "나이지리아의 자본시장 인프라와 거래소를 운영하는 핵심 금융 그룹입니다. 기술 혁신을 통해 아프리카 자본시장의 저변을 확대하고 소액 투자자들의 유입을 촉진하고 있습니다. 나이지리아 증권시장의 성장을 주도하는 주요 기관입니다.",
+    "founded_year": 2021,
+    "headquarters": "라고스, 나이지리아",
+    "website": null,
+    "is_published": true,
+    "updated_at": "2026-12-02 03:44"
   },
   {
     "id": "ngx_group",
