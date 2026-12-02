@@ -1,5 +1,42 @@
 [
   {
+    "id": 335799,
+    "title_en": "서울, 오전 흐림 뒤 오후 맑음…부산·광주 등 비 예보",
+    "title_ko": "서울, 오전 흐림 뒤 오후 맑음…부산·광주 등 비 예보",
+    "summary_ko": "3일 한국의 날씨는 전국이 대체로 흐리다가 늦은 오후부터 맑아질 것으로 예상되며, 지역에 따라 비가 내릴 것으로 보인다. 기상청에 따르면 서울의 경우 오전에는 흐리다가 오후 들어 맑아질 전망이며, 최저기온 5도, 최고기온 13도를 기록할 것으로 보이고 오전 강수확률은 30%, 오후 강수확률은 0%를 나타낼 것으로 예상된다. 최대풍속은 14km/h를 기록할 것으로 보인다.\n\n부산은 오전 흐리고 비가 내린 뒤 오후에 맑아질 것으로 예상되며, 오전 강수확률 60%, 오후 강수확률 0%, 최대풍속 16km/h를 기록할 것으로 보인다. 기온",
+    "url": "internal://weather_한국_today20261203",
+    "source": "NewsFinal",
+    "category": "날씨",
+    "subcategory": "weather_한국_today20261203",
+    "region": "global",
+    "country": "한국",
+    "country_flag": "",
+    "score": 1,
+    "created_at": "2026-12-03 05:22",
+    "countries": [
+      "한국"
+    ],
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/weather_20261203_pid824609_south_korea.jpg",
+    "view_count": 0,
+    "first_published_at": "2026-12-03T05:22:00",
+    "update_log": [
+      {
+        "timestamp": "2026-12-03 05:22",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": null,
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": true
+  },
+  {
     "id": 335798,
     "title_en": "Until August",
     "title_ko": "[오늘의 책] 가브리엘 가르시아 마르케스의 유고작 『8월에 만나요』, 거장이 남긴 마지막 이야기",
@@ -2867,154 +2904,5 @@
     "summary_3lines_en": null,
     "investment_idea_en": null,
     "noindex": true
-  },
-  {
-    "id": 334804,
-    "title_en": "[기업 분석] CME 그룹, 기록적인 거래량과 60% 넘는 순이익률 기록",
-    "title_ko": "[기업 분석] CME 그룹, 기록적인 거래량과 60% 넘는 순이익률 기록",
-    "summary_ko": "[사업]\n- CME 그룹은 전통 파생상품과 리스크 관리를 바탕으로 높은 순이익률을 유지하며 글로벌 파생상품 시장을 운영하는 기업이다.\n- S&P 글로벌과의 합작 투자를 통해 S&P 500 지수 제품에 대한 독점 장기 라이선스를 보유하고 있다.\n- 플러터 엔터테인먼트와 함께 2025년 말에 소매 예측 시장 애플리케이션을 출시했다.\n\n[최근 실적]\n- 2026년 9월 30일로 끝난 12개월 동안 매출은 약 70억 달러를 기록했고 약 9% 늘었다.\n- 이 기간 발생한 일반회계기준(GAAP) 순이익은 약 44억 달러이다.\n- 직전 분기인 ",
-    "url": "internal://company_analysis_20261202_cme",
-    "source": "NewsFinal",
-    "category": "산업·기업",
-    "subcategory": "company_analysis_20261202_cme",
-    "region": "global",
-    "country": "",
-    "country_flag": "",
-    "score": 13,
-    "created_at": "2026-12-02 05:21",
-    "countries": null,
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/company_analysis_20261202_cme_pid1340649.jpg",
-    "view_count": 0,
-    "first_published_at": null,
-    "update_log": [
-      {
-        "timestamp": "2026-12-02 05:21",
-        "note": "최초 게시"
-      },
-      {
-        "timestamp": "2026-12-02 12:00",
-        "note": "내용 업데이트"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": {
-      "company": "CME",
-      "src_ids": [
-        3811718
-      ]
-    },
-    "image_credit": "이미지 출처: Pixabay (기사 내용과 직접 관련 없는 예시 이미지)",
-    "continuation_of_id": null,
-    "summary_3lines_en": null,
-    "investment_idea_en": null,
-    "noindex": false
-  },
-  {
-    "id": 334803,
-    "title_en": "[오늘의 해킹] 인터넷우체국 해킹으로 73만 명 정보 유출…정부 민간 클라우드 재구축 추진",
-    "title_ko": "[오늘의 해킹] NH투자증권 5102명·한화생명 288명 개인정보 유출",
-    "summary_ko": "[NH투자증권, 외부 비정상 접근으로 임직원·고객 5102명 정보 유출]\n- NH투자증권에서 외부 비정상 접근으로 임직원 및 협력사 직원 5042명과 고객 60여 명 등 총 5102명의 개인정보가 유출된 사실이 확인됐다.\n- NH투자증권의 유출 항목은 성명, 사번, 부서명, 고객관리번호이며 주요 개인정보나 핵심 업무 시스템 침해는 발견되지 않았다.\n\n[한화생명, 다이렉트 홈페이지 해킹으로 고객·설계사 288명 정보 유출]\n- 한화생명은 11월 30일 다이렉트 홈페이지에서 외부 비인가 접근을 파악하고 고객 169명과 보험설계사 119",
-    "url": "internal://hacking_digest_20261202",
-    "source": "NewsFinal",
-    "category": "IT·과학",
-    "subcategory": "hacking_digest_20261202",
-    "region": "global",
-    "country": "",
-    "country_flag": "",
-    "score": 24,
-    "created_at": "2026-12-02 05:20",
-    "countries": null,
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/hacking_digest_20261202_pid2160321.jpg",
-    "view_count": 15,
-    "first_published_at": null,
-    "update_log": [
-      {
-        "timestamp": "2026-12-02 05:20",
-        "note": "최초 게시"
-      },
-      {
-        "timestamp": "2026-12-02 13:00",
-        "note": "내용 업데이트"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": {
-      "used_titles": [
-        "NH투자증권 5,102명·한화생명 288명 개인정보 유출",
-        "한화생명 해킹으로 '288명' 개인정보 유출",
-        "한화생명, 해킹 공격에 288명 개인정보 유출",
-        "한화생명도 해킹 피해…고객·설계사 288명 개인정보 유출",
-        "한화생명 해킹‥고객·설계사 288명 개인정보 유출",
-        "한화생명, 고객·설계사 288명 개인정보 유출… 생년월일 등 포함",
-        "한화생명 다이렉트 해킹…288명 개인정보 유출",
-        "한화생명도 해킹당했다…고객·설계사 288명 개인정보 유출",
-        "한화생명에도 해킹… 고객·설계사 288명 정보 유출",
-        "한화생명 해킹으로 고객·설계사 288명 개인정보 유출…“주소·생년월일 등”",
-        "한화생명, 외부공격으로 고객·설계사 288명 개인정보 유출",
-        "한화생명서도 해킹, 고객·설계사 등 288명 개인정보 유출",
-        "한화생명, 고객·설계사 288명 개인정보 유출…홈페이지 접속 중단",
-        "한화생명도 개인정보 유출···고객·설계사 288명 피해",
-        "한화생명, 고객·설계사 288명 개인정보 유출…홈페이지 중단",
-        "한화생명 해킹 피해⋯고객·설계사 288명 개인정보 유출",
-        "한화생명, 고객·설계사 288명 개인정보 유출",
-        "한화생명 해킹에 고객·설계사 288명 개인정보 유출, \"재발 방지 최선\"",
-        "한화생명, 외부 해킹에 개인정보 유출…고객·보험설계사 288명 피해",
-        "인터넷우체국, 외부 해킹 공격에 개인정보 유출 사실 확인",
-        "한화생명, 외부 공격으로 해킹 사고… “재발 방지 최선”",
-        "한화생명, 고객·설계사 288명 개인정보 유출…외부 공격에 홈페이지 중단",
-        "한화생명 해킹 피해…고객·보험설계사 288명 개인정보 유출",
-        "한화생명, 외부 해킹으로 고객·설계사 288명 개인정보 유출",
-        "한화생명도 해킹에 뚫렸다…고객·설계사 288명 개인정보 유출",
-        "한화생명, 개인정보 유출 사고 발생⋯고객ㆍ설계사 등 288명",
-        "한화생명 다이렉트 홈페이지 해킹…고객·설계사 288명 정보 유출",
-        "한화생명도 '해킹'…고객·설계사 288명 개인정보 유출",
-        "한화생명도 해킹에 뚫렸다, 미래에셋생명 이어 보험사 두 번째 피해 : 고객·설계사 288명 개인정보 유출",
-        "한화생명도 해킹 피해…288명 개인정보 유출",
-        "보험권 해킹 비상…한화생명도 288명 개인정보 유출",
-        "한화생명서 해킹으로 고객·보험설계사 288명 개인정보 유출",
-        "한화생명서 개인정보 288명 유출… 보험업계 두 번째 해킹 사고",
-        "두 번째 보험사 해킹···한화생명서 288명 개인정보 유출",
-        "AI-powered hackers target Canadian government",
-        "Canada: AI-linked cyberattacks target government networks",
-        "Canadian government detects suspected AI-assisted cyberattack",
-        "Cyber Attack Canada: Government Confirms AI-Powered Breach",
-        "Canadian government says it was targeted by 'AI-enabled' cyberattack",
-        "UK ministers blame AI-assisted hackers for benefits system meltdown",
-        "Canada detects suspected AI-assisted cyberattack and warns some services could go offline",
-        "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
-        "Canada says it was targeted by 'AI-enabled' cyberattack",
-        "Canada, attacco hacker con intelligenza artificiale ad un sito federale",
-        "Banks to open selected branches on Farmers' Day, Saturday as cyberattack outages continue",
-        "Until you know the problem, any solution will amount to nothing - CUT's Adomako on cyber attacks",
-        "Crypto Exchanges Embrace Cold Storage as 2026 Hack Losses Mount",
-        "Bank-to-MoMo crisis: CUTS warns premature restoration could invite fresh cyberattacks",
-        "President Mahama orders multi-agency probe into cyber attacks on Ghana's financial sector",
-        "Ghana: Prez Orders Probe Into Cyber-Attacks On Banks Task Force to Submit Preliminary Report in 7 Days",
-        "Prez orders probe into cyber-attacks on banks • Task force to submit preliminary report in 7 days",
-        "이번엔 NH투자증권·한화생명 해킹…5390명 정보 유출",
-        "코그(KOG), 내부 직원이 미공개 게임 개발 정보 유출…퇴사 처리 및 접근권한 회수",
-        "퍼블로그 해킹…고객 아이디·비밀번호·휴대전화번호 등 개인정보 유출",
-        "크레버스, 고객상담 위탁업체 메타엠 해킹으로 개인정보 유출…교육업계까지 피해 확산",
-        "UltraMob: Italian Spyware That Got Onto Apple's App Store",
-        "A spyware app was reportedly on the App Store for six months",
-        "동아대 도서관 전자책 대여 시스템 해킹…개인정보 6만5,895건 유출",
-        "Nonprofit that runs SAT says some student accounts were hacked",
-        "RuneScape developer tells players to change their passwords after a data breach",
-        "Bilzen-Hoeselt en Voeren zijn enige Limburgse slachtoffers van hack bij containerparken: \"Wees extra voorzichtig\"",
-        "German drugstore dm discloses Bazaarvoice customer data breach",
-        "easyDNS Data Breach Impacts Customer Information"
-      ]
-    },
-    "image_credit": null,
-    "continuation_of_id": null,
-    "summary_3lines_en": null,
-    "investment_idea_en": null,
-    "noindex": false
   }
 ]
