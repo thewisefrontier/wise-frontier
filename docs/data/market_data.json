@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-03 03:22",
+  "updated_at": "2026-12-03 03:52",
   "indices": [
     {
       "name": "S&P 500",
       "symbol": "^GSPC",
-      "price": 7421.75,
-      "change_pct": 1.05,
+      "price": 7413.93,
+      "change_pct": 0.94,
       "up": true
     },
     {
       "name": "나스닥",
       "symbol": "^IXIC",
-      "price": 24751.71,
-      "change_pct": 1.11,
+      "price": 24728.02,
+      "change_pct": 1.02,
       "up": true
     },
     {
       "name": "다우존스",
       "symbol": "^DJI",
-      "price": 51360.59,
-      "change_pct": 1.06,
+      "price": 51300.43,
+      "change_pct": 0.94,
       "up": true
     },
     {
@@ -74,9 +74,9 @@
     {
       "name": "USD/NGN",
       "symbol": "USDNGN=X",
-      "price": 1355.64,
-      "change_pct": -0.07,
-      "up": false
+      "price": 1360.13,
+      "change_pct": 0.27,
+      "up": true
     },
     {
       "name": "USD/KES",
@@ -89,7 +89,7 @@
       "name": "USD/ZAR",
       "symbol": "USDZAR=X",
       "price": 17.35,
-      "change_pct": -0.06,
+      "change_pct": -0.02,
       "up": false
     }
   ],
@@ -98,22 +98,22 @@
       {
         "name": "S&P 500",
         "symbol": "^GSPC",
-        "price": 7421.75,
-        "change_pct": 1.05,
+        "price": 7413.93,
+        "change_pct": 0.94,
         "up": true
       },
       {
         "name": "나스닥",
         "symbol": "^IXIC",
-        "price": 24751.71,
-        "change_pct": 1.11,
+        "price": 24728.02,
+        "change_pct": 1.02,
         "up": true
       },
       {
         "name": "다우존스",
         "symbol": "^DJI",
-        "price": 51360.59,
-        "change_pct": 1.06,
+        "price": 51300.43,
+        "change_pct": 0.94,
         "up": true
       }
     ],
@@ -174,9 +174,9 @@
       {
         "name": "USD/NGN",
         "symbol": "USDNGN=X",
-        "price": 1355.64,
-        "change_pct": -0.07,
-        "up": false
+        "price": 1360.13,
+        "change_pct": 0.27,
+        "up": true
       },
       {
         "name": "USD/KES",
@@ -189,7 +189,7 @@
         "name": "USD/ZAR",
         "symbol": "USDZAR=X",
         "price": 17.35,
-        "change_pct": -0.06,
+        "change_pct": -0.02,
         "up": false
       }
     ]
