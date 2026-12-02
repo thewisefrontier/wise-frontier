@@ -2256,22 +2256,6 @@
     "updated_at": "2026-08-14 23:23"
   },
   {
-    "id": "singareni_collieries_company",
-    "name": "The Singareni Collieries Company Limited",
-    "name_ko": "싱가레니 콜리어리스",
-    "country": "인도",
-    "country_flag": "🌍",
-    "exchange": "NSE",
-    "ticker": "",
-    "sector": "에너지",
-    "description": "싱가레니 콜리어리스는 1920년에 설립된 인도 텔랑가나주의 국영 석탄 채굴 기업입니다. 주로 인도 남부 지역의 전력 및 산업 수요를 충족하기 위해 석탄을 공급하며, 지역 경제에서 중요한 위치를 차지하고 있습니다. 토목 및 인프라 개발과 관련된 지역 사회 공헌 활동도 함께 수행하고 있습니다.",
-    "founded_year": 1920,
-    "headquarters": "코다구뎀, 인도",
-    "website": null,
-    "is_published": true,
-    "updated_at": "2026-08-08 01:12"
-  },
-  {
     "id": "singareni_collieries",
     "name": "The Singareni Collieries Company Limited",
     "name_ko": "싱가레니 콜리어리스",
@@ -2286,6 +2270,22 @@
     "website": null,
     "is_published": true,
     "updated_at": "2026-07-30 17:03"
+  },
+  {
+    "id": "singareni_collieries_company",
+    "name": "The Singareni Collieries Company Limited",
+    "name_ko": "싱가레니 콜리어리스",
+    "country": "인도",
+    "country_flag": "🌍",
+    "exchange": "NSE",
+    "ticker": "",
+    "sector": "에너지",
+    "description": "싱가레니 콜리어리스는 1920년에 설립된 인도 텔랑가나주의 국영 석탄 채굴 기업입니다. 주로 인도 남부 지역의 전력 및 산업 수요를 충족하기 위해 석탄을 공급하며, 지역 경제에서 중요한 위치를 차지하고 있습니다. 토목 및 인프라 개발과 관련된 지역 사회 공헌 활동도 함께 수행하고 있습니다.",
+    "founded_year": 1920,
+    "headquarters": "코다구뎀, 인도",
+    "website": null,
+    "is_published": true,
+    "updated_at": "2026-08-08 01:12"
   },
   {
     "id": "tata_power",
@@ -2654,6 +2654,22 @@
     "website": null,
     "is_published": true,
     "updated_at": "2026-10-12 16:17"
+  },
+  {
+    "id": "megaspeed",
+    "name": "Megaspeed",
+    "name_ko": "메가스피드",
+    "country": "중국",
+    "country_flag": "🌍",
+    "exchange": "",
+    "ticker": "",
+    "sector": "기술",
+    "description": "싱가포르에 본사를 둔 기업으로, 엔비디아로부터 첨단 AI 칩을 대규모로 공급받는 과정에서 중국 우회 유출 의혹으로 미 상무부와 싱가포르 당국의 조사를 받은 바 있다. 구체적인 설립 연도나 세부 사업 내용은 기사 및 공개된 정보에서 제한적이다.",
+    "founded_year": null,
+    "headquarters": "싱가포르, 싱가포르",
+    "website": null,
+    "is_published": true,
+    "updated_at": "2026-12-02 09:41"
   },
   {
     "id": "saic_motor",
@@ -4512,22 +4528,6 @@
     "updated_at": "2026-07-29 20:50"
   },
   {
-    "id": "clube_de_regatas_do_flamengo",
-    "name": "Clube de Regatas do Flamengo",
-    "name_ko": "플라멩구",
-    "country": "브라질",
-    "country_flag": "🌍",
-    "exchange": "B3",
-    "ticker": "",
-    "sector": "스포츠 및 엔터테인먼트",
-    "description": "1895년에 설립된 브라질의 대표적인 스포츠 클럽으로, 축구팀을 중심으로 운영되는 대형 민간 법인입니다. 브라질 내에서 가장 많은 팬층을 보유하고 있으며, 강력한 브랜드 파워를 바탕으로 마케팅 및 라이선스 사업을 전개합니다. 브라질 세리 A의 최상위권 구단으로서 높은 상업적 가치를 지닌 기업형 클럽입니다.",
-    "founded_year": 1895,
-    "headquarters": "리오데자네이루, 브라질",
-    "website": null,
-    "is_published": true,
-    "updated_at": "2026-11-22 16:15"
-  },
-  {
     "id": "flamengo",
     "name": "Clube de Regatas do Flamengo",
     "name_ko": "플라멩구",
@@ -4542,6 +4542,22 @@
     "website": null,
     "is_published": true,
     "updated_at": "2026-11-04 11:23"
+  },
+  {
+    "id": "clube_de_regatas_do_flamengo",
+    "name": "Clube de Regatas do Flamengo",
+    "name_ko": "플라멩구",
+    "country": "브라질",
+    "country_flag": "🌍",
+    "exchange": "B3",
+    "ticker": "",
+    "sector": "스포츠 및 엔터테인먼트",
+    "description": "1895년에 설립된 브라질의 대표적인 스포츠 클럽으로, 축구팀을 중심으로 운영되는 대형 민간 법인입니다. 브라질 내에서 가장 많은 팬층을 보유하고 있으며, 강력한 브랜드 파워를 바탕으로 마케팅 및 라이선스 사업을 전개합니다. 브라질 세리 A의 최상위권 구단으로서 높은 상업적 가치를 지닌 기업형 클럽입니다.",
+    "founded_year": 1895,
+    "headquarters": "리오데자네이루, 브라질",
+    "website": null,
+    "is_published": true,
+    "updated_at": "2026-11-22 16:15"
   },
   {
     "id": "compania_de_minas_buenaventura",
