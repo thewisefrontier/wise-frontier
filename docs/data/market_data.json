@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 13:27",
+  "updated_at": "2026-12-03 13:49",
   "indices": [
     {
       "name": "S&P 500",
@@ -25,15 +25,15 @@
     {
       "name": "코스피",
       "symbol": "^KS11",
-      "price": 5520.49,
-      "change_pct": 4.46,
+      "price": 5524.79,
+      "change_pct": 4.55,
       "up": true
     },
     {
       "name": "코스닥",
       "symbol": "^KQ11",
-      "price": 750.93,
-      "change_pct": 2.63,
+      "price": 751.42,
+      "change_pct": 2.69,
       "up": true
     },
     {
@@ -53,15 +53,15 @@
     {
       "name": "SET (태국)",
       "symbol": "^SET.BK",
-      "price": 1477.52,
-      "change_pct": 1.41,
+      "price": 1477.86,
+      "change_pct": 1.43,
       "up": true
     },
     {
       "name": "IDX (인도네시아)",
       "symbol": "^JKSE",
-      "price": 5433.02,
-      "change_pct": -0.03,
+      "price": 5432.06,
+      "change_pct": -0.05,
       "up": false
     },
     {
@@ -81,8 +81,8 @@
     {
       "name": "USD/KES",
       "symbol": "USDKES=X",
-      "price": 130.05,
-      "change_pct": 0.68,
+      "price": 130.1,
+      "change_pct": 0.72,
       "up": true
     },
     {
@@ -121,15 +121,15 @@
       {
         "name": "코스피",
         "symbol": "^KS11",
-        "price": 5520.49,
-        "change_pct": 4.46,
+        "price": 5524.79,
+        "change_pct": 4.55,
         "up": true
       },
       {
         "name": "코스닥",
         "symbol": "^KQ11",
-        "price": 750.93,
-        "change_pct": 2.63,
+        "price": 751.42,
+        "change_pct": 2.69,
         "up": true
       }
     ],
@@ -151,15 +151,15 @@
       {
         "name": "SET (태국)",
         "symbol": "^SET.BK",
-        "price": 1477.52,
-        "change_pct": 1.41,
+        "price": 1477.86,
+        "change_pct": 1.43,
         "up": true
       },
       {
         "name": "IDX (인도네시아)",
         "symbol": "^JKSE",
-        "price": 5433.02,
-        "change_pct": -0.03,
+        "price": 5432.06,
+        "change_pct": -0.05,
         "up": false
       },
       {
@@ -181,8 +181,8 @@
       {
         "name": "USD/KES",
         "symbol": "USDKES=X",
-        "price": 130.05,
-        "change_pct": 0.68,
+        "price": 130.1,
+        "change_pct": 0.72,
         "up": true
       },
       {
@@ -198,8 +198,8 @@
     "ANTM": {
       "name": "Aneka Tambang Tbk",
       "symbol": "ANTM.JK",
-      "price": 2770.0,
-      "change_pct": 1.09,
+      "price": 2760.0,
+      "change_pct": 0.73,
       "up": true
     },
     "ACB": {
