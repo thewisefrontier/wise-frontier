@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 11:57",
+  "updated_at": "2026-12-03 12:02",
   "indices": [
     {
       "name": "S&P 500",
@@ -25,15 +25,15 @@
     {
       "name": "코스피",
       "symbol": "^KS11",
-      "price": 5458.85,
-      "change_pct": 3.3,
+      "price": 5464.04,
+      "change_pct": 3.4,
       "up": true
     },
     {
       "name": "코스닥",
       "symbol": "^KQ11",
-      "price": 746.58,
-      "change_pct": 2.03,
+      "price": 747.29,
+      "change_pct": 2.13,
       "up": true
     },
     {
@@ -60,15 +60,15 @@
     {
       "name": "IDX (인도네시아)",
       "symbol": "^JKSE",
-      "price": 5454.8,
-      "change_pct": 0.37,
+      "price": 5454.3,
+      "change_pct": 0.36,
       "up": true
     },
     {
       "name": "PSEi (필리핀)",
       "symbol": "PSEI.PS",
-      "price": 5581.92,
-      "change_pct": 0.76,
+      "price": 5585.09,
+      "change_pct": 0.82,
       "up": true
     },
     {
@@ -121,15 +121,15 @@
       {
         "name": "코스피",
         "symbol": "^KS11",
-        "price": 5458.85,
-        "change_pct": 3.3,
+        "price": 5464.04,
+        "change_pct": 3.4,
         "up": true
       },
       {
         "name": "코스닥",
         "symbol": "^KQ11",
-        "price": 746.58,
-        "change_pct": 2.03,
+        "price": 747.29,
+        "change_pct": 2.13,
         "up": true
       }
     ],
@@ -158,15 +158,15 @@
       {
         "name": "IDX (인도네시아)",
         "symbol": "^JKSE",
-        "price": 5454.8,
-        "change_pct": 0.37,
+        "price": 5454.3,
+        "change_pct": 0.36,
         "up": true
       },
       {
         "name": "PSEi (필리핀)",
         "symbol": "PSEI.PS",
-        "price": 5581.92,
-        "change_pct": 0.76,
+        "price": 5585.09,
+        "change_pct": 0.82,
         "up": true
       }
     ],
@@ -205,8 +205,8 @@
     "ACB": {
       "name": "Asia Commercial Joint Stock Bank",
       "symbol": "ACB.VN",
-      "price": 20100.0,
-      "change_pct": 1.52,
+      "price": 20150.0,
+      "change_pct": 1.77,
       "up": true
     }
   }
