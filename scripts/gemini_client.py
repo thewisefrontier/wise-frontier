@@ -168,12 +168,11 @@ def lite_daily_usage_near_cap(api_keys: list, warn_ratio: float = DAILY_CAP_WARN
 
 
 DEFAULT_GEMINI_MODELS = [
+    # 2026-12-03 사용자 확인 한도: 3.8-flash·3.6-flash·4-hydrogen 각 RPD 20, 3.5-flash-lite RPD 500. 나머지 모델은 없어짐.
     "gemini-3.8-flash",
-    "gemini-3.7-flash",
     "gemini-3.6-flash",
-    "gemini-3.5-flash",
+    "gemini-4-hydrogen",
     "gemini-3.5-flash-lite",
-    "gemini-3.1-flash-lite",
 ]
 
 # 429/503으로 키를 바로바로 넘기면 짧은 시간에 여러 키를 몰아 쏘게 되어
@@ -232,6 +231,12 @@ def _min_interval(model: str) -> float:
 # 모델별 독립 취급으로 되돌린다.
 def _quota_pool(model: str) -> str:
     return model
+
+
+# 2026-12-03 사용자가 AI Studio에서 확인한 현재 한도: 3.5-flash-lite RPD 500, 3.6-flash·3.8-flash·
+# 4-hydrogen 각 RPD 20, 나머지 모델은 없어짐. 좋은 모델부터 → 마지막은 한도 큰 lite.
+ACTIVE_MODELS = ("gemini-3.8-flash", "gemini-3.6-flash", "gemini-4-hydrogen", "gemini-3.5-flash-lite")
+MODEL_RPD = {"gemini-3.8-flash": 20, "gemini-3.6-flash": 20, "gemini-4-hydrogen": 20, "gemini-3.5-flash-lite": 500}
 
 
 _SHARED_WAIT_CAP = 20  # 이 이상은 기다리지 않고 그냥 진행 — 다른 키/모델로
@@ -360,7 +365,7 @@ class GeminiClient:
                 f"{_USAGE_SUPABASE_URL}/rest/v1/gemini_usage_daily",
                 headers={"apikey": _USAGE_SUPABASE_KEY, "Authorization": f"Bearer {_USAGE_SUPABASE_KEY}"},
                 params={"select": "model,key_index,success_calls", "date": f"eq.{today}",
-                        "model": "eq.gemini-3.5-flash-lite"},
+                        "model": f"in.({','.join(ACTIVE_MODELS)})"},
                 timeout=5,
             )
             if res.status_code not in (200, 206):
@@ -368,11 +373,11 @@ class GeminiClient:
             n = 0
             for row in res.json():
                 idx = (row.get("key_index") or 0) - 1
-                if 0 <= idx < len(self.api_keys) and (row.get("success_calls") or 0) >= RPD_LITE - 5:
+                if 0 <= idx < len(self.api_keys) and (row.get("success_calls") or 0) >= MODEL_RPD.get(row.get("model"), RPD_LITE) - (5 if MODEL_RPD.get(row.get("model"), RPD_LITE) >= 100 else 0):
                     self._exhausted_keys[_quota_pool(row["model"])][idx] = True
                     n += 1
             if n:
-                print(f"  [Gemini] 오늘 일일 한도에 닿은 gemini-3.5-flash-lite 키 {n}개는 미리 제외")
+                print(f"  [Gemini] 오늘 일일 한도에 닿은 (모델,키) {n}개는 미리 제외")
         except Exception:
             pass
 
@@ -411,7 +416,15 @@ class GeminiClient:
             payload["tools"] = [{"google_search": {}}]
 
         n = len(self.api_keys)
-        model_stages = [(m, self._exhausted_keys[_quota_pool(m)]) for m in self.models[start_tier:]]
+        # 2026-12-03: 한도가 남은 모델은 사용자 확인 기준 3.5-flash-lite(RPD 500)와 3.6/3.8-flash·
+        # 4-hydrogen(각 RPD 20)뿐이다. 그 밖의 모델(3.7·3.5-flash, 3.1-lite 등)은 호출마다 503/429만 받아
+        # 시간과 키 시도를 낭비하므로, 각 스크립트가 가진 옛 모델 목록은 그대로 두고 여기서 걸러낸다.
+        # start_tier는 호출자 목록 기준 인덱스이므로 이름으로 먼저 자른 뒤 걸러낸다.
+        # 호출자 목록에 쓸 만한 모델이 하나도 없으면(예: 옛 3.1-lite만 남음) 마지막 폴백인 lite로 보낸다.
+        _chain = [m for m in self.models[start_tier:] if m in ACTIVE_MODELS] or [ACTIVE_MODELS[-1]]
+        if len(_chain) > 1 and "gemini-4-hydrogen" not in _chain:  # 호출자 옛 목록에 없는 새 모델: 프리미엄 단계 끝(lite 앞)에 끼운다
+            _chain.insert(-1, "gemini-4-hydrogen")
+        model_stages = [(m, self._exhausted_keys[_quota_pool(m)]) for m in _chain]
         # 검색 그라운딩(use_search)은 구글 쪽에서 그라운딩 전용 쿼터가 아니라
         # 훨씬 작은 generate_content_free_tier_requests(키당 하루 20건 수준)로
         # 잘못 집계되는 사례가 보고돼 있다(2026-08-22 실사고, frontier_markets_writer.py
