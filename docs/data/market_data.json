@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-03 23:36",
+  "updated_at": "2026-12-03 23:42",
   "indices": [
     {
       "name": "S&P 500",
       "symbol": "^GSPC",
-      "price": 7358.34,
-      "change_pct": -0.62,
+      "price": 7368.57,
+      "change_pct": -0.48,
       "up": false
     },
     {
       "name": "나스닥",
       "symbol": "^IXIC",
-      "price": 24592.88,
-      "change_pct": -0.84,
+      "price": 24637.56,
+      "change_pct": -0.66,
       "up": false
     },
     {
       "name": "다우존스",
       "symbol": "^DJI",
-      "price": 50826.45,
-      "change_pct": -0.21,
+      "price": 50882.16,
+      "change_pct": -0.1,
       "up": false
     },
     {
@@ -39,8 +39,8 @@
     {
       "name": "JSE (남아공)",
       "symbol": "^J203.JO",
-      "price": 109968.37,
-      "change_pct": 0.13,
+      "price": 109988.25,
+      "change_pct": 0.15,
       "up": true
     },
     {
@@ -74,8 +74,8 @@
     {
       "name": "USD/NGN",
       "symbol": "USDNGN=X",
-      "price": 1360.13,
-      "change_pct": 0.21,
+      "price": 1359.13,
+      "change_pct": 0.14,
       "up": true
     },
     {
@@ -89,7 +89,7 @@
       "name": "USD/ZAR",
       "symbol": "USDZAR=X",
       "price": 17.36,
-      "change_pct": -0.33,
+      "change_pct": -0.29,
       "up": false
     }
   ],
@@ -98,22 +98,22 @@
       {
         "name": "S&P 500",
         "symbol": "^GSPC",
-        "price": 7358.34,
-        "change_pct": -0.62,
+        "price": 7368.57,
+        "change_pct": -0.48,
         "up": false
       },
       {
         "name": "나스닥",
         "symbol": "^IXIC",
-        "price": 24592.88,
-        "change_pct": -0.84,
+        "price": 24637.56,
+        "change_pct": -0.66,
         "up": false
       },
       {
         "name": "다우존스",
         "symbol": "^DJI",
-        "price": 50826.45,
-        "change_pct": -0.21,
+        "price": 50882.16,
+        "change_pct": -0.1,
         "up": false
       }
     ],
@@ -137,8 +137,8 @@
       {
         "name": "JSE (남아공)",
         "symbol": "^J203.JO",
-        "price": 109968.37,
-        "change_pct": 0.13,
+        "price": 109988.25,
+        "change_pct": 0.15,
         "up": true
       },
       {
@@ -174,8 +174,8 @@
       {
         "name": "USD/NGN",
         "symbol": "USDNGN=X",
-        "price": 1360.13,
-        "change_pct": 0.21,
+        "price": 1359.13,
+        "change_pct": 0.14,
         "up": true
       },
       {
@@ -189,7 +189,7 @@
         "name": "USD/ZAR",
         "symbol": "USDZAR=X",
         "price": 17.36,
-        "change_pct": -0.33,
+        "change_pct": -0.29,
         "up": false
       }
     ]
