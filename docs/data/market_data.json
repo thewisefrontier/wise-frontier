@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 16:54",
+  "updated_at": "2026-12-03 17:02",
   "indices": [
     {
       "name": "S&P 500",
@@ -39,8 +39,8 @@
     {
       "name": "JSE (남아공)",
       "symbol": "^J203.JO",
-      "price": 109997.37,
-      "change_pct": 0.16,
+      "price": 109986.5,
+      "change_pct": 0.15,
       "up": true
     },
     {
@@ -53,15 +53,15 @@
     {
       "name": "SET (태국)",
       "symbol": "^SET.BK",
-      "price": 1479.32,
-      "change_pct": 1.53,
+      "price": 1478.38,
+      "change_pct": 1.46,
       "up": true
     },
     {
       "name": "IDX (인도네시아)",
       "symbol": "^JKSE",
-      "price": 5421.45,
-      "change_pct": -0.24,
+      "price": 5416.28,
+      "change_pct": -0.34,
       "up": false
     },
     {
@@ -88,8 +88,8 @@
     {
       "name": "USD/ZAR",
       "symbol": "USDZAR=X",
-      "price": 17.36,
-      "change_pct": -0.28,
+      "price": 17.37,
+      "change_pct": -0.27,
       "up": false
     }
   ],
@@ -137,8 +137,8 @@
       {
         "name": "JSE (남아공)",
         "symbol": "^J203.JO",
-        "price": 109997.37,
-        "change_pct": 0.16,
+        "price": 109986.5,
+        "change_pct": 0.15,
         "up": true
       },
       {
@@ -151,15 +151,15 @@
       {
         "name": "SET (태국)",
         "symbol": "^SET.BK",
-        "price": 1479.32,
-        "change_pct": 1.53,
+        "price": 1478.38,
+        "change_pct": 1.46,
         "up": true
       },
       {
         "name": "IDX (인도네시아)",
         "symbol": "^JKSE",
-        "price": 5421.45,
-        "change_pct": -0.24,
+        "price": 5416.28,
+        "change_pct": -0.34,
         "up": false
       },
       {
@@ -188,8 +188,8 @@
       {
         "name": "USD/ZAR",
         "symbol": "USDZAR=X",
-        "price": 17.36,
-        "change_pct": -0.28,
+        "price": 17.37,
+        "change_pct": -0.27,
         "up": false
       }
     ]
@@ -205,8 +205,8 @@
     "ACB": {
       "name": "Asia Commercial Joint Stock Bank",
       "symbol": "ACB.VN",
-      "price": 20000.0,
-      "change_pct": 1.01,
+      "price": 19850.0,
+      "change_pct": 0.25,
       "up": true
     }
   }
