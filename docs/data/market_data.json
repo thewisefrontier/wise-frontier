@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 16:24",
+  "updated_at": "2026-12-03 16:54",
   "indices": [
     {
       "name": "S&P 500",
@@ -39,8 +39,8 @@
     {
       "name": "JSE (남아공)",
       "symbol": "^J203.JO",
-      "price": 109968.25,
-      "change_pct": 0.13,
+      "price": 109997.37,
+      "change_pct": 0.16,
       "up": true
     },
     {
@@ -53,15 +53,15 @@
     {
       "name": "SET (태국)",
       "symbol": "^SET.BK",
-      "price": 1477.36,
-      "change_pct": 1.39,
+      "price": 1479.32,
+      "change_pct": 1.53,
       "up": true
     },
     {
       "name": "IDX (인도네시아)",
       "symbol": "^JKSE",
-      "price": 5424.14,
-      "change_pct": -0.19,
+      "price": 5421.45,
+      "change_pct": -0.24,
       "up": false
     },
     {
@@ -88,8 +88,8 @@
     {
       "name": "USD/ZAR",
       "symbol": "USDZAR=X",
-      "price": 17.37,
-      "change_pct": -0.27,
+      "price": 17.36,
+      "change_pct": -0.28,
       "up": false
     }
   ],
@@ -137,8 +137,8 @@
       {
         "name": "JSE (남아공)",
         "symbol": "^J203.JO",
-        "price": 109968.25,
-        "change_pct": 0.13,
+        "price": 109997.37,
+        "change_pct": 0.16,
         "up": true
       },
       {
@@ -151,15 +151,15 @@
       {
         "name": "SET (태국)",
         "symbol": "^SET.BK",
-        "price": 1477.36,
-        "change_pct": 1.39,
+        "price": 1479.32,
+        "change_pct": 1.53,
         "up": true
       },
       {
         "name": "IDX (인도네시아)",
         "symbol": "^JKSE",
-        "price": 5424.14,
-        "change_pct": -0.19,
+        "price": 5421.45,
+        "change_pct": -0.24,
         "up": false
       },
       {
@@ -188,8 +188,8 @@
       {
         "name": "USD/ZAR",
         "symbol": "USDZAR=X",
-        "price": 17.37,
-        "change_pct": -0.27,
+        "price": 17.36,
+        "change_pct": -0.28,
         "up": false
       }
     ]
@@ -205,8 +205,8 @@
     "ACB": {
       "name": "Asia Commercial Joint Stock Bank",
       "symbol": "ACB.VN",
-      "price": 20100.0,
-      "change_pct": 1.52,
+      "price": 20000.0,
+      "change_pct": 1.01,
       "up": true
     }
   }
