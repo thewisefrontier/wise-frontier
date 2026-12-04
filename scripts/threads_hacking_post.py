@@ -5,9 +5,10 @@
 ai_digest.py hacking(이 저장소)에서 나와 분리할 이유가 없었다. 토큰 자동갱신은 Actions가 자기
 GitHub Secret을 못 고쳐 뺐다 — scripts/threads_token_refresh.py로 로컬에서 월 1회 수동(또는 PC
 작업 스케줄러로) 갱신한다."""
-import os, re, sys, json, datetime, subprocess
+import os, re, sys, json, subprocess
 sys.stdout.reconfigure(encoding="utf-8")
 import threads_digest as td
+from db import now_kst  # Actions 러너는 UTC라 KST 기준 "오늘"/"몇시"는 이걸로 계산해야 한다
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO_ROOT = os.path.dirname(HERE)
@@ -43,8 +44,9 @@ def drop_covered(secs, aid):
 def main():
     s = load_state()
     aid, body = td.load_article()
-    today = datetime.date.today().strftime("%Y%m%d")
-    if not td.article_url(aid).endswith(today) and datetime.datetime.now().hour >= 9 and s.get("gen_tried") != today:
+    kst = now_kst()
+    today = kst.strftime("%Y%m%d")
+    if not td.article_url(aid).endswith(today) and kst.hour >= 9 and s.get("gen_tried") != today:
         # 새벽 자동 생성이 실패해 오늘 기사가 없으면 이 실행에서 한 번 직접 만든다(하루 1회)
         s["gen_tried"] = today
         save_state(s)
