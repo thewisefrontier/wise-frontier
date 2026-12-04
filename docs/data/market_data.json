@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 14:26",
+  "updated_at": "2026-12-04 14:56",
   "indices": [
     {
       "name": "S&P 500",
@@ -25,15 +25,15 @@
     {
       "name": "코스피",
       "symbol": "^KS11",
-      "price": 5338.82,
-      "change_pct": -0.19,
+      "price": 5258.02,
+      "change_pct": -1.7,
       "up": false
     },
     {
       "name": "코스닥",
       "symbol": "^KQ11",
-      "price": 721.61,
-      "change_pct": -1.45,
+      "price": 713.54,
+      "change_pct": -2.55,
       "up": false
     },
     {
@@ -53,8 +53,8 @@
     {
       "name": "SET (태국)",
       "symbol": "^SET.BK",
-      "price": 1466.38,
-      "change_pct": -0.72,
+      "price": 1467.28,
+      "change_pct": -0.66,
       "up": false
     },
     {
@@ -67,16 +67,16 @@
     {
       "name": "PSEi (필리핀)",
       "symbol": "PSEI.PS",
-      "price": 5576.46,
-      "change_pct": -1.18,
+      "price": 5562.95,
+      "change_pct": -1.42,
       "up": false
     },
     {
       "name": "USD/NGN",
       "symbol": "USDNGN=X",
-      "price": 1357.0,
-      "change_pct": 0.09,
-      "up": true
+      "price": 1355.25,
+      "change_pct": -0.04,
+      "up": false
     },
     {
       "name": "USD/KES",
@@ -88,8 +88,8 @@
     {
       "name": "USD/ZAR",
       "symbol": "USDZAR=X",
-      "price": 17.47,
-      "change_pct": 0.63,
+      "price": 17.5,
+      "change_pct": 0.82,
       "up": true
     }
   ],
@@ -121,15 +121,15 @@
       {
         "name": "코스피",
         "symbol": "^KS11",
-        "price": 5338.82,
-        "change_pct": -0.19,
+        "price": 5258.02,
+        "change_pct": -1.7,
         "up": false
       },
       {
         "name": "코스닥",
         "symbol": "^KQ11",
-        "price": 721.61,
-        "change_pct": -1.45,
+        "price": 713.54,
+        "change_pct": -2.55,
         "up": false
       }
     ],
@@ -151,8 +151,8 @@
       {
         "name": "SET (태국)",
         "symbol": "^SET.BK",
-        "price": 1466.38,
-        "change_pct": -0.72,
+        "price": 1467.28,
+        "change_pct": -0.66,
         "up": false
       },
       {
@@ -165,8 +165,8 @@
       {
         "name": "PSEi (필리핀)",
         "symbol": "PSEI.PS",
-        "price": 5576.46,
-        "change_pct": -1.18,
+        "price": 5562.95,
+        "change_pct": -1.42,
         "up": false
       }
     ],
@@ -174,9 +174,9 @@
       {
         "name": "USD/NGN",
         "symbol": "USDNGN=X",
-        "price": 1357.0,
-        "change_pct": 0.09,
-        "up": true
+        "price": 1355.25,
+        "change_pct": -0.04,
+        "up": false
       },
       {
         "name": "USD/KES",
@@ -188,8 +188,8 @@
       {
         "name": "USD/ZAR",
         "symbol": "USDZAR=X",
-        "price": 17.47,
-        "change_pct": 0.63,
+        "price": 17.5,
+        "change_pct": 0.82,
         "up": true
       }
     ]
