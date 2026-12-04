@@ -1,5 +1,43 @@
 [
   {
+    "id": 336831,
+    "title_en": "오세아니아, 맑음과 이슬비 엇갈린 주말 날씨",
+    "title_ko": "오세아니아, 맑음과 이슬비 엇갈린 주말 날씨",
+    "summary_ko": "5일(현지시간) 오세아니아 주요국의 이번 주말 날씨는 국가별로 맑음과 이슬비 등 엇갈린 기상 흐름을 보일 것으로 예상된다. 이번 주말 전체 오세아니아 주요국 지역의 기온은 최저 14°C에서 최고 32°C 사이의 분포를 보일 것으로 전망된다.\n\n호주의 경우 토요일에는 대체로 맑은 날씨 속에서 최고기온 30°C, 최저기온 16°C를 기록하며 강수 확률 0%를 나타낼 것으로 보인다. 이어 일요일에는 안개가 끼는 날씨와 함께 최고기온 32°C, 최저기온 14°C를 기록할 것으로 예상되며 강수 확률은 역시 0%를 보일 것으로 전망된다.\n\n뉴",
+    "url": "internal://weather_group_오세아니아_weekend20261205",
+    "source": "NewsFinal",
+    "category": "날씨",
+    "subcategory": "weather_group_오세아니아_weekend20261205",
+    "region": "oceania",
+    "country": "오세아니아",
+    "country_flag": "",
+    "score": 1,
+    "created_at": "2026-12-05 03:21",
+    "countries": [
+      "호주",
+      "뉴질랜드"
+    ],
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/weather_20261205_pid4337422_australia.jpg",
+    "view_count": 0,
+    "first_published_at": "2026-12-05T03:21:00",
+    "update_log": [
+      {
+        "timestamp": "2026-12-05 03:21",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": null,
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": true
+  },
+  {
     "id": 336830,
     "title_en": "베트남 외교부·호찌민시, 2026~2030년 대외협력 협약 체결",
     "title_ko": "베트남 외교부·호찌민시, 2026~2030년 대외협력 협약 체결",
@@ -2968,44 +3006,6 @@
     "continuation_of_id": null,
     "summary_3lines_en": "",
     "investment_idea_en": "",
-    "noindex": true
-  },
-  {
-    "id": 336675,
-    "title_en": "오세아니아, 최고 30도 더위 속 강풍과 이슬비",
-    "title_ko": "오세아니아, 최고 30도 더위 속 강풍과 이슬비",
-    "summary_ko": "4일(현지시간) 오세아니아 주요국 수도는 최저기온 16°C에서 최고기온 30°C의 기온 범위를 나타낼 것으로 보인다. 지역별로는 호주 캔버라가 최고기온 30°C, 최저기온 18°C로 가장 더운 날씨를 보일 것으로 예상되는 반면, 뉴질랜드 웰링턴은 최고기온 20°C, 최저기온 16°C로 가장 선선한 날씨를 보일 것으로 전망된다. 호주 캔버라가 뉴질랜드 웰링턴보다 최고기온이 10°C 더 높을 것으로 분석될 전망이다.\n\n호주 시드니에서는 최고기온 40°C, 체감온도 39°C의 폭염이 나타날 것으로 예상된다. 뉴질랜드 웰링턴은 40km/h",
-    "url": "internal://weather_group_오세아니아_today20261204",
-    "source": "NewsFinal",
-    "category": "날씨",
-    "subcategory": "weather_group_오세아니아_today20261204",
-    "region": "oceania",
-    "country": "오세아니아",
-    "country_flag": "",
-    "score": 1,
-    "created_at": "2026-12-04 03:21",
-    "countries": [
-      "호주",
-      "뉴질랜드"
-    ],
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/weather_20261204_pid3381786_australia.jpg",
-    "view_count": 0,
-    "first_published_at": "2026-12-04T03:21:00",
-    "update_log": [
-      {
-        "timestamp": "2026-12-04 03:21",
-        "note": "최초 게시"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": null,
-    "image_credit": null,
-    "continuation_of_id": null,
-    "summary_3lines_en": null,
-    "investment_idea_en": null,
     "noindex": true
   }
 ]
