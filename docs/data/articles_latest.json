@@ -1,5 +1,71 @@
 [
   {
+    "id": 336845,
+    "title_en": "[국내유가] 휘발유 리터당 1853원…전일 대비 소폭 하락",
+    "title_ko": "[국내유가] 휘발유 리터당 1853원…전일 대비 소폭 하락",
+    "summary_ko": "한국석유공사 오피넷이 5일 공개한 자료에 따르면 국내 주유소 휘발유 평균 판매가격은 리터당 1853원으로 집계됐다. 이는 전일 대비 0.10원 하락한 수치다.\n\n이날 함께 공개된 경유 평균 판매가격은 리터당 1840.13원으로 전일보다 0.40원 내렸으며, LPG(부탄)는 리터당 1178.04원으로 전일 대비 0.05원 하락했다. 세 유종 모두 전일 대비 하락세를 기록했다.\n\n오피넷에 따르면 이번 가격 변동은 최근 국제유가 및 환율 변동 추이가 시차를 두고 국내 주유소 공급가격에 반영된 결과에 기인한다. 정유업계의 공급가격 조정과 ",
+    "url": "internal://opinet_price_2026-12-05",
+    "source": "NewsFinal",
+    "category": "경제",
+    "subcategory": "국내유가",
+    "region": "global",
+    "country": "한국",
+    "country_flag": "🇰🇷",
+    "score": 1,
+    "created_at": "2026-12-05 05:12",
+    "countries": [
+      "한국"
+    ],
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/opinet_2026_12_05_pid10228001.jpg",
+    "view_count": 0,
+    "first_published_at": "2026-12-05T05:12:00",
+    "update_log": [
+      {
+        "timestamp": "2026-12-05 05:12",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": {
+      "date": "2026-12-05",
+      "prices": {
+        "B027": {
+          "diff": -0.1,
+          "name": "휘발유",
+          "price": 1852.8
+        },
+        "B034": {
+          "diff": -1.32,
+          "name": "고급휘발유",
+          "price": 2310.47
+        },
+        "C004": {
+          "diff": -0.26,
+          "name": "실내등유",
+          "price": 1567.09
+        },
+        "D047": {
+          "diff": -0.4,
+          "name": "경유",
+          "price": 1840.13
+        },
+        "K015": {
+          "diff": -0.05,
+          "name": "LPG(부탄)",
+          "price": 1178.04
+        }
+      }
+    },
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": true
+  },
+  {
     "id": 336844,
     "title_en": "[기업 분석] 박스, 3분기 매출 3억3300만 달러 기록",
     "title_ko": "[기업 분석] 박스, 3분기 매출 3억3300만 달러 기록",
@@ -3176,49 +3242,5 @@
     "summary_3lines_en": null,
     "investment_idea_en": null,
     "noindex": true
-  },
-  {
-    "id": 336684,
-    "title_en": "[기업 분석] 마벨 테크놀로지, 데이터 센터 매출 75퍼센트 증가에도 주가 하락",
-    "title_ko": "[기업 분석] 마벨 테크놀로지, 데이터 센터 매출 75퍼센트 증가에도 주가 하락",
-    "summary_ko": "[사업]\n- 마벨 테크놀로지는 캘리포니아주 산타클래라에 본사를 둔 반도체 및 관련 기술 개발·생산 기업이다.\n- 인공지능 인프라를 구축하는 기업에 칩과 연결 부품을 판매한다.\n- 루멘텀은 레이저, 광 송수신기, 광 스위치를 제조하며, 인공지능 데이터 센터 내부에서 빛으로 데이터를 이동시키는 부품을 공급한다.\n\n[최근 실적]\n- 10월 31일에 마감된 마벨 테크놀로지의 회계기준 3분기 매출은 작년 같은 기간보다 52퍼센트 늘어난 31억6000만 달러를 기록했다.\n- 데이터 센터 사업부 매출은 75퍼센트 증가한 26억5000만 달러였으",
-    "url": "internal://company_analysis_20261204_marvell",
-    "source": "NewsFinal",
-    "category": "산업·기업",
-    "subcategory": "company_analysis_20261204_marvell",
-    "region": "global",
-    "country": "",
-    "country_flag": "",
-    "score": 19,
-    "created_at": "2026-12-04 05:09",
-    "countries": null,
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/company_analysis_20261204_marvell_pid8141642.jpg",
-    "view_count": 0,
-    "first_published_at": null,
-    "update_log": [
-      {
-        "timestamp": "2026-12-04 05:09",
-        "note": "최초 게시"
-      },
-      {
-        "timestamp": "2026-12-04T09:13:48.892463",
-        "note": "내용 업데이트"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": {
-      "company": "Marvell",
-      "src_ids": [
-        3966629
-      ]
-    },
-    "image_credit": "이미지 출처: Pixabay (기사 내용과 직접 관련 없는 예시 이미지)",
-    "continuation_of_id": null,
-    "summary_3lines_en": null,
-    "investment_idea_en": null,
-    "noindex": false
   }
 ]

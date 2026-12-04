@@ -1,5 +1,71 @@
 [
   {
+    "id": 336845,
+    "title_en": "[국내유가] 휘발유 리터당 1853원…전일 대비 소폭 하락",
+    "title_ko": "[국내유가] 휘발유 리터당 1853원…전일 대비 소폭 하락",
+    "summary_ko": "한국석유공사 오피넷이 5일 공개한 자료에 따르면 국내 주유소 휘발유 평균 판매가격은 리터당 1853원으로 집계됐다. 이는 전일 대비 0.10원 하락한 수치다.\n\n이날 함께 공개된 경유 평균 판매가격은 리터당 1840.13원으로 전일보다 0.40원 내렸으며, LPG(부탄)는 리터당 1178.04원으로 전일 대비 0.05원 하락했다. 세 유종 모두 전일 대비 하락세를 기록했다.\n\n오피넷에 따르면 이번 가격 변동은 최근 국제유가 및 환율 변동 추이가 시차를 두고 국내 주유소 공급가격에 반영된 결과에 기인한다. 정유업계의 공급가격 조정과 ",
+    "url": "internal://opinet_price_2026-12-05",
+    "source": "NewsFinal",
+    "category": "경제",
+    "subcategory": "국내유가",
+    "region": "global",
+    "country": "한국",
+    "country_flag": "🇰🇷",
+    "score": 1,
+    "created_at": "2026-12-05 05:12",
+    "countries": [
+      "한국"
+    ],
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/opinet_2026_12_05_pid10228001.jpg",
+    "view_count": 0,
+    "first_published_at": "2026-12-05T05:12:00",
+    "update_log": [
+      {
+        "timestamp": "2026-12-05 05:12",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": {
+      "date": "2026-12-05",
+      "prices": {
+        "B027": {
+          "diff": -0.1,
+          "name": "휘발유",
+          "price": 1852.8
+        },
+        "B034": {
+          "diff": -1.32,
+          "name": "고급휘발유",
+          "price": 2310.47
+        },
+        "C004": {
+          "diff": -0.26,
+          "name": "실내등유",
+          "price": 1567.09
+        },
+        "D047": {
+          "diff": -0.4,
+          "name": "경유",
+          "price": 1840.13
+        },
+        "K015": {
+          "diff": -0.05,
+          "name": "LPG(부탄)",
+          "price": 1178.04
+        }
+      }
+    },
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": true
+  },
+  {
     "id": 336844,
     "title_en": "[기업 분석] 박스, 3분기 매출 3억3300만 달러 기록",
     "title_ko": "[기업 분석] 박스, 3분기 매출 3억3300만 달러 기록",
