@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 12:24",
+  "updated_at": "2026-12-04 12:54",
   "indices": [
     {
       "name": "S&P 500",
@@ -25,15 +25,15 @@
     {
       "name": "코스피",
       "symbol": "^KS11",
-      "price": 5439.19,
-      "change_pct": 1.69,
+      "price": 5417.4,
+      "change_pct": 1.28,
       "up": true
     },
     {
       "name": "코스닥",
       "symbol": "^KQ11",
-      "price": 732.29,
-      "change_pct": 0.01,
+      "price": 732.58,
+      "change_pct": 0.05,
       "up": true
     },
     {
@@ -53,30 +53,30 @@
     {
       "name": "SET (태국)",
       "symbol": "^SET.BK",
-      "price": 1471.24,
-      "change_pct": -0.39,
+      "price": 1468.84,
+      "change_pct": -0.56,
       "up": false
     },
     {
       "name": "IDX (인도네시아)",
       "symbol": "^JKSE",
-      "price": 5409.61,
-      "change_pct": -0.07,
+      "price": 5390.16,
+      "change_pct": -0.42,
       "up": false
     },
     {
       "name": "PSEi (필리핀)",
       "symbol": "PSEI.PS",
-      "price": 5597.66,
-      "change_pct": -0.8,
+      "price": 5585.14,
+      "change_pct": -1.02,
       "up": false
     },
     {
       "name": "USD/NGN",
       "symbol": "USDNGN=X",
-      "price": 1356.08,
-      "change_pct": 0.02,
-      "up": true
+      "price": 1355.5,
+      "change_pct": -0.02,
+      "up": false
     },
     {
       "name": "USD/KES",
@@ -121,15 +121,15 @@
       {
         "name": "코스피",
         "symbol": "^KS11",
-        "price": 5439.19,
-        "change_pct": 1.69,
+        "price": 5417.4,
+        "change_pct": 1.28,
         "up": true
       },
       {
         "name": "코스닥",
         "symbol": "^KQ11",
-        "price": 732.29,
-        "change_pct": 0.01,
+        "price": 732.58,
+        "change_pct": 0.05,
         "up": true
       }
     ],
@@ -151,22 +151,22 @@
       {
         "name": "SET (태국)",
         "symbol": "^SET.BK",
-        "price": 1471.24,
-        "change_pct": -0.39,
+        "price": 1468.84,
+        "change_pct": -0.56,
         "up": false
       },
       {
         "name": "IDX (인도네시아)",
         "symbol": "^JKSE",
-        "price": 5409.61,
-        "change_pct": -0.07,
+        "price": 5390.16,
+        "change_pct": -0.42,
         "up": false
       },
       {
         "name": "PSEi (필리핀)",
         "symbol": "PSEI.PS",
-        "price": 5597.66,
-        "change_pct": -0.8,
+        "price": 5585.14,
+        "change_pct": -1.02,
         "up": false
       }
     ],
@@ -174,9 +174,9 @@
       {
         "name": "USD/NGN",
         "symbol": "USDNGN=X",
-        "price": 1356.08,
-        "change_pct": 0.02,
-        "up": true
+        "price": 1355.5,
+        "change_pct": -0.02,
+        "up": false
       },
       {
         "name": "USD/KES",
@@ -205,8 +205,8 @@
     "ACB": {
       "name": "Asia Commercial Joint Stock Bank",
       "symbol": "ACB.VN",
-      "price": 20000.0,
-      "change_pct": -1.72,
+      "price": 19900.0,
+      "change_pct": -2.21,
       "up": false
     }
   }
