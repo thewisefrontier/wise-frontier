@@ -1,5 +1,320 @@
 [
   {
+    "id": 336772,
+    "title_en": "[글로벌 마켓 동향] 뉴욕증시 다우 하락·S&P500 소폭 상승 혼조세",
+    "title_ko": "[글로벌 마켓 동향] 뉴욕증시 다우 하락·S&P500 소폭 상승 혼조세",
+    "summary_ko": "◆ 뉴욕증시 뉴욕증시(NYSE)에서 S&P500 지수는 3일(현지시간) 전일 대비 0.06% 오른 7405.98로 거래를 마쳤다. 반면 다우존스 지수는 전일 대비 0.20% 내린 51156.87을 기록하며 엇갈린 흐름을 보였다.\n\n뉴욕증시는 기술주 흐름과 함께 전반적인 지수 향방을 두고 종목별 차별화 장세가 나타났다. 다우존스는 최근 상승세에 따른 일부 차익실현 매물이 출회되면서 약세로 마감했다. ◆ 주요국 증시\n\n같은 날 앞서 유럽 증시에서는 범유럽 지수인 유로존 유로스톡스50이 0.17% 상승한 6221.01로 마감했다. 프랑스",
+    "url": "internal://frontier_markets_2026-12-03",
+    "source": "NewsFinal",
+    "category": "경제",
+    "subcategory": "글로벌마켓동향",
+    "region": "global",
+    "country": "",
+    "country_flag": "🌍",
+    "score": 1,
+    "created_at": "2026-12-04 11:27",
+    "countries": [
+      "미국",
+      "유로존",
+      "나이지리아",
+      "튀르키예",
+      "이집트",
+      "인도네시아"
+    ],
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/frontier_markets_2026_12_03_pid2785900.jpg",
+    "view_count": 0,
+    "first_published_at": "2026-12-04T11:27:00",
+    "update_log": [
+      {
+        "timestamp": "2026-12-04 11:27",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": {
+      "currencies": [
+        {
+          "pct": 0.0737,
+          "name": "나이라",
+          "prev": 1356.000627537505,
+          "price": 1357.0,
+          "change": 0.9993724624951028,
+          "volume": 0,
+          "country": "나이지리아",
+          "day_low": 1357.0,
+          "currency": "NGN",
+          "day_high": 1365.5,
+          "exchange": "",
+          "long_name": "USD/NGN",
+          "exchange_name": "CCY",
+          "fifty_two_week_low": 1318.85,
+          "fifty_two_week_high": 1461.04
+        },
+        {
+          "pct": 0.04,
+          "name": "리라",
+          "prev": 50.923530587764894,
+          "price": 50.9439,
+          "change": 0.020369412235105244,
+          "volume": 0,
+          "country": "튀르키예",
+          "day_low": 50.8467,
+          "currency": "TRY",
+          "day_high": 50.9991,
+          "exchange": "",
+          "long_name": "USD/TRY",
+          "exchange_name": "CCY",
+          "fifty_two_week_low": 42.3775,
+          "fifty_two_week_high": 50.9991
+        },
+        {
+          "pct": 0.0,
+          "name": "루피아",
+          "prev": 18431.0,
+          "price": 18431.0,
+          "change": 0.0,
+          "volume": 0,
+          "country": "인도네시아",
+          "day_low": 18431.0,
+          "currency": "IDR",
+          "day_high": 18431.0,
+          "exchange": "",
+          "long_name": "USD/IDR",
+          "exchange_name": "CCY",
+          "fifty_two_week_low": 16438.2,
+          "fifty_two_week_high": 18446.0
+        }
+      ],
+      "major_indices": [
+        {
+          "pct": -0.196,
+          "name": "다우존스",
+          "prev": 51257.334375375736,
+          "price": 51156.87,
+          "change": -100.46437537573365,
+          "volume": 585967730,
+          "country": "미국",
+          "day_low": 50736.04,
+          "currency": "USD",
+          "day_high": 51245.97,
+          "exchange": "뉴욕증시",
+          "long_name": "Dow Jones Industrial Average",
+          "exchange_name": "DJI",
+          "fifty_two_week_low": 45057.28,
+          "fifty_two_week_high": 54744.33
+        },
+        {
+          "pct": 0.168,
+          "name": "유로스톡스50",
+          "prev": 6210.576231930358,
+          "price": 6221.01,
+          "change": 10.43376806964261,
+          "volume": 0,
+          "country": "유로존",
+          "day_low": 0.0,
+          "currency": "EUR",
+          "day_high": 0.0,
+          "exchange": "범유럽 지수(특정 거래소 없음)",
+          "long_name": "EURO STOXX 50 I",
+          "exchange_name": "Zurich",
+          "fifty_two_week_low": 0.0,
+          "fifty_two_week_high": 6577.2
+        },
+        {
+          "pct": 0.078,
+          "name": "CAC40",
+          "prev": 8359.069925458143,
+          "price": 8365.59,
+          "change": 6.520074541856957,
+          "volume": 0,
+          "country": "프랑스",
+          "day_low": 0.0,
+          "currency": "EUR",
+          "day_high": 0.0,
+          "exchange": "유로넥스트 파리",
+          "long_name": "CAC 40",
+          "exchange_name": "Paris",
+          "fifty_two_week_low": 0.0,
+          "fifty_two_week_high": 8755.03
+        },
+        {
+          "pct": 0.064,
+          "name": "S&P500",
+          "prev": 7401.243204349216,
+          "price": 7405.98,
+          "change": 4.736795650783279,
+          "volume": 3076759000,
+          "country": "미국",
+          "day_low": 7345.47,
+          "currency": "USD",
+          "day_high": 7421.78,
+          "exchange": "뉴욕증시",
+          "long_name": "S&P 500",
+          "exchange_name": "SNP",
+          "fifty_two_week_low": 6316.91,
+          "fifty_two_week_high": 7844.52
+        }
+      ],
+      "frontier_indices": [
+        {
+          "pct": -0.389,
+          "name": "EGX30",
+          "prev": 51108.71289315437,
+          "price": 50909.9,
+          "change": -198.8128931543688,
+          "volume": 159393000,
+          "country": "이집트",
+          "day_low": 50837.1,
+          "currency": "EGP",
+          "day_high": 51247.7,
+          "exchange": "이집트증권거래소(EGX)",
+          "long_name": "EGX 30 Price Return Index",
+          "exchange_name": "EGX",
+          "fifty_two_week_low": 50837.1,
+          "fifty_two_week_high": 51247.7
+        },
+        {
+          "pct": 0.272,
+          "name": "종합지수",
+          "prev": 5413.112334450295,
+          "price": 5427.836,
+          "change": 14.723665549705402,
+          "volume": 0,
+          "country": "인도네시아",
+          "day_low": 5418.916,
+          "currency": "IDR",
+          "day_high": 5440.779,
+          "exchange": "인도네시아증권거래소(IDX)",
+          "long_name": "IDX COMPOSITE",
+          "exchange_name": "Jakarta",
+          "fifty_two_week_low": 4824.364,
+          "fifty_two_week_high": 9174.474
+        }
+      ]
+    },
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": false
+  },
+  {
+    "id": 333728,
+    "title_en": "콩고민주공화국 에볼라 사망자 6천명 넘어…분쟁 속 방역 난항",
+    "title_ko": "콩고민주공화국 에볼라 사망자 6000명 돌파…교전 속 방역 한계와 백신 임상 착수",
+    "summary_ko": "콩고민주공화국(DRC)에서 발생한 17번째 에볼라 바이러스 확산 사태로 인한 누적 사망자가 6025명을 넘어섰다고 30일(현지시간) 보건 당국이 공식 발표했다. 지난 5월 15일 발병이 공식 선언된 이후 현재까지 집계된 확진 사례는 1만 2254건이며, 회복 사례는 3387건으로 파악됐다. 이번 사태는 2018년부터 2020년까지 발생했던 이전 최악의 사례 당시 사망자 2300명을 크게 웃도는 규모로, 콩고 역사상 가장 심각한 에볼라 유행으로 기록됐다.\n\n이번 확산의 원인이 된 분디부교(Bundibugyo) 변종은 기존에 승인된 백",
+    "url": "internal://cluster_20261130_0a542543",
+    "source": "NewsFinal",
+    "category": "사회",
+    "subcategory": "cluster_20261130_0a542543",
+    "region": "global",
+    "country": "콩고민주공화국",
+    "country_flag": "",
+    "score": 4,
+    "created_at": "2026-11-30 17:14",
+    "countries": [
+      "콩고민주공화국",
+      "우간다"
+    ],
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/ebola_vax_pid3827736.jpg",
+    "view_count": 4,
+    "first_published_at": "2026-11-30T15:19:00",
+    "update_log": [
+      {
+        "timestamp": "2026-11-30 15:19",
+        "note": "최초 게시"
+      },
+      {
+        "timestamp": "2026-11-30 17:14",
+        "note": "내용 업데이트"
+      },
+      {
+        "timestamp": "2026-12-01 09:26",
+        "note": "내용 업데이트"
+      },
+      {
+        "timestamp": "2026-12-02 15:25",
+        "note": "콩고민주공화국에서 신규 백신 임상시험이 시작되었습니다."
+      },
+      {
+        "timestamp": "2026-12-03 11:23",
+        "note": "이투리주 의료 무료화 및 의료진 80명 추가 배치"
+      },
+      {
+        "timestamp": "2026-12-03 17:24",
+        "note": "케냐 의료진 90여 명 수당 미지급 항의 진정서 제출"
+      },
+      {
+        "timestamp": "2026-12-04 11:27",
+        "note": "쿠웨이트, 3개국 여행객 입국 전면 금지"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": true,
+    "source_published_at": null,
+    "source_data": {
+      "src_ids": [
+        3764767,
+        3760830,
+        3758917
+      ]
+    },
+    "image_credit": "이미지 출처: Pixabay",
+    "continuation_of_id": null,
+    "summary_3lines_en": "",
+    "investment_idea_en": "",
+    "noindex": false,
+    "updated_at": "2026-12-04 11:27"
+  },
+  {
+    "id": 336771,
+    "title_en": "중동, 아부다비 27도 늦더위…곳곳 비와 뇌우",
+    "title_ko": "중동, 아부다비 27도 늦더위…곳곳 비와 뇌우",
+    "summary_ko": "4일(현지시간) 중동 주요국 수도의 기온은 최저 1°C에서 최고 27°C의 분포를 보일 전망이다. 역내에서 가장 더운 곳은 아랍에미리트 아부다비로 최고기온이 27°C까지 오를 것으로 예상되는 반면, 가장 선선한 튀르키예 앙카라는 최고기온이 7°C, 최저기온이 1°C에 그쳐 대조를 이룰 것으로 보인다. 아부다비는 내일 최고기온이 26°C로 소폭 낮아질 전망이며, 앙카라는 내일 최고기온이 4°C까지 더 떨어질 것으로 예상된다.\n\n일부 지역에서는 비와 뇌우 소식이 예고됐다. 아랍에미리트와 튀르키예를 비롯해 요르단 등지에서는 강수 예보가 ",
+    "url": "internal://weather_group_중동_today20261204",
+    "source": "NewsFinal",
+    "category": "날씨",
+    "subcategory": "weather_group_중동_today20261204",
+    "region": "middle_east",
+    "country": "중동",
+    "country_flag": "",
+    "score": 1,
+    "created_at": "2026-12-04 11:26",
+    "countries": [
+      "사우디아라비아",
+      "아랍에미리트",
+      "튀르키예",
+      "이스라엘",
+      "이란",
+      "이라크",
+      "카타르",
+      "요르단"
+    ],
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/weather_20261204_pid3986721_saudi_arabia.jpg",
+    "view_count": 0,
+    "first_published_at": "2026-12-04T11:26:00",
+    "update_log": [
+      {
+        "timestamp": "2026-12-04 11:26",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": null,
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": true
+  },
+  {
     "id": 331477,
     "title_en": "젤렌스키 \"러시아, 에너지망 대규모 공격 준비\"…트럼프는 \"유럽 내 군사 행동 중단\" 촉구",
     "title_ko": "우크라이나 전역 연쇄 공습에 독일 대사관 피격…확전 우려 고조",
@@ -3257,71 +3572,6 @@
     "summary_3lines_en": null,
     "investment_idea_en": null,
     "noindex": true
-  },
-  {
-    "id": 333728,
-    "title_en": "콩고민주공화국 에볼라 사망자 6천명 넘어…분쟁 속 방역 난항",
-    "title_ko": "콩고민주공화국 에볼라 사망자 6000명 돌파…교전 속 방역 한계와 백신 임상 착수",
-    "summary_ko": "콩고민주공화국(DRC)에서 발생한 17번째 에볼라 바이러스 확산 사태로 인한 누적 사망자가 6025명을 넘어섰다고 30일(현지시간) 보건 당국이 공식 발표했다. 지난 5월 15일 발병이 공식 선언된 이후 현재까지 집계된 확진 사례는 1만 2254건이며, 회복 사례는 3387건으로 파악됐다. 이번 사태는 2018년부터 2020년까지 발생했던 이전 최악의 사례 당시 사망자 2300명을 크게 웃도는 규모로, 콩고 역사상 가장 심각한 에볼라 유행으로 기록됐다.\n\n이번 확산의 원인이 된 분디부교(Bundibugyo) 변종은 기존에 승인된 백",
-    "url": "internal://cluster_20261130_0a542543",
-    "source": "NewsFinal",
-    "category": "사회",
-    "subcategory": "cluster_20261130_0a542543",
-    "region": "global",
-    "country": "콩고민주공화국",
-    "country_flag": "",
-    "score": 4,
-    "created_at": "2026-11-30 17:14",
-    "countries": [
-      "콩고민주공화국",
-      "우간다"
-    ],
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/ebola_vax_pid3827736.jpg",
-    "view_count": 4,
-    "first_published_at": "2026-11-30T15:19:00",
-    "update_log": [
-      {
-        "timestamp": "2026-11-30 15:19",
-        "note": "최초 게시"
-      },
-      {
-        "timestamp": "2026-11-30 17:14",
-        "note": "내용 업데이트"
-      },
-      {
-        "timestamp": "2026-12-01 09:26",
-        "note": "내용 업데이트"
-      },
-      {
-        "timestamp": "2026-12-02 15:25",
-        "note": "콩고민주공화국에서 신규 백신 임상시험이 시작되었습니다."
-      },
-      {
-        "timestamp": "2026-12-03 11:23",
-        "note": "이투리주 의료 무료화 및 의료진 80명 추가 배치"
-      },
-      {
-        "timestamp": "2026-12-03 17:24",
-        "note": "케냐 의료진 90여 명 수당 미지급 항의 진정서 제출"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": true,
-    "source_published_at": null,
-    "source_data": {
-      "src_ids": [
-        3764767,
-        3760830,
-        3758917
-      ]
-    },
-    "image_credit": "이미지 출처: Pixabay",
-    "continuation_of_id": null,
-    "summary_3lines_en": "",
-    "investment_idea_en": "",
-    "noindex": false,
-    "updated_at": "2026-12-03 17:24"
   },
   {
     "id": 334707,
