@@ -1,5 +1,123 @@
 [
   {
+    "id": 337133,
+    "title_en": "[국내유가] 휘발유 리터당 1853원…보합세 유지",
+    "title_ko": "[국내유가] 휘발유 리터당 1853원…보합세 유지",
+    "summary_ko": "한국석유공사 오피넷이 6일 공개한 자료에 따르면 국내 주유소 휘발유 평균 판매가격은 리터당 1853원으로 집계됐다.\n\n이날 오피넷에 따르면 휘발유 평균 가격은 전일과 비교해 변동 없이 0.00원을 기록하며 보합세를 나타냈다. 반면 경유는 리터당 1840.14원으로 전일 대비 0.02원 하락했고, LPG 부탄은 리터당 1177.97원으로 전일 대비 0.06원 내렸다.\n\n최근 국내 유가는 국제유가 변동성과 환율 움직임이 엇갈리는 가운데 정유사 공급가격 변화가 반영되면서 유종별로 미세한 등락을 보이고 있다. 글로벌 원유 시장의 수급 상황",
+    "url": "internal://opinet_price_2026-12-06",
+    "source": "NewsFinal",
+    "category": "경제",
+    "subcategory": "국내유가",
+    "region": "global",
+    "country": "한국",
+    "country_flag": "🇰🇷",
+    "score": 1,
+    "created_at": "2026-12-06 05:11",
+    "countries": [
+      "한국"
+    ],
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/opinet_2026_12_06_pid7401526.jpg",
+    "view_count": 0,
+    "first_published_at": "2026-12-06T05:11:00",
+    "update_log": [
+      {
+        "timestamp": "2026-12-06 05:11",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": {
+      "date": "2026-12-06",
+      "prices": {
+        "B027": {
+          "diff": 0.0,
+          "name": "휘발유",
+          "price": 1852.73
+        },
+        "B034": {
+          "diff": -0.17,
+          "name": "고급휘발유",
+          "price": 2309.17
+        },
+        "C004": {
+          "diff": -0.19,
+          "name": "실내등유",
+          "price": 1567.14
+        },
+        "D047": {
+          "diff": -0.02,
+          "name": "경유",
+          "price": 1840.14
+        },
+        "K015": {
+          "diff": -0.06,
+          "name": "LPG(부탄)",
+          "price": 1177.97
+        }
+      }
+    },
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": true
+  },
+  {
+    "id": 337131,
+    "title_en": "[오늘의 해킹] UOB케이히안 등 국내외 기업 및 기관 잇단 사이버 공격으로 개인정보 유출",
+    "title_ko": "[오늘의 해킹] UOB케이히안 등 국내외 기업 및 기관 잇단 사이버 공격으로 개인정보 유출",
+    "summary_ko": "[UOB케이히안 사이버 공격으로 고객 최대 8만5000명 정보 유출]\n- 싱가포르 금융사 UOB케이히안은 3일(현지시간) 사이버 보안 사고로 클라이언트 데이터가 접근되어 약 8만5000명이 영향을 받았을 수 있다고 밝혔다.\n- 유출된 데이터에는 이름, NRIC/FIN 또는 여권 번호, 이메일 주소, 연락처, 생년월일, 거래 계좌 번호, 고용 세부정보, 계정 개설 양식에 기재된 기타 세부정보, 보유 자산 및 거래 정보가 포함되었다.\n- 이 중 전자 명세서를 받는 약 8만2600명의 고객은 거래 계좌 번호, 신탁 또는 마진 잔액, 보유",
+    "url": "internal://hacking_digest_20261206",
+    "source": "NewsFinal",
+    "category": "IT·과학",
+    "subcategory": "hacking_digest_20261206",
+    "region": "global",
+    "country": "",
+    "country_flag": "",
+    "score": 9,
+    "created_at": "2026-12-06 05:09",
+    "countries": null,
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/hacking_digest_20261206_pid3480163.jpg",
+    "view_count": 0,
+    "first_published_at": null,
+    "update_log": [
+      {
+        "timestamp": "2026-12-06 05:09",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": {
+      "used_titles": [
+        "Mobile service operator Zero1 reports data breach, personal information affected",
+        "UOB-Kay Hian and Azalea hit by data breaches; over 80,000 individuals affected in each",
+        "UOB-Kay Hian reports data breach, possibly 85,000 clients affected",
+        "Attacchi hacker e il conto del semestre Ue, arrivano più fondi",
+        "Thousands of Australians' data at risk as Dan Murphy's confirm member data breach",
+        "Six arrested over cyber attacks on Ghana's digital banking systems",
+        "New AWS research shows that AI systems are the fastest-growing target for threat actors",
+        "Hackere har fået fat i personoplysninger fra ni danske medier",
+        "Hackere fik adgang til oplysninger om kunder hos JP/Politikens Hus",
+        "프랑스 BRED 은행 해킹…고객 계좌정보 유출로 온라인뱅킹 일시 중단",
+        "독일 의료기관 랜섬웨어 공격…환자 최대 22만5,000명 정보 영향 가능성",
+        "Personal details of Sea Life Melbourne Aquarium pass holders exposed in data breach",
+        "Hackeri zaútočili na úrad podpredsedu vlády. Uniknúť mohli aj personálne údaje",
+        "그레이트북스 개인정보 유출…회원 아이디·암호화된 비밀번호까지"
+      ]
+    },
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": false
+  },
+  {
     "id": 337129,
     "title_en": "[오늘의 스타트업] 코그니션, 780억 달러 가치로 30억 달러 투자 유치 등 주요 벤처 소식",
     "title_ko": "[오늘의 스타트업] 코그니션, 780억 달러 가치로 30억 달러 투자 유치 등 주요 벤처 소식",
@@ -3140,132 +3258,5 @@
     "summary_3lines_en": null,
     "investment_idea_en": null,
     "noindex": true
-  },
-  {
-    "id": 336844,
-    "title_en": "[기업 분석] 박스, 3분기 매출 3억3300만 달러 기록",
-    "title_ko": "[기업 분석] 박스, 3분기 매출 3억3300만 달러 기록",
-    "summary_ko": "[사업]\n- 박스는 기업용 클라우드 콘텐츠 관리 플랫폼을 운영하는 기업이다.\n- 박스는 고객 데이터가 제3자 서버에 유입되지 않도록 유지하는 자체 검색 기술을 제공한다.\n- 박스는 문서, 이미지, 동영상 등 비정형 데이터를 인공지능 에이전트가 활용할 수 있도록 지원하는 지능형 콘텐츠 관리 플랫폼을 운영한다.\n\n[최근 실적]\n- 박스는 2026년 12월 1일에 개최된 실적발표 콘퍼런스콜에서 2027 회계연도 3분기 매출이 3억3300만 달러를 기록했다고 밝혔다.\n- 2027 회계연도 3분기 매출은 전년 동기 대비 11% 늘었다.\n- ",
-    "url": "internal://company_analysis_20261205_box",
-    "source": "NewsFinal",
-    "category": "산업·기업",
-    "subcategory": "company_analysis_20261205_box",
-    "region": "global",
-    "country": "",
-    "country_flag": "",
-    "score": 59,
-    "created_at": "2026-12-05 05:09",
-    "countries": null,
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/company_analysis_20261205_box_pid3865312.jpg",
-    "view_count": 0,
-    "first_published_at": null,
-    "update_log": [
-      {
-        "timestamp": "2026-12-05 05:09",
-        "note": "최초 게시"
-      },
-      {
-        "timestamp": "2026-12-05T09:13:07.621766",
-        "note": "내용 업데이트"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": {
-      "company": "Box",
-      "src_ids": [
-        4117133
-      ]
-    },
-    "image_credit": "이미지 출처: Pixabay (기사 내용과 직접 관련 없는 예시 이미지)",
-    "continuation_of_id": null,
-    "summary_3lines_en": null,
-    "investment_idea_en": null,
-    "noindex": false
-  },
-  {
-    "id": 336843,
-    "title_en": "[오늘의 해킹] NH투자증권·삼성증권 해킹 피해 확대 및 개인정보 추가 유출 확인",
-    "title_ko": "[오늘의 해킹] NH투자증권·삼성증권 해킹 피해 확대 및 개인정보 추가 유출 확인",
-    "summary_ko": "[NH투자증권·삼성증권 해킹 피해 확대 및 개인정보 추가 유출 확인]\n- NH투자증권이 고객 2859명의 개인정보 유출 사실을 추가로 확인했다.\n- 삼성증권은 정밀 재점검 과정에서 1727명의 개인정보 유출을 추가로 확인해, 피해자가 임직원 포함 총 1만3895명으로 늘었다.\n- 삼성증권 사고는 지난달 21일 홈페이지 고객의소리 시스템에서 외부 비인가자의 접근으로 발생했으며, 이름과 계좌번호, 주소, 연락처, 운전면허번호 등 최대 13개 항목이 포함됐다.\n- 삼성증권은 민감정보 유출 고객에 대해 이상거래탐지 모니터링을 강화하고 실질",
-    "url": "internal://hacking_digest_20261205",
-    "source": "NewsFinal",
-    "category": "IT·과학",
-    "subcategory": "hacking_digest_20261205",
-    "region": "global",
-    "country": "",
-    "country_flag": "",
-    "score": 14,
-    "created_at": "2026-12-05 05:08",
-    "countries": null,
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/hacking_digest_20261205_pid2851245.jpg",
-    "view_count": 0,
-    "first_published_at": null,
-    "update_log": [
-      {
-        "timestamp": "2026-12-05 05:08",
-        "note": "최초 게시"
-      },
-      {
-        "timestamp": "2026-12-05T09:13:07.940924",
-        "note": "내용 업데이트"
-      },
-      {
-        "timestamp": "2026-12-05T09:24:12.570512",
-        "note": "내용 업데이트"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": {
-      "used_titles": [
-        "NH투자증권·삼성증권 해킹 피해 확대…각각 2859명·1727명 개인정보 유출 추가 확인",
-        "NH투자증권, 해킹으로 고객 2859명 개인정보 유출",
-        "NH투자증권, 고객 2859명 개인정보 유출···계좌번호도 포함",
-        "NH투자증권, 고객 2859명 개인정보 유출…자체 점검서 확인",
-        "해킹에 흔들리는 자본시장...NH투자증권 추가 정보 유출",
-        "NH증권, 2859명 정보 추가 유출…해킹 피해 7961명으로 확대",
-        "NH투자증권 해킹 피해 확대… 고객 2859명 정보 추가 유출",
-        "NH투자증권, 해킹으로 고객 2859명 정보 추가 유출",
-        "[속보]NH證 해킹 피해 확대…2859명 개인정보 추가 유출",
-        "NH투자증권, 고객 정보 유출 60명→2919명으로 늘어",
-        "NH투자증권서 7961명 고객정보 유출",
-        "삼성증권, 정보유출 고객에 인당 3만원·보상보험 지원",
-        "삼성증권, 개인정보 유출 고객 보호 강화…보이스피싱 보상보험 가입비 전액 지원",
-        "삼성증권, 정보유출 고객 3만원 지원금·보상보험 제공",
-        "삼성증권, 정보유출 고객에 인당 3만원…보이스피싱 보상보험 지원도",
-        "삼성증권, 해킹 피해 1만3895명에 지원금 3만원·수수료 면제",
-        "삼성증권, 개인정보 유출 고객 보호책 가동… 보상보험·수수료 면제",
-        "[단독] 트로스트 개인정보 유출…정신건강 민감정보까지 털려",
-        "국책은행 산은도 뚫렸다…퇴직연금 등 정보 유출",
-        "KT새노조 “스카이라이프·텔레캅 연쇄 개인정보 유출…계열사 낙하산 인사 중단해야”",
-        "금감원, 대출중개법인 내부통제 강화 주문…개인정보 유출 예방",
-        "중기부, ‘모두의 창업’ 정보 유출 업체 퇴출…1년간 참여 제한",
-        "호주 최대 유통기업 울워스, 해킹 피해 확인… 고객 정보 최대 1400만 건 노출 우려",
-        "Woolworths discloses data breach affecting up to 14 million Australians",
-        "[단독] 자동이체 서비스 효성에프엠에스 해킹…개인정보·계좌번호·신용카드 번호 일부 유출",
-        "웰컴페이먼츠 해킹, 카드번호 일부도 유출됐다…고객 35명 추가 통지",
-        "알뜰폰 프리텔레콤 해킹…고객 5만7731명 개인정보 유출",
-        "알뜰폰 프리티, 해킹으로 홈페이지 회원정보 유출",
-        "해킹으로 운영자금 탈취당한 이나인페이...추가 조사서 258명 개인정보 유출 확인",
-        "[단독] 절세로봇 서버 11개월간 해킹 정황…주민등록번호·홈택스 비밀번호 유출 가능성",
-        "美 배달앱 도어대시, AI 활용 해킹 당해 고객정보 유출",
-        "DoorDash discloses data breach caused by AI-powered cyberattack",
-        "중견·대규모 기업 랜섬웨어 몸값 요구 200만달러로 '껑충'... 복구 비용도 2배",
-        "아발론교육 해킹, 운영 종료 10~22년 된 캠퍼스 회원정보까지 유출",
-        "가락시장 중앙청과 업무시스템 해킹…고객 개인정보 4000여 건 유출",
-        "나노기술연구협의회, 해킹으로 관리자 계정 탈취·회원정보 유출",
-        "[단독] 기업용 상담 솔루션 업체 스펙트라 해킹…고객 개인정보 유출 가능성"
-      ]
-    },
-    "image_credit": null,
-    "continuation_of_id": null,
-    "summary_3lines_en": null,
-    "investment_idea_en": null,
-    "noindex": false
   }
 ]
