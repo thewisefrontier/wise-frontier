@@ -1,5 +1,49 @@
 [
   {
+    "id": 336877,
+    "title_en": "중동, 튀르키예 영하권 눈·이스라엘 비 소식",
+    "title_ko": "중동, 튀르키예 영하권 눈·이스라엘 비 소식",
+    "summary_ko": "5일(현지시간) 예보된 중동 주요국 주말 날씨에 따르면, 지역별로 큰 기온 차와 함께 눈과 비 소식이 예고되어 있다. 이번 주말 최저기온은 영하 1도, 최고기온은 30도까지 나타날 것으로 보인다.\n\n토요일인 사우디아라비아 수도는 대체로 맑고 최고 25도·최저 15도를 기록할 것으로 예상되며 일요일에는 흐려져 최고 29도·최저 17도가 될 전망이다. 아랍에미리트 수도는 토요일 부분적으로 흐리고 최고 26도·최저 22도를 보일 것으로 보이며, 일요일에는 안개가 끼고 최고 27도·최저 21도를 나타낼 것으로 예상된다. 튀르키예 수도는 토",
+    "url": "internal://weather_group_중동_weekend20261205",
+    "source": "NewsFinal",
+    "category": "날씨",
+    "subcategory": "weather_group_중동_weekend20261205",
+    "region": "middle_east",
+    "country": "중동",
+    "country_flag": "",
+    "score": 1,
+    "created_at": "2026-12-05 11:25",
+    "countries": [
+      "사우디아라비아",
+      "아랍에미리트",
+      "튀르키예",
+      "이스라엘",
+      "이란",
+      "이라크",
+      "카타르",
+      "요르단"
+    ],
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/weather_20261205_pid3986723_saudi_arabia.jpg",
+    "view_count": 0,
+    "first_published_at": "2026-12-05T11:25:00",
+    "update_log": [
+      {
+        "timestamp": "2026-12-05 11:25",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": null,
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": true
+  },
+  {
     "id": 336875,
     "title_en": "비트코인, 양자컴퓨팅 위협 경고에 15% 폭락…안전자산 금값은 급등",
     "title_ko": "비트코인, 양자컴퓨팅 위협 경고에 15% 폭락…안전자산 금값은 급등",
@@ -2856,49 +2900,5 @@
     "summary_3lines_en": null,
     "investment_idea_en": null,
     "noindex": false
-  },
-  {
-    "id": 336771,
-    "title_en": "중동, 아부다비 27도 늦더위…곳곳 비와 뇌우",
-    "title_ko": "중동, 아부다비 27도 늦더위…곳곳 비와 뇌우",
-    "summary_ko": "4일(현지시간) 중동 주요국 수도의 기온은 최저 1°C에서 최고 27°C의 분포를 보일 전망이다. 역내에서 가장 더운 곳은 아랍에미리트 아부다비로 최고기온이 27°C까지 오를 것으로 예상되는 반면, 가장 선선한 튀르키예 앙카라는 최고기온이 7°C, 최저기온이 1°C에 그쳐 대조를 이룰 것으로 보인다. 아부다비는 내일 최고기온이 26°C로 소폭 낮아질 전망이며, 앙카라는 내일 최고기온이 4°C까지 더 떨어질 것으로 예상된다.\n\n일부 지역에서는 비와 뇌우 소식이 예고됐다. 아랍에미리트와 튀르키예를 비롯해 요르단 등지에서는 강수 예보가 ",
-    "url": "internal://weather_group_중동_today20261204",
-    "source": "NewsFinal",
-    "category": "날씨",
-    "subcategory": "weather_group_중동_today20261204",
-    "region": "middle_east",
-    "country": "중동",
-    "country_flag": "",
-    "score": 1,
-    "created_at": "2026-12-04 11:26",
-    "countries": [
-      "사우디아라비아",
-      "아랍에미리트",
-      "튀르키예",
-      "이스라엘",
-      "이란",
-      "이라크",
-      "카타르",
-      "요르단"
-    ],
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/weather_20261204_pid3986721_saudi_arabia.jpg",
-    "view_count": 0,
-    "first_published_at": "2026-12-04T11:26:00",
-    "update_log": [
-      {
-        "timestamp": "2026-12-04 11:26",
-        "note": "최초 게시"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": null,
-    "image_credit": null,
-    "continuation_of_id": null,
-    "summary_3lines_en": null,
-    "investment_idea_en": null,
-    "noindex": true
   }
 ]
