@@ -1,5 +1,49 @@
 [
   {
+    "id": 337253,
+    "title_en": "동남아시아, 최고 35도 더위 속 곳곳 비",
+    "title_ko": "동남아시아, 최고 35도 더위 속 곳곳 비",
+    "summary_ko": "6일(현지시간) 예보된 동남아시아 주요국 날씨 데이터에 따르면, 다음주 해당 지역의 기온은 최저 17°C에서 최고 35°C의 분포를 보일 것으로 예상된다. 전체 지역 가운데 미얀마를 제외한 대다수 국가에서 비 소식이 예고되어 있어 우비 등 강수 대비가 필요할 것으로 보인다.\n\n국가별 주간 기온 및 강수 전망을 보면, 태국과 필리핀은 주간 최고기온이 35°C, 최저기온이 25°C까지 오르며 가장 높은 기온을 나타낼 전망이며 두 국가 모두 비 소식이 동반될 것으로 보인다. 캄보디아는 최고 34°C·최저 25°C, 말레이시아는 최고 33",
+    "url": "internal://weather_group_동남아시아_weekly20261206",
+    "source": "NewsFinal",
+    "category": "날씨",
+    "subcategory": "weather_group_동남아시아_weekly20261206",
+    "region": "southeast_asia",
+    "country": "동남아시아",
+    "country_flag": "",
+    "score": 1,
+    "created_at": "2026-12-06 07:23",
+    "countries": [
+      "베트남",
+      "인도네시아",
+      "태국",
+      "필리핀",
+      "미얀마",
+      "캄보디아",
+      "말레이시아",
+      "싱가포르"
+    ],
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/weather_20261206_pid598969_indonesia.jpg",
+    "view_count": 0,
+    "first_published_at": "2026-12-06T07:23:00",
+    "update_log": [
+      {
+        "timestamp": "2026-12-06 07:23",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": null,
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": true
+  },
+  {
     "id": 337252,
     "title_en": "동아시아, 영하 26도 혹한부터 16도 온화한 날까지 극심한 기온차",
     "title_ko": "동아시아, 영하 26도 혹한부터 16도 온화한 날까지 극심한 기온차",
@@ -3335,111 +3379,6 @@
     "is_travel": false,
     "source_published_at": null,
     "source_data": null,
-    "image_credit": null,
-    "continuation_of_id": null,
-    "summary_3lines_en": null,
-    "investment_idea_en": null,
-    "noindex": false
-  },
-  {
-    "id": 336861,
-    "title_en": "[국제유가] WTI 배럴당 83달러…미국 재고 증가로 이틀째 하락",
-    "title_ko": "[국제유가] WTI 배럴당 83달러…미국 재고 증가로 이틀째 하락",
-    "summary_ko": "국제유가가 4일(현지시간) 하락했다. 시장 집계에 따르면 WTI 원유 선물은 뉴욕상업거래소(NYMEX)에서 배럴당 83.07달러에 거래를 마쳤으며, 전일 종가(84.36달러) 대비 1.53%(1.29달러) 하락했다.\n\n브렌트유는 배럴당 91.48달러로 마감해, 전일 종가(92.94달러) 대비 1.57%(1.46달러) 하락했다.\n\n이날 유가 하락은 미국 내 원유 재고 증가와 고용 지표 둔화가 겹친 결과로 나타났다. 미국에서 원유 재고가 늘어난 반면 고용 지표는 약세를 보였으며, 풍부한 공급 전망이 이어지면서 원유 가격은 이틀 연속 하",
-    "url": "internal://oil_price_2026-12-04",
-    "source": "NewsFinal",
-    "category": "경제",
-    "subcategory": "국제유가",
-    "region": "글로벌",
-    "country": "국제",
-    "country_flag": "🛢️",
-    "score": 1,
-    "created_at": "2026-12-05 07:07",
-    "countries": [
-      "미국",
-      "사우디아라비아",
-      "러시아"
-    ],
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/oil_2026_12_04_pid4531148.jpg",
-    "view_count": 0,
-    "first_published_at": "2026-12-05T07:07:00",
-    "update_log": [
-      {
-        "timestamp": "2026-12-05 07:07",
-        "note": "최초 게시"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": {
-      "wti": {
-        "pct": -1.5291614521317074,
-        "prev": 84.36000061035156,
-        "price": 83.07,
-        "change": -1.2900006103515693
-      },
-      "date": "2026-12-04",
-      "brent": {
-        "pct": -1.5709085464320922,
-        "prev": 92.94000244140625,
-        "price": 91.48,
-        "change": -1.460002441406246
-      },
-      "source": "Yahoo Finance"
-    },
-    "image_credit": null,
-    "continuation_of_id": null,
-    "summary_3lines_en": null,
-    "investment_idea_en": null,
-    "noindex": true
-  },
-  {
-    "id": 336862,
-    "title_en": "[국제금값] 금 온스당 3820달러…상승",
-    "title_ko": "[국제금값] 금 온스당 3820달러…상승",
-    "summary_ko": "국제 금값이 4일(현지시간) 상승했다. 뉴욕 시장에서 금 선물은 온스당 3819.90달러에 거래를 마쳤다. 시장 집계에 따르면 이는 전일 종가(3770.90달러) 대비 1.30% 상승, 상승폭 49.00달러를 기록한 수치다.\n\n이날 장중 범위는 3653.60달러에서 3821.80달러 사이를 기록했다. 최근 5거래일 동안의 흐름을 보면 30일 종가 3665.80달러 대비 4.20% 상승했다. 52주 고점 5586.20달러 대비해서는 31.62% 낮은 수준에서 움직였다.\n\n최근 외신 보도에 따르면 금 시장은 연방준비제도의 금리 정책 기",
-    "url": "internal://gold_price_2026-12-04",
-    "source": "NewsFinal",
-    "category": "경제",
-    "subcategory": "국제금값",
-    "region": "글로벌",
-    "country": "국제",
-    "country_flag": "🪙",
-    "score": 1,
-    "created_at": "2026-12-05 07:07",
-    "countries": [
-      "미국"
-    ],
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/gold_2026_12_04_pid3611277.jpg",
-    "view_count": 0,
-    "first_published_at": "2026-12-05T07:07:00",
-    "update_log": [
-      {
-        "timestamp": "2026-12-05 07:07",
-        "note": "최초 게시"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": {
-      "pct": 1.2994245742122388,
-      "date": "2026-12-04",
-      "prev": 3770.89990234375,
-      "price": 3819.89990234375,
-      "change": 49.0,
-      "source": "시장 집계",
-      "day_low": 3653.60009765625,
-      "day_high": 3821.800048828125,
-      "high_52w": 5586.2,
-      "week_pct": 4.203716827514564,
-      "week_start": 3665.800048828125,
-      "from_high_pct": -31.61899140124324,
-      "week_start_date": "2026-11-30"
-    },
     "image_credit": null,
     "continuation_of_id": null,
     "summary_3lines_en": null,
