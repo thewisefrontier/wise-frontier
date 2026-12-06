@@ -59,7 +59,8 @@ print("OK3")
 
 # 소제목 중복 정리(Gemini 응답 흉내): T1·T3 같은 사건 → 불릿 많은 T3만, T2는 이전 연재(Y1)와 같은 사건
 d.call_gemini = lambda *a, **k: "T1, T3\nT2, Y1\n"
-d._prev_cache[t["key"]] = [{"summary_ko": "[어제 소식]\n- a", "source_data": {}}]
+# 12/3부터 AI가 지우라 해도 이전 소제목과 고유어 2개 이상 겹쳐야 지운다 → 이전 소제목도 '어제·사건'을 담는다
+d._prev_cache[t["key"]] = [{"summary_ko": "[어제 사건 발생]\n- a", "source_data": {}}]
 out, dropped = d.dedup_sections(t, "[빗썸 유출]\n- a\n\n[어제 사건]\n- b\n\n[빗썸 추가 유출]\n- c\n- d\n\n[KICC 해킹]\n- e")
 assert dropped == ["[빗썸 유출]", "[어제 사건]"] and "[빗썸 추가 유출]" in out and "[KICC 해킹]" in out, (out, dropped)
 d._prev_cache.clear()
@@ -72,3 +73,13 @@ assert [c["title_en"] for c in out] == ["a 해킹", "b 해킹"], out
 body, tags = d.split_source_tags("[바이낸스 복구] (원문 26일)\n- a\n\n[FIFA 해킹] (원문 3, 7)\n- b")
 assert body.startswith("[바이낸스 복구]\n") and tags == {"[FIFA 해킹]": [3, 7]}, (body, tags)
 print("OK5")
+
+# 12/7 문단화: 불릿 4개 → 2+2 문단, 서두 제거, 소제목 유지. 스레드 파서는 불릿·문단 둘 다 읽는다.
+p = d.bullets_to_prose("[A사 해킹]\n- 4일 발행된 소식에 따르면 A사가 뚫렸다.\n- 2다.\n- 3다.\n- 4다.\n\n[B사 유출]\n- 1다.\n- 2다.")
+assert p == "[A사 해킹]\nA사가 뚫렸다. 2다.\n\n3다. 4다.\n\n[B사 유출]\n1다. 2다.", p
+p = d.bullets_to_prose("[A]\n- 1다.\n- 2다.\n- 3다.\n- 4다.\n- 5다.\n- 6다.\n- 7다.")
+assert p == "[A]\n1다. 2다. 3다.\n\n4다. 5다.\n\n6다. 7다.", p  # 7개 → 3문단(3+3+1 아니라 고르게)
+import threads_digest as td  # noqa: E402
+assert td.sections("[A사 해킹]\nA사가 뚫렸다. 2다.\n\n3다.") == [("A사 해킹", ["A사가 뚫렸다. 2다.", "3다."])]
+assert td.sections("[A]\n- 1다.\n- 2다.") == [("A", ["1다.", "2다."])]
+print("OK6")

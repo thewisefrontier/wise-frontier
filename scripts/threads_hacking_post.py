@@ -56,7 +56,6 @@ def main():
         aid, body = td.load_article()
     if s.get("article") == aid and s.get("finished"):
         return  # 이미 올림
-    body = re.sub(r"(?m)^- \d+월 \d+일 발행된 소식에 따르면\s*", "- ", body)  # 어색한 서두 제거
     secs = drop_covered(td.sections(body), aid)
     if not secs:
         print("기사에 사건 없음, 건너뜀", aid)
@@ -66,11 +65,9 @@ def main():
     m = re.search(r"hacking_digest_(\d{4})(\d{2})(\d{2})", td.article_url(aid))
     day = f"{int(m.group(2))}월 {int(m.group(3))}일" if m else "오늘"
     lim = td.room()
-    rw = td.llm_summaries(secs, lim)
     posts = [f"■ 오늘의 해킹 ({day}) — 사건 {len(secs)}건을 이어서 전합니다.\n\n{td.TAG}"]
-    for i, (h, b) in enumerate(secs, 1):
-        text = rw.get(i) or td.extend("", b, lim)
-        posts.append(td.frame(text))
+    # 12/7부터 기사 자체가 스레드처럼 문단으로 쓰여(ai_digest.bullets_to_prose) 요약 Gemini 없이 기사 문장을 그대로 쓴다.
+    posts += [td.frame(td.extend("", b, lim)) for h, b in secs]
     assert all(len(p) <= td.LIMIT and "http" not in p for p in posts)
     if "--dry" in sys.argv:  # 게시·상태 저장 없이 만들어진 글만 확인
         print(f"[dry] {len(posts)}개, 최대 {max(map(len, posts))}자\n\n" + "\n---\n".join(posts[:3]))
