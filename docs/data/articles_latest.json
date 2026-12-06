@@ -1,5 +1,71 @@
 [
   {
+    "id": 338802,
+    "title_en": "[국내유가] 휘발유 리터당 1853원…보합세 지속",
+    "title_ko": "[국내유가] 휘발유 리터당 1853원…보합세 지속",
+    "summary_ko": "한국석유공사 오피넷이 7일 공개한 자료에 따르면 국내 주유소 휘발유 평균 판매가격은 리터당 1853원으로 집계됐다.\n\n이날 공개된 오피넷 집계에 따르면 휘발유 가격은 리터당 1852.66원으로 전일 대비 0.02원 하락했다. 경유는 리터당 1840.06원으로 전일보다 0.10원 내렸다. 반면 LPG(부탄)는 리터당 1178.10원을 기록해 전일 대비 0.06원 상승했다.\n\n이번 유가 움직임은 최근 국제유가와 정유사 공급가격 변동성이 반영된 결과다. 국제유가의 등락이 시차를 두고 국내 주유소 판매가격에 반영되면서 각 유종별로 미세한 ",
+    "url": "internal://opinet_price_2026-12-07",
+    "source": "NewsFinal",
+    "category": "경제",
+    "subcategory": "국내유가",
+    "region": "global",
+    "country": "한국",
+    "country_flag": "🇰🇷",
+    "score": 1,
+    "created_at": "2026-12-07 05:12",
+    "countries": [
+      "한국"
+    ],
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/opinet_2026_12_07_pid4402756.jpg",
+    "view_count": 0,
+    "first_published_at": "2026-12-07T05:12:00",
+    "update_log": [
+      {
+        "timestamp": "2026-12-07 05:12",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": {
+      "date": "2026-12-07",
+      "prices": {
+        "B027": {
+          "diff": -0.02,
+          "name": "휘발유",
+          "price": 1852.66
+        },
+        "B034": {
+          "diff": -1.39,
+          "name": "고급휘발유",
+          "price": 2306.91
+        },
+        "C004": {
+          "diff": 0.08,
+          "name": "실내등유",
+          "price": 1567.15
+        },
+        "D047": {
+          "diff": -0.1,
+          "name": "경유",
+          "price": 1840.06
+        },
+        "K015": {
+          "diff": 0.06,
+          "name": "LPG(부탄)",
+          "price": 1178.1
+        }
+      }
+    },
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": true
+  },
+  {
     "id": 338801,
     "title_en": "[기업 분석] 아마존, 클라우드 부문 성장과 인공지능 투자 확대",
     "title_ko": "[기업 분석] 아마존, 클라우드 부문 성장과 인공지능 투자 확대",
@@ -3195,167 +3261,5 @@
     "summary_3lines_en": null,
     "investment_idea_en": null,
     "noindex": true
-  },
-  {
-    "id": 337134,
-    "title_en": "[기업 분석] Anthropic, 기업 가치 100% 상승 전망과 인프라 확장 전략",
-    "title_ko": "[기업 분석] Anthropic, 기업 가치 100% 상승 전망과 인프라 확장 전략",
-    "summary_ko": "[사업]\n- Anthropic은 인공 지능 기술을 다루는 기업이다.\n- Anthropic은 40조 달러 규모의 시장 기회를 공략하고 있다.\n- Anthropic은 컴퓨팅 용량을 확장하고 모델 효율성을 높여 인공 지능 제품의 성능을 유지하고 비용을 낮추는 사업을 전개한다.\n\n[최근 실적]\n- 기업들의 생성형 인공 지능 배포 지출은 3년 만에 10000% 넘게 증가했다.\n- 올해 기업용 인공 지능 지출은 2025년 330억 달러에서 2000억 달러 수준으로 접근할 것으로 예상된다.\n- 바클레이즈의 연구에 따르면 인공 지능의 기초 체력은",
-    "url": "internal://company_analysis_20261206_anthropic",
-    "source": "NewsFinal",
-    "category": "산업·기업",
-    "subcategory": "company_analysis_20261206_anthropic",
-    "region": "global",
-    "country": "",
-    "country_flag": "",
-    "score": 76,
-    "created_at": "2026-12-06 05:11",
-    "countries": null,
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/company_analysis_20261206_anthropic_pid2181916.jpg",
-    "view_count": 0,
-    "first_published_at": null,
-    "update_log": [
-      {
-        "timestamp": "2026-12-06 05:11",
-        "note": "최초 게시"
-      },
-      {
-        "timestamp": "2026-12-06 13:00",
-        "note": "내용 업데이트"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": {
-      "company": "Anthropic",
-      "src_ids": [
-        4284007
-      ]
-    },
-    "image_credit": "이미지 출처: Pixabay (기사 내용과 직접 관련 없는 예시 이미지)",
-    "continuation_of_id": null,
-    "summary_3lines_en": null,
-    "investment_idea_en": null,
-    "noindex": false
-  },
-  {
-    "id": 337133,
-    "title_en": "[국내유가] 휘발유 리터당 1853원…보합세 유지",
-    "title_ko": "[국내유가] 휘발유 리터당 1853원…보합세 유지",
-    "summary_ko": "한국석유공사 오피넷이 6일 공개한 자료에 따르면 국내 주유소 휘발유 평균 판매가격은 리터당 1853원으로 집계됐다.\n\n이날 오피넷에 따르면 휘발유 평균 가격은 전일과 비교해 변동 없이 0.00원을 기록하며 보합세를 나타냈다. 반면 경유는 리터당 1840.14원으로 전일 대비 0.02원 하락했고, LPG 부탄은 리터당 1177.97원으로 전일 대비 0.06원 내렸다.\n\n최근 국내 유가는 국제유가 변동성과 환율 움직임이 엇갈리는 가운데 정유사 공급가격 변화가 반영되면서 유종별로 미세한 등락을 보이고 있다. 글로벌 원유 시장의 수급 상황",
-    "url": "internal://opinet_price_2026-12-06",
-    "source": "NewsFinal",
-    "category": "경제",
-    "subcategory": "국내유가",
-    "region": "global",
-    "country": "한국",
-    "country_flag": "🇰🇷",
-    "score": 1,
-    "created_at": "2026-12-06 05:11",
-    "countries": [
-      "한국"
-    ],
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/opinet_2026_12_06_pid7401526.jpg",
-    "view_count": 0,
-    "first_published_at": "2026-12-06T05:11:00",
-    "update_log": [
-      {
-        "timestamp": "2026-12-06 05:11",
-        "note": "최초 게시"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": {
-      "date": "2026-12-06",
-      "prices": {
-        "B027": {
-          "diff": 0.0,
-          "name": "휘발유",
-          "price": 1852.73
-        },
-        "B034": {
-          "diff": -0.17,
-          "name": "고급휘발유",
-          "price": 2309.17
-        },
-        "C004": {
-          "diff": -0.19,
-          "name": "실내등유",
-          "price": 1567.14
-        },
-        "D047": {
-          "diff": -0.02,
-          "name": "경유",
-          "price": 1840.14
-        },
-        "K015": {
-          "diff": -0.06,
-          "name": "LPG(부탄)",
-          "price": 1177.97
-        }
-      }
-    },
-    "image_credit": null,
-    "continuation_of_id": null,
-    "summary_3lines_en": null,
-    "investment_idea_en": null,
-    "noindex": true
-  },
-  {
-    "id": 337131,
-    "title_en": "[오늘의 해킹] UOB케이히안 등 국내외 기업 및 기관 잇단 사이버 공격으로 개인정보 유출",
-    "title_ko": "[오늘의 해킹] UOB케이히안 등 국내외 기업 및 기관 잇단 사이버 공격으로 개인정보 유출",
-    "summary_ko": "[UOB케이히안 사이버 공격으로 고객 최대 8만5000명 정보 유출]\n- 싱가포르 금융사 UOB케이히안은 3일(현지시간) 사이버 보안 사고로 클라이언트 데이터가 접근되어 약 8만5000명이 영향을 받았을 수 있다고 밝혔다.\n- 유출된 데이터에는 이름, NRIC/FIN 또는 여권 번호, 이메일 주소, 연락처, 생년월일, 거래 계좌 번호, 고용 세부정보, 계정 개설 양식에 기재된 기타 세부정보, 보유 자산 및 거래 정보가 포함되었다.\n- 이 중 전자 명세서를 받는 약 8만2600명의 고객은 거래 계좌 번호, 신탁 또는 마진 잔액, 보유",
-    "url": "internal://hacking_digest_20261206",
-    "source": "NewsFinal",
-    "category": "IT·과학",
-    "subcategory": "hacking_digest_20261206",
-    "region": "global",
-    "country": "",
-    "country_flag": "",
-    "score": 9,
-    "created_at": "2026-12-06 05:09",
-    "countries": null,
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/hacking_digest_20261206_pid3480163.jpg",
-    "view_count": 0,
-    "first_published_at": null,
-    "update_log": [
-      {
-        "timestamp": "2026-12-06 05:09",
-        "note": "최초 게시"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": {
-      "used_titles": [
-        "Mobile service operator Zero1 reports data breach, personal information affected",
-        "UOB-Kay Hian and Azalea hit by data breaches; over 80,000 individuals affected in each",
-        "UOB-Kay Hian reports data breach, possibly 85,000 clients affected",
-        "Attacchi hacker e il conto del semestre Ue, arrivano più fondi",
-        "Thousands of Australians' data at risk as Dan Murphy's confirm member data breach",
-        "Six arrested over cyber attacks on Ghana's digital banking systems",
-        "New AWS research shows that AI systems are the fastest-growing target for threat actors",
-        "Hackere har fået fat i personoplysninger fra ni danske medier",
-        "Hackere fik adgang til oplysninger om kunder hos JP/Politikens Hus",
-        "프랑스 BRED 은행 해킹…고객 계좌정보 유출로 온라인뱅킹 일시 중단",
-        "독일 의료기관 랜섬웨어 공격…환자 최대 22만5,000명 정보 영향 가능성",
-        "Personal details of Sea Life Melbourne Aquarium pass holders exposed in data breach",
-        "Hackeri zaútočili na úrad podpredsedu vlády. Uniknúť mohli aj personálne údaje",
-        "그레이트북스 개인정보 유출…회원 아이디·암호화된 비밀번호까지"
-      ]
-    },
-    "image_credit": null,
-    "continuation_of_id": null,
-    "summary_3lines_en": null,
-    "investment_idea_en": null,
-    "noindex": false
   }
 ]

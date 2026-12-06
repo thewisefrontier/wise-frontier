@@ -1,5 +1,71 @@
 [
   {
+    "id": 338802,
+    "title_en": "[국내유가] 휘발유 리터당 1853원…보합세 지속",
+    "title_ko": "[국내유가] 휘발유 리터당 1853원…보합세 지속",
+    "summary_ko": "한국석유공사 오피넷이 7일 공개한 자료에 따르면 국내 주유소 휘발유 평균 판매가격은 리터당 1853원으로 집계됐다.\n\n이날 공개된 오피넷 집계에 따르면 휘발유 가격은 리터당 1852.66원으로 전일 대비 0.02원 하락했다. 경유는 리터당 1840.06원으로 전일보다 0.10원 내렸다. 반면 LPG(부탄)는 리터당 1178.10원을 기록해 전일 대비 0.06원 상승했다.\n\n이번 유가 움직임은 최근 국제유가와 정유사 공급가격 변동성이 반영된 결과다. 국제유가의 등락이 시차를 두고 국내 주유소 판매가격에 반영되면서 각 유종별로 미세한 ",
+    "url": "internal://opinet_price_2026-12-07",
+    "source": "NewsFinal",
+    "category": "경제",
+    "subcategory": "국내유가",
+    "region": "global",
+    "country": "한국",
+    "country_flag": "🇰🇷",
+    "score": 1,
+    "created_at": "2026-12-07 05:12",
+    "countries": [
+      "한국"
+    ],
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/opinet_2026_12_07_pid4402756.jpg",
+    "view_count": 0,
+    "first_published_at": "2026-12-07T05:12:00",
+    "update_log": [
+      {
+        "timestamp": "2026-12-07 05:12",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": {
+      "date": "2026-12-07",
+      "prices": {
+        "B027": {
+          "diff": -0.02,
+          "name": "휘발유",
+          "price": 1852.66
+        },
+        "B034": {
+          "diff": -1.39,
+          "name": "고급휘발유",
+          "price": 2306.91
+        },
+        "C004": {
+          "diff": 0.08,
+          "name": "실내등유",
+          "price": 1567.15
+        },
+        "D047": {
+          "diff": -0.1,
+          "name": "경유",
+          "price": 1840.06
+        },
+        "K015": {
+          "diff": 0.06,
+          "name": "LPG(부탄)",
+          "price": 1178.1
+        }
+      }
+    },
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": true
+  },
+  {
     "id": 338801,
     "title_en": "[기업 분석] 아마존, 클라우드 부문 성장과 인공지능 투자 확대",
     "title_ko": "[기업 분석] 아마존, 클라우드 부문 성장과 인공지능 투자 확대",
