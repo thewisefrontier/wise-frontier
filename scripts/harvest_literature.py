@@ -303,7 +303,8 @@ def build_records(sources: dict) -> list:
         ent = work_ents.get(q)
         if not ent:
             continue
-        excluded = {"Q11424", "Q5398426", "Q7889", "Q24862"}  # 영화·TV시리즈·비디오게임·단편영화
+        # 영화·TV시리즈·비디오게임·단편영화 + 라이트노벨(시리즈)·만화·그래픽노블(2026-12-06: 『쓰레기 용사』가 오늘의 책에 나옴)
+        excluded = {"Q11424", "Q5398426", "Q7889", "Q24862", "Q104213567", "Q747381", "Q8274", "Q21198342", "Q725377"}
         if excluded & set(claim_values(ent, "P31")):
             continue
         kowiki, enwiki = sitelink(ent, "kowiki"), sitelink(ent, "enwiki")
