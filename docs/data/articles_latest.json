@@ -1,5 +1,95 @@
 [
   {
+    "id": 337784,
+    "title_en": "유럽, 영하 11도 강추위…독일·프랑스 등 비 소식",
+    "title_ko": "유럽, 영하 11도 강추위…독일·프랑스 등 비 소식",
+    "summary_ko": "6일(현지시간) 예보된 유럽 주요국 날씨 데이터에 따르면, 다음주(월~금) 유럽 전체 지역의 기온은 최저 -11°C에서 최고 14°C 사이의 분포를 보일 전망이다. 지역별로 살펴보면 영국은 주간 최고 12°C, 최저 4°C를 기록할 것으로 예상된다. 독일은 주간 최고 7°C, 최저 -0°C를 나타내며 비 소식이 동반될 것으로 보인다.\n\n프랑스는 주간 최고 12°C, 최저 -1°C의 기온 속에서 비가 내릴 전망이다. 이탈리아는 주간 최고 14°C, 최저 -1°C를 보일 것으로 예상되며, 스페인은 주간 최고 12°C, 최저 0°C를 기",
+    "url": "internal://weather_group_유럽_weekly20261206",
+    "source": "NewsFinal",
+    "category": "날씨",
+    "subcategory": "weather_group_유럽_weekly20261206",
+    "region": "europe",
+    "country": "유럽",
+    "country_flag": "",
+    "score": 1,
+    "created_at": "2026-12-06 13:27",
+    "countries": [
+      "영국",
+      "독일",
+      "프랑스",
+      "이탈리아",
+      "스페인",
+      "러시아",
+      "폴란드",
+      "우크라이나"
+    ],
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/weather_20261206_pid4069206_germany.jpg",
+    "view_count": 0,
+    "first_published_at": "2026-12-06T13:27:00",
+    "update_log": [
+      {
+        "timestamp": "2026-12-06 13:27",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": null,
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": true
+  },
+  {
+    "id": 337783,
+    "title_en": "아프리카, 최고 34도 무더위…곳곳 비 소식",
+    "title_ko": "아프리카, 최고 34도 무더위…곳곳 비 소식",
+    "summary_ko": "6일(현지시간) 아프리카 주요국 다음주 날씨 예보에 따르면, 대륙 전체의 기온은 최저 6°C에서 최고 34°C의 분포를 보일 것으로 예상된다. 이번 주간 날씨에서는 지역별로 큰 기온 차이를 나타낼 것으로 보이며, 일부 국가에서는 비 소식이 동반될 전망이다.\n\n나이지리아는 주간 최고 34°C, 최저 22°C를 기록할 것으로 보이며, 케냐는 주간 최고 26°C, 최저 16°C를 나타낼 것으로 예상된다. 남아공은 주간 최고 33°C, 최저 15°C를 보일 것으로 전망되며, 이집트는 주간 최고 20°C, 최저 8°C를 기록할 것으로 예상된",
+    "url": "internal://weather_group_아프리카_weekly20261206",
+    "source": "NewsFinal",
+    "category": "날씨",
+    "subcategory": "weather_group_아프리카_weekly20261206",
+    "region": "africa",
+    "country": "아프리카",
+    "country_flag": "",
+    "score": 1,
+    "created_at": "2026-12-06 13:26",
+    "countries": [
+      "나이지리아",
+      "케냐",
+      "남아공",
+      "이집트",
+      "모로코",
+      "알제리",
+      "에티오피아",
+      "가나",
+      "탄자니아",
+      "앙골라"
+    ],
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/weather_20261206_pid254688_nigeria.jpg",
+    "view_count": 0,
+    "first_published_at": "2026-12-06T13:26:00",
+    "update_log": [
+      {
+        "timestamp": "2026-12-06 13:26",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": null,
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": true
+  },
+  {
     "id": 337771,
     "title_en": "[주간 가상자산] 대형 기술주 암호화폐 경고 여파…시장 전체 융단폭격",
     "title_ko": "[주간 가상자산] 대형 기술주 암호화폐 경고 여파…시장 전체 융단폭격",
@@ -1389,7 +1479,7 @@
     "id": 337134,
     "title_en": "[기업 분석] Anthropic, 기업 가치 100% 상승 전망과 인프라 확장 전략",
     "title_ko": "[기업 분석] Anthropic, 기업 가치 100% 상승 전망과 인프라 확장 전략",
-    "summary_ko": "[사업]\n- Anthropic은 인공 지능 기술을 다루는 기업이다.\n- Anthropic은 400000억 달러 규모의 시장 기회를 공략하고 있다.\n- Anthropic은 컴퓨팅 용량을 확장하고 모델 효율성을 높여 인공 지능 제품의 성능을 유지하고 비용을 낮추는 사업을 전개한다.\n\n[최근 실적]\n- 기업들의 생성형 인공 지능 배포 지출은 3년 만에 10000% 넘게 증가했다.\n- 올해 기업용 인공 지능 지출은 330억 달러에서 2000억 달러 수준으로 접근할 것으로 예상된다.\n- 바클레이즈의 연구에 따르면 인공 지능의 기초 체력은 절",
+    "summary_ko": "[사업]\n- Anthropic은 인공 지능 기술을 다루는 기업이다.\n- Anthropic은 40조 달러 규모의 시장 기회를 공략하고 있다.\n- Anthropic은 컴퓨팅 용량을 확장하고 모델 효율성을 높여 인공 지능 제품의 성능을 유지하고 비용을 낮추는 사업을 전개한다.\n\n[최근 실적]\n- 기업들의 생성형 인공 지능 배포 지출은 3년 만에 10000% 넘게 증가했다.\n- 올해 기업용 인공 지능 지출은 2025년 330억 달러에서 2000억 달러 수준으로 접근할 것으로 예상된다.\n- 바클레이즈의 연구에 따르면 인공 지능의 기초 체력은",
     "url": "internal://company_analysis_20261206_anthropic",
     "source": "NewsFinal",
     "category": "산업·기업",
@@ -1408,6 +1498,10 @@
       {
         "timestamp": "2026-12-06 05:11",
         "note": "최초 게시"
+      },
+      {
+        "timestamp": "2026-12-06 13:00",
+        "note": "내용 업데이트"
       }
     ],
     "byline": "뉴스파이널 편집국",
@@ -1544,49 +1638,6 @@
     "noindex": false
   },
   {
-    "id": 337129,
-    "title_en": "[오늘의 스타트업] 코그니션, 780억 달러 가치로 30억 달러 투자 유치 등 주요 벤처 소식",
-    "title_ko": "[오늘의 스타트업] 코그니션, 780억 달러 가치로 30억 달러 투자 유치 등 주요 벤처 소식",
-    "summary_ko": "[인공지능 스타트업 코그니션, 780억 달러 가치로 30억 달러 투자 유치]\n- 자율 소프트웨어 엔지니어링 에이전트를 개발하는 인공지능 스타트업 코그니션이 3일 30억 달러의 자금을 유치했다고 밝혔다.\n- 이번 투자 라운드에서 기업 가치는 780억 달러로 평가되었으며 이는 지난 9월 기록한 480억 달러의 가치보다 60퍼센트 이상 상승한 수치이다.\n- 회사는 이번에 확보한 자금을 동료처럼 협업하며 소프트웨어 취약점을 찾는 인공지능 에이전트 개발에 투입할 예정이다.\n- 최근 연간 매출 런레이트는 이전 투자 라운드 당시의 9억 달러 가",
-    "url": "internal://startup_digest_20261206",
-    "source": "NewsFinal",
-    "category": "산업·기업",
-    "subcategory": "startup_digest_20261206",
-    "region": "global",
-    "country": "",
-    "country_flag": "",
-    "score": 15,
-    "created_at": "2026-12-06 05:07",
-    "countries": null,
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/startup_digest_20261206_pid1839406.jpg",
-    "view_count": 0,
-    "first_published_at": null,
-    "update_log": [],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": {
-      "used_titles": [
-        "Aikido Security raises $370 million at $4 billion valuation to expand autonomous cyber defense",
-        "trii raises $9M Series A to expand across Latin America",
-        "Fly Media raises $10M to expand in the US",
-        "Onde raises seed round from 500 Global",
-        "JusToken raises $10M in Series A round",
-        "Khal raises $1.8M seed round to expand AI agents for call centers",
-        "Roger Healthcare raises $30M from M13 to expand home-health AI",
-        "AI detector Pangram raises $50M from a16z, months after a $9M round",
-        "AI startup Cognition valued at $78 billion in $3 billion funding round",
-        "DeepMind alumni raise $40M for algorithm-hunting startup Hiverge"
-      ]
-    },
-    "image_credit": null,
-    "continuation_of_id": null,
-    "summary_3lines_en": null,
-    "investment_idea_en": null,
-    "noindex": false
-  },
-  {
     "id": 337130,
     "title_en": "[오늘의 신기술] 우주 자율 조립부터 군사 로봇 실전 투입까지",
     "title_ko": "[오늘의 신기술] 우주 자율 조립부터 군사 로봇 실전 투입까지",
@@ -1624,6 +1675,54 @@
         "Small modular reactors with a steel-plate composite could reduce construction time by 40%",
         "Record-breaking 6-tesla US magnet could unlock next-gen fusion reactors, colliders",
         "Ukraine's robot missions and Russian war casualties both reach record highs"
+      ]
+    },
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": false
+  },
+  {
+    "id": 337129,
+    "title_en": "[오늘의 스타트업] 코그니션, 780억 달러 가치로 30억 달러 투자 유치 등 주요 벤처 소식",
+    "title_ko": "[오늘의 스타트업] 코그니션, 780억 달러 가치로 30억 달러 투자 유치 등 주요 벤처 소식",
+    "summary_ko": "[인공지능 스타트업 코그니션, 780억 달러 가치로 30억 달러 투자 유치]\n- 자율 소프트웨어 엔지니어링 에이전트를 개발하는 인공지능 스타트업 코그니션이 3일 30억 달러의 자금을 유치했다고 밝혔다.\n- 이번 투자 라운드에서 기업 가치는 780억 달러로 평가되었으며 이는 지난 9월 기록한 480억 달러의 가치보다 60퍼센트 이상 상승한 수치이다.\n- 회사는 이번에 확보한 자금을 동료처럼 협업하며 소프트웨어 취약점을 찾는 인공지능 에이전트 개발에 투입할 예정이다.\n- 최근 연간 매출 런레이트는 이전 투자 라운드 당시의 9억 달러 가",
+    "url": "internal://startup_digest_20261206",
+    "source": "NewsFinal",
+    "category": "산업·기업",
+    "subcategory": "startup_digest_20261206",
+    "region": "global",
+    "country": "",
+    "country_flag": "",
+    "score": 15,
+    "created_at": "2026-12-06 05:07",
+    "countries": null,
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/startup_digest_20261206_pid1839406.jpg",
+    "view_count": 0,
+    "first_published_at": null,
+    "update_log": [
+      {
+        "timestamp": "2026-12-06 13:00",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": {
+      "used_titles": [
+        "Aikido Security raises $370 million at $4 billion valuation to expand autonomous cyber defense",
+        "trii raises $9M Series A to expand across Latin America",
+        "Fly Media raises $10M to expand in the US",
+        "Onde raises seed round from 500 Global",
+        "JusToken raises $10M in Series A round",
+        "Khal raises $1.8M seed round to expand AI agents for call centers",
+        "Roger Healthcare raises $30M from M13 to expand home-health AI",
+        "AI detector Pangram raises $50M from a16z, months after a $9M round",
+        "AI startup Cognition valued at $78 billion in $3 billion funding round",
+        "DeepMind alumni raise $40M for algorithm-hunting startup Hiverge"
       ]
     },
     "image_credit": null,
@@ -3328,52 +3427,6 @@
     "update_log": [
       {
         "timestamp": "2026-12-05 13:27",
-        "note": "최초 게시"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": null,
-    "image_credit": null,
-    "continuation_of_id": null,
-    "summary_3lines_en": null,
-    "investment_idea_en": null,
-    "noindex": true
-  },
-  {
-    "id": 336886,
-    "title_en": "아프리카, 최고 34도 무더위…곳곳 비",
-    "title_ko": "아프리카, 최고 34도 무더위…곳곳 비",
-    "summary_ko": "5일(현지시간) 아프리카 주요국 주말 날씨 예보에 따르면, 이번 주말 대륙 전역에서 최저기온 8°C에서 최고기온 34°C 사이의 기온 분포를 보일 것으로 예상된다. 나이지리아는 토요일 대체로 맑고 최고 34°C·최저 24°C를 기록한 뒤 일요일에는 흐려질 것으로 보이며, 알제리는 토요일 맑은 날씨 속 최고 19°C·최저 9°C를 보이다가 일요일에 흐려질 전망이다. 이집트는 토요일 부분적으로 흐리고 최고 19°C·최저 10°C를 보인 뒤 일요일에도 흐릴 것으로 예상되며, 모로코는 주말 양일간 안개가 끼고 최고 20°C·최저 8°C에서",
-    "url": "internal://weather_group_아프리카_weekend20261205",
-    "source": "NewsFinal",
-    "category": "날씨",
-    "subcategory": "weather_group_아프리카_weekend20261205",
-    "region": "africa",
-    "country": "아프리카",
-    "country_flag": "",
-    "score": 1,
-    "created_at": "2026-12-05 13:26",
-    "countries": [
-      "나이지리아",
-      "케냐",
-      "남아공",
-      "이집트",
-      "모로코",
-      "알제리",
-      "에티오피아",
-      "가나",
-      "탄자니아",
-      "앙골라"
-    ],
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/weather_20261205_pid4639420_nigeria.jpg",
-    "view_count": 0,
-    "first_published_at": "2026-12-05T13:26:00",
-    "update_log": [
-      {
-        "timestamp": "2026-12-05 13:26",
         "note": "최초 게시"
       }
     ],
