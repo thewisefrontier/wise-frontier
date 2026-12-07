@@ -2192,22 +2192,6 @@
     "updated_at": "2026-08-02 21:12"
   },
   {
-    "id": "tata_consultancy_services",
-    "name": "Tata Consultancy Services Limited",
-    "name_ko": "타타 컨설턴시 서비스",
-    "country": "인도",
-    "country_flag": "🌍",
-    "exchange": "NSE",
-    "ticker": "TCS",
-    "sector": "IT 서비스",
-    "description": "1968년 설립된 글로벌 IT 서비스 및 컨설팅 기업으로 타타 그룹의 핵심 계열사입니다. 전 세계 기업들을 대상으로 소프트웨어 개발, 비즈니스 솔루션, IT 아웃소싱 서비스를 제공합니다. 인도 IT 산업의 선구자이자 세계적인 수준의 기술력을 보유한 기업으로 평가받습니다.",
-    "founded_year": 1968,
-    "headquarters": "뭄바이, 인도",
-    "website": null,
-    "is_published": true,
-    "updated_at": "2026-07-19 01:21"
-  },
-  {
     "id": "tcs",
     "name": "Tata Consultancy Services Limited",
     "name_ko": "타타 컨설턴시 서비시스",
@@ -2222,6 +2206,22 @@
     "website": null,
     "is_published": true,
     "updated_at": "2026-08-02 17:22"
+  },
+  {
+    "id": "tata_consultancy_services",
+    "name": "Tata Consultancy Services Limited",
+    "name_ko": "타타 컨설턴시 서비스",
+    "country": "인도",
+    "country_flag": "🌍",
+    "exchange": "NSE",
+    "ticker": "TCS",
+    "sector": "IT 서비스",
+    "description": "1968년 설립된 글로벌 IT 서비스 및 컨설팅 기업으로 타타 그룹의 핵심 계열사입니다. 전 세계 기업들을 대상으로 소프트웨어 개발, 비즈니스 솔루션, IT 아웃소싱 서비스를 제공합니다. 인도 IT 산업의 선구자이자 세계적인 수준의 기술력을 보유한 기업으로 평가받습니다.",
+    "founded_year": 1968,
+    "headquarters": "뭄바이, 인도",
+    "website": null,
+    "is_published": true,
+    "updated_at": "2026-07-19 01:21"
   },
   {
     "id": "tata_motors",
@@ -3088,6 +3088,54 @@
     "updated_at": null
   },
   {
+    "id": "ceet",
+    "name": "Compagnie Energie Togo",
+    "name_ko": "토고 전력공사",
+    "country": "토고",
+    "country_flag": "🌍",
+    "exchange": "",
+    "ticker": "",
+    "sector": "에너지",
+    "description": "토고의 국영 전력 공사로, 국내 전력 송배전 및 공급을 총괄하고 있습니다. 해외 전력 수입 의존도를 낮추고 자체 발전 비중을 확대하는 에너지 자립 전략을 추진 중입니다. 토고 전역의 안정적인 전력 인프라 구축에 핵심적인 역할을 담당하고 있습니다.",
+    "founded_year": null,
+    "headquarters": "로메, 토고",
+    "website": null,
+    "is_published": true,
+    "updated_at": "2026-12-07 20:39"
+  },
+  {
+    "id": "contourglobal",
+    "name": "ContourGlobal",
+    "name_ko": "콘투어글로벌",
+    "country": "토고",
+    "country_flag": "🌍",
+    "exchange": "",
+    "ticker": "",
+    "sector": "에너지",
+    "description": "유럽, 라틴아메리카, 아프리카 등에서 발전소를 소유 및 운영하는 글로벌 전력 발전 기업입니다. 토고에서는 2010년부터 발전소를 가동하며 현지 전력 공급 안정화에 기여해 왔습니다. 다양한 에너지 포트폴리오를 바탕으로 신흥국 시장에서 발전 사업을 전개하고 있습니다.",
+    "founded_year": 2005,
+    "headquarters": "런던, 영국",
+    "website": null,
+    "is_published": true,
+    "updated_at": "2026-12-07 20:39"
+  },
+  {
+    "id": "kekeli_efficient_power",
+    "name": "Kekeli Efficient Power",
+    "name_ko": "케켈리 에피션트 파워",
+    "country": "토고",
+    "country_flag": "🌍",
+    "exchange": "",
+    "ticker": "",
+    "sector": "에너지",
+    "description": "토고의 전력 자립과 국내 발전 비중 확대 정책에 발맞추어 설립된 현지 발전소 운영 기업입니다. 천연가스 등을 활용한 효율적인 전력 생산을 통해 토고의 급증하는 전력 수요를 충족하는 데 기여하고 있습니다. 토고의 주요 전력 공급원 중 하나로 자리 잡고 있습니다.",
+    "founded_year": 2018,
+    "headquarters": "로메, 토고",
+    "website": null,
+    "is_published": true,
+    "updated_at": "2026-12-07 20:39"
+  },
+  {
     "id": "romero_group",
     "name": "Grupo Romero",
     "name_ko": "롬베로 그룹",
@@ -3552,22 +3600,6 @@
     "updated_at": "2026-07-31 00:33"
   },
   {
-    "id": "vkontakte",
-    "name": "VK Company Limited",
-    "name_ko": "브이케이",
-    "country": "러시아",
-    "country_flag": "🌍",
-    "exchange": "MOEX",
-    "ticker": "VKCO",
-    "sector": "통신/IT",
-    "description": "2007년에 설립된 러시아의 대표적인 인터넷 및 기술 기업으로, 동명의 소셜미디어 VKontakte(VK)와 다양한 디지털 서비스를 운영하고 있습니다. 러시아 소셜 미디어 시장에서 독보적인 점유율을 차지하며 현지 온라인 생태계의 핵심 역할을 담당하고 있습니다. 데이터센터 및 온라인 플랫폼 인프라를 기반으로 미디어, 이커머스, 간편결제 등 다방면으로 사업을 확장해 왔습니다.",
-    "founded_year": 2007,
-    "headquarters": "모스크바, 러시아",
-    "website": null,
-    "is_published": true,
-    "updated_at": "2026-10-18 17:37"
-  },
-  {
     "id": "vk",
     "name": "VK Company Limited",
     "name_ko": "브이케이",
@@ -3582,6 +3614,22 @@
     "website": null,
     "is_published": true,
     "updated_at": "2026-08-21 19:48"
+  },
+  {
+    "id": "vkontakte",
+    "name": "VK Company Limited",
+    "name_ko": "브이케이",
+    "country": "러시아",
+    "country_flag": "🌍",
+    "exchange": "MOEX",
+    "ticker": "VKCO",
+    "sector": "통신/IT",
+    "description": "2007년에 설립된 러시아의 대표적인 인터넷 및 기술 기업으로, 동명의 소셜미디어 VKontakte(VK)와 다양한 디지털 서비스를 운영하고 있습니다. 러시아 소셜 미디어 시장에서 독보적인 점유율을 차지하며 현지 온라인 생태계의 핵심 역할을 담당하고 있습니다. 데이터센터 및 온라인 플랫폼 인프라를 기반으로 미디어, 이커머스, 간편결제 등 다방면으로 사업을 확장해 왔습니다.",
+    "founded_year": 2007,
+    "headquarters": "모스크바, 러시아",
+    "website": null,
+    "is_published": true,
+    "updated_at": "2026-10-18 17:37"
   },
   {
     "id": "vtb_bank",
@@ -4608,22 +4656,6 @@
     "updated_at": "2026-07-29 20:50"
   },
   {
-    "id": "flamengo",
-    "name": "Clube de Regatas do Flamengo",
-    "name_ko": "플라멩구",
-    "country": "브라질",
-    "country_flag": "🌍",
-    "exchange": "B3",
-    "ticker": "",
-    "sector": "스포츠 및 엔터테인먼트",
-    "description": "1895년에 설립된 브라질의 명문 축구 클럽으로, 브라질 내에서 가장 많은 팬을 보유한 대형 스포츠 기업입니다. 축구팀 운영을 핵심 사업으로 하며, 스폰서십, 중계권, 머천다이징 등 다각화된 수익 모델을 가지고 있습니다. 브라질 축구 시장의 상업적 영향력이 매우 큰 구단 중 하나입니다.",
-    "founded_year": 1895,
-    "headquarters": "리오데자네이루, 브라질",
-    "website": null,
-    "is_published": true,
-    "updated_at": "2026-11-04 11:23"
-  },
-  {
     "id": "clube_de_regatas_do_flamengo",
     "name": "Clube de Regatas do Flamengo",
     "name_ko": "플라멩구",
@@ -4638,6 +4670,22 @@
     "website": null,
     "is_published": true,
     "updated_at": "2026-11-22 16:15"
+  },
+  {
+    "id": "flamengo",
+    "name": "Clube de Regatas do Flamengo",
+    "name_ko": "플라멩구",
+    "country": "브라질",
+    "country_flag": "🌍",
+    "exchange": "B3",
+    "ticker": "",
+    "sector": "스포츠 및 엔터테인먼트",
+    "description": "1895년에 설립된 브라질의 명문 축구 클럽으로, 브라질 내에서 가장 많은 팬을 보유한 대형 스포츠 기업입니다. 축구팀 운영을 핵심 사업으로 하며, 스폰서십, 중계권, 머천다이징 등 다각화된 수익 모델을 가지고 있습니다. 브라질 축구 시장의 상업적 영향력이 매우 큰 구단 중 하나입니다.",
+    "founded_year": 1895,
+    "headquarters": "리오데자네이루, 브라질",
+    "website": null,
+    "is_published": true,
+    "updated_at": "2026-11-04 11:23"
   },
   {
     "id": "compania_de_minas_buenaventura",
@@ -4960,22 +5008,6 @@
     "updated_at": "2026-11-22 16:15"
   },
   {
-    "id": "stoneco",
-    "name": "StoneCo Ltd.",
-    "name_ko": "스톤코",
-    "country": "브라질",
-    "country_flag": "🌍",
-    "exchange": "NASDAQ",
-    "ticker": "STNE",
-    "sector": "핀테크",
-    "description": "2012년에 설립된 브라질의 대표적인 핀테크 및 디지털 결제 기업으로, 가맹점을 위한 결제 처리 및 금융 소프트웨어 솔루션을 제공합니다. 최근 디지털 결제 자회사인 파가르미를 단일 앱으로 통합하는 등 플랫폼 경쟁력을 강화하고 있습니다. 브라질 내에서 중소상공인을 위한 핵심 금융 인프라로 자리 잡고 있습니다.",
-    "founded_year": 2012,
-    "headquarters": "상파울루, 브라질",
-    "website": null,
-    "is_published": true,
-    "updated_at": "2026-07-29 20:49"
-  },
-  {
     "id": "stone_co",
     "name": "StoneCo Ltd.",
     "name_ko": "스톤",
@@ -4990,6 +5022,22 @@
     "website": null,
     "is_published": true,
     "updated_at": "2026-07-22 23:37"
+  },
+  {
+    "id": "stoneco",
+    "name": "StoneCo Ltd.",
+    "name_ko": "스톤코",
+    "country": "브라질",
+    "country_flag": "🌍",
+    "exchange": "NASDAQ",
+    "ticker": "STNE",
+    "sector": "핀테크",
+    "description": "2012년에 설립된 브라질의 대표적인 핀테크 및 디지털 결제 기업으로, 가맹점을 위한 결제 처리 및 금융 소프트웨어 솔루션을 제공합니다. 최근 디지털 결제 자회사인 파가르미를 단일 앱으로 통합하는 등 플랫폼 경쟁력을 강화하고 있습니다. 브라질 내에서 중소상공인을 위한 핵심 금융 인프라로 자리 잡고 있습니다.",
+    "founded_year": 2012,
+    "headquarters": "상파울루, 브라질",
+    "website": null,
+    "is_published": true,
+    "updated_at": "2026-07-29 20:49"
   },
   {
     "id": "xp_inc",
@@ -5520,22 +5568,6 @@
     "updated_at": null
   },
   {
-    "id": "bank_of_the_philippine_islands",
-    "name": "Bank of the Philippine Islands",
-    "name_ko": "필리핀 제도은행",
-    "country": "필리핀",
-    "country_flag": "🇵🇭",
-    "exchange": "PSE",
-    "ticker": "BPI",
-    "sector": "은행",
-    "description": "1851년에 설립된 필리핀의 선도적인 대형 민간 상업 은행이다. 개인 및 기업 금융, 자산 관리, 보험 등 종합적인 금융 서비스를 제공한다. 필리핀 금융 시장에서 높은 신뢰도와 탄탄한 시장 지위를 유지하고 있다.",
-    "founded_year": 1851,
-    "headquarters": "마닐라, 필리핀",
-    "website": null,
-    "is_published": true,
-    "updated_at": "2026-07-30 02:38"
-  },
-  {
     "id": "bank_of_the_philippines_islands",
     "name": "Bank of the Philippine Islands",
     "name_ko": "필리핀 제도은행",
@@ -5550,6 +5582,22 @@
     "website": null,
     "is_published": true,
     "updated_at": "2026-08-07 13:12"
+  },
+  {
+    "id": "bank_of_the_philippine_islands",
+    "name": "Bank of the Philippine Islands",
+    "name_ko": "필리핀 제도은행",
+    "country": "필리핀",
+    "country_flag": "🇵🇭",
+    "exchange": "PSE",
+    "ticker": "BPI",
+    "sector": "은행",
+    "description": "1851년에 설립된 필리핀의 선도적인 대형 민간 상업 은행이다. 개인 및 기업 금융, 자산 관리, 보험 등 종합적인 금융 서비스를 제공한다. 필리핀 금융 시장에서 높은 신뢰도와 탄탄한 시장 지위를 유지하고 있다.",
+    "founded_year": 1851,
+    "headquarters": "마닐라, 필리핀",
+    "website": null,
+    "is_published": true,
+    "updated_at": "2026-07-30 02:38"
   },
   {
     "id": "basel_tiles",
