@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 07:41",
+  "updated_at": "2026-12-08 07:57",
   "indices": [
     {
       "name": "S&P 500",
@@ -74,9 +74,9 @@
     {
       "name": "USD/NGN",
       "symbol": "USDNGN=X",
-      "price": 1355.94,
-      "change_pct": 0.01,
-      "up": true
+      "price": 1353.0,
+      "change_pct": -0.2,
+      "up": false
     },
     {
       "name": "USD/KES",
@@ -174,9 +174,9 @@
       {
         "name": "USD/NGN",
         "symbol": "USDNGN=X",
-        "price": 1355.94,
-        "change_pct": 0.01,
-        "up": true
+        "price": 1353.0,
+        "change_pct": -0.2,
+        "up": false
       },
       {
         "name": "USD/KES",
