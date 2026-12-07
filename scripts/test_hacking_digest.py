@@ -93,3 +93,7 @@ for _txt in ("- 불과 9일 전인 지난 11월 27일에도 임직원 정보가 
 assert d.has_dangling_date("전인 지난 도 임직원") and d.has_dangling_date("시점은 경으로 확인") and d.has_dangling_date("29일부터 사이")
 assert not d.has_dangling_date("지난 도시 개발 계획과 경기도 사이")
 print("ok")
+
+# 12/8: 스레드는 팩트체크(update_log '교차 확인') 뒤에만 — is_verified가 존재하고 게이트 순서가 맞는지(정적 확인)
+_src = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "threads_hacking_post.py"), encoding="utf-8").read()
+assert "def is_verified" in _src and _src.index("is_verified(aid)") < _src.index("drop_covered(td.sections")
