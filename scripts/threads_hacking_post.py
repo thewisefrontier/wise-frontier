@@ -57,6 +57,12 @@ def main():
     if s.get("article") == aid and s.get("finished"):
         return  # 이미 올림
     secs = drop_covered(td.sections(body), aid)
+    # 날짜 구절이 깨진 문장("지난 도", "경으로", "부터 사이")이 든 사건은 올리지 않는다(12/8 기사 339757 사고 — 이미 올라간 글은 수정 불가)
+    import ai_digest
+    bad = [h[:25] for h, b in secs if ai_digest.has_dangling_date(b)]
+    if bad:
+        print("깨진 날짜 문장 사건 제외:", bad)
+        secs = [(h, b) for h, b in secs if not ai_digest.has_dangling_date(b)]
     if not secs:
         print("기사에 사건 없음, 건너뜀", aid)
         return
