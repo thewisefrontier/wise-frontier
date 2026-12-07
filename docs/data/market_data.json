@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 11:57",
+  "updated_at": "2026-12-07 12:24",
   "indices": [
     {
       "name": "S&P 500",
@@ -25,15 +25,15 @@
     {
       "name": "코스피",
       "symbol": "^KS11",
-      "price": 5253.54,
-      "change_pct": -4.8,
+      "price": 5299.55,
+      "change_pct": -3.96,
       "up": false
     },
     {
       "name": "코스닥",
       "symbol": "^KQ11",
-      "price": 709.61,
-      "change_pct": -6.15,
+      "price": 714.91,
+      "change_pct": -5.45,
       "up": false
     },
     {
@@ -60,15 +60,15 @@
     {
       "name": "IDX (인도네시아)",
       "symbol": "^JKSE",
-      "price": 5376.03,
-      "change_pct": -0.64,
+      "price": 5376.96,
+      "change_pct": -0.62,
       "up": false
     },
     {
       "name": "PSEi (필리핀)",
       "symbol": "PSEI.PS",
-      "price": 5532.79,
-      "change_pct": -0.21,
+      "price": 5541.32,
+      "change_pct": -0.06,
       "up": false
     },
     {
@@ -88,8 +88,8 @@
     {
       "name": "USD/ZAR",
       "symbol": "USDZAR=X",
-      "price": 17.43,
-      "change_pct": 0.36,
+      "price": 17.42,
+      "change_pct": 0.28,
       "up": true
     }
   ],
@@ -121,15 +121,15 @@
       {
         "name": "코스피",
         "symbol": "^KS11",
-        "price": 5253.54,
-        "change_pct": -4.8,
+        "price": 5299.55,
+        "change_pct": -3.96,
         "up": false
       },
       {
         "name": "코스닥",
         "symbol": "^KQ11",
-        "price": 709.61,
-        "change_pct": -6.15,
+        "price": 714.91,
+        "change_pct": -5.45,
         "up": false
       }
     ],
@@ -158,15 +158,15 @@
       {
         "name": "IDX (인도네시아)",
         "symbol": "^JKSE",
-        "price": 5376.03,
-        "change_pct": -0.64,
+        "price": 5376.96,
+        "change_pct": -0.62,
         "up": false
       },
       {
         "name": "PSEi (필리핀)",
         "symbol": "PSEI.PS",
-        "price": 5532.79,
-        "change_pct": -0.21,
+        "price": 5541.32,
+        "change_pct": -0.06,
         "up": false
       }
     ],
@@ -188,8 +188,8 @@
       {
         "name": "USD/ZAR",
         "symbol": "USDZAR=X",
-        "price": 17.43,
-        "change_pct": 0.36,
+        "price": 17.42,
+        "change_pct": 0.28,
         "up": true
       }
     ]
@@ -198,15 +198,15 @@
     "ANTM": {
       "name": "Aneka Tambang Tbk",
       "symbol": "ANTM.JK",
-      "price": 2800.0,
-      "change_pct": 1.08,
+      "price": 2790.0,
+      "change_pct": 0.72,
       "up": true
     },
     "ACB": {
       "name": "Asia Commercial Joint Stock Bank",
       "symbol": "ACB.VN",
-      "price": 19950.0,
-      "change_pct": 0.5,
+      "price": 20000.0,
+      "change_pct": 0.76,
       "up": true
     }
   }
