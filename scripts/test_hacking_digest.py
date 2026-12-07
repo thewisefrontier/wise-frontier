@@ -83,3 +83,17 @@ import threads_digest as td  # noqa: E402
 assert td.sections("[A사 해킹]\nA사가 뚫렸다. 2다.\n\n3다.") == [("A사 해킹", ["A사가 뚫렸다. 2다.", "3다."])]
 assert td.sections("[A]\n- 1다.\n- 2다.") == [("A", ["1다.", "2다."])]
 print("OK6")
+
+# 12/8 기사 339757: 날짜만 지우면 "지난 도 임직원"·"경으로"·"부터 사이"가 남던 문제 — 조사/후치어가 붙은 날짜는 지우지 않는다
+import datetime as _dt  # noqa: E402
+_c = [{"title_en": "x", "published_at": "2026-12-07T01:00:00+00:00", "created_at": "2026-12-07 10:00"}]
+for _txt in ("- 불과 9일 전인 지난 11월 27일에도 임직원 정보가 유출됐다.", "- 침입 시점은 11월 4일 경으로 확인됐다.", "- 지난 8월 29일부터 10월 8일 사이 접근했다."):
+    _o, _r = d.strip_unsupported_dates("[a]\n" + _txt, {"[a]": [1]}, _c)
+    assert not d.has_dangling_date(_o), _o
+assert d.has_dangling_date("전인 지난 도 임직원") and d.has_dangling_date("시점은 경으로 확인") and d.has_dangling_date("29일부터 사이")
+assert not d.has_dangling_date("지난 도시 개발 계획과 경기도 사이")
+print("ok")
+
+# 12/8: 스레드는 팩트체크(update_log '교차 확인') 뒤에만 — is_verified가 존재하고 게이트 순서가 맞는지(정적 확인)
+_src = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "threads_hacking_post.py"), encoding="utf-8").read()
+assert "def is_verified" in _src and _src.index("is_verified(aid)") < _src.index("drop_covered(td.sections")

@@ -41,6 +41,14 @@ def drop_covered(secs, aid):
     return out
 
 
+def is_verified(aid):
+    import psycopg2
+    cur = psycopg2.connect(os.environ["AIVEN_SERVICE_URI"], connect_timeout=15).cursor()
+    cur.execute("select update_log::text like '%%교차 확인%%' from articles where id=%s", (aid,))
+    r = cur.fetchone()
+    return bool(r and r[0])
+
+
 def main():
     s = load_state()
     aid, body = td.load_article()
@@ -56,7 +64,18 @@ def main():
         aid, body = td.load_article()
     if s.get("article") == aid and s.get("finished"):
         return  # 이미 올림
+    # 12/8 사용자 지시: 스레드는 팩트체크(웹 검색 교차 확인, update_log에 기록) 뒤에 올린다 — 12/8 기사 339757은 정정 전 문장이 그대로 올라갔다.
+    if not is_verified(aid) and "--dry" not in sys.argv:
+        print("팩트체크 전이라 게시 보류", aid)
+        return
     secs = drop_covered(td.sections(body), aid)
+    # 날짜 구절이 깨진 문장("지난 도", "경으로", "부터 사이")이 든 사건은 올리지 않는다(12/8 기사 339757 사고 — 이미 올라간 글은 수정 불가)
+    import ai_digest
+    broken = lambda b: ai_digest.has_dangling_date(" ".join(b))
+    bad = [h[:25] for h, b in secs if broken(b)]
+    if bad:
+        print("깨진 날짜 문장 사건 제외:", bad)
+        secs = [(h, b) for h, b in secs if not broken(b)]
     if not secs:
         print("기사에 사건 없음, 건너뜀", aid)
         return
