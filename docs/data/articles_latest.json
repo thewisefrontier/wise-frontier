@@ -1,5 +1,49 @@
 [
   {
+    "id": 339172,
+    "title_en": "중동 주요국, 영하권 추위부터 30도 더위까지 극심한 기온차",
+    "title_ko": "중동 주요국, 영하권 추위부터 30도 더위까지 극심한 기온차",
+    "summary_ko": "7일(현지시간) 중동 주요국 수도의 기온이 최저 -4°C에서 최고 30°C의 넓은 분포를 보일 것으로 예상된다. 가장 더운 곳은 최고기온 30°C를 기록할 카타르 도하인 반면, 가장 선선한 튀르키예 앙카라는 최고 -0°C, 최저 -4°C의 영하권 추위를 나타낼 것으로 보인다. 도하의 기온은 앙카라보다 크게 높아 대조를 이룰 전망이다.\n\n이날 요르단 암만에는 4.5mm의 약한 비 소식이 예보되었으며, 이스라엘 예루살렘과 이란 테헤란에도 각각 1.0mm와 1.6mm의 약한 소나기가 내릴 것으로 보인다. 이라크 모술과 아르빌 지역에서는 ",
+    "url": "internal://weather_group_중동_today20261207",
+    "source": "NewsFinal",
+    "category": "날씨",
+    "subcategory": "weather_group_중동_today20261207",
+    "region": "middle_east",
+    "country": "중동",
+    "country_flag": "",
+    "score": 1,
+    "created_at": "2026-12-07 11:26",
+    "countries": [
+      "사우디아라비아",
+      "아랍에미리트",
+      "튀르키예",
+      "이스라엘",
+      "이란",
+      "이라크",
+      "카타르",
+      "요르단"
+    ],
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/weather_20261207_pid3986721_saudi_arabia.jpg",
+    "view_count": 0,
+    "first_published_at": "2026-12-07T11:26:00",
+    "update_log": [
+      {
+        "timestamp": "2026-12-07 11:26",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": null,
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": true
+  },
+  {
     "id": 339169,
     "title_en": "멜버른 고속도로서 과속 차량 참사… 임신부와 태아 숨져",
     "title_ko": "멜버른 고속도로서 과속 차량 참사… 임신부와 태아 숨져",
@@ -2682,7 +2726,7 @@
     "continuation_of_id": null,
     "summary_3lines_en": null,
     "investment_idea_en": null,
-    "noindex": false
+    "noindex": true
   },
   {
     "id": 338335,
@@ -2907,50 +2951,6 @@
     "continuation_of_id": null,
     "summary_3lines_en": "",
     "investment_idea_en": "",
-    "noindex": true
-  },
-  {
-    "id": 337616,
-    "title_en": "중동 주요국, 영하권 추위부터 30도 안팎 더위까지 극심한 기온차",
-    "title_ko": "중동 주요국, 영하권 추위부터 30도 안팎 더위까지 극심한 기온차",
-    "summary_ko": "6일(현지시간) 중동 주요국은 최저기온 영하 5도에서 최고기온 영상 31도에 이르는 넓은 기온 범위를 보일 전망이다. 국가별 주간 예보에 따르면 튀르키예가 주간 최고 9도, 최저 영하 5도를 기록하며 가장 낮은 기온 분포를 보일 것으로 예상된다. 이스라엘은 주간 최고 12도와 최저 4도를 나타낼 것으로 보이며, 이란은 주간 최고 12도, 최저 영하 3도를 기록할 전망이다.\n\n요르단은 주간 최고 12도와 최저 2도를 보일 것으로 예상된다.\n\n이라크는 주간 최고 20도와 최저 4도를 기록할 것으로 보이며, 사우디아라비아는 주간 최고 2",
-    "url": "internal://weather_group_중동_weekly20261206",
-    "source": "NewsFinal",
-    "category": "날씨",
-    "subcategory": "weather_group_중동_weekly20261206",
-    "region": "middle_east",
-    "country": "중동",
-    "country_flag": "",
-    "score": 1,
-    "created_at": "2026-12-06 11:25",
-    "countries": [
-      "사우디아라비아",
-      "아랍에미리트",
-      "튀르키예",
-      "이스라엘",
-      "이란",
-      "이라크",
-      "카타르",
-      "요르단"
-    ],
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/weather_20261206_pid6672041_saudi_arabia.jpg",
-    "view_count": 0,
-    "first_published_at": "2026-12-06T11:25:00",
-    "update_log": [
-      {
-        "timestamp": "2026-12-06 11:25",
-        "note": "최초 게시"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": null,
-    "image_credit": null,
-    "continuation_of_id": null,
-    "summary_3lines_en": null,
-    "investment_idea_en": null,
     "noindex": true
   }
 ]
