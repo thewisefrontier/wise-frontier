@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 15:56",
+  "updated_at": "2026-12-07 16:24",
   "indices": [
     {
       "name": "S&P 500",
@@ -39,9 +39,9 @@
     {
       "name": "JSE (남아공)",
       "symbol": "^J203.JO",
-      "price": 109827.36,
-      "change_pct": 0.13,
-      "up": true
+      "price": 109651.69,
+      "change_pct": -0.16,
+      "up": false
     },
     {
       "name": "EGX30 (이집트)",
@@ -60,15 +60,15 @@
     {
       "name": "IDX (인도네시아)",
       "symbol": "^JKSE",
-      "price": 5361.93,
-      "change_pct": -0.9,
+      "price": 5371.53,
+      "change_pct": -0.72,
       "up": false
     },
     {
       "name": "PSEi (필리핀)",
       "symbol": "PSEI.PS",
-      "price": 5597.86,
-      "change_pct": 0.96,
+      "price": 5608.3,
+      "change_pct": 1.15,
       "up": true
     },
     {
@@ -89,7 +89,7 @@
       "name": "USD/ZAR",
       "symbol": "USDZAR=X",
       "price": 17.4,
-      "change_pct": 0.19,
+      "change_pct": 0.17,
       "up": true
     }
   ],
@@ -137,9 +137,9 @@
       {
         "name": "JSE (남아공)",
         "symbol": "^J203.JO",
-        "price": 109827.36,
-        "change_pct": 0.13,
-        "up": true
+        "price": 109651.69,
+        "change_pct": -0.16,
+        "up": false
       },
       {
         "name": "EGX30 (이집트)",
@@ -158,15 +158,15 @@
       {
         "name": "IDX (인도네시아)",
         "symbol": "^JKSE",
-        "price": 5361.93,
-        "change_pct": -0.9,
+        "price": 5371.53,
+        "change_pct": -0.72,
         "up": false
       },
       {
         "name": "PSEi (필리핀)",
         "symbol": "PSEI.PS",
-        "price": 5597.86,
-        "change_pct": 0.96,
+        "price": 5608.3,
+        "change_pct": 1.15,
         "up": true
       }
     ],
@@ -189,7 +189,7 @@
         "name": "USD/ZAR",
         "symbol": "USDZAR=X",
         "price": 17.4,
-        "change_pct": 0.19,
+        "change_pct": 0.17,
         "up": true
       }
     ]
@@ -198,15 +198,15 @@
     "ANTM": {
       "name": "Aneka Tambang Tbk",
       "symbol": "ANTM.JK",
-      "price": 2790.0,
-      "change_pct": 0.72,
+      "price": 2800.0,
+      "change_pct": 1.08,
       "up": true
     },
     "ACB": {
       "name": "Asia Commercial Joint Stock Bank",
       "symbol": "ACB.VN",
-      "price": 20000.0,
-      "change_pct": 0.76,
+      "price": 20100.0,
+      "change_pct": 1.26,
       "up": true
     }
   }
