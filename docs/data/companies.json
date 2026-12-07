@@ -1504,22 +1504,6 @@
     "updated_at": "2026-07-30 14:14"
   },
   {
-    "id": "lic",
-    "name": "Life Insurance Corporation of India",
-    "name_ko": "인도생명보험공사",
-    "country": "인도",
-    "country_flag": "🌍",
-    "exchange": "BSE",
-    "ticker": "LICI",
-    "sector": "보험",
-    "description": "1956년 설립된 인도의 국영 보험사로, 인도 생명보험 시장에서 압도적인 점유율을 차지하고 있는 최대 규모의 보험 기업입니다. 방대한 판매망과 자산 규모를 바탕으로 인도 금융 시장에서 핵심적인 역할을 수행하고 있습니다. 인도 정부가 대주주로 있으며, 인도 증권거래소에 상장된 주요 금융 기업 중 하나입니다.",
-    "founded_year": 1956,
-    "headquarters": "뭄바이, 인도",
-    "website": null,
-    "is_published": true,
-    "updated_at": "2026-08-04 16:21"
-  },
-  {
     "id": "lic_india",
     "name": "Life Insurance Corporation of India",
     "name_ko": "인도 생명보험공사",
@@ -1534,6 +1518,22 @@
     "website": null,
     "is_published": true,
     "updated_at": "2026-08-20 15:32"
+  },
+  {
+    "id": "lic",
+    "name": "Life Insurance Corporation of India",
+    "name_ko": "인도생명보험공사",
+    "country": "인도",
+    "country_flag": "🌍",
+    "exchange": "BSE",
+    "ticker": "LICI",
+    "sector": "보험",
+    "description": "1956년 설립된 인도의 국영 보험사로, 인도 생명보험 시장에서 압도적인 점유율을 차지하고 있는 최대 규모의 보험 기업입니다. 방대한 판매망과 자산 규모를 바탕으로 인도 금융 시장에서 핵심적인 역할을 수행하고 있습니다. 인도 정부가 대주주로 있으며, 인도 증권거래소에 상장된 주요 금융 기업 중 하나입니다.",
+    "founded_year": 1956,
+    "headquarters": "뭄바이, 인도",
+    "website": null,
+    "is_published": true,
+    "updated_at": "2026-08-04 16:21"
   },
   {
     "id": "lumitime_technologies",
@@ -2256,22 +2256,6 @@
     "updated_at": "2026-08-14 23:23"
   },
   {
-    "id": "singareni_collieries_company",
-    "name": "The Singareni Collieries Company Limited",
-    "name_ko": "싱가레니 콜리어리스",
-    "country": "인도",
-    "country_flag": "🌍",
-    "exchange": "NSE",
-    "ticker": "",
-    "sector": "에너지",
-    "description": "싱가레니 콜리어리스는 1920년에 설립된 인도 텔랑가나주의 국영 석탄 채굴 기업입니다. 주로 인도 남부 지역의 전력 및 산업 수요를 충족하기 위해 석탄을 공급하며, 지역 경제에서 중요한 위치를 차지하고 있습니다. 토목 및 인프라 개발과 관련된 지역 사회 공헌 활동도 함께 수행하고 있습니다.",
-    "founded_year": 1920,
-    "headquarters": "코다구뎀, 인도",
-    "website": null,
-    "is_published": true,
-    "updated_at": "2026-08-08 01:12"
-  },
-  {
     "id": "singareni_collieries",
     "name": "The Singareni Collieries Company Limited",
     "name_ko": "싱가레니 콜리어리스",
@@ -2286,6 +2270,22 @@
     "website": null,
     "is_published": true,
     "updated_at": "2026-07-30 17:03"
+  },
+  {
+    "id": "singareni_collieries_company",
+    "name": "The Singareni Collieries Company Limited",
+    "name_ko": "싱가레니 콜리어리스",
+    "country": "인도",
+    "country_flag": "🌍",
+    "exchange": "NSE",
+    "ticker": "",
+    "sector": "에너지",
+    "description": "싱가레니 콜리어리스는 1920년에 설립된 인도 텔랑가나주의 국영 석탄 채굴 기업입니다. 주로 인도 남부 지역의 전력 및 산업 수요를 충족하기 위해 석탄을 공급하며, 지역 경제에서 중요한 위치를 차지하고 있습니다. 토목 및 인프라 개발과 관련된 지역 사회 공헌 활동도 함께 수행하고 있습니다.",
+    "founded_year": 1920,
+    "headquarters": "코다구뎀, 인도",
+    "website": null,
+    "is_published": true,
+    "updated_at": "2026-08-08 01:12"
   },
   {
     "id": "tata_power",
@@ -4608,22 +4608,6 @@
     "updated_at": "2026-07-29 20:50"
   },
   {
-    "id": "clube_de_regatas_do_flamengo",
-    "name": "Clube de Regatas do Flamengo",
-    "name_ko": "플라멩구",
-    "country": "브라질",
-    "country_flag": "🌍",
-    "exchange": "B3",
-    "ticker": "",
-    "sector": "스포츠 및 엔터테인먼트",
-    "description": "1895년에 설립된 브라질의 대표적인 스포츠 클럽으로, 축구팀을 중심으로 운영되는 대형 민간 법인입니다. 브라질 내에서 가장 많은 팬층을 보유하고 있으며, 강력한 브랜드 파워를 바탕으로 마케팅 및 라이선스 사업을 전개합니다. 브라질 세리 A의 최상위권 구단으로서 높은 상업적 가치를 지닌 기업형 클럽입니다.",
-    "founded_year": 1895,
-    "headquarters": "리오데자네이루, 브라질",
-    "website": null,
-    "is_published": true,
-    "updated_at": "2026-11-22 16:15"
-  },
-  {
     "id": "flamengo",
     "name": "Clube de Regatas do Flamengo",
     "name_ko": "플라멩구",
@@ -4638,6 +4622,22 @@
     "website": null,
     "is_published": true,
     "updated_at": "2026-11-04 11:23"
+  },
+  {
+    "id": "clube_de_regatas_do_flamengo",
+    "name": "Clube de Regatas do Flamengo",
+    "name_ko": "플라멩구",
+    "country": "브라질",
+    "country_flag": "🌍",
+    "exchange": "B3",
+    "ticker": "",
+    "sector": "스포츠 및 엔터테인먼트",
+    "description": "1895년에 설립된 브라질의 대표적인 스포츠 클럽으로, 축구팀을 중심으로 운영되는 대형 민간 법인입니다. 브라질 내에서 가장 많은 팬층을 보유하고 있으며, 강력한 브랜드 파워를 바탕으로 마케팅 및 라이선스 사업을 전개합니다. 브라질 세리 A의 최상위권 구단으로서 높은 상업적 가치를 지닌 기업형 클럽입니다.",
+    "founded_year": 1895,
+    "headquarters": "리오데자네이루, 브라질",
+    "website": null,
+    "is_published": true,
+    "updated_at": "2026-11-22 16:15"
   },
   {
     "id": "compania_de_minas_buenaventura",
@@ -6894,6 +6894,22 @@
     "website": null,
     "is_published": true,
     "updated_at": "2026-11-06 22:12"
+  },
+  {
+    "id": "barrick_mining",
+    "name": "Barrick Mining Corporation",
+    "name_ko": "배릭 마이닝",
+    "country": "파키스탄",
+    "country_flag": "🇵🇰",
+    "exchange": "TSX",
+    "ticker": "ABX",
+    "sector": "소재",
+    "description": "배릭 마이닝은 캐나다에 본사를 둔 세계적인 금 및 구리 채굴 기업으로, 전 세계 여러 국가에서 광산 개발 및 운영 프로젝트를 수행하고 있습니다. 파키스탄 발루치스탄주의 대규모 레코 디크 구리·금 광산 프로젝트의 주요 운영사입니다. 프론티어 및 신흥 시장을 포함한 글로벌 자원 개발 분야에서 중요한 위상을 차지하고 있습니다.",
+    "founded_year": 1983,
+    "headquarters": "토론토, 캐나다",
+    "website": null,
+    "is_published": true,
+    "updated_at": "2026-12-07 18:34"
   },
   {
     "id": "aa_rano",
