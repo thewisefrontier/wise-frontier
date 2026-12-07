@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 13:47",
+  "updated_at": "2026-12-07 13:49",
   "indices": [
     {
       "name": "S&P 500",
@@ -25,15 +25,15 @@
     {
       "name": "코스피",
       "symbol": "^KS11",
-      "price": 5235.42,
-      "change_pct": -5.13,
+      "price": 5228.7,
+      "change_pct": -5.25,
       "up": false
     },
     {
       "name": "코스닥",
       "symbol": "^KQ11",
-      "price": 708.18,
-      "change_pct": -6.34,
+      "price": 707.62,
+      "change_pct": -6.42,
       "up": false
     },
     {
@@ -60,7 +60,7 @@
     {
       "name": "IDX (인도네시아)",
       "symbol": "^JKSE",
-      "price": 5367.71,
+      "price": 5368.17,
       "change_pct": -0.79,
       "up": false
     },
@@ -121,15 +121,15 @@
       {
         "name": "코스피",
         "symbol": "^KS11",
-        "price": 5235.42,
-        "change_pct": -5.13,
+        "price": 5228.7,
+        "change_pct": -5.25,
         "up": false
       },
       {
         "name": "코스닥",
         "symbol": "^KQ11",
-        "price": 708.18,
-        "change_pct": -6.34,
+        "price": 707.62,
+        "change_pct": -6.42,
         "up": false
       }
     ],
@@ -158,7 +158,7 @@
       {
         "name": "IDX (인도네시아)",
         "symbol": "^JKSE",
-        "price": 5367.71,
+        "price": 5368.17,
         "change_pct": -0.79,
         "up": false
       },
