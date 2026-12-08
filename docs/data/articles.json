@@ -1,5 +1,389 @@
 [
   {
+    "id": 340132,
+    "title_en": "[오늘의 해킹] 현대카드·NHN페이코·한국예탁결제원 등 국내외 대규모 해킹 및 개인정보 유출 사고 잇따라",
+    "title_ko": "[오늘의 해킹] 현대카드·NHN페이코·한국예탁결제원 등 국내외 대규모 해킹 및 개인정보 유출 사고 잇따라",
+    "summary_ko": "[현대카드 해킹으로 가맹점주 개인정보 80만건 유출]\n현대카드가 외부 해킹 공격을 받아 가맹점주 개인정보 약 80만건이 유출됐다. 유출된 정보는 중복을 제거한 가맹점주 기준 성명, 휴대전화 및 자택 전화번호, 자택 주소, 이메일, 암호화된 계좌번호 등이다. 사고가 발생한 '가맹점별 적립률 조회' 페이지는 로그인 없이 검색을 통해 가맹점 기본 정보를 확인하던 서비스였다.\n\n회사는 비정상 접근에 사용된 IP와 우회 접속 IP를 차단하고 보안 관제와 모니터링을 강화했다. 향후 유출 대상 가맹점주들에게 개별 통지하고 금전적 피해가 발생할 ",
+    "url": "internal://hacking_digest_20261209",
+    "source": "NewsFinal",
+    "category": "IT·과학",
+    "subcategory": "hacking_digest_20261209",
+    "region": "global",
+    "country": "",
+    "country_flag": "",
+    "score": 12,
+    "created_at": "2026-12-09 05:09",
+    "countries": null,
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/hacking_digest_20261209_pid2851245.jpg",
+    "view_count": 0,
+    "first_published_at": null,
+    "update_log": [
+      {
+        "timestamp": "2026-12-09 05:09",
+        "note": "최초 게시"
+      },
+      {
+        "timestamp": "2026-12-09 05:43",
+        "note": "내용 업데이트"
+      },
+      {
+        "timestamp": "2026-12-09 07:34",
+        "note": "내용 업데이트"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": {
+      "sources": [
+        {
+          "urls": [
+            "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5NOTl2aDBoVlVyWjhIMkszUGl5RV9ENFRkTnc3Q3RyS2RDV3lNWi1zVS1wU3dEeURPQ3hYWEl6RWE1bEFxUWxoX2JyQW83dlp6eXQwNlN2WEhHUQ?oc=5",
+            "https://www.boannews.com/news/articleView.html?idxno=147861",
+            "https://news.google.com/rss/articles/CBMia0FVX3lxTE4zbzhVcFJqMUVuZ05vSUlGU2pnckdwQ2I0VTZjSEtFNDJsTWphN21ocC1oR3E2dzI0RXp2WGtUclAzZF9aR19XLWFPVmgzTkJRckFYZWoxdW0zanJLaGxnV1lvdXV5UXVvOUZj?oc=5",
+            "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdVYzdkUwMFFiaURJOXh6TTc1Zy1yd3BhSWU1MlhidmF0eG53SHFELVQ3SlVXZlNLQzA4U21ta0tMcmZlOE42ZW1kdDlWRGkxUkdyZzd1cVNQM0pMOXp0NnZBZk5nWEp4a2hnaDBFSzZwaFd2OFduTTd0alRfWlpSTFQ5bS1RZ1NhZmhZ?oc=5",
+            "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1raVZFSnFrWFJubXhPeE05OGlYNmV1Zi1vcEswTXJLTVJzZm93SHlKUE03QS03UFI5cjVrT0NmRE5GRE04eDRYZE92NTAyUQ?oc=5"
+          ],
+          "heading": "현대카드 해킹으로 가맹점주 개인정보 80만건 유출"
+        },
+        {
+          "urls": [
+            "https://news.google.com/rss/articles/CBMiYEFVX3lxTE11eHRubkxlT1pmU2ZKX1VxUnNmRGZGeURtZjlFTmRUcXZMd2hzcFJzVlpqOHNPcXpEbUFtNVlpaEhoaFRNbjJYaW1qTHA4Y1Y3ZEgwUGxjbWg4Z3IxMmpaUNIBeEFVX3lxTFBVc3VraDh4cVp4akJFaVpiZ3N0VnJMTVBPMUJOQXNrYjhUOEtCREh2NVNMMXFnUTFucFgwMDREam5fU1ozQVBJdk1RMlcwdXRDTk4tMmxyTXNXZG43dFZ1RkRCOGtZTkpLdm5CYkFTMTlXSzFrbWNWdw?oc=5",
+            "https://news.google.com/rss/articles/CBMiW0FVX3lxTE96MWpSZWw2eFJ3c0U1cW15VVRibThucHRMLThkSUs2dlMyYTNpQ082WTd4WjZSWEloOEI2ZncxZkZTMWJ5X21qVXdfdUtNTDRnRHFoU3NRQVFtZkHSAWBBVV95cUxQN3FfNjlqcWh5emJsOThUMUlMRnBnYWVrQlZtbVlFWU5FWEwwNWo5TlJHQWlXSVRKbkp0MjI3VVpDTWgyQ1E1amNqaHFNdTllOEVOQ0JGa3ktR3lyQVpBQ1Y?oc=5",
+            "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5fV2tmSDh5N2hVUGZ2R2hiR0lFQTBCTGZ4eXlKejh1QmwyUC1sX21mR3I5MDhiOW8wRHR4bXplWEkzbkRLdVZYUjFac1hqSUhzb3R2WVpUTk5Nb28?oc=5",
+            "https://news.google.com/rss/articles/CBMid0FVX3lxTFBPaERQMlQ1eWlFa0UzRE42MHdKSG40MjVMVldVN01kaEd4RW1UanlfNzRibkd6NUVNTFlxQnpiVTd2V0dJRG41QzZfUDVqWjNjeXAyNVRBa1U4VlpRNVpPcmQ4MnI3RUNOVTBseC1UZ252OXR2TWpB0gF3QVVfeXFMTjAxX1RDWVhZdFo2YVIwbC1Sd3VVUXh3NWNaemoyMXItQW1BZWh0YUtpWWdOZnZ5eEp5bnhDNTliZnM4SURoZGJ3ZE1mSEQyQTlSMXBTNVduZXNIQ2xDcXE5YjIyY0hRcHFzN3l4RFFtdDBpNHduQVU?oc=5",
+            "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1lWkFPYWY4WURjbFZxbWZtNFlMd2hBZXBKTHNpV0Z1NnVldFI4YTN4TGZURFlwNXJFTmpUX0d5d214X2VzWlFKVWc0RVdCV2doZmNHbDJaZ1M1N292?oc=5"
+          ],
+          "heading": "NHN페이코 해킹으로 회원 606만명 개인정보 유출"
+        },
+        {
+          "urls": [
+            "https://www.dailysecu.com/news/articleView.html?idxno=210058",
+            "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1FdnEyWE9tVFRrNUh4V3RNRHFHTy04M0RnVFV1QXc0NkpYNjJ2MVVuV3NxbWhGcjFVcmZyZ3dHYlNuNV9KcWhGZm1neUxWLTQ3V05ZNEhNbFZ2MUdaRmc?oc=5",
+            "https://news.google.com/rss/articles/CBMiZkFVX3lxTE93THZLclYzVV95ZW9MZURLUVJ3dDFyUm9QUjREV3N2d1NCU2lUbGQtNDc5ZU1Kc1hXVHQzX2E2cFIzS1dsNWwxaWpJT2QwNElDVmhnR3E3OHhubDlFSUNBZWFEVDdzZw?oc=5",
+            "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1paFQ1a2ZHTjFvMk5xSUlFbmRRd3dTanJHdnI4VDFXZHp5cUVQRjl6c1pTVXFIN3VuYUJmOFJxUzFDeHUtXzQySjFfZ3dyd0FYdjRBVHkzZUY0VDQ?oc=5",
+            "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJY1ZmNFRmTEREaXVGWEoxcmp6cEpFLVRQVzljVlZXWFdCdWh4dW9lTEJrVTNGbkdYU3g5U3g2dm1KVXdzaE1WTlV1N1dTWnY0WnN0c0RsX0RjNFU?oc=5"
+          ],
+          "heading": "페이소프트 해킹으로 납부자 개인정보 및 금융정보 유출"
+        },
+        {
+          "urls": [
+            "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE84VTlNV3NKeWp4U2hIdHR2RHMtLWR2QUJ5cmVybFNtbGJVay1UQUprN0NpN1lmUkg4eVF0SXlYRi1xM2UzemJPUVZGZTVRZGlOZmYxNnpaUEhEQ0JrWFNZNUp0eS1iWVU?oc=5",
+            "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9tZnZJd0RtNV9OeDZtVUZmM1E1V3k5VHAyemxscHRHX19hc25VcDg5XzNEbTJUWnFvdkJxME5qQW52ajJGYlZ2OFJPQ1RDSmhCVC1ELV9xMTNZOU9DcmtkdXFFMW4?oc=5",
+            "https://news.google.com/rss/articles/CBMiakFVX3lxTE9EQlp0OENydE9GMzNSTDRoN1drSy1USW1MQlA0UzJzMTZaOUFtTVVQdExEX3A3a3hZTWpmdU1UMXNDQXQ0a0xGMHRLYktqM3E3SkhRUUFCZm5kM25GcTNIbGk4N01yS1hIbkE?oc=5",
+            "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAxVGItUHhiQkk2dEdWNUJnVmFmVHdyYjRPTmJpNWRCNWo1bU14NldYV2VUaDhIQm15XzVXMUwtMzdBN1BRVlQ4VTNWdXRYc3A5OFNBeFNIcTA2TTRxZTl4ZEEzaG0?oc=5",
+            "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9jM1VTSnN1VkY4SU9NdEowaEFLTld5N0NvVEhrSXBZcDdLTHNDbm1xRWluSkxyUF91MFZqRHI2WjRBN01vZ05jN0pZLTFOai1DckFDRndMVlp4QThDbW1HYQ?oc=5"
+          ],
+          "heading": "한국예탁결제원 증권대행 홈페이지 해킹으로 주주 정보 유출"
+        },
+        {
+          "urls": [
+            "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5NNk9lYVhBNHc5UkdBMzg4b21WLTIzZTJiWXFYY25jZGxuZWw3V0M2b0d6MmhxZWFPSjM4UUNtNlRCTk9nVm1xYm1hVkUxbDFrZTBtTUw2dzI0UFp3c2VZRE1nR3U?oc=5",
+            "https://news.google.com/rss/articles/CBMiigFBVV95cUxQS3A1SmtlX2Y5ZkxkaHJGX0pGc19vMDdWLUpLTVlFQzliZERET05sMFRVeGZMLUIwaDFFbWFXb1NvMURkVUJaVnAwQkhFY0F0cHVSYy0wYjZmNkVVdWsxY2ltOUZnbDNfOVVuSHU2aktWdDk1dWthLU5heGZqdm5rWFdkYUJwNy1lTXfSAZ4BQVVfeXFMT21abmQ2UUFvZ0ptZUViYzhUQzhZVFZMUG9TRUVQdlpRSGdKZHNkRVRxNFRldUZ0ZlIydUMxcjZKNFd1SWF2VDJvdFlLSFNDajdqNklHTnJSZlJneldqTWhFTVVwQXBfOC1Dcl9uTVVLWE1yMVBhNnU1QnJEV2FnMlB2eEpyeXJVeEtsZXVEMGhQNXRwRktsTzZiWGpDWEE?oc=5",
+            "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8yZWl5Z1YtQ3dGd0NoaHloRUpBU0pBQnU3Q1V5NVVfQ05XZ0U2UVpiT1BOaEREOE8tN2VpTWtNeTNYNGxhWDlyV2pxV2U2WGROTFBZd0huSEE1YU9tdFRMa3pPbm8?oc=5",
+            "https://news.google.com/rss/articles/CBMihgFBVV95cUxQY0lxNTlDTVFNMVc0X0hmR3JELWhEWkNCYlVBeWR3dkZNbkxwYkRWRzczNFB0cEtGR3lTUzNjdzlnU19MRTd0SWgyTE4zWWVMa1lvSmxPNER0UnNXWVdvVG9FY2JNck1KVWlPZXJwdHVHYmVvUTdncjlQaGpFdmtBU2Y3bXlDZw?oc=5",
+            "https://news.google.com/rss/articles/CBMicEFVX3lxTFAwUWw4alNXS0hwM2VpdWd2bWVKbnR3YW9PNGt5ajFNbVdLbzM1ZXdlUHIzYjEwbHc1VUNqS21DWTZNampYdWM4enZ0aHI0MlZpaVJxZk93YzlHanNHb2Y4WEdRc3BxRHJvZXZFa3Z3OEs?oc=5"
+          ],
+          "heading": "NH투자증권·삼성증권 해킹으로 2만1856명 개인정보 유출"
+        },
+        {
+          "urls": [
+            "https://news.google.com/rss/articles/CBMixwFBVV95cUxPLUZqa2lVMEEyWmtFanNvTXlmOWJ2VmJlRzdsVnJEb2RKbHQ2ZXdRUHhzdzI5U08yZThjVFc4UDJGVG9QaGp3WDBtVktHWndnSHJ1ZGZCcDI1dllNX1BoUURwYW0xb2RCcWFPMjdpWTRKMFh1WjEySjBXcHpqX1U5ai0tSHJMM0tlcWRvd1Q1NExFOVJxWWZZM2hsZXpmbzJzOU1NRlg2Z3BDZEU5bnkwV2g0ajk1T1dBMVVTX1BrajFFNFMxcTdR",
+            "https://iol.co.za/news/south-africa/2026-12-06-transnet-cyber-attack-shuts-down-five-container-terminals-as-ports-crisis-deepens/",
+            "https://therecord.media/south-africa-port-operator-declares-force-majeure-cyberattack",
+            "https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack/"
+          ],
+          "heading": "트랜스넷 포트 터미널즈 사이버 공격으로 불가항력 선언"
+        },
+        {
+          "urls": [
+            "https://www.boannews.com/news/articleView.html?idxno=147834",
+            "https://news.google.com/rss/articles/CBMia0FVX3lxTE43NXlsWW04dUhGbmhaNG8xUUJUdU44bFlKS1VTOFM1TzZ6d01qNHUtYjdXSGxha1hmNUdpeHlGdVJkckNhckdwaVJBckFfeUEzWnlPNV9mZGZaTDE3YVNjb3cyVDFLTXBYdXRN?oc=5"
+          ],
+          "heading": "도어대시 해킹으로 대규모 이메일 주소 유출"
+        },
+        {
+          "urls": [
+            "https://www.dailysecu.com/news/articleView.html?idxno=210079",
+            "https://www.dailysecu.com/news/articleView.html?idxno=210078"
+          ],
+          "heading": "해킹 조직 N0n, 쿠팡 계열 파페치 내부 데이터 탈취 주장"
+        },
+        {
+          "urls": [
+            "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/"
+          ],
+          "heading": "맥오스 대상 원격 제어 악성코드 LawfulRAT 발견"
+        },
+        {
+          "urls": [
+            "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/"
+          ],
+          "heading": "스위스 네슬레, 두 해킹 조직의 사이버 공격 주장 조사"
+        },
+        {
+          "urls": [
+            "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/"
+          ],
+          "heading": "오스트레일리아 포스트, 고객 및 직원 500만명 데이터 유출"
+        }
+      ],
+      "used_titles": [
+        "현대카드, 가맹점주 80만명 개인정보 유출... AI 악용 가능성",
+        "현대카드, 해킹으로 가맹점주 80만명 개인정보 유출",
+        "[단독] 현대카드, 해킹으로 가맹점주 80만명 정보 유출",
+        "현대카드, 해킹으로 가맹점주 80만 명 개인정보 유출",
+        "현대카드, 해킹으로 가맹점주 80만명 정보 유출",
+        "현대카드 해킹으로 가맹점주 80만 명 정보 유출…“연락처·주소 등”",
+        "현대카드, 가맹점주 80여만명 개인정보 유출",
+        "현대카드, 해킹으로 가맹점주 개인정보 80만건 유출",
+        "현대카드 가맹점주 개인정보 80만 건 정보 유출",
+        "[속보] 현대카드 해킹으로 가맹점주 80만명 정보 유출",
+        "[속보] 현대카드도 해킹…가맹점주 80만명 정보 유출",
+        "현대카드 해킹으로 가맹점주 약 80만명 개인정보 유출",
+        "현대카드, 해킹으로 가맹점주 개인정보 80여만건 유출",
+        "현대카드 가맹점주 개인정보 유출 정황 '확인'",
+        "현대카드, 해킹에 가맹점주 80만명 정보 유출",
+        "현대카드도 뚫렸다…가맹점주 80만명 정보 유출",
+        "[속보]현대카드, 가맹점주 80만명 개인정보 유출",
+        "현대카드 해킹으로 가맹점주 80만명 정보 유출",
+        "현대카드, 가맹점주 80만명 개인정보 유출 정황",
+        "현대카드, 외부 해킹에 가맹점주 80만명 개인정보 유출",
+        "현대카드도 뚫렸다…가맹점주 80만명 개인정보 유출 정황",
+        "현대카드 가맹점주 80만 명 개인정보 유출, 주민번호·결제정보 유출없어",
+        "[속보] 현대카드, 해킹으로 정보 유출…금감원에 보고",
+        "현대카드도 뚫렸다…가맹점주 80만명 개인정보 유출",
+        "[속보] 현대카드 해킹으로 가맹점주 80만명 개인정보 유출",
+        "현대카드, 해킹으로 가맹점주 개인정보 80여만 건 유출",
+        "페이코 606만명·현대카드 80만명 정보 유출…금융권 해킹 비상",
+        "현대카드 가맹점주 80만명 개인정보 유출 정황…당국 신고",
+        "금융권 해킹 카드업계로 확산…현대카드, 가맹점주 80만명 개인정보 유출 정황",
+        "현대카드도 해킹에 뚫렸다…가맹점주 개인정보 80만건 유출",
+        "현대카드서 해킹…가맹점주 개인정보 80만건 유출",
+        "현대카드, 해킹에 개인정보 80만건 유출…비로그인 페이지에 '구멍'",
+        "현대카드서도 해킹…가맹점주 80여만명 개인정보 유출",
+        "NHN페이코 해킹에 개인정보 570만건 유출…\"결제정보는 미포함\"(종합)",
+        "경찰, ‘NHN페이코 개인정보 유출’ 수사 착수",
+        "경찰, '606만명 개인정보 유출' NHN페이코 해킹 사건 수사",
+        "경찰, NHN페이코·현대카드 개인정보 유출 사건 수사 착수",
+        "NHN페이코 해킹으로 606만명 개인정보 유출…\"결제·카드 정보는 제외\"",
+        "'606만명 개인정보 유출' NHN페이코 해킹 사건, 서울청이 수사(종합2보)",
+        "NH투자·삼성증권 이어 NHN페이코·현대카드까지... 경찰, 금융권 개인정보 유출 수사 착수",
+        "NHN페이코 해킹으로 606만명 개인정보 유출…금감원 현장점검 착수(종합)",
+        "NHN페이코 해킹으로 606만명 개인정보 유출…“계좌 비번은 안전”",
+        "NHN페이코 해킹에 회원정보 606만명 유출…계열사 보안사고 잇따라",
+        "NHN페이코 606만명 개인정보 유출…클라우드 침해 여파",
+        "경찰, '600만 개인정보 유출' NHN페이코 해킹 수사 착수",
+        "해킹당한 NHN페이코 ‘개인정보 570만건 유출’ 서울청이 수사",
+        "'개인정보 570만건 유출' NHN페이코 해킹, 서울경찰청이 수사",
+        "[속보] NHN페이코 해킹으로 개인정보 570만건 유출…“결제정보 미포함”",
+        "[속보] NHN페이코 해킹, 개인정보 570만건 유출…\"결제정보 미포함\"",
+        "NHN페이코 606만 회원 정보 유출…NHN그룹 잇단 해킹 사고",
+        "NHN페이코, 개인정보 유출 사고…결제정보는 미유출",
+        "NHN페이코 회원 570만명 개인정보 유출…\"카드·결제 비밀번호는 미유출\"",
+        "NHN페이코 606만 명 개인정보 유출…“NHN클라우드 해킹 여파”",
+        "NHN페이코 606만 회원정보 유출...일본 NHN테코러스도 해킹",
+        "NHN페이코 해킹으로 개인정보 600여만 건 유출",
+        "NHN페이코 해킹으로 개인정보 570만 건 유출…“일부 비암호화된 채 유출”",
+        "NHN페이코, 해킹으로 600만명 개인정보 유출",
+        "NHN페이코, 해킹으로 개인정보 유출",
+        "NHN 페이코, 해킹으로 606만 명 개인정보 유출…주민번호·신분증 사본까지 뚫렸다",
+        "페이소프트 해킹으로 6,694명 개인정보 유출…후원단체·가맹점으로 피해 확산",
+        "호주우체국, 고객 약 500만명 이름·연락처 등 개인정보 유출",
+        "사이버 공격 표적 된 제조업…AI 해킹 막을 수 있나",
+        "과학영재학교 학생이 교내 서버 해킹…정보 유출",
+        "카드사마저 뚫렸다…금융권 전방위 해킹에 '비상'",
+        "Hackers flood GitHub with fake Windows apps to spread infostealers",
+        "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+        "Farm equipment giant AGCO reports business and manufacturing disruption after cyberattack",
+        "HashiCorp Restricts Software Releases Following Cyberattack",
+        "Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft",
+        "한국예탁결제원도 해킹…일부 주주 주소 정보 유출",
+        "예탁결제원도 해킹 정황...일부 주주 주소정보 유출 조사",
+        "한국예탁결제원도 해킹에 뚫려…일부 주주 개인정보 유출",
+        "증권사 넘어 예탁원까지…해킹에 주주 주소 유출 정황",
+        "예탁결제원도 해킹 공격 받아…일부 개인정보 유출 정황",
+        "예탁결제원도 해킹 공격…“주소 등 개인정보 유출”",
+        "예탁결제원도 해킹 … 개인주주 주소 유출 정황",
+        "NHN클라우드 해킹 여파 확산…페이코 개인·가맹점회원 약 606만명 개인정보 유출",
+        "NHN 해킹 도미노…페이코 606만명 개인정보까지 뚫렸다",
+        "페이코, 606만명 개인정보 유출…생년월일·주소 등 포함",
+        "경찰, NH투자증권·삼성증권 ‘개인정보 유출’ 내사",
+        "“2만1856명 개인정보 유출”…경찰, NH투자·삼성증권 해킹 내사 착수",
+        "증권가 잇단 개인정보 유출…경찰, NH투자·삼성증권 내사 착수",
+        "경찰, 삼성·NH투자증권 '개인정보 유출' 내사 착수",
+        "NH·삼성증권 해킹 피해 경찰 조사…개인정보 유출 경위 파악",
+        "Transnet port terminals operator invokes force majeure after cyberattack - News24",
+        "Transnet cyber attack shuts down five container terminals as ports crisis deepens",
+        "South Africa port operator declares Force Majeure after cyberattack",
+        "South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack",
+        "배달 주소까지 담겼다... 도어대시 해킹 유출 데이터에 이메일 2억7400만 개",
+        "해킹 조직 N0n, 쿠팡 계열 글로벌 명품 플랫폼 ‘파페치’ 정보 탈취 주장...관계기관 조사 필요",
+        "랜섬웨어 조직 ‘더 젠틀맨’, 코스닥 상장 이차전지 부품기업 해킹 주장...관계기관 조사 필요",
+        "New macOS malware hides remote access behind virtual display",
+        "Nestlé investigates cyberattack claimed by two hacking groups",
+        "Australia Post discloses data breach affecting 5 million customers"
+      ]
+    },
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": false,
+    "updated_at": "2026-12-09 07:34"
+  },
+  {
+    "id": 340128,
+    "title_en": "[오늘의 AI 소식] 미국 NSA, AI 암호화 연구 규제 검토 및 주요 기업 연구 중단",
+    "title_ko": "[오늘의 AI 소식] 미국 NSA, AI 암호화 연구 규제 검토 및 주요 기업 연구 중단",
+    "summary_ko": "[미국 NSA, AI 암호화 연구 규제 검토 및 주요 기업 연구 중단]\n- 미국 국가안보기관(NSA)은 인공지능 모델이 암호화 시스템의 취약점을 찾아낼 수 있다는 우려에 따라 관련 연구에 대한 새로운 규제를 검토하고 있다.\n- 제안된 규제안에는 연구원들을 위한 특별 보안 허가 도입과 암호화 알고리즘의 취약점을 식별하는 기술에 대한 사용자 접근 제한이 포함됐다.\n- 로이터 보도에 따르면 구글과 오픈AI, 앤트로픽은 미국 당국의 요청에 따라 관련 연구를 일부 중단했다.\n- 구글은 11월부터, 앤트로픽은 10월부터 관련 연구 활동을 일시",
+    "url": "internal://ai_digest_20261209",
+    "source": "NewsFinal",
+    "category": "IT·과학",
+    "subcategory": "ai_digest_20261209",
+    "region": "global",
+    "country": "",
+    "country_flag": "",
+    "score": 39,
+    "created_at": "2026-12-09 05:05",
+    "countries": null,
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/ai_digest_20261209_pid2160321.jpg",
+    "view_count": 0,
+    "first_published_at": null,
+    "update_log": [
+      {
+        "timestamp": "2026-12-09 05:43",
+        "note": "최초 게시"
+      },
+      {
+        "timestamp": "2026-12-09 07:34",
+        "note": "내용 업데이트"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": {
+      "sources": [
+        {
+          "urls": [
+            "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823",
+            "https://www.fool.com/coverage/stock-market-today/2026/12/06/crypto-market-today-dec-6-crypto-rally-as-openai-and-anthropic-calm-crypto-security-fears/",
+            "https://www.balkanweb.com/reuters-nsa-shqyrton-kufizime-te-reja-per-kerkimet-e-inteligjences-artificiale-ne-kriptografi-google-dhe-openai-pezullojne-studimet/",
+            "https://www.protothema.gr/world/article/1922720/reuters-i-nsa-vazei-freno-stin-ereuna-gia-tin-kruptografisi-me-tehniti-noimosuni/",
+            "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/"
+          ],
+          "heading": "미국 NSA, AI 암호화 연구 규제 검토 및 주요 기업 연구 중단"
+        },
+        {
+          "urls": [
+            "https://thenextweb.com/news/fbi-ai-cyberattacks-artex-government-critical-infrastructure",
+            "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBOai1aT3dCZjBIWVdWY1NaVGNmS3M4TXZ4VnkzMlIwLWRzdVpCVTM0dTUtYXl2bU52dnhsbUxsX294TGc5ZkVlU3Rnb3lDdVlRemI1cExZTkUtbm8",
+            "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o",
+            "https://www.thehindubusinessline.com/info-tech/fbi-warns-ai-is-helping-hackers-automate-attacks-on-us-targets/article71783090.ece",
+            "https://timesofoman.com//article/179983-fbi-warns-ai-helping-hackers-automate-attacks-on-us-targets-after-series-of-breaches"
+          ],
+          "heading": "FBI, 자율형 AI 도구를 악용한 해킹 활동 경고"
+        },
+        {
+          "urls": [
+            "https://thenextweb.com/news/artex-hackers-china-cia-fbi-breaches-nyt",
+            "https://interestingengineering.com/military/nvidia-chips-train-chinese-satellite",
+            "https://www.gmanetwork.com/news/topstories/world/1011787/china-linked-hackers-behind-ai-powered-breaches-at-us-agencies-nyt-reports/story/"
+          ],
+          "heading": "중국계 해커 집단, AI 해킹 도구 아르텍스 활용해 미국 기관 침해"
+        },
+        {
+          "urls": [
+            "https://www.independent.co.uk/news/world/europe/mi6-russia-warning-ai-cyber-attacks-blaise-metreweli-b3097480.html",
+            "https://timesofoman.com//article/180002-act-now-on-ai-weapons-threat-warns-uk-spy-chief",
+            "https://www.dailymail.com/news/article-16347913/MI6-chief-warning-Britain-faces-blizzard-threats.html"
+          ],
+          "heading": "영국 MI6 국장, AI의 화학무기 개발 가속화 위험 경고"
+        },
+        {
+          "urls": [
+            "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVGZNT0xWU3V2Y2M1bGZ5SWJocmJGX3ZkT2ctdGNwSmFzMllOWHZzTkZ4T1MtMDRkSHN3dGJKQVJZLTdfUHA2U29leDJOaV94M2hMU1BHTWdmLWI2cVI4T19IaTd3S1UycUZmMnVka2c1ejVpMlNYR1R0ZnJMRzk2RlFWdFJVSTdoTGZnbjB5MjRldVJ3N0syV2pUUDdwWXRSaklQQkJHbHpfZUVBVmtDMF84em1uMXJ5NXBpYjg2dlVaZw",
+            "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBOai1aT3dCZjBIWVdWY1NaVGNmS3M4TXZ4VnkzMlIwLWRzdVpCVTM0dTUtYXl2bU52dnhsbUxsX294TGc5ZkVlU3Rnb3lDdVlRemI1cExZTkUtbm8",
+            "https://www.independent.co.uk/news/uk/politics/jonathan-reynolds-andy-burnham-mps-mi6-government-b3097518.html",
+            "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o"
+          ],
+          "heading": "영국 비즈니스 장관, 인공지능 신규 규제 법안 제정 거부"
+        }
+      ],
+      "used_titles": [
+        "Crypto Market Today, Dec. 6: Crypto Rally as OpenAI and Anthropic Calm Crypto Security Fears",
+        "\"Reuters\": NSA shqyrton kufizime të reja për kërkimet e inteligjencës artificiale në kriptografi! Google dhe OpenAI pezullojnë studimet",
+        "NSA weighs restrictions on AI-powered cryptography research as Google, OpenAI and Anthropic pause work: Reuters",
+        "Reuters: Η NSA βάζει φρένο στην έρευνα για την κρυπτογράφηση με τεχνητή νοημοσύνη - Στο στόχαστρο OpenAI, Google και Anthropic",
+        "NSA weighing restrictions on AI-powered cryptography work",
+        "Google, Amazon i OpenAI ostrzegają. Branża reklamowa musi przygotować się na rewolucję kwantową",
+        "Anthropic investor Jaan Tallinn tells the BBC AI training should pause",
+        "Anthropic ja OpenAI lubavad küberriski tõttu kiirendada krüpteerimise uuendamist",
+        "OpenAI și Anthropic anunță că-și intensifică eforturile pentru a preveni atacurile asupra criptografiei",
+        "OpenAI e a Anthropic aceleram esforços para prevenir ataques à criptografia após alerta",
+        "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
+        "OpenAI and Anthropic refuse to halt AI advances despite encryption warnings",
+        "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
+        "OpenAI and Anthropic report cryptographic weaknesses. Did the NSA know first?",
+        "Anthropic and OpenAI models find flaws in online data protection",
+        "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
+        "OpenAI dhe Anthropic identifikojnë dobësit në sistemet e enkriptimit të internetit",
+        "OpenAI dhe Anthropic zbulojnë dobësi në sistemet e enkriptimit, NSA ngre alarmin për sigurinë kibernetike",
+        "Az OpenAI és az Anthropic szerint az ő felfedezéseik miatt adott ki pár napja figyelmeztetést az USA Nemzetbiztonsági Ügynöksége",
+        "OpenAI, Anthropic working to prevent cryptography attacks",
+        "OpenAI und Anthropic: KI fand Schwächen in Internet-Verschlüsselung",
+        "OpenAI and Anthropic Say Their AI Found Weaknesses in Internet Encryption",
+        "Künstliche Intelligenz: Anthropic und OpenAI schlagen Verschlüsselungs-Alarm - der Bitcoin bricht ein",
+        "Η Anthropic και η OpenAI ανακοίνωσαν ότι υψώνουν άμεσα τείχη ασφαλείας απέναντι στις επιθέσεις στα συστήματα κρυπτογράφησης",
+        "OpenAI og Anthropic fant svakheter i krypteringen som beskytter nettjenester",
+        "OpenAI, Anthropic advance quantum migration",
+        "AI models from Anthropic, OpenAI found weaknesses in some ways data is protected online",
+        "Tietoturva | Anthropic ja OpenAI kehottavat: Siirtykää nopeasti kvantti­turvalliseen salaukseen",
+        "Anthropic and OpenAI speed up plans for new security to 2027 'from several years out' while restricting access to cryptographic research",
+        "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online",
+        "OpenAI e Anthropic reforçam IA e antecipam mudança na segurança digital",
+        "OpenAI, Anthropic say their AI models found weaknesses in internet cryptography as Binance, River move coins",
+        "OpenAI e Anthropic intensificam esforços contra ataques à criptografia",
+        "Regele Charles a reunit șefii OpenAI, Google și Nvidia. Cele 10 reguli propuse pentru inteligența artificială",
+        "OpenAI et Anthropic disent avoir identifié des «faiblesses» dans la cryptographie, sans «menace immédiate»",
+        "Anthropic's research sparks crypto's quantum security fears - Is 2027 a wake-up call?",
+        "Μεταξύ πανικού και σιωπής: OpenAI, Anthropic και ΗΠΑ «τρέχουν» να θωρακίσουν την κρυπτογράφηση απέναντι στην τεχνητή νοημοσύνη",
+        "OpenAI and Anthropic found 'weaknesses' in internet cryptography",
+        "OpenAI a Anthropic posilují ochranu AI. Chtějí zabránit prolomení internetového šifrování",
+        "Anthropic and OpenAI Just Revealed What Spooked the NSA",
+        "Kryptografie: OpenAI und Anthropic verschärfen Vorkehrungen",
+        "OpenAI and Anthropic confirm their models found weaknesses in the internet's encryption",
+        "Κοινή ανακοίνωση Anthropic και OpenAI: Επιχειρούν να βάλουν «φρένο» στη χρήση της τεχνητής νοημοσύνης για κυβερνοεπιθέσεις",
+        "OpenAI e Anthropic detetam falhas na criptografia que protege a Internet",
+        "OpenAI, Anthropic speed up efforts to prevent cryptography attacks",
+        "Anthropic and OpenAI Say AI-Found Flaws 'Aren't an Immediate Threat to the Public'",
+        "Anthropic și OpenAI își schimbă „agresiv\" sistemele pentru a face față provocărilor AI pentru securitatea online",
+        "Business secretary warns against laws to slow AI development - BBC",
+        "FBI warns hackers are using AI agents against government and infrastructure",
+        "Business secretary warns against laws to slow AI development",
+        "FBI warns AI is helping hackers automate attacks on US targets",
+        "FBI warns AI helping hackers automate attacks on US targets, after series of breaches",
+        "MI6 chief warns year of peril ahead with 'catastrophic risk' AI will develop chemical and biological weapons and attack critical infrastructure",
+        "UK business secretary rejects calls for new law to regulate AI - The Guardian",
+        "UK cannot pass a law to make AI risks go away, Business Secretary says",
+        "China-linked hackers used AI tool Artex to breach US agencies, NYT reports",
+        "China used 16 NVIDIA A800 GPUs to train satellite AI that Iran used to monitor US bases",
+        "China-linked hackers behind AI-powered breaches at US agencies, NYT reports",
+        "MI6 chief warns of 'catastrophic risk' of AI developing chemical weapons and accuses Russia of sabotage",
+        "'Act now' on AI weapons threat, warns UK spy chief"
+      ]
+    },
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": false,
+    "updated_at": "2026-12-09 07:34"
+  },
+  {
     "id": 340150,
     "title_en": "동남아시아, 최고 36도 찜통더위 속 곳곳 비·뇌우",
     "title_ko": "동남아시아, 최고 36도 찜통더위 속 곳곳 비·뇌우",
@@ -957,235 +1341,6 @@
     "noindex": false
   },
   {
-    "id": 340132,
-    "title_en": "[오늘의 해킹] 현대카드·NHN페이코·한국예탁결제원 등 국내외 대규모 해킹 및 개인정보 유출 사고 잇따라",
-    "title_ko": "[오늘의 해킹] 현대카드·NHN페이코·한국예탁결제원 등 국내외 대규모 해킹 및 개인정보 유출 사고 잇따라",
-    "summary_ko": "[현대카드 해킹으로 가맹점주 개인정보 80만건 유출]\n현대카드가 외부 해킹 공격을 받아 가맹점주 개인정보 약 80만건이 유출됐다. 유출된 정보는 중복을 제거한 가맹점주 기준 성명, 휴대전화 및 자택 전화번호, 자택 주소, 이메일, 암호화된 계좌번호 등이다. 사고가 발생한 '가맹점별 적립률 조회' 페이지는 로그인 없이 검색을 통해 가맹점 기본 정보를 확인하던 서비스였다.\n\n회사는 비정상 접근에 사용된 IP와 우회 접속 IP를 차단하고 보안 관제와 모니터링을 강화했다. 향후 유출 대상 가맹점주들에게 개별 통지하고 금전적 피해가 발생할 ",
-    "url": "internal://hacking_digest_20261209",
-    "source": "NewsFinal",
-    "category": "IT·과학",
-    "subcategory": "hacking_digest_20261209",
-    "region": "global",
-    "country": "",
-    "country_flag": "",
-    "score": 12,
-    "created_at": "2026-12-09 05:09",
-    "countries": null,
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/hacking_digest_20261209_pid2851245.jpg",
-    "view_count": 0,
-    "first_published_at": null,
-    "update_log": [
-      {
-        "timestamp": "2026-12-09 05:09",
-        "note": "최초 게시"
-      },
-      {
-        "timestamp": "2026-12-09 05:43",
-        "note": "내용 업데이트"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": {
-      "sources": [
-        {
-          "urls": [
-            "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5NOTl2aDBoVlVyWjhIMkszUGl5RV9ENFRkTnc3Q3RyS2RDV3lNWi1zVS1wU3dEeURPQ3hYWEl6RWE1bEFxUWxoX2JyQW83dlp6eXQwNlN2WEhHUQ?oc=5",
-            "https://www.boannews.com/news/articleView.html?idxno=147861",
-            "https://news.google.com/rss/articles/CBMia0FVX3lxTE4zbzhVcFJqMUVuZ05vSUlGU2pnckdwQ2I0VTZjSEtFNDJsTWphN21ocC1oR3E2dzI0RXp2WGtUclAzZF9aR19XLWFPVmgzTkJRckFYZWoxdW0zanJLaGxnV1lvdXV5UXVvOUZj?oc=5",
-            "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdVYzdkUwMFFiaURJOXh6TTc1Zy1yd3BhSWU1MlhidmF0eG53SHFELVQ3SlVXZlNLQzA4U21ta0tMcmZlOE42ZW1kdDlWRGkxUkdyZzd1cVNQM0pMOXp0NnZBZk5nWEp4a2hnaDBFSzZwaFd2OFduTTd0alRfWlpSTFQ5bS1RZ1NhZmhZ?oc=5",
-            "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1raVZFSnFrWFJubXhPeE05OGlYNmV1Zi1vcEswTXJLTVJzZm93SHlKUE03QS03UFI5cjVrT0NmRE5GRE04eDRYZE92NTAyUQ?oc=5"
-          ],
-          "heading": "현대카드 해킹으로 가맹점주 개인정보 80만건 유출"
-        },
-        {
-          "urls": [
-            "https://news.google.com/rss/articles/CBMiYEFVX3lxTE11eHRubkxlT1pmU2ZKX1VxUnNmRGZGeURtZjlFTmRUcXZMd2hzcFJzVlpqOHNPcXpEbUFtNVlpaEhoaFRNbjJYaW1qTHA4Y1Y3ZEgwUGxjbWg4Z3IxMmpaUNIBeEFVX3lxTFBVc3VraDh4cVp4akJFaVpiZ3N0VnJMTVBPMUJOQXNrYjhUOEtCREh2NVNMMXFnUTFucFgwMDREam5fU1ozQVBJdk1RMlcwdXRDTk4tMmxyTXNXZG43dFZ1RkRCOGtZTkpLdm5CYkFTMTlXSzFrbWNWdw?oc=5",
-            "https://news.google.com/rss/articles/CBMiW0FVX3lxTE96MWpSZWw2eFJ3c0U1cW15VVRibThucHRMLThkSUs2dlMyYTNpQ082WTd4WjZSWEloOEI2ZncxZkZTMWJ5X21qVXdfdUtNTDRnRHFoU3NRQVFtZkHSAWBBVV95cUxQN3FfNjlqcWh5emJsOThUMUlMRnBnYWVrQlZtbVlFWU5FWEwwNWo5TlJHQWlXSVRKbkp0MjI3VVpDTWgyQ1E1amNqaHFNdTllOEVOQ0JGa3ktR3lyQVpBQ1Y?oc=5",
-            "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5fV2tmSDh5N2hVUGZ2R2hiR0lFQTBCTGZ4eXlKejh1QmwyUC1sX21mR3I5MDhiOW8wRHR4bXplWEkzbkRLdVZYUjFac1hqSUhzb3R2WVpUTk5Nb28?oc=5",
-            "https://news.google.com/rss/articles/CBMid0FVX3lxTFBPaERQMlQ1eWlFa0UzRE42MHdKSG40MjVMVldVN01kaEd4RW1UanlfNzRibkd6NUVNTFlxQnpiVTd2V0dJRG41QzZfUDVqWjNjeXAyNVRBa1U4VlpRNVpPcmQ4MnI3RUNOVTBseC1UZ252OXR2TWpB0gF3QVVfeXFMTjAxX1RDWVhZdFo2YVIwbC1Sd3VVUXh3NWNaemoyMXItQW1BZWh0YUtpWWdOZnZ5eEp5bnhDNTliZnM4SURoZGJ3ZE1mSEQyQTlSMXBTNVduZXNIQ2xDcXE5YjIyY0hRcHFzN3l4RFFtdDBpNHduQVU?oc=5",
-            "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1lWkFPYWY4WURjbFZxbWZtNFlMd2hBZXBKTHNpV0Z1NnVldFI4YTN4TGZURFlwNXJFTmpUX0d5d214X2VzWlFKVWc0RVdCV2doZmNHbDJaZ1M1N292?oc=5"
-          ],
-          "heading": "NHN페이코 해킹으로 회원 606만명 개인정보 유출"
-        },
-        {
-          "urls": [
-            "https://www.dailysecu.com/news/articleView.html?idxno=210058",
-            "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1FdnEyWE9tVFRrNUh4V3RNRHFHTy04M0RnVFV1QXc0NkpYNjJ2MVVuV3NxbWhGcjFVcmZyZ3dHYlNuNV9KcWhGZm1neUxWLTQ3V05ZNEhNbFZ2MUdaRmc?oc=5",
-            "https://news.google.com/rss/articles/CBMiZkFVX3lxTE93THZLclYzVV95ZW9MZURLUVJ3dDFyUm9QUjREV3N2d1NCU2lUbGQtNDc5ZU1Kc1hXVHQzX2E2cFIzS1dsNWwxaWpJT2QwNElDVmhnR3E3OHhubDlFSUNBZWFEVDdzZw?oc=5",
-            "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1paFQ1a2ZHTjFvMk5xSUlFbmRRd3dTanJHdnI4VDFXZHp5cUVQRjl6c1pTVXFIN3VuYUJmOFJxUzFDeHUtXzQySjFfZ3dyd0FYdjRBVHkzZUY0VDQ?oc=5",
-            "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJY1ZmNFRmTEREaXVGWEoxcmp6cEpFLVRQVzljVlZXWFdCdWh4dW9lTEJrVTNGbkdYU3g5U3g2dm1KVXdzaE1WTlV1N1dTWnY0WnN0c0RsX0RjNFU?oc=5"
-          ],
-          "heading": "페이소프트 해킹으로 납부자 개인정보 및 금융정보 유출"
-        },
-        {
-          "urls": [
-            "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE84VTlNV3NKeWp4U2hIdHR2RHMtLWR2QUJ5cmVybFNtbGJVay1UQUprN0NpN1lmUkg4eVF0SXlYRi1xM2UzemJPUVZGZTVRZGlOZmYxNnpaUEhEQ0JrWFNZNUp0eS1iWVU?oc=5",
-            "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9tZnZJd0RtNV9OeDZtVUZmM1E1V3k5VHAyemxscHRHX19hc25VcDg5XzNEbTJUWnFvdkJxME5qQW52ajJGYlZ2OFJPQ1RDSmhCVC1ELV9xMTNZOU9DcmtkdXFFMW4?oc=5",
-            "https://news.google.com/rss/articles/CBMiakFVX3lxTE9EQlp0OENydE9GMzNSTDRoN1drSy1USW1MQlA0UzJzMTZaOUFtTVVQdExEX3A3a3hZTWpmdU1UMXNDQXQ0a0xGMHRLYktqM3E3SkhRUUFCZm5kM25GcTNIbGk4N01yS1hIbkE?oc=5",
-            "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAxVGItUHhiQkk2dEdWNUJnVmFmVHdyYjRPTmJpNWRCNWo1bU14NldYV2VUaDhIQm15XzVXMUwtMzdBN1BRVlQ4VTNWdXRYc3A5OFNBeFNIcTA2TTRxZTl4ZEEzaG0?oc=5",
-            "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9jM1VTSnN1VkY4SU9NdEowaEFLTld5N0NvVEhrSXBZcDdLTHNDbm1xRWluSkxyUF91MFZqRHI2WjRBN01vZ05jN0pZLTFOai1DckFDRndMVlp4QThDbW1HYQ?oc=5"
-          ],
-          "heading": "한국예탁결제원 증권대행 홈페이지 해킹으로 주주 정보 유출"
-        },
-        {
-          "urls": [
-            "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5NNk9lYVhBNHc5UkdBMzg4b21WLTIzZTJiWXFYY25jZGxuZWw3V0M2b0d6MmhxZWFPSjM4UUNtNlRCTk9nVm1xYm1hVkUxbDFrZTBtTUw2dzI0UFp3c2VZRE1nR3U?oc=5",
-            "https://news.google.com/rss/articles/CBMiigFBVV95cUxQS3A1SmtlX2Y5ZkxkaHJGX0pGc19vMDdWLUpLTVlFQzliZERET05sMFRVeGZMLUIwaDFFbWFXb1NvMURkVUJaVnAwQkhFY0F0cHVSYy0wYjZmNkVVdWsxY2ltOUZnbDNfOVVuSHU2aktWdDk1dWthLU5heGZqdm5rWFdkYUJwNy1lTXfSAZ4BQVVfeXFMT21abmQ2UUFvZ0ptZUViYzhUQzhZVFZMUG9TRUVQdlpRSGdKZHNkRVRxNFRldUZ0ZlIydUMxcjZKNFd1SWF2VDJvdFlLSFNDajdqNklHTnJSZlJneldqTWhFTVVwQXBfOC1Dcl9uTVVLWE1yMVBhNnU1QnJEV2FnMlB2eEpyeXJVeEtsZXVEMGhQNXRwRktsTzZiWGpDWEE?oc=5",
-            "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8yZWl5Z1YtQ3dGd0NoaHloRUpBU0pBQnU3Q1V5NVVfQ05XZ0U2UVpiT1BOaEREOE8tN2VpTWtNeTNYNGxhWDlyV2pxV2U2WGROTFBZd0huSEE1YU9tdFRMa3pPbm8?oc=5",
-            "https://news.google.com/rss/articles/CBMihgFBVV95cUxQY0lxNTlDTVFNMVc0X0hmR3JELWhEWkNCYlVBeWR3dkZNbkxwYkRWRzczNFB0cEtGR3lTUzNjdzlnU19MRTd0SWgyTE4zWWVMa1lvSmxPNER0UnNXWVdvVG9FY2JNck1KVWlPZXJwdHVHYmVvUTdncjlQaGpFdmtBU2Y3bXlDZw?oc=5",
-            "https://news.google.com/rss/articles/CBMicEFVX3lxTFAwUWw4alNXS0hwM2VpdWd2bWVKbnR3YW9PNGt5ajFNbVdLbzM1ZXdlUHIzYjEwbHc1VUNqS21DWTZNampYdWM4enZ0aHI0MlZpaVJxZk93YzlHanNHb2Y4WEdRc3BxRHJvZXZFa3Z3OEs?oc=5"
-          ],
-          "heading": "NH투자증권·삼성증권 해킹으로 2만1856명 개인정보 유출"
-        },
-        {
-          "urls": [
-            "https://news.google.com/rss/articles/CBMixwFBVV95cUxPLUZqa2lVMEEyWmtFanNvTXlmOWJ2VmJlRzdsVnJEb2RKbHQ2ZXdRUHhzdzI5U08yZThjVFc4UDJGVG9QaGp3WDBtVktHWndnSHJ1ZGZCcDI1dllNX1BoUURwYW0xb2RCcWFPMjdpWTRKMFh1WjEySjBXcHpqX1U5ai0tSHJMM0tlcWRvd1Q1NExFOVJxWWZZM2hsZXpmbzJzOU1NRlg2Z3BDZEU5bnkwV2g0ajk1T1dBMVVTX1BrajFFNFMxcTdR",
-            "https://iol.co.za/news/south-africa/2026-12-06-transnet-cyber-attack-shuts-down-five-container-terminals-as-ports-crisis-deepens/",
-            "https://therecord.media/south-africa-port-operator-declares-force-majeure-cyberattack",
-            "https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack/"
-          ],
-          "heading": "트랜스넷 포트 터미널즈 사이버 공격으로 불가항력 선언"
-        },
-        {
-          "urls": [
-            "https://www.boannews.com/news/articleView.html?idxno=147834",
-            "https://news.google.com/rss/articles/CBMia0FVX3lxTE43NXlsWW04dUhGbmhaNG8xUUJUdU44bFlKS1VTOFM1TzZ6d01qNHUtYjdXSGxha1hmNUdpeHlGdVJkckNhckdwaVJBckFfeUEzWnlPNV9mZGZaTDE3YVNjb3cyVDFLTXBYdXRN?oc=5"
-          ],
-          "heading": "도어대시 해킹으로 대규모 이메일 주소 유출"
-        },
-        {
-          "urls": [
-            "https://www.dailysecu.com/news/articleView.html?idxno=210079",
-            "https://www.dailysecu.com/news/articleView.html?idxno=210078"
-          ],
-          "heading": "해킹 조직 N0n, 쿠팡 계열 파페치 내부 데이터 탈취 주장"
-        },
-        {
-          "urls": [
-            "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/"
-          ],
-          "heading": "맥오스 대상 원격 제어 악성코드 LawfulRAT 발견"
-        },
-        {
-          "urls": [
-            "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/"
-          ],
-          "heading": "스위스 네슬레, 두 해킹 조직의 사이버 공격 주장 조사"
-        },
-        {
-          "urls": [
-            "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/"
-          ],
-          "heading": "오스트레일리아 포스트, 고객 및 직원 500만명 데이터 유출"
-        }
-      ],
-      "used_titles": [
-        "현대카드, 가맹점주 80만명 개인정보 유출... AI 악용 가능성",
-        "현대카드, 해킹으로 가맹점주 80만명 개인정보 유출",
-        "[단독] 현대카드, 해킹으로 가맹점주 80만명 정보 유출",
-        "현대카드, 해킹으로 가맹점주 80만 명 개인정보 유출",
-        "현대카드, 해킹으로 가맹점주 80만명 정보 유출",
-        "현대카드 해킹으로 가맹점주 80만 명 정보 유출…“연락처·주소 등”",
-        "현대카드, 가맹점주 80여만명 개인정보 유출",
-        "현대카드, 해킹으로 가맹점주 개인정보 80만건 유출",
-        "현대카드 가맹점주 개인정보 80만 건 정보 유출",
-        "[속보] 현대카드 해킹으로 가맹점주 80만명 정보 유출",
-        "[속보] 현대카드도 해킹…가맹점주 80만명 정보 유출",
-        "현대카드 해킹으로 가맹점주 약 80만명 개인정보 유출",
-        "현대카드, 해킹으로 가맹점주 개인정보 80여만건 유출",
-        "현대카드 가맹점주 개인정보 유출 정황 '확인'",
-        "현대카드, 해킹에 가맹점주 80만명 정보 유출",
-        "현대카드도 뚫렸다…가맹점주 80만명 정보 유출",
-        "[속보]현대카드, 가맹점주 80만명 개인정보 유출",
-        "현대카드 해킹으로 가맹점주 80만명 정보 유출",
-        "현대카드, 가맹점주 80만명 개인정보 유출 정황",
-        "현대카드, 외부 해킹에 가맹점주 80만명 개인정보 유출",
-        "현대카드도 뚫렸다…가맹점주 80만명 개인정보 유출 정황",
-        "현대카드 가맹점주 80만 명 개인정보 유출, 주민번호·결제정보 유출없어",
-        "[속보] 현대카드, 해킹으로 정보 유출…금감원에 보고",
-        "현대카드도 뚫렸다…가맹점주 80만명 개인정보 유출",
-        "[속보] 현대카드 해킹으로 가맹점주 80만명 개인정보 유출",
-        "현대카드, 해킹으로 가맹점주 개인정보 80여만 건 유출",
-        "페이코 606만명·현대카드 80만명 정보 유출…금융권 해킹 비상",
-        "현대카드 가맹점주 80만명 개인정보 유출 정황…당국 신고",
-        "금융권 해킹 카드업계로 확산…현대카드, 가맹점주 80만명 개인정보 유출 정황",
-        "현대카드도 해킹에 뚫렸다…가맹점주 개인정보 80만건 유출",
-        "현대카드서 해킹…가맹점주 개인정보 80만건 유출",
-        "현대카드, 해킹에 개인정보 80만건 유출…비로그인 페이지에 '구멍'",
-        "현대카드서도 해킹…가맹점주 80여만명 개인정보 유출",
-        "NHN페이코 해킹에 개인정보 570만건 유출…\"결제정보는 미포함\"(종합)",
-        "경찰, ‘NHN페이코 개인정보 유출’ 수사 착수",
-        "경찰, '606만명 개인정보 유출' NHN페이코 해킹 사건 수사",
-        "경찰, NHN페이코·현대카드 개인정보 유출 사건 수사 착수",
-        "NHN페이코 해킹으로 606만명 개인정보 유출…\"결제·카드 정보는 제외\"",
-        "'606만명 개인정보 유출' NHN페이코 해킹 사건, 서울청이 수사(종합2보)",
-        "NH투자·삼성증권 이어 NHN페이코·현대카드까지... 경찰, 금융권 개인정보 유출 수사 착수",
-        "NHN페이코 해킹으로 606만명 개인정보 유출…금감원 현장점검 착수(종합)",
-        "NHN페이코 해킹으로 606만명 개인정보 유출…“계좌 비번은 안전”",
-        "NHN페이코 해킹에 회원정보 606만명 유출…계열사 보안사고 잇따라",
-        "NHN페이코 606만명 개인정보 유출…클라우드 침해 여파",
-        "경찰, '600만 개인정보 유출' NHN페이코 해킹 수사 착수",
-        "해킹당한 NHN페이코 ‘개인정보 570만건 유출’ 서울청이 수사",
-        "'개인정보 570만건 유출' NHN페이코 해킹, 서울경찰청이 수사",
-        "[속보] NHN페이코 해킹으로 개인정보 570만건 유출…“결제정보 미포함”",
-        "[속보] NHN페이코 해킹, 개인정보 570만건 유출…\"결제정보 미포함\"",
-        "NHN페이코 606만 회원 정보 유출…NHN그룹 잇단 해킹 사고",
-        "NHN페이코, 개인정보 유출 사고…결제정보는 미유출",
-        "NHN페이코 회원 570만명 개인정보 유출…\"카드·결제 비밀번호는 미유출\"",
-        "NHN페이코 606만 명 개인정보 유출…“NHN클라우드 해킹 여파”",
-        "NHN페이코 606만 회원정보 유출...일본 NHN테코러스도 해킹",
-        "NHN페이코 해킹으로 개인정보 600여만 건 유출",
-        "NHN페이코 해킹으로 개인정보 570만 건 유출…“일부 비암호화된 채 유출”",
-        "NHN페이코, 해킹으로 600만명 개인정보 유출",
-        "NHN페이코, 해킹으로 개인정보 유출",
-        "NHN 페이코, 해킹으로 606만 명 개인정보 유출…주민번호·신분증 사본까지 뚫렸다",
-        "페이소프트 해킹으로 6,694명 개인정보 유출…후원단체·가맹점으로 피해 확산",
-        "호주우체국, 고객 약 500만명 이름·연락처 등 개인정보 유출",
-        "사이버 공격 표적 된 제조업…AI 해킹 막을 수 있나",
-        "과학영재학교 학생이 교내 서버 해킹…정보 유출",
-        "카드사마저 뚫렸다…금융권 전방위 해킹에 '비상'",
-        "Hackers flood GitHub with fake Windows apps to spread infostealers",
-        "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
-        "Farm equipment giant AGCO reports business and manufacturing disruption after cyberattack",
-        "HashiCorp Restricts Software Releases Following Cyberattack",
-        "Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft",
-        "한국예탁결제원도 해킹…일부 주주 주소 정보 유출",
-        "예탁결제원도 해킹 정황...일부 주주 주소정보 유출 조사",
-        "한국예탁결제원도 해킹에 뚫려…일부 주주 개인정보 유출",
-        "증권사 넘어 예탁원까지…해킹에 주주 주소 유출 정황",
-        "예탁결제원도 해킹 공격 받아…일부 개인정보 유출 정황",
-        "예탁결제원도 해킹 공격…“주소 등 개인정보 유출”",
-        "예탁결제원도 해킹 … 개인주주 주소 유출 정황",
-        "NHN클라우드 해킹 여파 확산…페이코 개인·가맹점회원 약 606만명 개인정보 유출",
-        "NHN 해킹 도미노…페이코 606만명 개인정보까지 뚫렸다",
-        "페이코, 606만명 개인정보 유출…생년월일·주소 등 포함",
-        "경찰, NH투자증권·삼성증권 ‘개인정보 유출’ 내사",
-        "“2만1856명 개인정보 유출”…경찰, NH투자·삼성증권 해킹 내사 착수",
-        "증권가 잇단 개인정보 유출…경찰, NH투자·삼성증권 내사 착수",
-        "경찰, 삼성·NH투자증권 '개인정보 유출' 내사 착수",
-        "NH·삼성증권 해킹 피해 경찰 조사…개인정보 유출 경위 파악",
-        "Transnet port terminals operator invokes force majeure after cyberattack - News24",
-        "Transnet cyber attack shuts down five container terminals as ports crisis deepens",
-        "South Africa port operator declares Force Majeure after cyberattack",
-        "South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack",
-        "배달 주소까지 담겼다... 도어대시 해킹 유출 데이터에 이메일 2억7400만 개",
-        "해킹 조직 N0n, 쿠팡 계열 글로벌 명품 플랫폼 ‘파페치’ 정보 탈취 주장...관계기관 조사 필요",
-        "랜섬웨어 조직 ‘더 젠틀맨’, 코스닥 상장 이차전지 부품기업 해킹 주장...관계기관 조사 필요",
-        "New macOS malware hides remote access behind virtual display",
-        "Nestlé investigates cyberattack claimed by two hacking groups",
-        "Australia Post discloses data breach affecting 5 million customers"
-      ]
-    },
-    "image_credit": null,
-    "continuation_of_id": null,
-    "summary_3lines_en": null,
-    "investment_idea_en": null,
-    "noindex": false
-  },
-  {
     "id": 340131,
     "title_en": "[오늘의 신기술] 구글 양자 칩 오류 저감 기술 공개 및 중국 심해 탐사 로봇 기록 달성",
     "title_ko": "[오늘의 신기술] 구글 양자 칩 오류 저감 기술 공개 및 중국 심해 탐사 로봇 기록 달성",
@@ -1364,151 +1519,6 @@
         "Insider used Claude to copy Danish startup Float's code, Bloomberg says",
         "'Spotify for sport': Australian NBA champions back $12.5m start-up",
         "Space Mirror Startup Faces Criticism Before Next Year's Launch, Including Fears It Could End Astronomy"
-      ]
-    },
-    "image_credit": null,
-    "continuation_of_id": null,
-    "summary_3lines_en": null,
-    "investment_idea_en": null,
-    "noindex": false
-  },
-  {
-    "id": 340128,
-    "title_en": "[오늘의 AI 소식] 미국 NSA, AI 암호화 연구 규제 검토 및 주요 기업 연구 중단",
-    "title_ko": "[오늘의 AI 소식] 미국 NSA, AI 암호화 연구 규제 검토 및 주요 기업 연구 중단",
-    "summary_ko": "[미국 NSA, AI 암호화 연구 규제 검토 및 주요 기업 연구 중단]\n- 미국 국가안보기관(NSA)은 인공지능 모델이 암호화 시스템의 취약점을 찾아낼 수 있다는 우려에 따라 관련 연구에 대한 새로운 규제를 검토하고 있다.\n- 제안된 규제안에는 연구원들을 위한 특별 보안 허가 도입과 암호화 알고리즘의 취약점을 식별하는 기술에 대한 사용자 접근 제한이 포함됐다.\n- 구글과 오픈AI, 앤트로픽은 5일(토요일) 미국의 요구에 따라 관련 연구를 일부 중단했다고 밝혔다.\n- 구글은 11월부터, 앤트로픽은 10월부터 관련 연구 활동을 일시 중",
-    "url": "internal://ai_digest_20261209",
-    "source": "NewsFinal",
-    "category": "IT·과학",
-    "subcategory": "ai_digest_20261209",
-    "region": "global",
-    "country": "",
-    "country_flag": "",
-    "score": 39,
-    "created_at": "2026-12-09 05:05",
-    "countries": null,
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/ai_digest_20261209_pid2160321.jpg",
-    "view_count": 0,
-    "first_published_at": null,
-    "update_log": [
-      {
-        "timestamp": "2026-12-09 05:43",
-        "note": "최초 게시"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": {
-      "sources": [
-        {
-          "urls": [
-            "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823",
-            "https://www.fool.com/coverage/stock-market-today/2026/12/06/crypto-market-today-dec-6-crypto-rally-as-openai-and-anthropic-calm-crypto-security-fears/",
-            "https://www.balkanweb.com/reuters-nsa-shqyrton-kufizime-te-reja-per-kerkimet-e-inteligjences-artificiale-ne-kriptografi-google-dhe-openai-pezullojne-studimet/",
-            "https://www.protothema.gr/world/article/1922720/reuters-i-nsa-vazei-freno-stin-ereuna-gia-tin-kruptografisi-me-tehniti-noimosuni/",
-            "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/"
-          ],
-          "heading": "미국 NSA, AI 암호화 연구 규제 검토 및 주요 기업 연구 중단"
-        },
-        {
-          "urls": [
-            "https://thenextweb.com/news/fbi-ai-cyberattacks-artex-government-critical-infrastructure",
-            "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBOai1aT3dCZjBIWVdWY1NaVGNmS3M4TXZ4VnkzMlIwLWRzdVpCVTM0dTUtYXl2bU52dnhsbUxsX294TGc5ZkVlU3Rnb3lDdVlRemI1cExZTkUtbm8",
-            "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o",
-            "https://www.thehindubusinessline.com/info-tech/fbi-warns-ai-is-helping-hackers-automate-attacks-on-us-targets/article71783090.ece",
-            "https://timesofoman.com//article/179983-fbi-warns-ai-helping-hackers-automate-attacks-on-us-targets-after-series-of-breaches"
-          ],
-          "heading": "FBI, 자율형 AI 도구를 악용한 해킹 활동 경고"
-        },
-        {
-          "urls": [
-            "https://thenextweb.com/news/artex-hackers-china-cia-fbi-breaches-nyt",
-            "https://interestingengineering.com/military/nvidia-chips-train-chinese-satellite",
-            "https://www.gmanetwork.com/news/topstories/world/1011787/china-linked-hackers-behind-ai-powered-breaches-at-us-agencies-nyt-reports/story/"
-          ],
-          "heading": "중국계 해커 집단, AI 해킹 도구 아르텍스 활용해 미국 기관 침해"
-        },
-        {
-          "urls": [
-            "https://www.independent.co.uk/news/world/europe/mi6-russia-warning-ai-cyber-attacks-blaise-metreweli-b3097480.html",
-            "https://timesofoman.com//article/180002-act-now-on-ai-weapons-threat-warns-uk-spy-chief",
-            "https://www.dailymail.com/news/article-16347913/MI6-chief-warning-Britain-faces-blizzard-threats.html"
-          ],
-          "heading": "영국 MI6 국장, AI의 화학무기 개발 가속화 위험 경고"
-        },
-        {
-          "urls": [
-            "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVGZNT0xWU3V2Y2M1bGZ5SWJocmJGX3ZkT2ctdGNwSmFzMllOWHZzTkZ4T1MtMDRkSHN3dGJKQVJZLTdfUHA2U29leDJOaV94M2hMU1BHTWdmLWI2cVI4T19IaTd3S1UycUZmMnVka2c1ejVpMlNYR1R0ZnJMRzk2RlFWdFJVSTdoTGZnbjB5MjRldVJ3N0syV2pUUDdwWXRSaklQQkJHbHpfZUVBVmtDMF84em1uMXJ5NXBpYjg2dlVaZw",
-            "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBOai1aT3dCZjBIWVdWY1NaVGNmS3M4TXZ4VnkzMlIwLWRzdVpCVTM0dTUtYXl2bU52dnhsbUxsX294TGc5ZkVlU3Rnb3lDdVlRemI1cExZTkUtbm8",
-            "https://www.independent.co.uk/news/uk/politics/jonathan-reynolds-andy-burnham-mps-mi6-government-b3097518.html",
-            "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o"
-          ],
-          "heading": "영국 비즈니스 장관, 인공지능 신규 규제 법안 제정 거부"
-        }
-      ],
-      "used_titles": [
-        "Crypto Market Today, Dec. 6: Crypto Rally as OpenAI and Anthropic Calm Crypto Security Fears",
-        "\"Reuters\": NSA shqyrton kufizime të reja për kërkimet e inteligjencës artificiale në kriptografi! Google dhe OpenAI pezullojnë studimet",
-        "NSA weighs restrictions on AI-powered cryptography research as Google, OpenAI and Anthropic pause work: Reuters",
-        "Reuters: Η NSA βάζει φρένο στην έρευνα για την κρυπτογράφηση με τεχνητή νοημοσύνη - Στο στόχαστρο OpenAI, Google και Anthropic",
-        "NSA weighing restrictions on AI-powered cryptography work",
-        "Google, Amazon i OpenAI ostrzegają. Branża reklamowa musi przygotować się na rewolucję kwantową",
-        "Anthropic investor Jaan Tallinn tells the BBC AI training should pause",
-        "Anthropic ja OpenAI lubavad küberriski tõttu kiirendada krüpteerimise uuendamist",
-        "OpenAI și Anthropic anunță că-și intensifică eforturile pentru a preveni atacurile asupra criptografiei",
-        "OpenAI e a Anthropic aceleram esforços para prevenir ataques à criptografia após alerta",
-        "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
-        "OpenAI and Anthropic refuse to halt AI advances despite encryption warnings",
-        "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
-        "OpenAI and Anthropic report cryptographic weaknesses. Did the NSA know first?",
-        "Anthropic and OpenAI models find flaws in online data protection",
-        "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
-        "OpenAI dhe Anthropic identifikojnë dobësit në sistemet e enkriptimit të internetit",
-        "OpenAI dhe Anthropic zbulojnë dobësi në sistemet e enkriptimit, NSA ngre alarmin për sigurinë kibernetike",
-        "Az OpenAI és az Anthropic szerint az ő felfedezéseik miatt adott ki pár napja figyelmeztetést az USA Nemzetbiztonsági Ügynöksége",
-        "OpenAI, Anthropic working to prevent cryptography attacks",
-        "OpenAI und Anthropic: KI fand Schwächen in Internet-Verschlüsselung",
-        "OpenAI and Anthropic Say Their AI Found Weaknesses in Internet Encryption",
-        "Künstliche Intelligenz: Anthropic und OpenAI schlagen Verschlüsselungs-Alarm - der Bitcoin bricht ein",
-        "Η Anthropic και η OpenAI ανακοίνωσαν ότι υψώνουν άμεσα τείχη ασφαλείας απέναντι στις επιθέσεις στα συστήματα κρυπτογράφησης",
-        "OpenAI og Anthropic fant svakheter i krypteringen som beskytter nettjenester",
-        "OpenAI, Anthropic advance quantum migration",
-        "AI models from Anthropic, OpenAI found weaknesses in some ways data is protected online",
-        "Tietoturva | Anthropic ja OpenAI kehottavat: Siirtykää nopeasti kvantti­turvalliseen salaukseen",
-        "Anthropic and OpenAI speed up plans for new security to 2027 'from several years out' while restricting access to cryptographic research",
-        "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online",
-        "OpenAI e Anthropic reforçam IA e antecipam mudança na segurança digital",
-        "OpenAI, Anthropic say their AI models found weaknesses in internet cryptography as Binance, River move coins",
-        "OpenAI e Anthropic intensificam esforços contra ataques à criptografia",
-        "Regele Charles a reunit șefii OpenAI, Google și Nvidia. Cele 10 reguli propuse pentru inteligența artificială",
-        "OpenAI et Anthropic disent avoir identifié des «faiblesses» dans la cryptographie, sans «menace immédiate»",
-        "Anthropic's research sparks crypto's quantum security fears - Is 2027 a wake-up call?",
-        "Μεταξύ πανικού και σιωπής: OpenAI, Anthropic και ΗΠΑ «τρέχουν» να θωρακίσουν την κρυπτογράφηση απέναντι στην τεχνητή νοημοσύνη",
-        "OpenAI and Anthropic found 'weaknesses' in internet cryptography",
-        "OpenAI a Anthropic posilují ochranu AI. Chtějí zabránit prolomení internetového šifrování",
-        "Anthropic and OpenAI Just Revealed What Spooked the NSA",
-        "Kryptografie: OpenAI und Anthropic verschärfen Vorkehrungen",
-        "OpenAI and Anthropic confirm their models found weaknesses in the internet's encryption",
-        "Κοινή ανακοίνωση Anthropic και OpenAI: Επιχειρούν να βάλουν «φρένο» στη χρήση της τεχνητής νοημοσύνης για κυβερνοεπιθέσεις",
-        "OpenAI e Anthropic detetam falhas na criptografia que protege a Internet",
-        "OpenAI, Anthropic speed up efforts to prevent cryptography attacks",
-        "Anthropic and OpenAI Say AI-Found Flaws 'Aren't an Immediate Threat to the Public'",
-        "Anthropic și OpenAI își schimbă „agresiv\" sistemele pentru a face față provocărilor AI pentru securitatea online",
-        "Business secretary warns against laws to slow AI development - BBC",
-        "FBI warns hackers are using AI agents against government and infrastructure",
-        "Business secretary warns against laws to slow AI development",
-        "FBI warns AI is helping hackers automate attacks on US targets",
-        "FBI warns AI helping hackers automate attacks on US targets, after series of breaches",
-        "MI6 chief warns year of peril ahead with 'catastrophic risk' AI will develop chemical and biological weapons and attack critical infrastructure",
-        "UK business secretary rejects calls for new law to regulate AI - The Guardian",
-        "UK cannot pass a law to make AI risks go away, Business Secretary says",
-        "China-linked hackers used AI tool Artex to breach US agencies, NYT reports",
-        "China used 16 NVIDIA A800 GPUs to train satellite AI that Iran used to monitor US bases",
-        "China-linked hackers behind AI-powered breaches at US agencies, NYT reports",
-        "MI6 chief warns of 'catastrophic risk' of AI developing chemical weapons and accuses Russia of sabotage",
-        "'Act now' on AI weapons threat, warns UK spy chief"
       ]
     },
     "image_credit": null,
