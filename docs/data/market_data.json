@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 10:56",
+  "updated_at": "2026-12-08 11:06",
   "indices": [
     {
       "name": "S&P 500",
@@ -25,15 +25,15 @@
     {
       "name": "코스피",
       "symbol": "^KS11",
-      "price": 5181.82,
-      "change_pct": -1.14,
+      "price": 5212.01,
+      "change_pct": -0.56,
       "up": false
     },
     {
       "name": "코스닥",
       "symbol": "^KQ11",
-      "price": 697.29,
-      "change_pct": -1.98,
+      "price": 702.56,
+      "change_pct": -1.24,
       "up": false
     },
     {
@@ -88,8 +88,8 @@
     {
       "name": "USD/ZAR",
       "symbol": "USDZAR=X",
-      "price": 17.39,
-      "change_pct": -0.03,
+      "price": 17.4,
+      "change_pct": -0.0,
       "up": false
     }
   ],
@@ -121,15 +121,15 @@
       {
         "name": "코스피",
         "symbol": "^KS11",
-        "price": 5181.82,
-        "change_pct": -1.14,
+        "price": 5212.01,
+        "change_pct": -0.56,
         "up": false
       },
       {
         "name": "코스닥",
         "symbol": "^KQ11",
-        "price": 697.29,
-        "change_pct": -1.98,
+        "price": 702.56,
+        "change_pct": -1.24,
         "up": false
       }
     ],
@@ -188,8 +188,8 @@
       {
         "name": "USD/ZAR",
         "symbol": "USDZAR=X",
-        "price": 17.39,
-        "change_pct": -0.03,
+        "price": 17.4,
+        "change_pct": -0.0,
         "up": false
       }
     ]
@@ -199,14 +199,14 @@
       "name": "Aneka Tambang Tbk",
       "symbol": "ANTM.JK",
       "price": 2800.0,
-      "change_pct": 1.08,
+      "change_pct": 0.0,
       "up": true
     },
     "ACB": {
       "name": "Asia Commercial Joint Stock Bank",
       "symbol": "ACB.VN",
       "price": 20100.0,
-      "change_pct": 1.26,
+      "change_pct": 0.0,
       "up": true
     }
   }
