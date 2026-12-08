@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 12:46",
+  "updated_at": "2026-12-08 13:55",
   "indices": [
     {
       "name": "S&P 500",
@@ -18,23 +18,23 @@
     {
       "name": "다우존스",
       "symbol": "^DJI",
-      "price": 50420.61,
+      "price": 50420.6,
       "change_pct": -1.44,
       "up": false
     },
     {
       "name": "코스피",
       "symbol": "^KS11",
-      "price": 5250.4,
-      "change_pct": 0.17,
+      "price": 5275.05,
+      "change_pct": 0.64,
       "up": true
     },
     {
       "name": "코스닥",
       "symbol": "^KQ11",
-      "price": 710.08,
-      "change_pct": -0.18,
-      "up": false
+      "price": 716.88,
+      "change_pct": 0.77,
+      "up": true
     },
     {
       "name": "JSE (남아공)",
@@ -53,15 +53,15 @@
     {
       "name": "SET (태국)",
       "symbol": "^SET.BK",
-      "price": 1459.57,
-      "change_pct": -0.52,
+      "price": 1459.92,
+      "change_pct": -0.5,
       "up": false
     },
     {
       "name": "IDX (인도네시아)",
       "symbol": "^JKSE",
-      "price": 5375.29,
-      "change_pct": 0.32,
+      "price": 5363.96,
+      "change_pct": 0.11,
       "up": true
     },
     {
@@ -112,7 +112,7 @@
       {
         "name": "다우존스",
         "symbol": "^DJI",
-        "price": 50420.61,
+        "price": 50420.6,
         "change_pct": -1.44,
         "up": false
       }
@@ -121,16 +121,16 @@
       {
         "name": "코스피",
         "symbol": "^KS11",
-        "price": 5250.4,
-        "change_pct": 0.17,
+        "price": 5275.05,
+        "change_pct": 0.64,
         "up": true
       },
       {
         "name": "코스닥",
         "symbol": "^KQ11",
-        "price": 710.08,
-        "change_pct": -0.18,
-        "up": false
+        "price": 716.88,
+        "change_pct": 0.77,
+        "up": true
       }
     ],
     "frontier": [
@@ -151,15 +151,15 @@
       {
         "name": "SET (태국)",
         "symbol": "^SET.BK",
-        "price": 1459.57,
-        "change_pct": -0.52,
+        "price": 1459.92,
+        "change_pct": -0.5,
         "up": false
       },
       {
         "name": "IDX (인도네시아)",
         "symbol": "^JKSE",
-        "price": 5375.29,
-        "change_pct": 0.32,
+        "price": 5363.96,
+        "change_pct": 0.11,
         "up": true
       },
       {
