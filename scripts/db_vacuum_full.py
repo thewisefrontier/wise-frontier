@@ -6,7 +6,7 @@
 PC에서 도는 이유: 디스크 사용률(AIVEN_API_TOKEN, .env)과 Actions 실행 여부(gh)를 봐야 해서.
 
 안전장치(rules/aiven-db.md):
-- Actions 작업이 하나라도 돌면 기다리고, 잠금은 5초 안에 못 얻으면 포기 후 재시도 → 파이프라인을 줄 세우지 않음.
+- Actions 작업이 돌면 최대 10분 기다리고, 잠금은 5초 안에 못 얻으면 포기 후 재시도 → 파이프라인을 줄 세우지 않음.
 - 디스크 여유가 테이블 크기의 2배 미만이면 그 테이블은 건너뜀. 테이블마다 wait_wal_drain()으로 WAL 배출 대기.
 - articles는 본문 검색 색인 재생성이 필요해 여기서 다루지 않음(사용자 승인 별도).
 수동 실행: python scripts/db_vacuum_full.py [테이블 ...]
@@ -27,7 +27,9 @@ from db_write_guard import aiven_disk_percent, wait_wal_drain  # noqa: E402
 
 GH = r"C:\Program Files\GitHub CLI\gh.exe"
 DISK_MB = 1024
-TABLES = sys.argv[1:] or ["rss_raw_queue", "article_revisions", "raw_candidates"]
+# 2026-12-09: rss_raw_queue는 재정리(55→42MB) 하루 만에 56MB로 복귀 — 매일 수만 행을 넣고 지우는 테이블(raw_candidates 포함)은
+# 부푼 크기가 평형 상태라 재정리 효과가 없다. 천천히 쌓이는 수정 이력만 대상(31→19MB, 1초).
+TABLES = sys.argv[1:] or ["article_revisions"]
 
 
 def busy():
@@ -53,8 +55,10 @@ def main():
         if disk is None or (100 - disk) / 100 * DISK_MB < 2 * before:
             print(f"{t}: 건너뜀 — 디스크 {disk}%, 테이블 {before}MB(여유 2배 미만이거나 확인 불가)", flush=True)
             continue
-        for _ in range(120):  # 최대 약 2시간
-            b = busy()
+        for i in range(120):  # 최대 약 2시간
+            b = busy() if i < 10 else None
+            # 2026-12-08 첫 실행: 밤에도 Actions 작업이 거의 쉬지 않아 2시간 내내 대기만 하다 포기했다. 재정리 자체는
+            # 수 초(rss_raw_queue 55MB 3초)라 10분 기다린 뒤엔 잠금 5초 제한만 믿고 진행한다.
             if b:
                 print(f"  {t}: 작업 실행 중 {b} — 60초 대기", flush=True)
                 time.sleep(60)
