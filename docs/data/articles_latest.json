@@ -1,5 +1,242 @@
 [
   {
+    "id": 340148,
+    "title_en": "[글로벌 마켓 동향] 뉴욕증시 상승 마감 속 유럽 혼조",
+    "title_ko": "[글로벌 마켓 동향] 뉴욕증시 상승 마감 속 유럽 혼조",
+    "summary_ko": "◆ 뉴욕증시\n뉴욕증시(NYSE)에서 다우존스 지수는 8일(현지시간) 50738.80으로 마감하며 전일 대비 0.63% 상승했다. S&P500 지수는 7257.08을 기록하며 전일 대비 0.48% 올랐다.\n\n미국 증시는 월스트리트의 새로운 23시간 거래 체제 도입과 관련된 소식 속에서 거래를 마쳤다.\n\n◆ 주요국 증시\n같은 날 앞서 유럽 증시에서는 하락세가 우세했다. 프랑스 CAC40 지수(유로넥스트 파리)는 8310.46으로 마감해 전일 대비 0.43% 내렸다.\n\n범유럽 지수인 유로존 유로스톡스50은 6173.87을 기록하며 전일 ",
+    "url": "internal://frontier_markets_2026-12-08",
+    "source": "NewsFinal",
+    "category": "경제",
+    "subcategory": "글로벌마켓동향",
+    "region": "global",
+    "country": "",
+    "country_flag": "🌍",
+    "score": 1,
+    "created_at": "2026-12-09 07:27",
+    "countries": [
+      "미국",
+      "나이지리아",
+      "이집트",
+      "남아공"
+    ],
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/frontier_markets_2026_12_08_pid2779146.jpg",
+    "view_count": 0,
+    "first_published_at": "2026-12-09T07:27:00",
+    "update_log": [
+      {
+        "timestamp": "2026-12-09 07:27",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": {
+      "currencies": [
+        {
+          "pct": 0.7391,
+          "name": "나이라",
+          "prev": 1352.999977168746,
+          "price": 1363.0,
+          "change": 10.000022831254,
+          "volume": 0,
+          "country": "나이지리아",
+          "day_low": 1352.0,
+          "currency": "NGN",
+          "day_high": 1370.0,
+          "exchange": "",
+          "long_name": "USD/NGN",
+          "exchange_name": "CCY",
+          "fifty_two_week_low": 1318.85,
+          "fifty_two_week_high": 1461.04
+        },
+        {
+          "pct": -0.1854,
+          "name": "파운드",
+          "prev": 53.95002334327844,
+          "price": 53.85,
+          "change": -0.10002334327843698,
+          "volume": 0,
+          "country": "이집트",
+          "day_low": 53.85,
+          "currency": "EGP",
+          "day_high": 54.21,
+          "exchange": "",
+          "long_name": "USD/EGP",
+          "exchange_name": "CCY",
+          "fifty_two_week_low": 46.4838,
+          "fifty_two_week_high": 56.32
+        },
+        {
+          "pct": 0.0947,
+          "name": "리라",
+          "prev": 51.01888511579534,
+          "price": 51.0672,
+          "change": 0.04831488420465746,
+          "volume": 0,
+          "country": "튀르키예",
+          "day_low": 50.8643,
+          "currency": "TRY",
+          "day_high": 51.0705,
+          "exchange": "",
+          "long_name": "USD/TRY",
+          "exchange_name": "CCY",
+          "fifty_two_week_low": 42.4667,
+          "fifty_two_week_high": 51.0705
+        }
+      ],
+      "major_indices": [
+        {
+          "pct": 0.631,
+          "name": "다우존스",
+          "prev": 50420.64572547227,
+          "price": 50738.8,
+          "change": 318.1542745277329,
+          "volume": 539156618,
+          "country": "미국",
+          "day_low": 50262.12,
+          "currency": "USD",
+          "day_high": 50771.34,
+          "exchange": "뉴욕증시",
+          "long_name": "Dow Jones Industrial Average",
+          "exchange_name": "DJI",
+          "fifty_two_week_low": 45057.28,
+          "fifty_two_week_high": 54744.33
+        },
+        {
+          "pct": 0.478,
+          "name": "S&P500",
+          "prev": 7222.556181452656,
+          "price": 7257.08,
+          "change": 34.52381854734358,
+          "volume": 3050025000,
+          "country": "미국",
+          "day_low": 7204.89,
+          "currency": "USD",
+          "day_high": 7270.1,
+          "exchange": "뉴욕증시",
+          "long_name": "S&P 500",
+          "exchange_name": "SNP",
+          "fifty_two_week_low": 6316.91,
+          "fifty_two_week_high": 7844.52
+        },
+        {
+          "pct": -0.435,
+          "name": "CAC40",
+          "prev": 8346.768442725855,
+          "price": 8310.46,
+          "change": -36.30844272585637,
+          "volume": 0,
+          "country": "프랑스",
+          "day_low": 8307.9,
+          "currency": "EUR",
+          "day_high": 8406.46,
+          "exchange": "유로넥스트 파리",
+          "long_name": "CAC 40",
+          "exchange_name": "Paris",
+          "fifty_two_week_low": 7505.27,
+          "fifty_two_week_high": 8755.03
+        },
+        {
+          "pct": -0.235,
+          "name": "유로스톡스50",
+          "prev": 6188.412770009522,
+          "price": 6173.87,
+          "change": -14.542770009522428,
+          "volume": null,
+          "country": "유로존",
+          "day_low": 6164.96,
+          "currency": "",
+          "day_high": 6246.34,
+          "exchange": "범유럽 지수(특정 거래소 없음)",
+          "long_name": "EURO STOXX 50 I",
+          "exchange_name": "Zurich",
+          "fifty_two_week_low": 5376.81,
+          "fifty_two_week_high": 6577.2
+        }
+      ],
+      "frontier_indices": [
+        {
+          "pct": -0.185,
+          "name": "EGX30",
+          "prev": 51325.05134498823,
+          "price": 51230.1,
+          "change": -94.95134498822881,
+          "volume": 177559000,
+          "country": "이집트",
+          "day_low": 51053.1,
+          "currency": "EGP",
+          "day_high": 51532.3,
+          "exchange": "이집트증권거래소(EGX)",
+          "long_name": "EGX 30 Price Return Index",
+          "exchange_name": "EGX",
+          "fifty_two_week_low": 51053.1,
+          "fifty_two_week_high": 51532.3
+        },
+        {
+          "pct": 0.029,
+          "name": "Top40",
+          "prev": 6319.0774675344155,
+          "price": 6320.91,
+          "change": 1.832532465584336,
+          "volume": 0,
+          "country": "남아공",
+          "day_low": 6282.17,
+          "currency": "USD",
+          "day_high": 6383.24,
+          "exchange": "요하네스버그증권거래소(JSE)",
+          "long_name": "Top 40 USD Net TRI Index",
+          "exchange_name": "Johannesburg",
+          "fifty_two_week_low": 5835.18,
+          "fifty_two_week_high": 8184.71
+        }
+      ]
+    },
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": false
+  },
+  {
+    "id": 340149,
+    "title_en": "[종목 동향] 엔비디아 주가 0.77% 하락…청문회 앞둔 불확실성",
+    "title_ko": "[종목 동향] 엔비디아 주가 0.77% 하락…청문회 앞둔 불확실성",
+    "summary_ko": "◆ 주가 동향 나스닥에서 엔비디아(NVDA) 주가는 8일(현지시간) 최고경영자(CEO) 젠슨 황의 비공개 청문회를 앞두고 23시간 미국 거래가 시작되면서 하락세를 기록했다. 포브스 등 외신은 투자자들이 추가적인 악재에 대비해야 한다고 보도했다.\n\n경영진을 둘러싼 혼란과 규제 리스크가 복합적으로 작용했다. ◆ 주요 지표 엔비디아 주가는 전일 대비 0.77% 내린 129.86달러에 거래를 마감했다.\n\n당일 거래 범위는 최저 128.75달러에서 최고 132.93달러 사이를 기록했다. 52주 최고가는 243.37달러이며 최저가는 124.5",
+    "url": "internal://stock_news_2026-12-08",
+    "source": "NewsFinal",
+    "category": "금융",
+    "subcategory": "종목동향",
+    "region": "global",
+    "country": "미국",
+    "country_flag": "🇺🇸",
+    "score": 1,
+    "created_at": "2026-12-09 07:27",
+    "countries": [
+      "미국"
+    ],
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/stock_news_2026_12_08_pid3972323.jpg",
+    "view_count": 0,
+    "first_published_at": "2026-12-09T07:27:00",
+    "update_log": [
+      {
+        "timestamp": "2026-12-09 07:27",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": null,
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": false
+  },
+  {
     "id": 340147,
     "title_en": "[국제금값] 금 온스당 3783달러…하락",
     "title_ko": "[국제금값] 금 온스당 3783달러…하락",
@@ -3113,62 +3350,6 @@
     "noindex": false
   },
   {
-    "id": 339771,
-    "title_en": "[국제금값] 금 온스당 3805달러…연준 금리 인상 우려 속 상승",
-    "title_ko": "[국제금값] 금 온스당 3805달러…연준 금리 인상 우려 속 상승",
-    "summary_ko": "국제 금값이 7일(현지시간) 상승했다. 시장 집계에 따르면 뉴욕 시장에서 금 선물은 온스당 3805.20달러에 거래를 마쳤다. 전일 종가(3783.30달러) 대비 0.58% 상승했으며, 상승폭은 21.90달러를 기록했다.\n\n이날 장중 가격은 최저 3771.70달러에서 최고 3847.80달러 사이에서 움직였다. 최근 5거래일 동안의 흐름을 보면, 1일 종가 3627.70달러 대비 4.89% 상승한 것으로 나타났다. 아울러 현재 가격은 52주 고점 5586.20달러 대비 31.88% 낮은 수준에 위치해 있다.\n\n외신 보도들에 따르면 이",
-    "url": "internal://gold_price_2026-12-07",
-    "source": "NewsFinal",
-    "category": "경제",
-    "subcategory": "국제금값",
-    "region": "글로벌",
-    "country": "국제",
-    "country_flag": "🪙",
-    "score": 1,
-    "created_at": "2026-12-08 07:07",
-    "countries": [
-      "미국"
-    ],
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/gold_2026_12_07_pid7343924.jpg",
-    "view_count": 0,
-    "first_published_at": "2026-12-08T07:07:00",
-    "update_log": [
-      {
-        "timestamp": "2026-12-08 07:07",
-        "note": "최초 게시"
-      },
-      {
-        "timestamp": "2026-12-08 09:12",
-        "note": "내용 업데이트"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": {
-      "pct": 0.578857136920279,
-      "date": "2026-12-07",
-      "prev": 3783.300048828125,
-      "price": 3805.199951171875,
-      "change": 21.89990234375,
-      "source": "시장 집계",
-      "day_low": 3771.699951171875,
-      "day_high": 3847.800048828125,
-      "high_52w": 5586.2,
-      "week_pct": 4.892907417623149,
-      "week_start": 3627.699951171875,
-      "from_high_pct": -31.882139000181247,
-      "week_start_date": "2026-12-01"
-    },
-    "image_credit": null,
-    "continuation_of_id": null,
-    "summary_3lines_en": null,
-    "investment_idea_en": null,
-    "noindex": false,
-    "updated_at": "2026-12-08 09:12"
-  },
-  {
     "id": 339786,
     "title_en": "아마존, 브라질 CCXP서 '더 보이즈' 프리퀄 '보우트 라이징' 및 '로드 하우스 2' 공개",
     "title_ko": "아마존, 브라질 CCXP서 '더 보이즈' 프리퀄 '보우트 라이징' 및 '로드 하우스 2' 공개",
@@ -3401,97 +3582,6 @@
     "is_travel": false,
     "source_published_at": null,
     "source_data": null,
-    "image_credit": null,
-    "continuation_of_id": null,
-    "summary_3lines_en": null,
-    "investment_idea_en": null,
-    "noindex": true
-  },
-  {
-    "id": 339776,
-    "title_en": "[종목 동향] 엔비디아 주가 5.7% 하락…청문회 논란 여파",
-    "title_ko": "[종목 동향] 엔비디아 주가 5.7% 하락…청문회 논란 여파",
-    "summary_ko": "◆ 주가 동향\n\n나스닥에서 엔비디아 주가는 7일(현지시간) 전 거래일 대비 5.72% 하락한 130.87달러로 마감했다. 미국 의회 청문회에서 나타난 최고경영자 젠슨 황의 답변 태도 논란과 비공개 청문회 녹취록 공개가 주가 하락을 이끌었다.\n\n엔비디아 최고경영자는 의회 비공개 청문회 조사 과정에서 수백 차례 기억나지 않거나 모른다고 답변했다. 해당 청문회 녹취록이 대중에 공개되면서 정치권과 시장의 비판이 거세졌고 불확실성이 커졌다.\n\n또한 통제 시스템에서 중대한 약점이 발견되면서 10-Q 분기 보고서 제출이 지연됐다. 미국 수출 통",
-    "url": "internal://stock_news_2026-12-07",
-    "source": "NewsFinal",
-    "category": "금융",
-    "subcategory": "종목동향",
-    "region": "global",
-    "country": "미국",
-    "country_flag": "🇺🇸",
-    "score": 1,
-    "created_at": "2026-12-08 07:27",
-    "countries": [
-      "미국"
-    ],
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/stock_news_2026_12_07_pid255116.jpg",
-    "view_count": 0,
-    "first_published_at": "2026-12-08T07:27:00",
-    "update_log": [
-      {
-        "timestamp": "2026-12-08 07:27",
-        "note": "최초 게시"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": null,
-    "image_credit": null,
-    "continuation_of_id": null,
-    "summary_3lines_en": null,
-    "investment_idea_en": null,
-    "noindex": false
-  },
-  {
-    "id": 339770,
-    "title_en": "[국제유가] WTI 배럴당 81달러…중동 공급 우려 속 혼조세 하락",
-    "title_ko": "[국제유가] WTI 배럴당 81달러…중동 공급 우려 속 혼조세 하락",
-    "summary_ko": "국제유가가 7일(현지시간) 하락했다. 시장 집계에 따르면 WTI 원유 선물은 뉴욕상업거래소(NYMEX)에서 배럴당 81.21달러에 거래를 마쳤으며, 전일 종가(83.15달러) 대비 2.33%(1.94달러) 내렸다.\n\n브렌트유 역시 전일 종가(91.63달러) 대비 2.38%(2.18달러) 하락한 배럴당 89.45달러로 장을 마감했다.\n\n이번 유가 하락은 혼조세를 보이는 공급 전망과 함께 중동 지역의 지정학적 공급 우려를 트레이더들이 저울질하면서 나타난 결과다. 호르무즈 해협이 여전히 차단된 상태임에도 불구하고 원유 가격은 변동성이 큰",
-    "url": "internal://oil_price_2026-12-07",
-    "source": "NewsFinal",
-    "category": "경제",
-    "subcategory": "국제유가",
-    "region": "글로벌",
-    "country": "국제",
-    "country_flag": "🛢️",
-    "score": 1,
-    "created_at": "2026-12-08 07:07",
-    "countries": [
-      "미국",
-      "사우디아라비아",
-      "러시아"
-    ],
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/oil_2026_12_07_pid7043480.jpg",
-    "view_count": 0,
-    "first_published_at": "2026-12-08T07:07:00",
-    "update_log": [
-      {
-        "timestamp": "2026-12-08 07:07",
-        "note": "최초 게시"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": {
-      "wti": {
-        "pct": -2.333134684639931,
-        "prev": 83.1500015258789,
-        "price": 81.21,
-        "change": -1.9400015258789125
-      },
-      "date": "2026-12-07",
-      "brent": {
-        "pct": -2.37913054541388,
-        "prev": 91.62999725341797,
-        "price": 89.45,
-        "change": -2.179997253417966
-      },
-      "source": "Yahoo Finance"
-    },
     "image_credit": null,
     "continuation_of_id": null,
     "summary_3lines_en": null,
