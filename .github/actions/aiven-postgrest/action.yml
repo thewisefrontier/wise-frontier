@@ -53,9 +53,12 @@ runs:
         cp "$BIN_DIR/postgrest" "$RUNNER_TEMP/postgrest"
         # Supabase와 같은 동작: 응답 행 상한 1000, public 스키마.
         # 익명 역할도 접속 계정으로 둔다 — 이 프로세스는 127.0.0.1에서만 열린다.
+        # 2026-12-08 연결 15/17 경고: 스키마 변경 알림용 LISTEN 연결이 풀과 별도로 1개씩 상주했다.
+        # 일회성 작업이라 스키마 재적재가 필요 없음 → 꺼서 작업당 연결 1개 절약.
         ROLE=$(python3 -c "import os,urllib.parse as u;print(u.urlparse(os.environ['PGRST_DB_URI']).username)")
         PGRST_DB_SCHEMAS=public PGRST_DB_ANON_ROLE="$ROLE" PGRST_DB_MAX_ROWS=1000 \
         PGRST_SERVER_HOST=127.0.0.1 PGRST_SERVER_PORT=3000 PGRST_DB_POOL_ACQUISITION_TIMEOUT=30 \
+        PGRST_DB_CHANNEL_ENABLED=false \
           nohup "$RUNNER_TEMP/postgrest" > "$RUNNER_TEMP/postgrest.log" 2>&1 &
         command -v nginx >/dev/null || sudo apt-get install -y -qq nginx >/dev/null
         sudo tee /etc/nginx/conf.d/pgrst.conf >/dev/null <<'NGINX'
