@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 10:56",
+  "updated_at": "2026-12-09 11:06",
   "indices": [
     {
       "name": "S&P 500",
@@ -25,15 +25,15 @@
     {
       "name": "코스피",
       "symbol": "^KS11",
-      "price": 5266.02,
-      "change_pct": 0.81,
+      "price": 5273.52,
+      "change_pct": 0.95,
       "up": true
     },
     {
       "name": "코스닥",
       "symbol": "^KQ11",
-      "price": 729.83,
-      "change_pct": 3.19,
+      "price": 729.54,
+      "change_pct": 3.15,
       "up": true
     },
     {
@@ -61,15 +61,15 @@
       "name": "IDX (인도네시아)",
       "symbol": "^JKSE",
       "price": 5352.62,
-      "change_pct": -0.1,
-      "up": false
+      "change_pct": 0.0,
+      "up": true
     },
     {
       "name": "PSEi (필리핀)",
       "symbol": "PSEI.PS",
-      "price": 5610.58,
-      "change_pct": 0.04,
-      "up": true
+      "price": 5598.06,
+      "change_pct": -0.18,
+      "up": false
     },
     {
       "name": "USD/NGN",
@@ -121,15 +121,15 @@
       {
         "name": "코스피",
         "symbol": "^KS11",
-        "price": 5266.02,
-        "change_pct": 0.81,
+        "price": 5273.52,
+        "change_pct": 0.95,
         "up": true
       },
       {
         "name": "코스닥",
         "symbol": "^KQ11",
-        "price": 729.83,
-        "change_pct": 3.19,
+        "price": 729.54,
+        "change_pct": 3.15,
         "up": true
       }
     ],
@@ -159,15 +159,15 @@
         "name": "IDX (인도네시아)",
         "symbol": "^JKSE",
         "price": 5352.62,
-        "change_pct": -0.1,
-        "up": false
+        "change_pct": 0.0,
+        "up": true
       },
       {
         "name": "PSEi (필리핀)",
         "symbol": "PSEI.PS",
-        "price": 5610.58,
-        "change_pct": 0.04,
-        "up": true
+        "price": 5598.06,
+        "change_pct": -0.18,
+        "up": false
       }
     ],
     "fx": [
@@ -199,8 +199,8 @@
       "name": "Aneka Tambang Tbk",
       "symbol": "ANTM.JK",
       "price": 2760.0,
-      "change_pct": -1.43,
-      "up": false
+      "change_pct": 0.0,
+      "up": true
     },
     "ACB": {
       "name": "Asia Commercial Joint Stock Bank",
