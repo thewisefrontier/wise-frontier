@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 17:15",
+  "updated_at": "2026-12-09 17:42",
   "indices": [
     {
       "name": "S&P 500",
@@ -39,29 +39,29 @@
     {
       "name": "JSE (남아공)",
       "symbol": "^J203.JO",
-      "price": 110428.14,
-      "change_pct": -0.06,
+      "price": 110338.85,
+      "change_pct": -0.14,
       "up": false
     },
     {
       "name": "EGX30 (이집트)",
       "symbol": "^CASE30",
-      "price": 51229.9,
-      "change_pct": -0.0,
+      "price": 51109.5,
+      "change_pct": -0.24,
       "up": false
     },
     {
       "name": "SET (태국)",
       "symbol": "^SET.BK",
-      "price": 1456.91,
-      "change_pct": -0.73,
+      "price": 1454.89,
+      "change_pct": -0.86,
       "up": false
     },
     {
       "name": "IDX (인도네시아)",
       "symbol": "^JKSE",
-      "price": 5267.26,
-      "change_pct": -1.59,
+      "price": 5268.42,
+      "change_pct": -1.57,
       "up": false
     },
     {
@@ -88,8 +88,8 @@
     {
       "name": "USD/ZAR",
       "symbol": "USDZAR=X",
-      "price": 17.44,
-      "change_pct": 0.34,
+      "price": 17.43,
+      "change_pct": 0.24,
       "up": true
     }
   ],
@@ -137,29 +137,29 @@
       {
         "name": "JSE (남아공)",
         "symbol": "^J203.JO",
-        "price": 110428.14,
-        "change_pct": -0.06,
+        "price": 110338.85,
+        "change_pct": -0.14,
         "up": false
       },
       {
         "name": "EGX30 (이집트)",
         "symbol": "^CASE30",
-        "price": 51229.9,
-        "change_pct": -0.0,
+        "price": 51109.5,
+        "change_pct": -0.24,
         "up": false
       },
       {
         "name": "SET (태국)",
         "symbol": "^SET.BK",
-        "price": 1456.91,
-        "change_pct": -0.73,
+        "price": 1454.89,
+        "change_pct": -0.86,
         "up": false
       },
       {
         "name": "IDX (인도네시아)",
         "symbol": "^JKSE",
-        "price": 5267.26,
-        "change_pct": -1.59,
+        "price": 5268.42,
+        "change_pct": -1.57,
         "up": false
       },
       {
@@ -188,8 +188,8 @@
       {
         "name": "USD/ZAR",
         "symbol": "USDZAR=X",
-        "price": 17.44,
-        "change_pct": 0.34,
+        "price": 17.43,
+        "change_pct": 0.24,
         "up": true
       }
     ]
@@ -198,9 +198,9 @@
     "ANTM": {
       "name": "Aneka Tambang Tbk",
       "symbol": "ANTM.JK",
-      "price": 2770.0,
-      "change_pct": 0.36,
-      "up": true
+      "price": 2750.0,
+      "change_pct": -0.36,
+      "up": false
     },
     "ACB": {
       "name": "Asia Commercial Joint Stock Bank",
