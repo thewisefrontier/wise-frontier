@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 14:43",
+  "updated_at": "2026-12-09 15:16",
   "indices": [
     {
       "name": "S&P 500",
@@ -25,15 +25,15 @@
     {
       "name": "코스피",
       "symbol": "^KS11",
-      "price": 5252.12,
-      "change_pct": 0.54,
+      "price": 5253.62,
+      "change_pct": 0.57,
       "up": true
     },
     {
       "name": "코스닥",
       "symbol": "^KQ11",
-      "price": 722.95,
-      "change_pct": 2.22,
+      "price": 723.09,
+      "change_pct": 2.24,
       "up": true
     },
     {
@@ -53,8 +53,8 @@
     {
       "name": "SET (태국)",
       "symbol": "^SET.BK",
-      "price": 1457.61,
-      "change_pct": -0.68,
+      "price": 1456.72,
+      "change_pct": -0.74,
       "up": false
     },
     {
@@ -67,8 +67,8 @@
     {
       "name": "PSEi (필리핀)",
       "symbol": "PSEI.PS",
-      "price": 5559.0,
-      "change_pct": -0.88,
+      "price": 5563.31,
+      "change_pct": -0.8,
       "up": false
     },
     {
@@ -121,15 +121,15 @@
       {
         "name": "코스피",
         "symbol": "^KS11",
-        "price": 5252.12,
-        "change_pct": 0.54,
+        "price": 5253.62,
+        "change_pct": 0.57,
         "up": true
       },
       {
         "name": "코스닥",
         "symbol": "^KQ11",
-        "price": 722.95,
-        "change_pct": 2.22,
+        "price": 723.09,
+        "change_pct": 2.24,
         "up": true
       }
     ],
@@ -151,8 +151,8 @@
       {
         "name": "SET (태국)",
         "symbol": "^SET.BK",
-        "price": 1457.61,
-        "change_pct": -0.68,
+        "price": 1456.72,
+        "change_pct": -0.74,
         "up": false
       },
       {
@@ -165,8 +165,8 @@
       {
         "name": "PSEi (필리핀)",
         "symbol": "PSEI.PS",
-        "price": 5559.0,
-        "change_pct": -0.88,
+        "price": 5563.31,
+        "change_pct": -0.8,
         "up": false
       }
     ],
