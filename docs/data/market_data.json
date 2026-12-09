@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-10 04:57",
+  "updated_at": "2026-12-10 05:11",
   "indices": [
     {
       "name": "S&P 500",
       "symbol": "^GSPC",
-      "price": 7221.75,
-      "change_pct": -0.01,
+      "price": 7219.1,
+      "change_pct": -0.05,
       "up": false
     },
     {
       "name": "나스닥",
       "symbol": "^IXIC",
-      "price": 23957.39,
-      "change_pct": 0.55,
+      "price": 23930.84,
+      "change_pct": 0.44,
       "up": true
     },
     {
       "name": "다우존스",
       "symbol": "^DJI",
-      "price": 50507.78,
-      "change_pct": 0.17,
+      "price": 50514.38,
+      "change_pct": 0.19,
       "up": true
     },
     {
@@ -88,8 +88,8 @@
     {
       "name": "USD/ZAR",
       "symbol": "USDZAR=X",
-      "price": 17.36,
-      "change_pct": -0.17,
+      "price": 17.38,
+      "change_pct": -0.0,
       "up": false
     }
   ],
@@ -98,22 +98,22 @@
       {
         "name": "S&P 500",
         "symbol": "^GSPC",
-        "price": 7221.75,
-        "change_pct": -0.01,
+        "price": 7219.1,
+        "change_pct": -0.05,
         "up": false
       },
       {
         "name": "나스닥",
         "symbol": "^IXIC",
-        "price": 23957.39,
-        "change_pct": 0.55,
+        "price": 23930.84,
+        "change_pct": 0.44,
         "up": true
       },
       {
         "name": "다우존스",
         "symbol": "^DJI",
-        "price": 50507.78,
-        "change_pct": 0.17,
+        "price": 50514.38,
+        "change_pct": 0.19,
         "up": true
       }
     ],
@@ -188,8 +188,8 @@
       {
         "name": "USD/ZAR",
         "symbol": "USDZAR=X",
-        "price": 17.36,
-        "change_pct": -0.17,
+        "price": 17.38,
+        "change_pct": -0.0,
         "up": false
       }
     ]
