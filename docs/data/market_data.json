@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 18:56",
+  "updated_at": "2026-12-09 19:28",
   "indices": [
     {
       "name": "S&P 500",
@@ -39,15 +39,15 @@
     {
       "name": "JSE (남아공)",
       "symbol": "^J203.JO",
-      "price": 110593.59,
-      "change_pct": 0.09,
-      "up": true
+      "price": 110439.39,
+      "change_pct": -0.05,
+      "up": false
     },
     {
       "name": "EGX30 (이집트)",
       "symbol": "^CASE30",
-      "price": 50988.2,
-      "change_pct": -0.47,
+      "price": 50958.2,
+      "change_pct": -0.53,
       "up": false
     },
     {
@@ -89,7 +89,7 @@
       "name": "USD/ZAR",
       "symbol": "USDZAR=X",
       "price": 17.44,
-      "change_pct": 0.33,
+      "change_pct": 0.31,
       "up": true
     }
   ],
@@ -137,15 +137,15 @@
       {
         "name": "JSE (남아공)",
         "symbol": "^J203.JO",
-        "price": 110593.59,
-        "change_pct": 0.09,
-        "up": true
+        "price": 110439.39,
+        "change_pct": -0.05,
+        "up": false
       },
       {
         "name": "EGX30 (이집트)",
         "symbol": "^CASE30",
-        "price": 50988.2,
-        "change_pct": -0.47,
+        "price": 50958.2,
+        "change_pct": -0.53,
         "up": false
       },
       {
@@ -189,7 +189,7 @@
         "name": "USD/ZAR",
         "symbol": "USDZAR=X",
         "price": 17.44,
-        "change_pct": 0.33,
+        "change_pct": 0.31,
         "up": true
       }
     ]
