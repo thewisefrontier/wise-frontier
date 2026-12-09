@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 09:36",
+  "updated_at": "2026-12-09 09:41",
   "indices": [
     {
       "name": "S&P 500",
@@ -25,15 +25,15 @@
     {
       "name": "코스피",
       "symbol": "^KS11",
-      "price": 5276.1,
-      "change_pct": 1.0,
+      "price": 5279.12,
+      "change_pct": 1.06,
       "up": true
     },
     {
       "name": "코스닥",
       "symbol": "^KQ11",
-      "price": 718.51,
-      "change_pct": 1.59,
+      "price": 718.67,
+      "change_pct": 1.61,
       "up": true
     },
     {
@@ -74,8 +74,8 @@
     {
       "name": "USD/NGN",
       "symbol": "USDNGN=X",
-      "price": 1359.0,
-      "change_pct": 0.27,
+      "price": 1359.25,
+      "change_pct": 0.29,
       "up": true
     },
     {
@@ -121,15 +121,15 @@
       {
         "name": "코스피",
         "symbol": "^KS11",
-        "price": 5276.1,
-        "change_pct": 1.0,
+        "price": 5279.12,
+        "change_pct": 1.06,
         "up": true
       },
       {
         "name": "코스닥",
         "symbol": "^KQ11",
-        "price": 718.51,
-        "change_pct": 1.59,
+        "price": 718.67,
+        "change_pct": 1.61,
         "up": true
       }
     ],
@@ -174,8 +174,8 @@
       {
         "name": "USD/NGN",
         "symbol": "USDNGN=X",
-        "price": 1359.0,
-        "change_pct": 0.27,
+        "price": 1359.25,
+        "change_pct": 0.29,
         "up": true
       },
       {
