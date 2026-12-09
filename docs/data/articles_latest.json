@@ -1,5 +1,44 @@
 [
   {
+    "id": 340393,
+    "title_en": "동아시아 수도권, 영하권 추위와 약한 비 소식",
+    "title_ko": "동아시아 수도권, 영하권 추위와 약한 비 소식",
+    "summary_ko": "10일(현지시간) 동아시아 주요국 수도는 최저기온 영하 28도에서 최고기온 8도의 기온 분포를 보일 전망이다. 가장 더운 곳은 일본 도쿄로 최고기온 8도를 나타낼 것으로 보이며, 가장 선선한 곳은 몽골 울란바토르로 최저기온 영하 28도를 기록할 것으로 예상된다. 도쿄는 울란바토르보다 최고기온이 훨씬 높게 형성되는 대조를 보일 전망이다.\n\n일본과 중국에는 비 소식이 예고되어 있다. 일본 도쿄는 약한 비가 내릴 것으로 보이며, 강수확률은 100%, 강수량은 9.7mm를 기록할 것으로 예상된다. 자외선지수는 0.3으로 나타날 전망이며, ",
+    "url": "internal://weather_group_동아시아_today20261210",
+    "source": "NewsFinal",
+    "category": "날씨",
+    "subcategory": "weather_group_동아시아_today20261210",
+    "region": "east_asia",
+    "country": "동아시아",
+    "country_flag": "",
+    "score": 1,
+    "created_at": "2026-12-10 06:25",
+    "countries": [
+      "일본",
+      "중국",
+      "몽골"
+    ],
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/weather_20261210_pid61899_china.jpg",
+    "view_count": 0,
+    "first_published_at": "2026-12-10T06:25:00",
+    "update_log": [
+      {
+        "timestamp": "2026-12-10 06:25",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": null,
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": true
+  },
+  {
     "id": 340392,
     "title_en": "서울, 흐리고 비 내리는 궂은 날씨",
     "title_ko": "서울, 흐리고 비 내리는 궂은 날씨",
@@ -3432,81 +3471,5 @@
     "summary_3lines_en": null,
     "investment_idea_en": null,
     "noindex": false
-  },
-  {
-    "id": 340137,
-    "title_en": "동아시아, 영하 26도 혹한부터 이슬비까지…극과 극 날씨",
-    "title_ko": "동아시아, 영하 26도 혹한부터 이슬비까지…극과 극 날씨",
-    "summary_ko": "9일(현지시간) 동아시아 주요국 수도의 기온이 최저 -26°C에서 최고 12°C의 넓은 분포를 보일 것으로 예상된다. 이 가운데 가장 더운 곳은 최고기온 12°C, 최저기온 8°C를 나타내는 일본 도쿄인 반면, 가장 선선한 곳은 최저기온 -26°C, 최고기온 -18°C를 기록할 몽골 울란바토르로 파악될 전망이다. 도쿄는 울란바토르보다 최고기온이 30°C 높을 것으로 보인다.\n\n일본 도쿄는 강수확률 98% 속에 강수량 3.7mm의 이슬비가 내릴 것으로 예상되며, 자외선지수는 0.3을 보일 전망이다. 도쿄의 내일 최고기온은 8°C로 오",
-    "url": "internal://weather_group_동아시아_today20261209",
-    "source": "NewsFinal",
-    "category": "날씨",
-    "subcategory": "weather_group_동아시아_today20261209",
-    "region": "east_asia",
-    "country": "동아시아",
-    "country_flag": "",
-    "score": 1,
-    "created_at": "2026-12-09 06:25",
-    "countries": [
-      "일본",
-      "중국",
-      "몽골"
-    ],
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/weather_20261209_pid5377163_china.jpg",
-    "view_count": 0,
-    "first_published_at": "2026-12-09T06:25:00",
-    "update_log": [
-      {
-        "timestamp": "2026-12-09 06:25",
-        "note": "최초 게시"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": null,
-    "image_credit": null,
-    "continuation_of_id": null,
-    "summary_3lines_en": null,
-    "investment_idea_en": null,
-    "noindex": true
-  },
-  {
-    "id": 340136,
-    "title_en": "서울, 흐리고 비 내리는 하루…전국 5~14도",
-    "title_ko": "서울, 흐리고 비 내리는 하루…전국 5~14도",
-    "summary_ko": "9일 한국의 날씨는 전국이 대체로 흐린 가운데 서울을 비롯한 주요 지역에 비가 내릴 것으로 예상된다. 기상청에 따르면 전국적으로 강수확률이 높은 상태이며, 서울은 오전과 오후 모두 흐리고 비가 이어질 전망이다. 서울의 기온은 최저 5도에서 최고 8도를 기록할 것으로 보이며, 오전과 오후 모두 강수확률은 60%를 나타낼 것으로 예상된다.\n\n서울의 최대풍속은 14km/h 수준을 보일 것으로 보인다.\n\n서울 외 주요 지역에서도 비 소식이 이어질 전망이다. 부산은 최저 9도, 최고 11도를 보이고 오전과 오후 모두 비가 내리겠으며 강수확률",
-    "url": "internal://weather_한국_today20261209",
-    "source": "NewsFinal",
-    "category": "날씨",
-    "subcategory": "weather_한국_today20261209",
-    "region": "global",
-    "country": "한국",
-    "country_flag": "",
-    "score": 1,
-    "created_at": "2026-12-09 05:23",
-    "countries": [
-      "한국"
-    ],
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/weather_20261209_pid7507028_south_korea.jpg",
-    "view_count": 0,
-    "first_published_at": "2026-12-09T05:23:00",
-    "update_log": [
-      {
-        "timestamp": "2026-12-09 05:23",
-        "note": "최초 게시"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": null,
-    "image_credit": null,
-    "continuation_of_id": null,
-    "summary_3lines_en": null,
-    "investment_idea_en": null,
-    "noindex": true
   }
 ]
