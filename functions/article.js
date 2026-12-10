@@ -16,6 +16,7 @@
 import { publicUpdateLog } from '../docs/js/update-log-filter.js';
 import { imageCreditLabel } from '../docs/js/image-credit.js';
 import { esc } from '../docs/js/esc.js';
+import { isIndexableUrl } from '../docs/js/seo-index.js';
 import { relatedTimelineHtml } from '../docs/js/related-timeline.js';
 // 2026-10-20 Supabase 이탈 — Hyperdrive(env.HYPERDRIVE)로 Aiven을 직접 조회한다.
 import { db, fetchArticle, fetchRelated } from '../server/pgrest.js';
@@ -310,7 +311,8 @@ export async function onRequestGet(context) {
     resp.headers.set('cache-control', 'no-store');
     // 얇은/템플릿형/트렌드 구버전 — DB 트리거가 판정한 articles.noindex (2026-09-22).
     // 링크 따라가기(follow)는 허용해 내부 링크 흐름은 유지.
-    if (a.noindex) resp.headers.set('x-robots-tag', 'noindex, follow');
+    // 2026-12-10: 우리 코너가 아닌 자동 재작성 뉴스도 색인 제외(docs/js/seo-index.js).
+    if (a.noindex || !isIndexableUrl(a.url)) resp.headers.set('x-robots-tag', 'noindex, follow');
     return resp;
   } catch (e) {
     // ⚠️ 실사고(2026-08-16, GSC "Soft 404" 253건): 렌더링 단계 예외를 전부
