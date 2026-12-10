@@ -84,10 +84,10 @@ def main():
     m = re.search(r"hacking_digest_(\d{4})(\d{2})(\d{2})", td.article_url(aid))
     day = f"{int(m.group(2))}월 {int(m.group(3))}일" if m else "오늘"
     lim = td.room()
-    posts = [f"■ 오늘의 해킹 ({day}) — 사건 {len(secs)}건을 이어서 전합니다.\n\n{td.TAG}"]
+    posts = [f"■ 오늘의 해킹 ({day}) — 사건 {len(secs)}건을 이어서 전합니다.\n\n전체 기사: https://newsfinal.co.kr/article?id={aid}\n\n{td.TAG}"]  # 12/10 사용자 지시: 첫 글에만 기사 링크
     # 12/7부터 기사 자체가 스레드처럼 문단으로 쓰여(ai_digest.bullets_to_prose) 요약 Gemini 없이 기사 문장을 그대로 쓴다.
     posts += [td.frame(td.extend("", b, lim)) for h, b in secs]
-    assert all(len(p) <= td.LIMIT and "http" not in p for p in posts)
+    assert all(len(p) <= td.LIMIT for p in posts) and all("http" not in p for p in posts[1:])
     if "--dry" in sys.argv:  # 게시·상태 저장 없이 만들어진 글만 확인
         print(f"[dry] {len(posts)}개, 최대 {max(map(len, posts))}자\n\n" + "\n---\n".join(posts[:3]))
         return

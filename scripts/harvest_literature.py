@@ -243,6 +243,8 @@ def curated_works() -> dict:
 # 방법으로 영어 위키백과 연도별 소설 분류("Category:2025 novels" 및 하위 국가별 분류)를
 # 쓴다. 위키백과 문서가 생길 만큼 주목받은 작품이라 품질이 걸러져 있고 근거자료도 있다.
 # 이 목록은 JSON에 굳히지 않고 literature_writer.py가 실행 때마다 새로 가져간다.
+# 위키 문서명 괄호 꼬리표가 영상·음악물이면(예: "Empire of Death (Doctor Who episode)") 유형 속성이 빠져 있어도 책이 아니다
+NON_BOOK_TITLE = re.compile(r"\((?:[^)]* )?(?:episode|film|TV|television|miniseries|series|video game|album|song|musical|anime)\)", re.I)
 EXCLUDED_SUBCAT_WORDS = ("graphic novel", "comic", "manga", "light novel")
 
 
@@ -304,8 +306,8 @@ def build_records(sources: dict) -> list:
         if not ent:
             continue
         # 영화·TV시리즈·비디오게임·단편영화 + 라이트노벨(시리즈)·만화·그래픽노블(2026-12-06: 『쓰레기 용사』가 오늘의 책에 나옴)
-        excluded = {"Q11424", "Q5398426", "Q7889", "Q24862", "Q104213567", "Q747381", "Q8274", "Q21198342", "Q725377", "Q1004"}
-        if excluded & set(claim_values(ent, "P31")):
+        excluded = {"Q11424", "Q5398426", "Q7889", "Q24862", "Q104213567", "Q747381", "Q8274", "Q21198342", "Q725377", "Q1004", "Q21191270", "Q1983062"}  # +TV 에피소드(12/4 Doctor Who 에피소드 『Empire of Death』 사고)
+        if excluded & set(claim_values(ent, "P31")) or NON_BOOK_TITLE.search(sitelink(ent, "enwiki") or ""):
             continue
         kowiki, enwiki = sitelink(ent, "kowiki"), sitelink(ent, "enwiki")
         authors = claim_values(ent, "P50")
