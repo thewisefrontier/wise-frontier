@@ -245,8 +245,8 @@ def curated_works() -> dict:
 # 이 목록은 JSON에 굳히지 않고 literature_writer.py가 실행 때마다 새로 가져간다.
 # 위키 문서명 괄호 꼬리표가 영상·음악물이면(예: "Empire of Death (Doctor Who episode)") 유형 속성이 빠져 있어도 책이 아니다
 FAMOUS_POETRY_SITELINKS = 30
-# 사용자가 예로 든 한국 대표 시집(위키 언어판은 적지만 매우 유명): 오감도, 진달래꽃, 하늘과 바람과 별과 시
-FAMOUS_POETRY_QIDS = {"Q12607717", "Q16190220", "Q12607124"}
+# 사용자가 예로 든 한국 대표 시집(위키 언어판은 적지만 매우 유명): 오감도, 진달래꽃, 하늘과 바람과 별과 시, 님의 침묵, 서시
+FAMOUS_POETRY_QIDS = {"Q12607717", "Q16190220", "Q12607124", "Q12590761", "Q16163449", "Q65261836"}  # +님의 침묵(시·시집)·서시
 NON_BOOK_TITLE = re.compile(r"\((?:[^)]* )?(?:episode|film|TV|television|miniseries|series|video game|album|song|musical|anime)\)", re.I)
 EXCLUDED_SUBCAT_WORDS = ("graphic novel", "comic", "manga", "light novel")
 
