@@ -1,5 +1,110 @@
 [
   {
+    "id": 340887,
+    "title_en": "[국제금값] 금 온스당 3706달러…미 연준 금리 전망에 하락",
+    "title_ko": "[국제금값] 금 온스당 3706달러…미 연준 금리 전망에 하락",
+    "summary_ko": "국제 금값이 10일(현지시간) 하락했다. 뉴욕 시장에서 금 선물은 온스당 3705.80달러에 거래를 마쳤다. 시장 집계에 따르면 이는 전일 종가(3801.80달러) 대비 2.53% 하락, 하락폭 96.00달러를 기록한 수치다.\n\n최근 5거래일 동안 금 가격은 하락세를 나타냈다. 지난 4일 종가(3783.30달러) 대비 2.05% 하락했다. 이날 장중 범위는 최저 3702.90달러에서 최고 3867.10달러 사이를 오갔다.\n\n현재 가격은 52주 고점인 5586.20달러 대비 33.66% 낮은 수준에 위치한다.\n\n이날 금값 하락은 연방",
+    "url": "internal://gold_price_2026-12-10",
+    "source": "NewsFinal",
+    "category": "경제",
+    "subcategory": "국제금값",
+    "region": "글로벌",
+    "country": "국제",
+    "country_flag": "🪙",
+    "score": 1,
+    "created_at": "2026-12-11 07:07",
+    "countries": [
+      "미국"
+    ],
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/gold_2026_12_10_pid2512424.jpg",
+    "view_count": 0,
+    "first_published_at": "2026-12-11T07:07:00",
+    "update_log": [
+      {
+        "timestamp": "2026-12-11 07:07",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": {
+      "pct": -2.5251196477203277,
+      "date": "2026-12-10",
+      "prev": 3801.800048828125,
+      "price": 3705.800048828125,
+      "change": -96.0,
+      "source": "시장 집계",
+      "day_low": 3702.89990234375,
+      "day_high": 3867.10009765625,
+      "high_52w": 5586.2,
+      "week_pct": -2.04847617159008,
+      "week_start": 3783.300048828125,
+      "from_high_pct": -33.66152216483253,
+      "week_start_date": "2026-12-04"
+    },
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": false
+  },
+  {
+    "id": 340886,
+    "title_en": "[국제유가] WTI 배럴당 81달러…중동 긴장과 공급 과잉 우려",
+    "title_ko": "[국제유가] WTI 배럴당 81달러…중동 긴장과 공급 과잉 우려",
+    "summary_ko": "국제유가가 10일(현지시간) 하락했다. 시장 집계에 따르면 WTI 원유 선물은 뉴욕상업거래소(NYMEX)에서 배럴당 81.44달러에 거래를 마쳤으며, 전일 종가(82.01달러) 대비 0.70%(0.57달러) 내렸다.\n\n브렌트유 역시 소폭 하락세를 보였다. 브렌트유는 배럴당 89.66달러로 마감되었으며, 전일 종가(89.70달러) 대비 0.04%(0.04달러) 하락했다.\n\n이날 원유 시장은 중동 지역의 지정학적 긴장과 유조선 공격 소식이 전해졌으나, 글로벌 공급 과잉 우려가 이를 압도하면서 가격 하락을 이끌었다. 중동 지역의 리스크 ",
+    "url": "internal://oil_price_2026-12-10",
+    "source": "NewsFinal",
+    "category": "경제",
+    "subcategory": "국제유가",
+    "region": "글로벌",
+    "country": "국제",
+    "country_flag": "🛢️",
+    "score": 1,
+    "created_at": "2026-12-11 07:06",
+    "countries": [
+      "미국",
+      "사우디아라비아",
+      "러시아"
+    ],
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/oil_2026_12_10_pid3613522.jpg",
+    "view_count": 0,
+    "first_published_at": "2026-12-11T07:06:00",
+    "update_log": [
+      {
+        "timestamp": "2026-12-11 07:06",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": {
+      "wti": {
+        "pct": -0.695039777323277,
+        "prev": 82.01000213623047,
+        "price": 81.44,
+        "change": -0.570002136230471
+      },
+      "date": "2026-12-10",
+      "brent": {
+        "pct": -0.044589687405752705,
+        "prev": 89.69999694824219,
+        "price": 89.66,
+        "change": -0.03999694824219091
+      },
+      "source": "Yahoo Finance"
+    },
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": true
+  },
+  {
     "id": 340885,
     "title_en": "[가상자산 동향] 이더리움 2.88% 하락…양자 컴퓨터 취약성 우려 여전",
     "title_ko": "[가상자산 동향] 이더리움 2.88% 하락…양자 컴퓨터 취약성 우려 여전",
