@@ -306,7 +306,7 @@ def build_records(sources: dict) -> list:
         if not ent:
             continue
         # 영화·TV시리즈·비디오게임·단편영화 + 라이트노벨(시리즈)·만화·그래픽노블(2026-12-06: 『쓰레기 용사』가 오늘의 책에 나옴)
-        excluded = {"Q11424", "Q5398426", "Q7889", "Q24862", "Q104213567", "Q747381", "Q8274", "Q21198342", "Q725377", "Q1004", "Q21191270", "Q1983062"}  # +TV 에피소드(12/4 Doctor Who 에피소드 『Empire of Death』 사고)
+        excluded = {"Q11424", "Q5398426", "Q7889", "Q24862", "Q104213567", "Q747381", "Q8274", "Q21198342", "Q725377", "Q1004", "Q21191270", "Q1983062", "Q196600"}  # +TV 에피소드(12/4 Doctor Who 에피소드 『Empire of Death』 사고, Q196600=미디어 프랜차이즈: Disney Fairies)
         if excluded & set(claim_values(ent, "P31")) or NON_BOOK_TITLE.search(sitelink(ent, "enwiki") or ""):
             continue
         kowiki, enwiki = sitelink(ent, "kowiki"), sitelink(ent, "enwiki")
