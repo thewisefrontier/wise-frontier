@@ -575,6 +575,10 @@
       {
         "timestamp": "2026-12-10 07:07",
         "note": "최초 게시"
+      },
+      {
+        "timestamp": "2026-12-10 09:14",
+        "note": "내용 업데이트"
       }
     ],
     "byline": "뉴스파이널 편집국",
@@ -1065,6 +1069,10 @@
       {
         "timestamp": "2026-12-10 05:13",
         "note": "최초 게시"
+      },
+      {
+        "timestamp": "2026-12-10 09:14",
+        "note": "내용 업데이트"
       }
     ],
     "byline": "뉴스파이널 편집국",
@@ -1077,46 +1085,6 @@
       "wikidata": "Q131405294"
     },
     "image_credit": "절대 쫄지 마 표지",
-    "continuation_of_id": null,
-    "summary_3lines_en": null,
-    "investment_idea_en": null,
-    "noindex": false
-  },
-  {
-    "id": 340389,
-    "title_en": "[기업 분석] 에이엑스티, 수주 잔고 5억 달러 돌파 및 인프라 수요 확대",
-    "title_ko": "[기업 분석] 에이엑스티, 수주 잔고 5억 달러 돌파 및 인프라 수요 확대",
-    "summary_ko": "[사업]\n- 에이엑스티는 고속 광대역 연결을 지원하는 반도체 디스크인 인듐 인화물 웨이퍼를 제조한다.\n- 인공지능 인프라 수요가 기판 제조 능력을 초과하면서 사업 확장을 추진하고 있다.\n- 특수 기판에 대한 주문이 제조 능력을 넘어서면서 다년 계약과 현물 구매를 아우르는 잔고가 형성됐다.\n\n[최근 실적]\n- 에이엑스티는 2026년 10월 29일에 개최된 2026년 3분기 실적 컨퍼런스 콜에서 수주 잔고가 5억 달러를 넘어섰다고 발표했다.\n- 출하량 증가와 대형 4인치 기판 중심의 제품 구성 변화가 총이익률 상승을 이끌었다.\n- 3분",
-    "url": "internal://company_analysis_20261210_axt",
-    "source": "NewsFinal",
-    "category": "산업·기업",
-    "subcategory": "company_analysis_20261210_axt",
-    "region": "global",
-    "country": "",
-    "country_flag": "",
-    "score": 19,
-    "created_at": "2026-12-10 05:11",
-    "countries": null,
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/company_analysis_20261210_axt_pid3010309.jpg",
-    "view_count": 0,
-    "first_published_at": null,
-    "update_log": [
-      {
-        "timestamp": "2026-12-10 05:11",
-        "note": "최초 게시"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": {
-      "company": "AXT",
-      "src_ids": [
-        4547686
-      ]
-    },
-    "image_credit": "이미지 출처: Pixabay (기사 내용과 직접 관련 없는 예시 이미지)",
     "continuation_of_id": null,
     "summary_3lines_en": null,
     "investment_idea_en": null,
@@ -1189,10 +1157,213 @@
     "noindex": true
   },
   {
+    "id": 340389,
+    "title_en": "[기업 분석] 에이엑스티, 수주 잔고 5억 달러 돌파 및 인프라 수요 확대",
+    "title_ko": "[기업 분석] 에이엑스티, 수주 잔고 5억 달러 돌파 및 인프라 수요 확대",
+    "summary_ko": "[사업]\n- 에이엑스티는 고속 광대역 연결을 지원하는 반도체 디스크인 인듐 인화물 웨이퍼를 제조한다.\n- 인공지능 인프라 수요가 기판 제조 능력을 초과하면서 사업 확장을 추진하고 있다.\n- 특수 기판에 대한 주문이 제조 능력을 넘어서면서 다년 계약과 현물 구매를 아우르는 잔고가 형성됐다.\n\n[최근 실적]\n- 에이엑스티는 2026년 10월 29일에 개최된 2026년 3분기 실적 컨퍼런스 콜에서 수주 잔고가 5억 달러를 넘어섰다고 발표했다.\n- 출하량 증가와 대형 4인치 기판 중심의 제품 구성 변화가 총이익률 상승을 이끌었다.\n- 3분",
+    "url": "internal://company_analysis_20261210_axt",
+    "source": "NewsFinal",
+    "category": "산업·기업",
+    "subcategory": "company_analysis_20261210_axt",
+    "region": "global",
+    "country": "",
+    "country_flag": "",
+    "score": 19,
+    "created_at": "2026-12-10 05:11",
+    "countries": null,
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/company_analysis_20261210_axt_pid3010309.jpg",
+    "view_count": 0,
+    "first_published_at": null,
+    "update_log": [
+      {
+        "timestamp": "2026-12-10 05:11",
+        "note": "최초 게시"
+      },
+      {
+        "timestamp": "2026-12-10 09:14",
+        "note": "내용 업데이트"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": {
+      "company": "AXT",
+      "src_ids": [
+        4547686
+      ]
+    },
+    "image_credit": "이미지 출처: Pixabay (기사 내용과 직접 관련 없는 예시 이미지)",
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": false
+  },
+  {
+    "id": 340388,
+    "title_en": "[오늘의 주요뉴스] 철도 노사 합의로 총파업 유보 및 대법원장 탄핵소추안 본회의 보고",
+    "title_ko": "[오늘의 주요뉴스] 철도 노사 합의로 총파업 유보 및 대법원장 탄핵소추안 본회의 보고",
+    "summary_ko": "[철도 노사, 마라톤 협상 끝에 핵심 쟁점 합의로 총파업 유보]\n- 전국철도노동조합과 한국철도공사 등 철도 노사가 마라톤 협상을 벌여 9일 핵심 쟁점에 합의했다.\n- 노사가 합의에 이름에 따라 10일 오전 9시로 예고됐던 철도노조의 총파업은 유보됐다.\n- 철도노조는 확대쟁의대책위원회를 개최해 잠정합의안을 설명한 뒤 조합원 인준 투표를 통해 임단협 체결을 완료할 예정이다.\n\n[조희대 대법원장 탄핵소추안 본회의 보고, 국민의힘 필리버스터 돌입]\n- 조희대 대법원장 탄핵소추안이 9일 국회 본회의에 보고됐다.\n- 국민의힘은 이에 맞서 필리",
+    "url": "internal://topnews_digest_20261210",
+    "source": "NewsFinal",
+    "category": "사회",
+    "subcategory": "topnews_digest_20261210",
+    "region": "global",
+    "country": "",
+    "country_flag": "",
+    "score": 20,
+    "created_at": "2026-12-10 05:10",
+    "countries": null,
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/topnews_digest_20261210_pid1853976.jpg",
+    "view_count": 0,
+    "first_published_at": null,
+    "update_log": [
+      {
+        "timestamp": "2026-12-10 05:10",
+        "note": "최초 게시"
+      },
+      {
+        "timestamp": "2026-12-10 09:14",
+        "note": "내용 업데이트"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": {
+      "sources": [
+        {
+          "urls": [
+            "https://www.yonhapnewstv.co.kr/news/AKR20261210000814usV",
+            "https://www.yna.co.kr/view/AKR20261210000251063",
+            "https://www.yna.co.kr/view/AKR20261210000200063",
+            "https://www.yna.co.kr/view/AKR20261209187900063",
+            "https://www.yna.co.kr/view/AKR20261209187700063"
+          ],
+          "heading": "철도 노사, 마라톤 협상 끝에 핵심 쟁점 합의로 총파업 유보"
+        },
+        {
+          "urls": [
+            "https://www.yna.co.kr/view/AKR20261209185700001",
+            "https://www.khan.co.kr/article/202612092107005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+            "https://www.kmib.co.kr/article/20261209502247",
+            "https://www.donga.com/news/Politics/article/all/20261210/135173280/2",
+            "https://www.donga.com/news/Politics/article/all/20261210/135173283/2"
+          ],
+          "heading": "국민의힘, 조희대 대법원장 탄핵소추안 발의에 반발해 필리버스터 돌입"
+        },
+        {
+          "urls": [
+            "https://www.khan.co.kr/article/202612092219001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+            "https://www.yna.co.kr/view/AKR20261209166251079",
+            "https://www.yna.co.kr/view/AKR20261209185300079",
+            "https://www.yna.co.kr/view/AKR20261209183800079",
+            "https://www.yna.co.kr/view/AKR20261209174200079"
+          ],
+          "heading": "이스라엘 야샤르당과 토라유대주의연합 연정 구성 합의"
+        },
+        {
+          "urls": [
+            "https://www.yna.co.kr/view/AKR20261209175700001",
+            "https://www.khan.co.kr/article/202612092105005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+            "https://www.kmib.co.kr/article/20261209502478",
+            "https://www.donga.com/news/Politics/article/all/20261210/135173301/2",
+            "https://www.yna.co.kr/view/AKR20261209051051001"
+          ],
+          "heading": "청와대, 한준호 행안부 장관 후보자 의혹에 청문회 입장 표명"
+        },
+        {
+          "urls": [
+            "https://www.khan.co.kr/article/202612092111005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+            "https://www.donga.com/news/Economy/article/all/20261210/135173292/2"
+          ],
+          "heading": "삼성전자, 모덱서스 지분 100% 인수 계약 승인"
+        },
+        {
+          "urls": [
+            "https://www.donga.com/news/Society/article/all/20261210/135173003/2",
+            "https://www.kmib.co.kr/article/20261209502287",
+            "https://www.donga.com/news/People/article/all/20261210/135173086/2"
+          ],
+          "heading": "대한민국 연간 출입국자 수 사상 최초 1억 명 돌파"
+        },
+        {
+          "urls": [
+            "https://www.yna.co.kr/view/AKR20261209180151001",
+            "https://www.yna.co.kr/view/AKR20261209152151009",
+            "https://www.yna.co.kr/view/AKR20261209180100001"
+          ],
+          "heading": "이재명 대통령, 재건축·재개발 시기 통제 및 공공관리 방안 언급"
+        },
+        {
+          "urls": [
+            "https://www.yna.co.kr/view/AKR20261210004800071",
+            "https://www.khan.co.kr/article/202612092118015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
+          ],
+          "heading": "미국 국무부 장관, 엔비디아 첨단 AI 반도체 중국 밀반출 조사 입장 표명"
+        },
+        {
+          "urls": [
+            "https://www.yna.co.kr/view/AKR20261209173400004",
+            "https://www.kmib.co.kr/article/20261209502317"
+          ],
+          "heading": "학교폭력 재판 불참 변호사, 유족에게 9천만 원 추가 배상 판결"
+        }
+      ],
+      "used_titles": [
+        "철도 노사, 총파업 9시간 전 극적 쟁점합의…10일 열차 정상운행(종합)",
+        "[3보] 철도 노사, 줄다리기 교섭 끝 쟁점 합의…10일 총파업 유보",
+        "[2보] 철도 노사, 교섭 타결…10일 총파업 유보",
+        "[1보] 철도파업 유보…코레일 노사, 교섭서 잠정합의",
+        "철도 노사, 4차 본교섭 재개…총파업 하루 앞두고 합의도출 시도",
+        "[속보] '총파업 D-1' 철도 노사, 임금·단체협약 본교섭 재개키로",
+        "철도노사, 7월부터 마라톤 협상…'총파업' 배수진에 극적 매듭",
+        "철도노사 교섭 잠정 합의…\"총파업 유보\"",
+        "[속보] 철도 노사, 교섭 타결…10일 총파업 유보",
+        "철도 노사, 극적 합의로 잠정안 도출…총파업 유보",
+        "[속보] 철도 총파업 유보…코레일 노사 '잠정 합의'",
+        "[속보]‘총파업 D-1’ 철도 노사, 본교섭 재개…막판 줄다리기",
+        "철도 노사, 총파업 하루 앞 교섭 재개…국토부, 비상수송책 마련",
+        "네타냐후 실각 초읽기…이스라엘, 내일 아이젠코트 내각 표결(종합)",
+        "아이젠코트, 초정통파 정당과 연정합의…네타냐후 축출 '청신호'",
+        "[속보] 이스라엘 초정통파 정당 UTJ, 아이젠코트 연정 합류",
+        "이스라엘 의회, 네타냐후 정권의 '사법부 무력화' 핵심입법 폐기",
+        "이스라엘 초정통파 정당, 야권 아이젠코트 연정 참여···네타냐후 실각 눈앞",
+        "초정통파 유대 정당마저 네타냐후 버렸다",
+        "靑 \"한준호, 장관 리더십 갖춰…청문회서 의혹 소상하게 답해야\"",
+        "한준호, 고액후원자를 보좌진 채용 의혹…야 “매관매직 전형”",
+        "한준호 임명 반대 여론에도⋯靑 “장관 리더십 발휘할 사람”",
+        "靑, 한준호 리스크에도 “리더십 발휘할 수 있는 사람”",
+        "美의회, 전작권전환 견제…한미 합의해도 '예산동결' 깐깐한 통제(종합)",
+        "李대통령 \"재개발 시기 통제 필요…'공공관리 반쯤 강제' 연구\"(종합)",
+        "李대통령 \"재개발 시기 통제 필요…'공공관리 반쯤 강제' 연구\"",
+        "‘무기한 총파업’ 예고한 철도노조⋯막판 협상 돌입",
+        "[포토] 年 출입국자 수 1억명 첫 돌파",
+        "한국어반 해외학교 3000곳 돌파… K컬처 인기에 1년새 356곳 늘어",
+        "올해 국내 출입국 1억명 첫 돌파… 외국인 21% 늘어",
+        "美국무 \"반도체 유출·수출통제 위반, 완전하고 철저히 조사\"",
+        "미 국방수권법안 ‘대중국 수출통제 3법’ 포함…삼전닉스 현지 반도체 기존 시설엔 예외 적용",
+        "국힘 \"한준호 비서관, 후원금 낸 뒤 채용\"…韓측 \"전액 반환\"(종합)",
+        "'학폭재판 노쇼' 권경애 변호사, 유족에 9천만원 추가 배상 판결",
+        "‘학폭 노쇼’ 권경애, 법원 “유족에 9000만원 더 지급하라”",
+        "삼전, 모덱서스 19조원 인수…AI 데이터센터 냉각 시장 ‘집중’",
+        "AI인프라 주도권 잡기 나선 삼성, 美 ‘모덱서스’ 145억달러에 인수",
+        "한준호 임명 찬성 24.5%뿐…강행 기류에 ‘싸늘한 여론’"
+      ]
+    },
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": false
+  },
+  {
     "id": 340387,
     "title_en": "[오늘의 해킹] SOOP 및 웅진그룹 등 국내외 기업·대학 연쇄 해킹 및 개인정보 유출 발생",
     "title_ko": "[오늘의 해킹] SOOP 및 웅진그룹 등 국내외 기업·대학 연쇄 해킹 및 개인정보 유출 발생",
-    "summary_ko": "[SOOP 해킹으로 회원 668명 개인정보 유출]\n인터넷 방송 플랫폼 SOOP에서 외부 해킹 공격으로 회원 668명의 개인정보가 유출되는 사고가 9일 발생했다. 유출된 정보에는 회원 아이디, 일부 이용자의 포인트 적립 및 사용 내역, 숲토어 주문 정보, 결제 금액, 외부 서비스 연동 인증 토큰이 포함됐다. 주민등록번호, 계좌번호, 카드번호, 배송지 주소, 연락처, 이메일, 비밀번호는 유출되지 않았다.\n\n온라인 커머스 서비스 '숲토어' 제휴사 관리 기능에 존재하던 SQL 인젝션 취약점이 악용됐다. 회사는 사고 당일 취약점 수정, IP",
+    "summary_ko": "[SOOP 해킹으로 회원 668명 개인정보 유출]\n인터넷 방송 플랫폼 SOOP에서 외부 해킹 공격으로 회원 668명의 개인정보가 유출되는 사고가 발생했다. 회사는 외부 공격자가 6일 오전 8시께 취약점을 악용해 정보를 빼갔다고 9일 공지했다. 유출된 정보에는 회원 아이디, 일부 이용자의 포인트 적립 및 사용 내역, 숲토어 주문 정보, 결제 금액, 외부 서비스 연동 인증 토큰이 포함됐다. 주민등록번호, 계좌번호, 카드번호, 배송지 주소, 연락처, 이메일, 비밀번호는 유출되지 않았다.\n\n온라인 커머스 서비스 '숲토어' 제휴사 관리 기능",
     "url": "internal://hacking_digest_20261210",
     "source": "NewsFinal",
     "category": "IT·과학",
@@ -1211,6 +1382,10 @@
       {
         "timestamp": "2026-12-10 05:09",
         "note": "최초 게시"
+      },
+      {
+        "timestamp": "2026-12-10 09:14",
+        "note": "내용 업데이트"
       }
     ],
     "byline": "뉴스파이널 편집국",
@@ -1324,7 +1499,7 @@
     "id": 340386,
     "title_en": "[오늘의 신기술] 양자 컴퓨터 구축 계약 체결과 로봇 촉각 및 농구 슈팅 시스템 개발",
     "title_ko": "[오늘의 신기술] 양자 컴퓨터 구축 계약 체결과 로봇 촉각 및 농구 슈팅 시스템 개발",
-    "summary_ko": "[디락, 영국에 양자 컴퓨터 두 대 구축 계약 체결]\n- 양자 컴퓨팅 기업 디락이 7일 영국 정부 프로그램 프로큐어의 1차 사업에서 1400만 파운드 규모의 계약을 체결했다.\n- 이번 계약을 통해 영국 내에 두 대의 양자 computer를 구축하고 배치한다.\n- 영국 캠브리지대학교 캐번디시 실험실에 첫 번째 영국 거점인 실험실을 설립한다.\n- 이번 프로젝트는 스핀 큐비트를 위한 영국의 첫 오픈 액세스 테스트베드로 운영된다.\n- 1차 사업에서 성과를 거둔 기업은 최대 7500만 파운드 규모의 2단계 계약 입찰에 참여할 자격을 얻는다.",
+    "summary_ko": "[디락, 영국에 양자 컴퓨터 두 대 구축 계약 체결]\n- 양자 컴퓨팅 기업 디락이 7일 영국 정부 프로그램 프로큐어의 1차 사업에서 1400만 파운드 규모의 계약을 체결했다.\n- 이번 계약을 통해 영국 내에 두 대의 양자 컴퓨터를 구축하고 배치한다.\n- 영국 캠브리지대학교 캐번디시 실험실에 첫 번째 영국 거점인 실험실을 설립한다.\n- 이번 프로젝트는 스핀 큐비트를 위한 영국의 첫 오픈 액세스 테스트베드로 운영된다.\n- 1차 사업에서 성과를 거둔 기업은 최대 7500만 파운드 규모의 2단계 계약 입찰에 참여할 자격을 얻는다.\n\n[독일",
     "url": "internal://newtech_digest_20261210",
     "source": "NewsFinal",
     "category": "IT·과학",
@@ -1339,7 +1514,12 @@
     "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/newtech_digest_20261210_pid5673901.jpg",
     "view_count": 0,
     "first_published_at": null,
-    "update_log": [],
+    "update_log": [
+      {
+        "timestamp": "2026-12-10 09:14",
+        "note": "최초 게시"
+      }
+    ],
     "byline": "뉴스파이널 편집국",
     "is_travel": false,
     "source_published_at": null,
@@ -1466,6 +1646,10 @@
       {
         "timestamp": "2026-12-10 05:02",
         "note": "최초 게시"
+      },
+      {
+        "timestamp": "2026-12-10 09:14",
+        "note": "내용 업데이트"
       }
     ],
     "byline": "뉴스파이널 편집국",
