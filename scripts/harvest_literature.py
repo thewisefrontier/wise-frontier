@@ -351,6 +351,19 @@ def build_records(sources: dict) -> list:
     return records
 
 
+def published_qids() -> set:
+    """이미 발행한 오늘의 책 기사의 위키데이터 QID(url internal://literature_<QID>). 실패하면 예외."""
+    import psycopg2
+    uri = os.environ.get("AIVEN_SERVICE_URI")
+    if not uri:
+        for line in open(os.path.join(os.path.dirname(__file__), "..", ".env"), encoding="utf-8"):
+            if line.startswith("AIVEN_SERVICE_URI="):
+                uri = line.split("=", 1)[1].strip().strip("\"'")
+    cur = psycopg2.connect(uri, connect_timeout=15).cursor()
+    cur.execute("select url from articles where url like 'internal://literature\_%'")
+    return {u.rsplit("_", 1)[1] for (u,) in cur.fetchall()}
+
+
 def main():
     sources = {}
 
@@ -368,6 +381,11 @@ def main():
             add(q, sources.get(q, {}).get("src", "prize"), n)
 
     records = build_records(sources)
+    # 12/10 사용자 지시: 새로 수집할 때 이미 발행한 작품은 처음부터 뺀다(조회 실패면 중단 — 중복 위험)
+    done = published_qids()
+    n0 = len(records)
+    records = [r for r in records if r["qid"] not in done]
+    print(f"이미 발행한 작품 {n0 - len(records)}건 제외", file=sys.stderr)
     print(f"최종 {len(records)}건 (위키백과 문서 있는 작품만)", file=sys.stderr)
 
     # 발행 순서: 출처별로 고정 시드 셔플 후 번갈아 섞는다 — 고전 수백 편이 연달아
