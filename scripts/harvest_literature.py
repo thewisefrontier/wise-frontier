@@ -244,6 +244,7 @@ def curated_works() -> dict:
 # 쓴다. 위키백과 문서가 생길 만큼 주목받은 작품이라 품질이 걸러져 있고 근거자료도 있다.
 # 이 목록은 JSON에 굳히지 않고 literature_writer.py가 실행 때마다 새로 가져간다.
 # 위키 문서명 괄호 꼬리표가 영상·음악물이면(예: "Empire of Death (Doctor Who episode)") 유형 속성이 빠져 있어도 책이 아니다
+FAMOUS_POETRY_SITELINKS = 30
 NON_BOOK_TITLE = re.compile(r"\((?:[^)]* )?(?:episode|film|TV|television|miniseries|series|video game|album|song|musical|anime)\)", re.I)
 EXCLUDED_SUBCAT_WORDS = ("graphic novel", "comic", "manga", "light novel")
 
@@ -311,7 +312,9 @@ def build_records(sources: dict) -> list:
         poetry = {"Q5185279", "Q12106333", "Q858271", "Q482", "Q474090"}
         excluded = excluded | {"Q213369"}
         if poetry & (set(claim_values(ent, "P31")) | set(claim_values(ent, "P136"))) and "Q8261" not in claim_values(ent, "P31"):
-            continue
+            # 12/10 사용자: 시집은 매우 유명한 것만 — 위키 언어판 30개 이상(황무지 37)이면 허용, 가사는 항상 제외
+            if "Q858271" in claim_values(ent, "P31") or len(ent.get("sitelinks", {})) < FAMOUS_POETRY_SITELINKS:
+                continue
         if excluded & set(claim_values(ent, "P31")) or NON_BOOK_TITLE.search(sitelink(ent, "enwiki") or ""):
             continue
         kowiki, enwiki = sitelink(ent, "kowiki"), sitelink(ent, "enwiki")
