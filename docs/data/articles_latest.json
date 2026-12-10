@@ -1,5 +1,43 @@
 [
   {
+    "id": 340862,
+    "title_en": "오세아니아, 캔버라 30도 늦더위…웰링턴 강풍",
+    "title_ko": "오세아니아, 캔버라 30도 늦더위…웰링턴 강풍",
+    "summary_ko": "11일(현지시간) 오세아니아 주요국 수도 날씨는 지역별로 최저기온 12도에서 최고기온 30도 사이의 기온 분포를 보일 것으로 예상된다. 호주 캔버라는 최고기온이 30도까지 오르며 오세아니아 주요국 수도 중 가장 더운 곳을 기록할 것으로 보인다. 반면 뉴질랜드 웰링턴은 최고기온 19도, 최저기온 15도를 나타내며 가장 선선한 곳이 될 전망이다.\n\n캔버라의 오늘 최고기온은 웰링턴보다 11도 높을 것으로 보인다. 호주 캔버라와 뉴질랜드 웰링턴 모두 날씨는 흐릴 것으로 예상된다. 호주 캔버라의 자외선지수는 9.5로 매우 높게 나타날 것으로",
+    "url": "internal://weather_group_오세아니아_today20261211",
+    "source": "NewsFinal",
+    "category": "날씨",
+    "subcategory": "weather_group_오세아니아_today20261211",
+    "region": "oceania",
+    "country": "오세아니아",
+    "country_flag": "",
+    "score": 1,
+    "created_at": "2026-12-11 03:22",
+    "countries": [
+      "호주",
+      "뉴질랜드"
+    ],
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/weather_20261211_pid3605033_australia.jpg",
+    "view_count": 0,
+    "first_published_at": "2026-12-11T03:22:00",
+    "update_log": [
+      {
+        "timestamp": "2026-12-11 03:22",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": null,
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": true
+  },
+  {
     "id": 340416,
     "title_en": "토론토, 엠폭스 확진 100건 돌파…보건당국 발병 선언",
     "title_ko": "토론토 엠폭스 확진 100건 돌파 속 보건 비상사태 선포…브라질 등 글로벌 확산 지속",
@@ -1281,54 +1319,6 @@
     "summary_3lines_en": null,
     "investment_idea_en": null,
     "noindex": true
-  },
-  {
-    "id": 340368,
-    "title_en": "나이지리아, 42일간 추가 감염 없어… 세계보건기구 \"에볼라 청정국\" 선언",
-    "title_ko": "나이지리아 에볼라 종식 선언…콩고민주공화국 등 확산 지속 속 호주서 의심환자 음성 판정",
-    "summary_ko": "나이지리아 정부는 7일(현지시간) 수도 아부자에서 열린 제5차 세계 고위급 보건 장관 회의 개막식에서 에볼라 바이러스 감염증 종식을 공식 선언했다. 무하마드 알리 파테 보건사회복지부 장관은 추가 감염 사례 없이 42일간의 모니터링 기간을 성공적으로 완료함에 따라 세계보건기구의 기준을 충족했다고 밝혔다. 이번 감염 사례는 지난 5월 콩고민주공화국에서 발생해 중앙아프리카 전역으로 번진 유행과 연관된 분디부교 변이 바이러스의 서아프리카 첫 유입 사례였다.\n\n확진 판정을 받은 환자는 지난 10월 20일 연방수도지구에서 처음 확인된 뒤 같은",
-    "url": "internal://trend_에볼라_2026121000",
-    "source": "NewsFinal",
-    "category": "사회",
-    "subcategory": "trend_에볼라",
-    "region": "africa",
-    "country": "나이지리아",
-    "country_flag": "",
-    "score": 5,
-    "created_at": "2026-12-10 02:34",
-    "countries": [
-      "나이지리아",
-      "콩고민주공화국",
-      "우간다"
-    ],
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/disease_pid4166881.jpg",
-    "view_count": 0,
-    "first_published_at": "2026-12-10T00:31:00",
-    "update_log": [
-      {
-        "timestamp": "2026-12-10 00:31",
-        "note": "최초 게시"
-      },
-      {
-        "timestamp": "2026-12-10 02:34",
-        "note": "내용 업데이트"
-      },
-      {
-        "timestamp": "2026-12-10 16:49",
-        "note": "내용 업데이트"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": true,
-    "source_published_at": null,
-    "source_data": null,
-    "image_credit": "이미지 출처: Pixabay (기사 내용과 직접 관련 없는 예시 이미지)",
-    "continuation_of_id": null,
-    "summary_3lines_en": null,
-    "investment_idea_en": null,
-    "noindex": true,
-    "updated_at": "2026-12-10 16:49"
   },
   {
     "id": 340773,
@@ -3318,59 +3308,6 @@
     "noindex": false
   },
   {
-    "id": 340373,
-    "title_en": "멕시코, 2027년 최저임금 10.5% 인상…일반 월소득 1만 페소 돌파",
-    "title_ko": "멕시코, 2027년 최저임금 10.5% 인상…일반 월소득 1만 페소 돌파",
-    "summary_ko": "클라우디아 셰인바움 멕시코 대통령은 7일(현지시간) 국가 최저임금을 내년부터 10.5% 인상한다고 밝혔다. 이번 인상은 노사정과 국가최저임금위원회 간의 만장일치 합의로 이뤄졌으며, 북미 국경 인접 지역인 북부자유지구는 5% 상향 조정된다.\n\n이번 조정에 따라 2027년 1월 1일부터 일반 지역의 일일 최저임금은 기존 315.04페소에서 348.12페소로 오른다. 월 환산 소득은 1만 588.65페소로 집계되어 일반 지역 기준 최저임금이 월 1만 페소 장벽을 처음으로 넘어섰다. 북부자유지구는 일일 462.91페소, 월 1만 4080.",
-    "url": "internal://cluster_20261210_773f7f4f",
-    "source": "NewsFinal",
-    "category": "경제",
-    "subcategory": "cluster_20261210_773f7f4f",
-    "region": "latin_america",
-    "country": "멕시코",
-    "country_flag": "",
-    "score": 1,
-    "created_at": "2026-12-10 02:40",
-    "countries": [
-      "멕시코"
-    ],
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/wiki_claudia_sheinbaum.jpg",
-    "view_count": 0,
-    "first_published_at": "2026-12-10T02:40:00",
-    "update_log": [
-      {
-        "timestamp": "2026-12-10 02:40",
-        "note": "최초 게시"
-      },
-      {
-        "timestamp": "2026-12-10 04:49",
-        "note": "기업계 반영으로 최저임금 인상률이 최소치 기록"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": {
-      "src_ids": [
-        4658066,
-        4653988,
-        4653920,
-        4651821,
-        4650027,
-        4648012,
-        4648012
-      ],
-      "kr_coverage_30d": 4
-    },
-    "image_credit": "사진: Eneas (CC BY 4.0, Wikimedia Commons)",
-    "continuation_of_id": null,
-    "summary_3lines_en": "",
-    "investment_idea_en": "",
-    "noindex": false,
-    "updated_at": "2026-12-10 04:49"
-  },
-  {
     "id": 340326,
     "title_en": "노트르담 대성당 현대식 유리화 공개…에마뉘엘 마크롱 대통령 역사적 흔적 남기기",
     "title_ko": "화재 재개관 2년 맞은 노트르담 대성당, 현대식 유리화 공개… 문화유산 보호 단체 반발",
@@ -3508,175 +3445,6 @@
     "continuation_of_id": null,
     "summary_3lines_en": null,
     "investment_idea_en": null,
-    "noindex": true
-  },
-  {
-    "id": 340375,
-    "title_en": "소말리아 바이도아서 정부군-민병대 격돌…사상자 수십 명 발생",
-    "title_ko": "소말리아 바이도아서 정부군-민병대 격돌…사상자 수십 명 발생",
-    "summary_ko": "소말리아 남서부 도시 바이도아에서 7일(현지시간) 연방정부군과 전 남서주 대통령 압디아지즈 라프타가린 측 충성 무장 세력 간의 교전이 이틀째 이어지면서 최소 40명에서 50명에 달하는 사망자가 발생했다.\n\n현지 사업가인 오스만 알리는 교전 지역 두 곳에서 군인과 민병대 등 사망자 40명의 시신을 직접 수습하고 부상자 이송을 도왔다고 밝혔다. 또 다른 주민 아단 누르는 시신 수습 작업자들의 전언을 바탕으로 사망자 수가 50명에 이른다고 전했으나, 양측의 피해 규모는 아직 독립적으로 확인되지 않았다.\n\n이번 유혈 충돌은 연방정부와 라프",
-    "url": "internal://cluster_20261210_5a5aed19",
-    "source": "NewsFinal",
-    "category": "정치·외교",
-    "subcategory": "cluster_20261210_5a5aed19",
-    "region": "global",
-    "country": "소말리아",
-    "country_flag": "",
-    "score": 1,
-    "created_at": "2026-12-10 02:46",
-    "countries": [
-      "소말리아"
-    ],
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/wiki_baidoa_fighting.jpg",
-    "view_count": 0,
-    "first_published_at": "2026-12-10T02:46:00",
-    "update_log": [
-      {
-        "timestamp": "2026-12-10 02:46",
-        "note": "최초 게시"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": true,
-    "source_published_at": null,
-    "source_data": {
-      "src_ids": [
-        4658027,
-        4647773,
-        4643775
-      ],
-      "kr_coverage_30d": 0
-    },
-    "image_credit": "이미지 출처: Wikimedia Commons",
-    "continuation_of_id": null,
-    "summary_3lines_en": "",
-    "investment_idea_en": "",
-    "noindex": true
-  },
-  {
-    "id": 339773,
-    "title_en": "나이지리아 플래투주 바르킨 라디 테러 참사… 사망자 62명으로 급증",
-    "title_ko": "나이지리아 플래토주 무장 세력 연쇄 습격…주민 최대 120명 사망",
-    "summary_ko": "나이지리아 중북부 플래토주 바르킨 라디 지방정부 구역 내 다수 마을이 무장 세력의 연쇄 습격을 받아 최소 98명에서 120명이 넘는 사망자가 발생했다. 이번 공격은 목요일부터 토요일까지 이어졌으며 가시시와 로프 지구의 카피 아부, 엑슬랜드, 카쿠루크, 쿠라 베롬, 은가르, 카친, 쿠젠, 자트, 라자트, 락워크 등 여러 지역이 동시다발적인 타격을 입었다.\n\n국제앰네스티 나이지리아 지부는 최소 72명이 숨졌다고 집계했으며 베롬 청년 몰더스 협회는 98명 이상이 사망하고 11명이 실종 상태라고 밝혔다. 특히 엑슬랜드로 불리는 긴디리 아크",
-    "url": "internal://cluster_20261208_fcaf03bd",
-    "source": "NewsFinal",
-    "category": "사회",
-    "subcategory": "cluster_20261208_fcaf03bd",
-    "region": "africa",
-    "country": "나이지리아",
-    "country_flag": "",
-    "score": 10,
-    "created_at": "2026-12-10 02:43",
-    "countries": [
-      "나이지리아"
-    ],
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/disease_pid3827736.jpg",
-    "view_count": 0,
-    "first_published_at": "2026-12-08T07:15:00",
-    "update_log": [
-      {
-        "timestamp": "2026-12-08 07:15",
-        "note": "최초 게시"
-      },
-      {
-        "timestamp": "2026-12-08 14:16",
-        "note": "나이지리아 연쇄 무장 습격 사망자 80명으로 늘어"
-      },
-      {
-        "timestamp": "2026-12-08 22:47",
-        "note": "내용 업데이트"
-      },
-      {
-        "timestamp": "2026-12-09 00:47",
-        "note": "내용 업데이트"
-      },
-      {
-        "timestamp": "2026-12-09 10:37",
-        "note": "무장 세력 연쇄 습격 사망자 120명 넘어"
-      },
-      {
-        "timestamp": "2026-12-09 12:40",
-        "note": "나이지리아 무장세력 연쇄 습격으로 사망자 120명 넘어"
-      },
-      {
-        "timestamp": "2026-12-09 16:46",
-        "note": "내용 업데이트"
-      },
-      {
-        "timestamp": "2026-12-09 18:34",
-        "note": "내용 업데이트"
-      },
-      {
-        "timestamp": "2026-12-10 02:43",
-        "note": "내용 업데이트"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": true,
-    "source_published_at": null,
-    "source_data": {
-      "src_ids": [
-        4483655,
-        4483665,
-        4481668,
-        4481536,
-        4475414,
-        4475427,
-        4475428,
-        4475414,
-        4475427
-      ]
-    },
-    "image_credit": "이미지 출처: Pixabay (기사 내용과 직접 관련 없는 예시 이미지)",
-    "continuation_of_id": null,
-    "summary_3lines_en": "",
-    "investment_idea_en": "",
-    "noindex": false
-  },
-  {
-    "id": 340372,
-    "title_en": "브라질 미나스제라이스주, 반부패 부서 신설 추진…쌍둥이 동생 발탁 가시화",
-    "title_ko": "브라질 미나스제라이스주, 반부패 부서 신설 추진…쌍둥이 동생 발탁 가시화",
-    "summary_ko": "브라질 미나스제라이스주의 주지사 당선인인 클레이티뉴 아제베두(클레이티뉴 아제베두(Cleitinho Azevedo), 공화당)가 주정부 내 반부패 전담 부서 신설을 추진한다고 밝혔다.\n\n클레이티뉴 당선인은 7일(현지시간) 소셜미디어를 통해 공개한 영상에서 임기 시작과 함께 행정 개혁을 단행하고 반부패 부서를 신설하겠다는 구상을 발표했다. 신설될 부서는 주정부 고위직 공직자들은 물론 주지사인 자신까지 철저히 감시하는 임무를 맡게 된다.\n\n그는 신설 조직을 주정부 총괄감사원(CGE) 산하에 편입하는 방안을 검토하고 있다고 설명했다. 다만",
-    "url": "internal://cluster_20261210_52b5a6c1",
-    "source": "NewsFinal",
-    "category": "정치·외교",
-    "subcategory": "cluster_20261210_52b5a6c1",
-    "region": "latin_america",
-    "country": "브라질",
-    "country_flag": "",
-    "score": 1,
-    "created_at": "2026-12-10 02:38",
-    "countries": [
-      "브라질"
-    ],
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/wiki_cleitinho_azevedo.jpg",
-    "view_count": 0,
-    "first_published_at": "2026-12-10T02:38:00",
-    "update_log": [
-      {
-        "timestamp": "2026-12-10 02:38",
-        "note": "최초 게시"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": {
-      "src_ids": [
-        4657899,
-        4647788,
-        4642051
-      ],
-      "kr_coverage_30d": 0
-    },
-    "image_credit": "사진: Ricardo Stuckert / PR (CC BY-SA 4.0, Wikimedia Commons)",
-    "continuation_of_id": null,
-    "summary_3lines_en": "",
-    "investment_idea_en": "",
     "noindex": true
   }
 ]
