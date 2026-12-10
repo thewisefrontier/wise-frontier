@@ -397,6 +397,11 @@ def fetch_market_data():
     print(f"[MARKET] {len(market_data['indices'])}개 시세 저장 완료")
 
 
+# 2026-12-10 색인 허용 코너 — docs/js/seo-index.js와 같은 목록(구글 색인 0 대응, 자동 재작성 뉴스는 사이트맵·색인 제외).
+INDEXABLE_PREFIXES = ('art_weekly_', 'literature_', 'movie_', 'explainer_', 'company_analysis_',
+                      'ai_digest_', 'startup_digest_', 'newtech_digest_', 'hacking_digest_', 'topnews_digest_', 'weekly_recap_')
+
+
 def generate_sitemap(articles):
     """sitemap.xml 생성
 
@@ -418,7 +423,7 @@ def generate_sitemap(articles):
                 f"{SUPABASE_URL}/rest/v1/articles",
                 headers={**_headers(), "Range": f"{offset}-{offset+batch-1}"},
                 params={
-                    "select": "id,created_at",
+                    "select": "id,created_at,url",
                     "is_published": "eq.true",
                     # 얇은/템플릿형/트렌드 구버전은 색인 제외(articles.noindex,
                     # DB 트리거가 판정 — 2026-09-22 애드센스 "가치가 별로 없는
@@ -462,7 +467,7 @@ def generate_sitemap(articles):
         '<url><loc>https://newsfinal.co.kr/company</loc><changefreq>daily</changefreq><priority>0.7</priority></url>',
     ]
     for a in sitemap_articles:
-        if a.get('id'):
+        if a.get('id') and str(a.get('url') or '').startswith(tuple('internal://' + p for p in INDEXABLE_PREFIXES)):
             created = (a.get('created_at') or '')[:10]
             lastmod = f'<lastmod>{created}</lastmod>' if len(created) == 10 else ''
             urls.append(f'<url><loc>https://newsfinal.co.kr/article?id={a["id"]}</loc>{lastmod}<changefreq>weekly</changefreq><priority>0.8</priority></url>')
@@ -475,6 +480,28 @@ def generate_sitemap(articles):
     with open("docs/sitemap.xml", "w", encoding="utf-8") as f:
         f.write(sitemap)
     print(f"[SITEMAP] {len(urls)}개 URL → docs/sitemap.xml")
+    ping_indexnow(sitemap_articles)
+
+
+INDEXNOW_KEY = "d3b2c7a17b50746193de13a133241459"  # docs/d3b2c7a17b50746193de13a133241459.txt 와 같은 값(공개 키 — 비밀 아님)
+
+
+def ping_indexnow(rows, hours=3):
+    """최근 발행된 색인 허용 기사를 IndexNow(빙·네이버·얀덱스 공용)로 즉시 알린다(2026-12-10).
+    구글은 IndexNow를 안 쓰지만 빙·네이버 유입을 살리는 데 쓴다. 실패해도 내보내기를 막지 않는다."""
+    cutoff = (datetime.now(timezone(timedelta(hours=9))) - timedelta(hours=hours)).strftime("%Y-%m-%d %H:%M")
+    urls = [f"https://newsfinal.co.kr/article?id={a['id']}" for a in rows
+            if str(a.get("created_at") or "") >= cutoff
+            and str(a.get("url") or "").startswith(tuple("internal://" + p for p in INDEXABLE_PREFIXES))]
+    if not urls:
+        return
+    try:
+        r = requests.post("https://api.indexnow.org/indexnow", timeout=20, json={
+            "host": "newsfinal.co.kr", "key": INDEXNOW_KEY,
+            "keyLocation": f"https://newsfinal.co.kr/{INDEXNOW_KEY}.txt", "urlList": urls[:1000]})
+        print(f"[INDEXNOW] {len(urls)}건 → {r.status_code}")
+    except Exception as e:
+        print(f"[INDEXNOW] 실패(무시): {e}")
 
 
 def export_companies():
