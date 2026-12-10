@@ -397,11 +397,6 @@ def fetch_market_data():
     print(f"[MARKET] {len(market_data['indices'])}개 시세 저장 완료")
 
 
-# 2026-12-10 색인 허용 코너 — docs/js/seo-index.js와 같은 목록(구글 색인 0 대응, 자동 재작성 뉴스는 사이트맵·색인 제외).
-INDEXABLE_PREFIXES = ('art_weekly_', 'literature_', 'movie_', 'explainer_', 'company_analysis_',
-                      'ai_digest_', 'startup_digest_', 'newtech_digest_', 'hacking_digest_', 'topnews_digest_', 'weekly_recap_')
-
-
 def generate_sitemap(articles):
     """sitemap.xml 생성
 
@@ -467,7 +462,7 @@ def generate_sitemap(articles):
         '<url><loc>https://newsfinal.co.kr/company</loc><changefreq>daily</changefreq><priority>0.7</priority></url>',
     ]
     for a in sitemap_articles:
-        if a.get('id') and str(a.get('url') or '').startswith(tuple('internal://' + p for p in INDEXABLE_PREFIXES)):
+        if a.get('id'):
             created = (a.get('created_at') or '')[:10]
             lastmod = f'<lastmod>{created}</lastmod>' if len(created) == 10 else ''
             urls.append(f'<url><loc>https://newsfinal.co.kr/article?id={a["id"]}</loc>{lastmod}<changefreq>weekly</changefreq><priority>0.8</priority></url>')
@@ -487,12 +482,11 @@ INDEXNOW_KEY = "d3b2c7a17b50746193de13a133241459"  # docs/d3b2c7a17b50746193de13
 
 
 def ping_indexnow(rows, hours=3):
-    """최근 발행된 색인 허용 기사를 IndexNow(빙·네이버·얀덱스 공용)로 즉시 알린다(2026-12-10).
+    """최근 발행된 기사(사이트맵과 같은 noindex 제외 목록)를 IndexNow(빙·네이버·얀덱스 공용)로 즉시 알린다(2026-12-10).
     구글은 IndexNow를 안 쓰지만 빙·네이버 유입을 살리는 데 쓴다. 실패해도 내보내기를 막지 않는다."""
     cutoff = (datetime.now(timezone(timedelta(hours=9))) - timedelta(hours=hours)).strftime("%Y-%m-%d %H:%M")
     urls = [f"https://newsfinal.co.kr/article?id={a['id']}" for a in rows
-            if str(a.get("created_at") or "") >= cutoff
-            and str(a.get("url") or "").startswith(tuple("internal://" + p for p in INDEXABLE_PREFIXES))]
+            if str(a.get("created_at") or "") >= cutoff]
     if not urls:
         return
     try:
