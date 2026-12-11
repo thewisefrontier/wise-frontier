@@ -1,5 +1,110 @@
 [
   {
+    "id": 341210,
+    "title_en": "[국제유가] WTI 배럴당 77달러…미-이란 전쟁 평화 기대감",
+    "title_ko": "[국제유가] WTI 배럴당 77달러…미-이란 전쟁 평화 기대감",
+    "summary_ko": "국제유가가 11일(현지시간) 하락했다. 시장 집계에 따르면 WTI 원유 선물은 뉴욕상업거래소(NYMEX)에서 배럴당 76.96달러에 거래를 마쳤으며, 전일 종가(81.91달러) 대비 6.04%(4.95달러) 하락했다.\n\n브렌트유 역시 배럴당 82.75달러로 마감하여, 전일 종가(90.18달러) 대비 8.24%(7.43달러) 급락했다.\n\n이번 유가 하락은 미국과 이란 간의 전쟁과 관련하여 평화적 해결에 대한 기대감이 고조된 데 따른 것이다. 중동 지역의 공급 회복 가능성이 대두되면서 시장 전반에 걸쳐 위험 회피 심리가 확산되었고, 전",
+    "url": "internal://oil_price_2026-12-11",
+    "source": "NewsFinal",
+    "category": "경제",
+    "subcategory": "국제유가",
+    "region": "글로벌",
+    "country": "국제",
+    "country_flag": "🛢️",
+    "score": 1,
+    "created_at": "2026-12-12 07:07",
+    "countries": [
+      "미국",
+      "사우디아라비아",
+      "러시아"
+    ],
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/oil_2026_12_11_pid1578577.jpg",
+    "view_count": 0,
+    "first_published_at": "2026-12-12T07:07:00",
+    "update_log": [
+      {
+        "timestamp": "2026-12-12 07:07",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": {
+      "wti": {
+        "pct": -6.043222366988119,
+        "prev": 81.91000366210938,
+        "price": 76.96,
+        "change": -4.950003662109381
+      },
+      "date": "2026-12-11",
+      "brent": {
+        "pct": -8.239077711279787,
+        "prev": 90.18000030517578,
+        "price": 82.75,
+        "change": -7.430000305175781
+      },
+      "source": "Yahoo Finance"
+    },
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": true
+  },
+  {
+    "id": 341211,
+    "title_en": "[국제금값] 금 온스당 3755달러…상승",
+    "title_ko": "[국제금값] 금 온스당 3755달러…상승",
+    "summary_ko": "국제 금값이 11일(현지시간) 상승했다. 뉴욕 시장에서 금 선물은 온스당 3754.80달러에 거래를 마쳤다. 전일 종가(3745.80달러) 대비 0.24% 상승하며 상승폭은 9.00달러를 기록했다.\n\n시장 집계에 따르면 이날 장중 거래 범위는 최저 3662.30달러에서 최고 3763.10달러 사이에서 형성됐다.\n\n최근 5거래일 동안의 흐름을 보면, 금 선물은 지난 7일 종가 3784.80달러 대비 0.79% 하락한 수치를 나타냈다. 아울러 현재 가격은 52주 고점 5586.20달러 대비 32.78% 낮은 수준에 머물러 있다.\n\n이날",
+    "url": "internal://gold_price_2026-12-11",
+    "source": "NewsFinal",
+    "category": "경제",
+    "subcategory": "국제금값",
+    "region": "글로벌",
+    "country": "국제",
+    "country_flag": "🪙",
+    "score": 1,
+    "created_at": "2026-12-12 07:07",
+    "countries": [
+      "미국"
+    ],
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/gold_2026_12_11_pid4886221.jpg",
+    "view_count": 0,
+    "first_published_at": "2026-12-12T07:07:00",
+    "update_log": [
+      {
+        "timestamp": "2026-12-12 07:07",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": {
+      "pct": 0.24026909826154905,
+      "date": "2026-12-11",
+      "prev": 3745.800048828125,
+      "price": 3754.800048828125,
+      "change": 9.0,
+      "source": "시장 집계",
+      "day_low": 3662.300048828125,
+      "day_high": 3763.10009765625,
+      "high_52w": 5586.2,
+      "week_pct": -0.792644251029557,
+      "week_start": 3784.800048828125,
+      "from_high_pct": -32.78436058808985,
+      "week_start_date": "2026-12-07"
+    },
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": false
+  },
+  {
     "id": 341209,
     "title_en": "[가상자산 동향] 솔라나 3.8% 하락…미 증권거래위원회 규제안 발표 속 약세",
     "title_ko": "[가상자산 동향] 솔라나 3.8% 하락…미 증권거래위원회 규제안 발표 속 약세",
