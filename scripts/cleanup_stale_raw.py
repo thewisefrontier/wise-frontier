@@ -48,7 +48,10 @@ from db_write_guard import wait_wal_drain
 SUPABASE_URL = os.getenv("SUPABASE_URL", "").rstrip("/")
 SUPABASE_SERVICE_KEY = os.getenv("SUPABASE_SERVICE_KEY", "")
 
-RETENTION_HOURS = int(os.getenv("RAW_CANDIDATE_RETENTION_HOURS", "96"))
+# 2026-12-11 사용자 지시(Aiven 디스크 59%): 보존기간 줄이기. 원자재를 쓰는 가장 긴 창이 72시간(domestic_kr_writer CANDIDATE_WINDOW_HOURS·
+# auto_dedup)이라 96→78시간(여유 6시간). 대기열(rss_raw_queue)은 처리 못 한 채 이틀 넘으면 낡은 소식이라 48시간 넘으면 지운다.
+RETENTION_HOURS = int(os.getenv("RAW_CANDIDATE_RETENTION_HOURS", "78"))
+QUEUE_RETENTION_HOURS = int(os.getenv("RSS_QUEUE_RETENTION_HOURS", "48"))
 BATCH = 300
 
 # 사용자 지시(2026-09-28): 미발행 기사는 3일치만 두고 나머지는 삭제. 적체(2026-10-01
@@ -170,6 +173,16 @@ def main():
         lambda url, ids: requests.delete(url, headers=_headers(), params={"id": ids}, timeout=60),
     )
     print(f"  ✓ 삭제 {deleted}건")
+
+    from datetime import datetime, timezone
+    q_cutoff = (datetime.now(timezone.utc) - timedelta(hours=QUEUE_RETENTION_HOURS)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    print(f"  → 삭제: {q_cutoff} 이전 미처리 RSS 대기열(rss_raw_queue)")
+    q_deleted = _batched(
+        {"fetched_at": f"lt.{q_cutoff}"},
+        lambda url, ids: requests.delete(url, headers=_headers(), params={"id": ids}, timeout=60),
+        table="rss_raw_queue",
+    )
+    print(f"  ✓ 대기열 삭제 {q_deleted}건")
 
     cleanup_stale_unpublished_articles()
 
