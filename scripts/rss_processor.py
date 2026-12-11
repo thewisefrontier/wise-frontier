@@ -16,6 +16,8 @@ import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
 from deep_translator import GoogleTranslator
+import threading
+from concurrent.futures import TimeoutError as FutureTimeout
 
 from rss_fetcher import (
     clean_text, _is_bad_translation, is_soft_noise, send_telegram, detect_lang,
@@ -51,6 +53,34 @@ PROCESS_WORKERS = int(os.getenv("PROCESS_WORKERS", "10"))
 # 전량 발송 구조에선 처리량이 사이클당 약 400건에 묶였고, 채널에도 3초에 한 건씩
 # 쏟아졌다. 저장(기사 재료)은 전량, 발송만 선별(사용자 결정).
 TELEGRAM_MAX_PER_RUN = int(os.getenv("TELEGRAM_MAX_PER_RUN", "30"))
+
+
+# 2026-12-11: 처리 단계가 한 달 넘게 매번 20분 타임아웃으로 강제 종료됐다(큐 적체 5만 건, 사용자: "원인 제거").
+# deep_translator는 requests.get에 timeout을 주지 않아 구글이 응답을 늦추면(429 대신 붙잡아 두기) 워커 10개가 전부
+# 멈춘다. 번역마다 8초 상한을 두고, 연달아 실패(429·시간 초과)가 TRANSLATE_BREAKER번 쌓이면 이번 실행에선 번역을 건너뛴다
+# (원문 제목·빈 요약으로 저장 — 기존 실패 시 동작과 같다). 원자재의 번역은 부가 정보일 뿐 기사 재료 선별에 쓰이지 않는다.
+TRANSLATE_TIMEOUT = float(os.getenv("TRANSLATE_TIMEOUT", "8"))
+TRANSLATE_BREAKER = int(os.getenv("TRANSLATE_BREAKER", "15"))
+_tr_pool = ThreadPoolExecutor(max_workers=32)
+_tr_lock = threading.Lock()
+_tr_fail_streak = 0
+
+
+def safe_translate(text: str) -> str:
+    """번역 실패·시간 초과·차단기 작동 시 예외를 던진다(호출부가 기존처럼 원문으로 대체)."""
+    global _tr_fail_streak
+    if _tr_fail_streak >= TRANSLATE_BREAKER:
+        raise RuntimeError("translate breaker open")
+    fut = _tr_pool.submit(lambda: GoogleTranslator(source="auto", target="ko").translate(text))
+    try:
+        out = fut.result(timeout=TRANSLATE_TIMEOUT)
+    except (FutureTimeout, Exception):
+        with _tr_lock:
+            _tr_fail_streak += 1
+        raise
+    with _tr_lock:
+        _tr_fail_streak = 0
+    return out
 
 
 def process_row(row: dict) -> bool:
@@ -112,7 +142,7 @@ def process_row(row: dict) -> bool:
         country_names = []
 
     try:
-        title_ko = clean_text(GoogleTranslator(source="auto", target="ko").translate(title[:500]))
+        title_ko = clean_text(safe_translate(title[:500]))
         if _is_bad_translation(title_ko):
             print(f"[번역실패] 원문 유지 — {title[:50]}")
             title_ko = title
@@ -122,7 +152,7 @@ def process_row(row: dict) -> bool:
     summary_ko = ""
     if summary_en:
         try:
-            summary_ko = clean_text(GoogleTranslator(source="auto", target="ko").translate(summary_en[:4500]))
+            summary_ko = clean_text(safe_translate(summary_en[:4500]))
             if _is_bad_translation(summary_ko):
                 summary_ko = ""
         except Exception:
@@ -229,3 +259,7 @@ def pick_for_telegram(candidates: list, limit: int, per_source: int = 2) -> list
 
 if __name__ == "__main__":
     main()
+    # 멈춘 번역 스레드가 있어도 종료를 막지 않게 즉시 끝낸다(ThreadPoolExecutor는 종료 시 스레드를 기다린다).
+    import sys
+    sys.stdout.flush()
+    os._exit(0)
