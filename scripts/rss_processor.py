@@ -15,6 +15,9 @@ import os
 import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
+import psycopg2
+from db_write_guard import wait_wal_drain
+
 from deep_translator import GoogleTranslator
 import threading
 from concurrent.futures import TimeoutError as FutureTimeout
@@ -53,6 +56,48 @@ PROCESS_WORKERS = int(os.getenv("PROCESS_WORKERS", "10"))
 # 전량 발송 구조에선 처리량이 사이클당 약 400건에 묶였고, 채널에도 3초에 한 건씩
 # 쏟아졌다. 저장(기사 재료)은 전량, 발송만 선별(사용자 결정).
 TELEGRAM_MAX_PER_RUN = int(os.getenv("TELEGRAM_MAX_PER_RUN", "30"))
+
+# 2026-12-11 사후 확인: 번역 상한(841d84600)을 넣고도 20분 타임아웃이 계속됐다. 가장 오래된 2000건 중
+# 1,727건이 이미 raw_candidates에 있는데 '[스킵]' 줄이 한 번도 안 찍혔다 — existing_raw_urls()(PostgREST
+# url=in.(...))가 Actions에서 실패해도 상태코드를 무시하고 빈 결과를 돌려줘, 중복 행까지 전부 번역·삽입
+# (ignore-duplicates로 조용히 -1)을 거치며 시간을 다 썼다. 중복 확인·큐 삭제는 Aiven에 직접 한 쿼리로 한다
+# (url 유니크 색인 사용, 2000건 1~2쿼리). 그리고 단계 시간 상한을 둬 강제 종료 전에 스스로 마무리한다.
+PROCESS_DEADLINE_SEC = int(os.getenv("PROCESS_DEADLINE_SEC", "960"))  # 단계 timeout 20분보다 여유 있게
+DELETE_CHUNK = 300  # 규칙: 묶음 ≤300행마다 wait_wal_drain
+
+
+def _pg():
+    uri = os.getenv("AIVEN_SERVICE_URI")
+    if not uri:
+        return None
+    try:
+        c = psycopg2.connect(uri, connect_timeout=15)
+        c.autocommit = True
+        return c
+    except Exception as e:
+        print(f"[경고] Aiven 직접 접속 실패 — PostgREST로 대체: {str(e)[:120]}")
+        return None
+
+
+def _existing_urls(conn, urls: list) -> set:
+    if conn is None:
+        return existing_raw_urls(urls)
+    with conn.cursor() as cur:
+        cur.execute("select url from raw_candidates where url = any(%s)", (urls,))
+        return {r[0] for r in cur.fetchall()}
+
+
+def _delete_ids(conn, ids: list):
+    if not ids:
+        return
+    if conn is None:
+        for i in ids:
+            queue_delete(i)
+        return
+    with conn.cursor() as cur:
+        for i in range(0, len(ids), DELETE_CHUNK):
+            wait_wal_drain(cur)
+            cur.execute("delete from rss_raw_queue where id = any(%s)", (ids[i:i + DELETE_CHUNK],))
 
 
 # 2026-12-11: 처리 단계가 한 달 넘게 매번 20분 타임아웃으로 강제 종료됐다(큐 적체 5만 건, 사용자: "원인 제거").
@@ -194,20 +239,20 @@ def process_row(row: dict) -> bool:
 
 
 def main():
+    t0 = time.time()
+    conn = _pg()
     batch = queue_claim_batch(MAX_PROCESS_PER_RUN)
-    print(f"[처리] 대기 {len(batch)}건 (최대 {MAX_PROCESS_PER_RUN})")
+    print(f"[처리] 대기 {len(batch)}건 (최대 {MAX_PROCESS_PER_RUN}) — 조회 {time.time() - t0:.0f}초")
 
-    # "이미 raw_candidates에 있는 링크인지"는 배치 전체를 한 번의 IN 쿼리로 확인한다
-    # (수집기가 이 확인을 안 하고 그냥 쌓기만 하므로 — rss_collector.py 참고). 이미
-    # 있으면 번역·크롤링·텔레그램 없이 큐에서만 지운다(그 링크는 이전 주기에 이미
-    # 후보로 들어갔다는 뜻 — RSS 피드가 같은 항목을 여러 사이클 계속 다시 보여줌).
-    already = existing_raw_urls([r["link"] for r in batch])
+    # 이미 raw_candidates에 있는 링크는 번역·삽입 없이 큐에서만 지운다(RSS 피드가 같은 항목을
+    # 여러 사이클 계속 다시 보여줌 — 수집기는 확인 없이 쌓기만 한다, rss_collector.py 참고).
+    t1 = time.time()
+    already = _existing_urls(conn, [r["link"] for r in batch])
     dup = [r for r in batch if r["link"] in already]
     batch = [r for r in batch if r["link"] not in already]
-    for row in dup:
-        queue_delete(row["id"])
-    if dup:
-        print(f"[스킵] 이미 발행된 링크 {len(dup)}건 — 큐에서만 제거")
+    _delete_ids(conn, [r["id"] for r in dup])
+    print(f"[스킵] 이미 있는 링크 {len(dup)}건 — 큐에서만 제거, 새로 처리 {len(batch)}건 "
+          f"({'Aiven 직접' if conn else 'PostgREST'}, {time.time() - t1:.0f}초)")
 
     def _safe_process_row(row):
         try:
@@ -217,21 +262,32 @@ def main():
             return False
 
     done = failed = 0
-    candidates = []
-    with ThreadPoolExecutor(max_workers=PROCESS_WORKERS) as ex:
-        futures = {ex.submit(_safe_process_row, row): row for row in batch}
-        for fut in as_completed(futures):
+    candidates, to_delete = [], []
+    deadline = t0 + PROCESS_DEADLINE_SEC
+    ex = ThreadPoolExecutor(max_workers=PROCESS_WORKERS)
+    futures = {ex.submit(_safe_process_row, row): row for row in batch}
+    try:
+        for fut in as_completed(futures, timeout=max(1, deadline - time.time())):
             row = futures[fut]
             ok = fut.result()
             if ok:
-                queue_delete(row["id"])
+                to_delete.append(row["id"])
                 done += 1
                 if isinstance(ok, dict):
                     candidates.append(ok)
             else:
                 queue_mark_failed(row["id"], "processing failed")
                 failed += 1
-    print(f"[처리 완료] 성공 {done} | 재시도대상 {failed}")
+            if len(to_delete) >= 100:
+                _delete_ids(conn, to_delete)
+                to_delete = []
+            if (done + failed) % 200 == 0:
+                print(f"[진행] {done + failed}/{len(batch)} — {time.time() - t0:.0f}초")
+    except FutureTimeout:
+        print(f"[시간상한] {PROCESS_DEADLINE_SEC}초 도달 — 남은 {len(batch) - done - failed}건은 다음 실행으로")
+    ex.shutdown(wait=False, cancel_futures=True)
+    _delete_ids(conn, to_delete)
+    print(f"[처리 완료] 성공 {done} | 재시도대상 {failed} | {time.time() - t0:.0f}초")
 
     picked = pick_for_telegram(candidates, TELEGRAM_MAX_PER_RUN)
     sent = 0
