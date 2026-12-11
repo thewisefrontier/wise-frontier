@@ -199,6 +199,8 @@ def existing_raw_urls(urls: list, chunk: int = 50) -> set:
         )
         if res.status_code in (200, 206):
             found.update(r["url"] for r in res.json())
+        else:  # 2026-12-11: 실패를 빈 결과로 삼키면 중복 행이 전부 재처리된다 — 최소한 보이게
+            print(f"[db] existing_raw_urls HTTP {res.status_code}: {res.text[:120]}")
     return found
 
 
@@ -241,6 +243,7 @@ def insert_raw_candidate(
         return data[0].get("id", -1) if data else -1
     elif res.status_code == 409:
         return -1  # 중복
+    print(f"[db] insert_raw_candidate HTTP {res.status_code}: {res.text[:120]}")
     return -1
 
 
@@ -765,7 +768,9 @@ def queue_claim_batch(limit: int = 150) -> list:
 
 
 def queue_delete(row_id: int):
-    requests.delete(f'{_url("rss_raw_queue")}?id=eq.{row_id}', headers=_headers(), timeout=10)
+    res = requests.delete(f'{_url("rss_raw_queue")}?id=eq.{row_id}', headers=_headers(), timeout=10)
+    if res.status_code not in (200, 204):
+        print(f"[db] queue_delete id={row_id} HTTP {res.status_code}: {res.text[:120]}")
 
 
 def queue_mark_failed(row_id: int, error: str, max_attempts: int = 3):
