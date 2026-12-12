@@ -1,0 +1,34 @@
+"""2026-12-12 id=341191(클러치 115M·1.24B = 캐나다달러가 미국 달러로 발행)·341192(493,000 square feet가 49만 3000제곱미터로 발행) 회귀 테스트."""
+import ai_digest as d
+
+# 1) 캐나다 매체의 접두 없는 $ → 캐나다달러
+assert d.local_dollar_ko("https://globalnews.ca/news/12186198/clutch-unicorn-used-cars/") == "캐나다달러"
+assert d.local_dollar_ko("https://betakit.com/clutch-becomes-a-unicorn/") == "캐나다달러"
+assert d.local_dollar_ko("https://www.abc.net.au/x") == "호주달러"
+assert d.local_dollar_ko("https://techcrunch.com/x") == ""
+assert d.local_dollar_ko("https://fortune.com/a.canada") == ""
+t = d.annotate_money("raised a $115 million round at a $1.24 billion valuation", "캐나다달러")
+assert "$115 million[1억1500만 캐나다달러]" in t, t
+assert "$1.24 billion[12억4000만 캐나다달러]" in t, t
+assert "US$" not in t
+# 명시 접두(US$)는 미국 달러 그대로
+u = d.annotate_money("US$50 million", "캐나다달러"); assert "캐나다달러" not in u and "달러" in u, u
+# 미국 매체는 종전대로
+assert "캐나다" not in d.annotate_money("$115 million")
+
+# 모델이 "달러"로 줄여 쓰면 검증에서 그 불릿이 삭제된다
+cand = [{"title_en": "Clutch raises $115 million", "url": "https://globalnews.ca/x", "full_text": "valuation of $1.24 billion"}]
+allowed = d._allowed_money(cand)
+body = "[클러치, 투자 유치]\n- 클러치가 1억 1500만 달러 투자를 유치했다.\n- 기업 가치는 12억 4000만 캐나다달러다."
+out, dropped, n = d.strip_unverified_money(body, allowed)
+assert dropped, "달러로 줄인 금액은 삭제돼야 함"
+
+# 2) 면적: 제곱피트 → 제곱미터 환산 병기, 모델이 환산 없이 쓴 값은 삭제
+a = d.annotate_money("nine buildings of about 493,000 square feet each, on 1,351 acres")
+assert "493,000 square feet[4만5801 제곱미터]" in a and "1,351 acres[546만7303 제곱미터]" in a, a
+cand = [{"title_en": "SpaceX campus", "url": "https://x.com/a", "full_text": "nine buildings of about 493,000 square feet each"}]
+allowed = d._allowed_money(cand)
+bad = "[스페이스X 캠퍼스]\n- 건물은 각각 약 49만 3000제곱미터 규모다."
+out, dropped, n = d.strip_unverified_money(bad, allowed)
+assert dropped, "환산 없이 단위만 바꾼 면적은 삭제돼야 함"
+print("ok")
