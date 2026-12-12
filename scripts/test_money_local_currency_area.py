@@ -39,3 +39,12 @@ cl, tags = d2.split_source_tags("[A사, 투자 유치] (원문 2, 원문 12)\n- 
 assert cl.startswith("[A사, 투자 유치]") and "원문" not in cl and list(tags.values()) == [[2, 12]], (cl, tags)
 cl, _ = d2.split_source_tags("[B사] (원문 3, 7)\n- x"); assert "원문" not in cl
 print("ok2")
+
+# 4) 요일→날짜: 코드가 계산해 병기 (340128 FBI·MI6 하루 밀림), 퍼센트 오타 (336843 "54폭"·340131 "프러센트")
+from datetime import date
+t = d2.annotate_weekdays("FBI warned on Saturday and said Friday.", date(2026, 12, 8))   # 12/8은 화요일
+assert "Saturday[12월 5일(토)]" in t and "Friday[12월 4일(금)]" in t, t
+assert d2.annotate_weekdays("due next Saturday", date(2026, 12, 8)) == "due next Saturday"
+assert d2.annotate_weekdays("on Tuesday", date(2026, 12, 8)) == "on Tuesday[12월 8일(화)]"
+assert d2.fix_percent_typos("점유율 54폭, 20.5프러센트 올랐고 폭락 3폭우") == "점유율 54%, 20.5퍼센트 올랐고 폭락 3폭우"
+print("ok3")
