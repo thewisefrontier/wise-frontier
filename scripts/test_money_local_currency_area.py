@@ -32,3 +32,10 @@ bad = "[스페이스X 캠퍼스]\n- 건물은 각각 약 49만 3000제곱미터 
 out, dropped, n = d.strip_unverified_money(bad, allowed)
 assert dropped, "환산 없이 단위만 바꾼 면적은 삭제돼야 함"
 print("ok")
+
+# 3) "(원문 2, 원문 12)" 반복 표기도 태그로 인식해 지운다 (337129, 12/6)
+import ai_digest as d2
+cl, tags = d2.split_source_tags("[A사, 투자 유치] (원문 2, 원문 12)\n- 내용이다.")
+assert cl.startswith("[A사, 투자 유치]") and "원문" not in cl and list(tags.values()) == [[2, 12]], (cl, tags)
+cl, _ = d2.split_source_tags("[B사] (원문 3, 7)\n- x"); assert "원문" not in cl
+print("ok2")
