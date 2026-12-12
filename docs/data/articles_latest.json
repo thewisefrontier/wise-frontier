@@ -1,5 +1,71 @@
 [
   {
+    "id": 341788,
+    "title_en": "[국내유가] 휘발유 리터당 1847원…전종목 동반 하락",
+    "title_ko": "[국내유가] 휘발유 리터당 1847원…전종목 동반 하락",
+    "summary_ko": "한국석유공사 오피넷이 13일 공개한 자료에 따르면 국내 주유소 휘발유 평균 판매가격은 리터당 1847원으로 집계됐다. 이는 전일 대비 0.87원 하락한 수치다.\n\n이날 오피넷에 따르면 휘발유뿐만 아니라 경유와 LPG 가격도 일제히 내림세를 나타냈다. 경유는 리터당 1835.83원으로 전일보다 0.84원 하락했으며, LPG 부탄은 리터당 1177.92원으로 전일 대비 0.07원 내렸다.\n\n최근 국내 유가 하락세는 국제유가 변동과 그에 따른 정유사 공급가 조정 등이 복합적으로 작용한 결과로 풀이된다. 통상적으로 국제유가 증감 추이는 시",
+    "url": "internal://opinet_price_2026-12-13",
+    "source": "NewsFinal",
+    "category": "경제",
+    "subcategory": "국내유가",
+    "region": "global",
+    "country": "한국",
+    "country_flag": "🇰🇷",
+    "score": 1,
+    "created_at": "2026-12-13 05:11",
+    "countries": [
+      "한국"
+    ],
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/opinet_2026_12_13_pid4590178.jpg",
+    "view_count": 0,
+    "first_published_at": "2026-12-13T05:11:00",
+    "update_log": [
+      {
+        "timestamp": "2026-12-13 05:11",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": {
+      "date": "2026-12-13",
+      "prices": {
+        "B027": {
+          "diff": -0.87,
+          "name": "휘발유",
+          "price": 1847.2
+        },
+        "B034": {
+          "diff": -0.72,
+          "name": "고급휘발유",
+          "price": 2288.33
+        },
+        "C004": {
+          "diff": -0.45,
+          "name": "실내등유",
+          "price": 1565.26
+        },
+        "D047": {
+          "diff": -0.84,
+          "name": "경유",
+          "price": 1835.83
+        },
+        "K015": {
+          "diff": -0.07,
+          "name": "LPG(부탄)",
+          "price": 1177.92
+        }
+      }
+    },
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": true
+  },
+  {
     "id": 341783,
     "title_en": "Parasite",
     "title_ko": "[오늘의 영화] 비영어 영화 최초의 아카데미 작품상 수상작, 봉준호 감독의 〈기생충〉",
@@ -2847,155 +2913,6 @@
       ]
     },
     "image_credit": "이미지 출처: Pixabay (기사 내용과 직접 관련 없는 예시 이미지)",
-    "continuation_of_id": null,
-    "summary_3lines_en": null,
-    "investment_idea_en": null,
-    "noindex": false,
-    "updated_at": "2026-12-12 09:13"
-  },
-  {
-    "id": 341194,
-    "title_en": "[오늘의 주요뉴스] 러시아, 푸틴 회견 직후 우크라이나 전역에 대규모 공습 감행",
-    "title_ko": "[오늘의 주요뉴스] 러시아, 푸틴 회견 직후 우크라이나 전역에 대규모 공습 감행",
-    "summary_ko": "[러시아, 푸틴 회견 직후 우크라이나 전역에 대규모 공습 감행]\n- 러시아는 11일 블라디미르 푸틴 대통령의 연례 기자회견 직후 우크라이나 전역에 대규모 미사일과 드론 공격을 가해 사상자가 속출했다.\n- 현지 매체들은 이번 폭발로 세르히 시르첸코 준장과 고위 장교 2명이 사망했다고 보도했다.\n- 우크라이나 에너지 기업 DTEK는 영하의 날씨 속에서 긴급 단전을 실시했다.\n\n[도널드 트럼프 미국 대통령, 러시아와 우크라이나의 연말연초 휴전 합의 발표]\n- 도널드 트럼프 미국 대통령은 11일(현지시간) 블라디미르 푸틴 러시아 대통령과 ",
-    "url": "internal://topnews_digest_20261212",
-    "source": "NewsFinal",
-    "category": "사회",
-    "subcategory": "topnews_digest_20261212",
-    "region": "global",
-    "country": "",
-    "country_flag": "",
-    "score": 25,
-    "created_at": "2026-12-12 05:09",
-    "countries": null,
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/topnews_digest_20261212_pid7142272.jpg",
-    "view_count": 0,
-    "first_published_at": null,
-    "update_log": [
-      {
-        "timestamp": "2026-12-12 05:09",
-        "note": "최초 게시"
-      },
-      {
-        "timestamp": "2026-12-12 09:13",
-        "note": "내용 업데이트"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": {
-      "sources": [
-        {
-          "urls": [
-            "https://www.khan.co.kr/article/202612111755001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-            "https://www.yna.co.kr/view/AKR20261211165800004",
-            "https://www.yna.co.kr/view/AKR20261211162100054",
-            "https://www.khan.co.kr/article/202612111752001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-            "https://www.khan.co.kr/article/202612111710001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
-          ],
-          "heading": "더불어민주당, 조희대 대법원장 탄핵소추위원단 구성 착수"
-        },
-        {
-          "urls": [
-            "https://www.khan.co.kr/article/202612111805001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-            "https://www.yna.co.kr/view/AKR20261211165800004",
-            "https://www.yna.co.kr/view/AKR20261211164800004",
-            "https://www.kmib.co.kr/article/20261211500362",
-            "https://www.kmib.co.kr/article/20261211500323"
-          ],
-          "heading": "전국법관대표회의, 오는 21일 임시회의 소집해 조희대 대법원장 탄핵 입장 논의"
-        },
-        {
-          "urls": [
-            "https://www.donga.com/news/Society/article/all/20261211/135187419/2",
-            "https://www.khan.co.kr/article/202612111704001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-            "https://www.kmib.co.kr/article/20261211500283"
-          ],
-          "heading": "헌법재판소, 조희대 대법원장 탄핵심판 관련 재판관 회의 개최"
-        },
-        {
-          "urls": [
-            "https://www.khan.co.kr/article/202612111646001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-            "https://www.khan.co.kr/article/202612111710001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-            "https://www.donga.com/news/Politics/article/all/20261211/135187342/2"
-          ],
-          "heading": "국민의힘, 헌법재판소에 조희대 대법원장 탄핵심판 각하·기각 촉구"
-        },
-        {
-          "urls": [
-            "https://www.yna.co.kr/view/AKR20261211175251108",
-            "https://www.yna.co.kr/view/AKR20261212003951071",
-            "https://www.yna.co.kr/view/AKR20261211177052109",
-            "https://www.yna.co.kr/view/AKR20261211177051109",
-            "https://www.yna.co.kr/view/AKR20261211175200108"
-          ],
-          "heading": "러시아, 푸틴 회견 직후 우크라이나 전역에 대규모 공습 감행"
-        },
-        {
-          "urls": [
-            "https://www.yna.co.kr/view/AKR20261212003952071",
-            "https://www.yna.co.kr/view/AKR20261212003951071",
-            "https://www.yna.co.kr/view/AKR20261212003900071",
-            "https://www.yonhapnewstv.co.kr/news/AKR20261212050441ICO"
-          ],
-          "heading": "도널드 트럼프 미국 대통령, 러시아와 우크라이나의 연말연초 휴전 합의 발표"
-        },
-        {
-          "urls": [
-            "https://www.khan.co.kr/article/202612112136001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-            "https://www.yna.co.kr/view/AKR20261211180700085",
-            "https://www.yna.co.kr/view/AKR20261211175900009",
-            "https://www.yonhapnewstv.co.kr/news/AKR20261212050233Qse"
-          ],
-          "heading": "그리어 미 무역대표, 한국의 중국산 부품 세탁 지적"
-        },
-        {
-          "urls": [
-            "https://www.khan.co.kr/article/202612111800001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-            "https://www.yna.co.kr/view/AKR20261211137100003",
-            "https://www.kmib.co.kr/article/20261211500360",
-            "https://www.donga.com/news/Economy/article/all/20261211/135187454/2"
-          ],
-          "heading": "정부, 12일부터 휘발유·경유·등유 석유 최고가격 ℓ당 60원 인하"
-        },
-        {
-          "urls": [
-            "https://www.yonhapnewstv.co.kr/news/MYH20261211234732593",
-            "https://www.yna.co.kr/view/AKR20261211152000004",
-            "https://www.kmib.co.kr/article/20261211500403",
-            "https://www.kmib.co.kr/article/20261211500314"
-          ],
-          "heading": "서울 아침 최저기온 영하 1도로 하락"
-        }
-      ],
-      "used_titles": [
-        "트럼프 \"푸틴, 연말 연초 두차례 우크라전 휴전에 동의\"(종합)",
-        "'우크라 영웅' 훈장 받은 장성, 키이우 한복판 차량 폭발로 사망(종합2보)",
-        "러, 푸틴 회견 직후 우크라 대공습…버스 피격에 25명 사망(종합)",
-        "'우크라 영웅' 훈장 받은 장성, 키이우 한복판 차량 폭발로 사망(종합)",
-        "러, 푸틴 회견 직후 대규모 공습…우크라 전역서 사상자 속출",
-        "우크라 '국가 영웅' 출신 장성, 키이우 차량 폭발로 사망",
-        "‘우크라 영웅’ 원스타, 도심 차량폭발로 사망…“러시아 공작 추정”",
-        "트럼프 \"푸틴, 연말연초 두차례 휴전 동의\"…크렘린궁 \"푸틴 제안\"(종합2보)",
-        "트럼프 \"푸틴과 연말연초 두 차례 우크라전 휴전 합의\"",
-        "트럼프 \"푸틴, 연말연시 두 차례 휴전 동의\"…포로 교환도",
-        "[날씨] 수도권·내륙지방 아침기온 영하권…빙판길 주의",
-        "[날씨] 찬 바람 불며 기온 '뚝'…서울 13일 만에 영하권",
-        "비 온 뒤 기온 ‘뚝’… 내일 서울 아침 -1도",
-        "‘서울 겨울비’ 53년 만에 최장 기록 경신⋯누적 89.1㎜",
-        "\"영국, 중국산 전기차 관세 인상으로 가닥\"…EU와 발맞추나",
-        "美무역대표, \"한국이 중국산 부품 세탁…미국에 해 끼쳐\"",
-        "\"영국, 중국산 전기차 관세 인상으로 가닥\"…EU와 보조 맞추나",
-        "그리어 미 무역대표 “한국이 중국산 부품 세탁해 미국에 해 끼쳐···트럼프 ‘과잉생산 관세’ 정당”",
-        "석유 최고가, 6개월만에 60원 인하…2주후 추가 조정 검토",
-        "석유 최고가격 6개월 만에 인하…휘발유·경유·등유 ℓ당 60원씩",
-        "휘발유·경유·등유 ℓ당 60원씩 인하⋯내일부터 2주간",
-        "석유 최고가 반년만에 60원 인하, 휘발유 1724원-경유 1713원"
-      ]
-    },
-    "image_credit": null,
     "continuation_of_id": null,
     "summary_3lines_en": null,
     "investment_idea_en": null,
