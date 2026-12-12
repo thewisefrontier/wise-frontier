@@ -19,3 +19,16 @@ title2 = "[오늘의 주요뉴스] 철도 노사 합의로 총파업 유보 및 
 assert a.drop_unsupported_title_parts(title2, body2) == title2  # 둘 다 본문에 있으면 그대로
 assert a.drop_unsupported_title_parts("[오늘의 주요뉴스] 없는 소식 하나", body) == "[오늘의 주요뉴스] 철도노조, 노사 합의로 총파업 유보"
 print("strict_title ok")
+
+# 2026-12-13: 숫자 게이트 — 근거 원문에 같은 값이 없는 숫자 불릿은 지운다(12/8 339758 아우디 42억 달러 → 원문 40억).
+assert t["number_guard"]
+assert a._num_value("16만2천") == a._num_value("16만2000") == a._num_value("162,000") == 162000
+assert a._num_value("1억5500만") == 155000000 and a._num_value("4.25") == 4.25
+assert a._num_values("12월 13일 오전 9시 2026년 3명 57만명 24.5%") == {570000, 24.5}  # 날짜·시각·연도·10 미만 제외
+cands = [{"title_ko": "아우디, 미국 공장에 40억달러 투자", "full_text": "아우디는 40억 달러를 투자해 연 21만대를 생산한다."}]
+body = "[아우디, 미국 공장 투자]\n- 아우디는 42억 달러를 투자한다.\n- 연 21만 대를 생산한다."
+out, dropped = a.strip_unsupported_numbers(body, {"[아우디, 미국 공장 투자]": [1]}, cands)
+assert "42억" not in out and "21만" in out and len(dropped) == 1, (out, dropped)
+out, dropped = a.strip_unsupported_numbers("[아우디 42억 달러 투자]\n- 투자한다.\n- 생산한다.", {"[아우디 42억 달러 투자]": [1]}, cands)
+assert out.strip() == "" and len(dropped) == 3  # 소제목 숫자가 틀리면 소식 전체
+print("number_guard ok")
