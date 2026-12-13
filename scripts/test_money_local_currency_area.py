@@ -48,3 +48,10 @@ assert d2.annotate_weekdays("due next Saturday", date(2026, 12, 8)) == "due next
 assert d2.annotate_weekdays("on Tuesday", date(2026, 12, 8)) == "on Tuesday[12월 8일(화)]"
 assert d2.fix_percent_typos("점유율 54폭, 20.5프러센트 올랐고 폭락 3폭우") == "점유율 54%, 20.5퍼센트 올랐고 폭락 3폭우"
 print("ok3")
+
+# 5) 병기 대괄호 누출 정리 (341781, 12/13): "2000엔(S$16[16 싱가포르달러])"·"5억 달러[5억 달러]"
+assert d2.strip_leaked_annotations("2000엔(S$16[16 싱가포르달러])") == "2000엔(16 싱가포르달러)"
+assert d2.strip_leaked_annotations("5억 달러[5억 달러] 이상") == "5억 달러 이상"
+assert d2.strip_leaked_annotations("on Saturday[12월 5일(토)] said") == "on 12월 5일(토) said"
+assert d2.strip_leaked_annotations("대괄호 없는 문장[참고]") == "대괄호 없는 문장[참고]"
+print("ok4")
