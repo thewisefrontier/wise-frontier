@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 15:41",
+  "updated_at": "2026-12-14 16:14",
   "indices": [
     {
       "name": "S&P 500",
@@ -25,23 +25,23 @@
     {
       "name": "코스피",
       "symbol": "^KS11",
-      "price": 5137.63,
-      "change_pct": -3.99,
+      "price": 5131.24,
+      "change_pct": -4.11,
       "up": false
     },
     {
       "name": "코스닥",
       "symbol": "^KQ11",
-      "price": 733.85,
-      "change_pct": 0.01,
+      "price": 734.17,
+      "change_pct": 0.05,
       "up": true
     },
     {
       "name": "JSE (남아공)",
       "symbol": "^J203.JO",
       "price": 108683.72,
-      "change_pct": -0.74,
-      "up": false
+      "change_pct": 0.0,
+      "up": true
     },
     {
       "name": "EGX30 (이집트)",
@@ -53,23 +53,23 @@
     {
       "name": "SET (태국)",
       "symbol": "^SET.BK",
-      "price": 1444.96,
-      "change_pct": 0.62,
+      "price": 1446.98,
+      "change_pct": 0.76,
       "up": true
     },
     {
       "name": "IDX (인도네시아)",
       "symbol": "^JKSE",
-      "price": 5195.14,
-      "change_pct": 0.01,
+      "price": 5197.34,
+      "change_pct": 0.05,
       "up": true
     },
     {
       "name": "PSEi (필리핀)",
       "symbol": "PSEI.PS",
-      "price": 5568.67,
-      "change_pct": -0.11,
-      "up": false
+      "price": 5580.13,
+      "change_pct": 0.1,
+      "up": true
     },
     {
       "name": "USD/NGN",
@@ -121,15 +121,15 @@
       {
         "name": "코스피",
         "symbol": "^KS11",
-        "price": 5137.63,
-        "change_pct": -3.99,
+        "price": 5131.24,
+        "change_pct": -4.11,
         "up": false
       },
       {
         "name": "코스닥",
         "symbol": "^KQ11",
-        "price": 733.85,
-        "change_pct": 0.01,
+        "price": 734.17,
+        "change_pct": 0.05,
         "up": true
       }
     ],
@@ -138,8 +138,8 @@
         "name": "JSE (남아공)",
         "symbol": "^J203.JO",
         "price": 108683.72,
-        "change_pct": -0.74,
-        "up": false
+        "change_pct": 0.0,
+        "up": true
       },
       {
         "name": "EGX30 (이집트)",
@@ -151,23 +151,23 @@
       {
         "name": "SET (태국)",
         "symbol": "^SET.BK",
-        "price": 1444.96,
-        "change_pct": 0.62,
+        "price": 1446.98,
+        "change_pct": 0.76,
         "up": true
       },
       {
         "name": "IDX (인도네시아)",
         "symbol": "^JKSE",
-        "price": 5195.14,
-        "change_pct": 0.01,
+        "price": 5197.34,
+        "change_pct": 0.05,
         "up": true
       },
       {
         "name": "PSEi (필리핀)",
         "symbol": "PSEI.PS",
-        "price": 5568.67,
-        "change_pct": -0.11,
-        "up": false
+        "price": 5580.13,
+        "change_pct": 0.1,
+        "up": true
       }
     ],
     "fx": [
@@ -205,9 +205,9 @@
     "ACB": {
       "name": "Asia Commercial Joint Stock Bank",
       "symbol": "ACB.VN",
-      "price": 19900.0,
-      "change_pct": 0.0,
-      "up": true
+      "price": 19850.0,
+      "change_pct": -0.25,
+      "up": false
     }
   }
 }
