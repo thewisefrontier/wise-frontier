@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 08:56",
+  "updated_at": "2026-12-14 09:01",
   "indices": [
     {
       "name": "S&P 500",
@@ -26,14 +26,14 @@
       "name": "코스피",
       "symbol": "^KS11",
       "price": 5064.32,
-      "change_pct": -3.74,
+      "change_pct": -5.36,
       "up": false
     },
     {
       "name": "코스닥",
       "symbol": "^KQ11",
       "price": 707.88,
-      "change_pct": -2.31,
+      "change_pct": -3.53,
       "up": false
     },
     {
@@ -75,22 +75,22 @@
       "name": "USD/NGN",
       "symbol": "USDNGN=X",
       "price": 1368.25,
-      "change_pct": 0.29,
+      "change_pct": 0.02,
       "up": true
     },
     {
       "name": "USD/KES",
       "symbol": "USDKES=X",
       "price": 130.12,
-      "change_pct": 0.77,
+      "change_pct": 0.81,
       "up": true
     },
     {
       "name": "USD/ZAR",
       "symbol": "USDZAR=X",
-      "price": 17.47,
-      "change_pct": 0.71,
-      "up": true
+      "price": 17.48,
+      "change_pct": -0.94,
+      "up": false
     }
   ],
   "groups": {
@@ -122,14 +122,14 @@
         "name": "코스피",
         "symbol": "^KS11",
         "price": 5064.32,
-        "change_pct": -3.74,
+        "change_pct": -5.36,
         "up": false
       },
       {
         "name": "코스닥",
         "symbol": "^KQ11",
         "price": 707.88,
-        "change_pct": -2.31,
+        "change_pct": -3.53,
         "up": false
       }
     ],
@@ -175,22 +175,22 @@
         "name": "USD/NGN",
         "symbol": "USDNGN=X",
         "price": 1368.25,
-        "change_pct": 0.29,
+        "change_pct": 0.02,
         "up": true
       },
       {
         "name": "USD/KES",
         "symbol": "USDKES=X",
         "price": 130.12,
-        "change_pct": 0.77,
+        "change_pct": 0.81,
         "up": true
       },
       {
         "name": "USD/ZAR",
         "symbol": "USDZAR=X",
-        "price": 17.47,
-        "change_pct": 0.71,
-        "up": true
+        "price": 17.48,
+        "change_pct": -0.94,
+        "up": false
       }
     ]
   },
