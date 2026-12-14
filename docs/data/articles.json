@@ -1,5 +1,214 @@
 [
   {
+    "id": 343052,
+    "title_en": "남아시아, 지역별 뚜렷한 기온차…곳곳 비와 소나기",
+    "title_ko": "남아시아, 지역별 뚜렷한 기온차…곳곳 비와 소나기",
+    "summary_ko": "14일(현지시간) 남아시아 주요국 수도는 최저기온 6°C에서 최고기온 30°C의 넓은 기온 범위를 나타낼 것으로 보인다. 이 가운데 파키스탄 이슬라마바드가 최저기온 6°C, 최고기온 16°C로 가장 선선한 날씨를 보일 것으로 예상되는 반면, 스리랑카 콜롬보는 최고기온 30°C, 최저기온 24°C를 기록하며 가장 더운 지역이 될 전망이다. 콜롬보의 최고기온은 이슬라마바드보다 14°C 더 높게 나타나 국가별 기온 편차가 뚜렷할 것으로 보인다.\n\n각 지역별 날씨와 강수 상황을 보면, 방글라데시 다카는 최고기온 24°C, 최저기온 17°C",
+    "url": "internal://weather_group_남아시아_today20261214",
+    "source": "NewsFinal",
+    "category": "날씨",
+    "subcategory": "weather_group_남아시아_today20261214",
+    "region": "south_asia",
+    "country": "남아시아",
+    "country_flag": "",
+    "score": 1,
+    "created_at": "2026-12-14 09:06",
+    "countries": [
+      "인도",
+      "방글라데시",
+      "파키스탄",
+      "스리랑카",
+      "네팔"
+    ],
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/weather_20261214_pid405618_india.jpg",
+    "view_count": 0,
+    "first_published_at": "2026-12-14T09:06:00",
+    "update_log": [
+      {
+        "timestamp": "2026-12-14 09:06",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": null,
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": true
+  },
+  {
+    "id": 343051,
+    "title_en": "[오늘의 해킹] 식약처 및 모나쉬 IVF 등 글로벌 사이버 공격과 정보 유출 확산",
+    "title_ko": "[오늘의 해킹] 식약처 및 모나쉬 IVF 등 글로벌 사이버 공격과 정보 유출 확산",
+    "summary_ko": "[식약처, 의료인 등 118명 개인정보 유출]\n식약처는 지난 8일 식의약 데이터포털의 오픈 API 방식으로 개방 중인 의료제품 행정처분 정보 내 처분사유 항목에 개인정보 118건이 포함되어 민간 플랫폼에 공개된 사실을 확인했다고 밝혔다. 회사는 노출 사실을 인지한 즉시 의료제품 행정처분 정보에서 위반내용 항목을 삭제하고 해당 민간 플랫폼에 게시된 공표 내용을 비공개 처리했다. 이번 유출은 2021년 3월 식의약 데이터포털 개설 이후 5년 9개월 만에 확인된 것이다.\n\n[모나쉬 IVF, 환자 민감 데이터 온라인 유출 피해]\n호주 난임",
+    "url": "internal://hacking_digest_20261214",
+    "source": "NewsFinal",
+    "category": "IT·과학",
+    "subcategory": "hacking_digest_20261214",
+    "region": "global",
+    "country": "",
+    "country_flag": "",
+    "score": 15,
+    "created_at": "2026-12-14 09:03",
+    "countries": null,
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/hacking_digest_20261214_pid2851245.jpg",
+    "view_count": 0,
+    "first_published_at": null,
+    "update_log": [
+      {
+        "timestamp": "2026-12-14 09:03",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": {
+      "sources": [
+        {
+          "urls": [
+            "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ySk1GSUlRbzZNZEhrVVNLVjNoR0dtSE9nOFM4NUotSld3eWVkdzJocU9tVm1YY05WSk9pYS1LZnJ5cC1xZHh4VVo5d1RrTTJoZ2JtTndjYk9BVkZl?oc=5",
+            "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DMnA5cmpqVUcwVEtsa0pXTlpnZmVQV3luY21pZXRIMXdqdVV2OWRpbnpwRUNmdE1Vd29FMHN5NlRlX0dfMHd3TUxmMmdWUzZrRDh2RGJMSW5Bajg?oc=5",
+            "https://news.google.com/rss/articles/CBMicEFVX3lxTFB0Vm54Vy0xb2tnekdXWG1uenZNbHRvT0t5eU03c29qa3M1LThTb2JmZVlPdjFsOHhaTXVpRWg5V3lKaTVtVnRmLWl5N1FtRHJPSF9HcW9jZHFDUFZRNklJZjZQUVRMNk9SbVRXVzI5V3E?oc=5",
+            "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9nNVBGQkQ1dW9ocmNXVkdpRUxGRTZvZE1heUlwSUxUdUtiZks2MXpJazBicXpLWGw0bXFxaE9fU2ZWT2p1ek9FbjZLNkp4UQ?oc=5",
+            "https://news.google.com/rss/articles/CBMiakFVX3lxTE9IWm00bjJZOWUweGlWS3JseDZHRTVrSlJlNDhwLXZ4Qm9jOU9CaXhpbU9rMk9yVjZac2ZJRnVTd1Ywa25nMzNzUlhMdVdvcDBaaDhLNG5wZ0FSM0NOU0lRMkM5UmgxcEpOOWfSAWZBVV95cUxPS3pxTmx4d0thTFFPcXlBTElYZDlCMnRTREE3WndnaWF1cC1FblVCZ19xNUZDbW9RVEhVanRRaEF1NjVZYmJEaFpRVF83SExySjU4LXh4WEI3a3g5Y1ctOUFVRFJQQkE?oc=5"
+          ],
+          "heading": "식약처, 의료인 등 118명 개인정보 유출"
+        },
+        {
+          "urls": [
+            "https://www.smh.com.au/business/companies/abhorrent-act-of-cruelty-monash-ivf-confirms-sensitive-patient-data-leaked-20261214-p61m5w.html",
+            "https://news.google.com/rss/articles/CBMiZEFVX3lxTE51Vmk3Ym1QYTk4c2lOSHlmT3dyZEppdzBwT0ZYY2Y3bW1mckFtbXI1U0N4WkpLalZTcWQzc0drX0o2RUxrczVuV0F1OUR3ejJTb3lmRGE0YkhBcVVoNFlJSm5GS0bSAWhBVV95cUxOb051NjkweW1LZ2FhczByTUhOelhHTTEtbGpnNTVvXzZNVzkwSUtVZUVfSjJfQ2xQWkEwdFpoNmpoRDdoTkRrdnduZ0RDUGwxaDUxbVU2NzJEbWRUd0RSZFZWQ3ZBZ2IwRQ?oc=5",
+            "https://news.google.com/rss/articles/CBMiakFVX3lxTFBNZmE3ZEZSdWVGbFBDNWVUMFh5SGNnMXpGYVdMRlhWd3lVWE5abEJlNXMzb25VaUxMYnJhQ05MZlVQX3hROWl1anBKOFZ5NGVKVGY3SnU5MmRxMzNtVDE2R3JoTEFwVm93aFE?oc=5",
+            "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5uWEpZeG9lQlJ2akpQSzRoUTA3Z3NwbEx3c0wyRERBYmRsSk1lU1QwOXNNMG5LWlZ2Y3JIYlhQNS04WDJSSnBUM3RtNXNSMG8tUTJsQVNwd0VPQWtSa09mT241WQ?oc=5"
+          ],
+          "heading": "모나쉬 IVF, 환자 민감 데이터 온라인 유출 피해"
+        },
+        {
+          "urls": [
+            "https://www.boannews.com/news/articleView.html?idxno=147899",
+            "https://news.google.com/rss/articles/CBMia0FVX3lxTE5aVWEwRkRoczJ2dW5FU0ZLTXJwUVlvMWQ1NFZ3ek9rS0ZOWEdKaXhzX1k1c01zVk5mMTc4cmRPTEdRR0tYSS1FekJTS0dTU21JWFFnX3R0X2ZPd1pEOG56ZXFiOUZjcFQ2aENB?oc=5"
+          ],
+          "heading": "미국 텍사스 인터내셔널뱅크오브커머스, 해커 협박 받아"
+        },
+        {
+          "urls": [
+            "https://www.dailysecu.com/news/articleView.html?idxno=210213",
+            "https://news.google.com/rss/articles/CBMibEFVX3lxTE8waklHdUFFX3R2VU1hZ2pnOVJVSFBoRmQ2MnBCZ3RzQmZ4WUJrVkd4d2pIUVZoOXQ3ajBMZnFOT3lQcGR0dVVpM3Q5aTZONVoyVjlWZmtuNkVsTThOLWs0Vk9pRkRjZU5vVk5Lbg?oc=5"
+          ],
+          "heading": "나이스정보통신, 가맹점 및 임직원 개인정보 유출"
+        },
+        {
+          "urls": [
+            "https://news.google.com/rss/articles/CBMidEFVX3lxTE42WExiS096aWRTWWxINWQ5aGhIQnVTSG4zeTY3ZGcyNFlEcWEta2ZxajdMeUNwR0oxM1A0U2lNZHdjbDB4cWVPT2xjRnpMbXF6Ujg5dDQ0Vi1QR3B6VVhsd0I4bU9jNnpBcEJEZmhYaE1HZHB6?oc=5",
+            "https://news.google.com/rss/articles/CBMia0FVX3lxTFBidVNhT0Zxd0c2SDRiaDR3R0ZaVm9RaVNSQVplTXNZbWVLWVByQ1lweW1mcDNsU25lZ2tvNENGc09JOVdNQnBra1JBMFRfM3o5RjFmclMxaThrdVNxMk52OWdTUkNJS3BydXBv?oc=5"
+          ],
+          "heading": "이브 온라인 개발사, 이용자 계정 정보 유출"
+        },
+        {
+          "urls": [
+            "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB3TTZRY2dSWmlkYmxpTEdpMlhFMWM2N1Q4M0FTWHpvb1dFTXRrWFZwMUY2ZHhYUWphSUZnZG1aUlJQSGU4WkY0M0RqSXdoLUx2YlVjTzFhWWh1Y3I1UFlzMNIBeEFVX3lxTFAxalh0eWJMN09Wb25uZmxyVDJzYkdjWFN6SmFiZi1HTXlCRWoyRHFBbnctd1g3WTZjQjhWVlFmWUZSNHpvek12eG0zMmk4NFlDTlNPc2hSSXRWdFR4NzBoMzM4dTloMDRrWFVuODdyTnVyY3JVZUpqdw?oc=5",
+            "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMlV5MVZzZEVFempFWUFzNkRGbUhoYlNWRUVDelBaN1FDVURIejdaYkRpTGNfOXVLbTZyaF9reDh2RHdtdjNQU1hKTnRabnpqOXREZU1ITU5UV1IwRFNXdzQyMGQydW5TUlFYYkNGTXpLcnRCWi01Q2l6LUVScTFlRnZraGN6dw?oc=5",
+            "https://news.google.com/rss/articles/CBMijwFBVV95cUxQY2I5cmY2Q3VDMmVxS2l2Z3JHc05Xd0JxYkZpR3lDQUMzQmJSWmFYTi00bFdTWl9JZEpKUExxWWRuUGltYzc1SHFHZE5jX2hjc2ZseGdmbXJsZGdLRndPMWJQU2U2amZZNjU0Z1ZQOFh0bmZJOUxlRkZZNENNTUdUaVBHQVN3NzlRcEYyNmlUbw?oc=5",
+            "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVGVONm9CWXE5a0J4ZzFRbnlrXzZzQld2UzZpak4tNkFBYy1Vb2JOMHlkMlp4NGZMbXl5STRsdkp1NlhjcFNCMGtPN3gycGY1dlNxVTBVNlpVNzZMN3FycVJxMnB3VThvR2dWM3diWW1JZXhoWXlRblNSWVJEYU1aUmFPdw?oc=5"
+          ],
+          "heading": "NHN 클라우드 여파로 기아샵 및 해외 서비스까지 피해 확산"
+        },
+        {
+          "urls": [
+            "https://news.google.com/rss/articles/CBMicEFVX3lxTE1xTU1GV0dHb09hRGt0V0ZKTnV5cGtkRkZ5em5HODQ4U2JYQzg2UEluVEhKLS1ha0Nzc1NrTlNjeXBBM0t5WUVBdXRCMzFKRWdpN2RmX0pieTNWMkVJcHQ1SkdmUHk1ZTc0RXdKMUkyWWjSAXRBVV95cUxNeVd2b2RuVnlhZkp6YUpBZzFFSFpBMklNUEpGai1ZczFsS3pEQ3dmc1lXQWxkUHJoZDVyTC0tT0prVDNEUVdSbFJPdTRCWDZEb1BkalVTTzZLVm56VHJXamp6MnZ0VFpMRG5nNnhBSDBrYzgzTw?oc=5",
+            "https://news.google.com/rss/articles/CBMiYEFVX3lxTE52ZzNSSmlmR3NOY25aaE56U3I3bG9Nc3hTbWE1aUZza0M0VEQtQ3hDNVJFcF9xMUxZTHM5NGVMMXdIb1MwWVdBYXl6SHItQ05OdHZpRTM3WUI3TG14Yks3Vg?oc=5"
+          ],
+          "heading": "풀무원 온라인 쇼핑몰, 고객 정보 및 주거 안전 정보 유출"
+        },
+        {
+          "urls": [
+            "https://www.irishmirror.ie/news/irish-news/education/trinity-college-hit-weekend-cyberattack-37973850"
+          ],
+          "heading": "트리니티 대학교, 주말 사이버 공격으로 컴퓨터 시험 중단"
+        },
+        {
+          "urls": [
+            "https://www.dailysecu.com/news/articleView.html?idxno=210214"
+          ],
+          "heading": "그린피스 후원자 개인정보 유출"
+        },
+        {
+          "urls": [
+            "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOXlQWjRERVlxWTg3bjdsM0U2elVIOGx0MVo5MHlMZWMtQi1XTDBWNmRKZ2c0dFZkZWoyb25wR0ZMNTg3QUo4eU1oR05ZUE9BdGo2dGo4cnJtWEFicExZTHlfcUdkVXlzU3c5VkVHTlhmNmRzTXpMYlpReE44Uy15V19wQTlHX0N1dnBINVA0ZndHZEJVaVBOX1RJVVRWVGo2V0pOOGZRajhBQ0NS?oc=5"
+          ],
+          "heading": "삼성전자 클라우드 협력사 해킹 및 삼성증권 계좌 비밀번호 유출"
+        },
+        {
+          "urls": [
+            "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html"
+          ],
+          "heading": "중국계 해킹 조직의 티베트 단체 대상 스피어 피싱 공격"
+        },
+        {
+          "urls": [
+            "https://www.abc.net.au/news/2026-12-14/wa-farmers-losses-grocery-runs-woolworths-hack/107494318",
+            "https://www.smh.com.au/business/companies/will-customers-punish-woolies-over-the-hacking-crisis-probably-not-20261214-p61lo0.html",
+            "https://www.perthnow.com.au/news/technology/woolworths-warns-supply-shortages-persist-as-it-restarts-systems-after-cyber-attack-c-23292008"
+          ],
+          "heading": "울워스 사이버 공격으로 주문 시스템 마비 및 물류 차단"
+        },
+        {
+          "urls": [
+            "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9oZkNyTllzcEtSVzVKc0hLLWNDbVVZQWJhcXBPelp5U0E2a2pTNTVVYjU5VlFwOXBQdzIzamhkOVcxWkN5WEtXTHRxb0dQbmpRdWx6R3AzanhDcTZn?oc=5",
+            "https://news.google.com/rss/articles/CBMigAFBVV95cUxPazMtUFFFbGNORVo0bHQ2ZlZfNlFaVGxDaHFWdlo2d3lTTVo4SHpiR2lSR2lON2NveXl2T2dSNXNRbEhlRkpCdHE0WU9XNGRVZGp3eEwzR0w3YkxSNGRPQUQxOUUwQTdwWDNWOTdUWGdkQ0ZBZjBTbWVJWHFvU3FsNg?oc=5"
+          ],
+          "heading": "NHN페이코 가맹점 정보 유출 여파로 카페24 신규 신청 중단"
+        }
+      ],
+      "used_titles": [
+        "식약처 포털서 118명 개인정보 유출…“삭제·비공개 조치”",
+        "식약처, 의료인 등 118명 개인정보 유출…5년 9개월 만에 확인",
+        "식약처 데이터포털서 의료인 118명 개인정보 유출",
+        "식약처 데이터포털서 118명 개인정보 유출…개설 5년 9개월 만에 확인",
+        "식약처 포털서 118명 개인정보 유출…\"공식 사과\"",
+        "식약처, 데이터포털서 118명 개인정보 유출…개설 5년 9개월 만에 발견",
+        "식약처 포털서 118명 개인정보 유출…의료인 실명도 노출",
+        "식약처 포털서 118명 개인정보 유출 5년여 지나 확인",
+        "식약처, 의료인 개인정보 유출 5년 넘게 몰랐다…API 관리 도마",
+        "식약처 포털에서 118명 개인정보 유출…5년 9개월만에 확인",
+        "기업은 처벌하는 식약처, 자신들의 개인정보 유출엔 어떤 책임 질까",
+        "'Abhorrent act of cruelty': Monash IVF confirms sensitive patient data leaked",
+        "[영상] '국책은행' 산업은행 고객 정보 유출, 무엇을 물어야 하나",
+        "언론중재위 해킹…피해 구제 신청자 신분증 사본까지 새 나갔을 수도",
+        "대기업 줄줄이 뚫렸다…AI가 바꾸는 해킹의 경제학",
+        "Woolworths hack means slashed strawberries and 1,000km grocery run in WA",
+        "Will customers punish Woolies over the hacking crisis? Probably not",
+        "Woolworths warns supply shortages persist as it restarts systems after cyber attack",
+        "직원 사칭한 해커에 클라우드 기록 털려... 미국 텍사스 은행, 고객정보 유출에 금전 협박까지",
+        "'이브 온라인' 이용자 정보 유출...일부 실명·생년월일 포함",
+        "펜리스 '이브 온라인' 해킹 발칵…수년 묵은 스파이망 붕괴 위기",
+        "페이코·기아샵부터 日 게임·야구단까지…NHN 해킹 후폭풍 확산",
+        "NHN클라우드 침해 사고, 페이코 정보 유출로 확산…보안 리스크 부각",
+        "NHN페이코 해킹 여파 확산…카페24, 간편결제 신규 신청 중단",
+        "NHN페이코 해킹 후폭풍…카페24·메이크샵 신규 신청 중단",
+        "NHN커머스 운영 '기아샵' 개인정보 유출…차대번호도 샜다 : 네이버 블로그",
+        "NHN 클라우드 뚫리자 기아·日 프로야구까지… 현실이 된 ‘해킹 도미노’",
+        "풀무원·CU까지…유통업계 잇단 개인정보 유출에 소비자 불안 확산",
+        "CU 고객센터 외부 침입에 개인정보 유출…성명·연락처 등 497건",
+        "Trinity College hit by weekend cyberattack as some computer exams set to switch to paper",
+        "그린피스도 메타엠 해킹 피해…위탁업무 종료 2년 지나도록 상담 이력 남아 있었다",
+        "삼성전자, 클라우드 협력사發 해킹 조사 착수… 8일간 국내 8개 기업 피해",
+        "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200"
+      ]
+    },
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": false
+  },
+  {
     "id": 340556,
     "title_en": "중앙아프리카공화국, 러시아 민간군사기업 바그너 그룹에 국가 주권 통제권 넘겼다",
     "title_ko": "중앙아프리카공화국, 러시아 민간군사기업 바그너 그룹에 국가 주권 통제권 넘겼다",
