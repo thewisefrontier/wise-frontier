@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 18:57",
+  "updated_at": "2026-12-14 19:28",
   "indices": [
     {
       "name": "S&P 500",
@@ -39,15 +39,15 @@
     {
       "name": "JSE (남아공)",
       "symbol": "^J203.JO",
-      "price": 108739.1,
-      "change_pct": 0.05,
-      "up": true
+      "price": 108574.22,
+      "change_pct": -0.1,
+      "up": false
     },
     {
       "name": "EGX30 (이집트)",
       "symbol": "^CASE30",
-      "price": 50024.7,
-      "change_pct": -0.18,
+      "price": 49811.9,
+      "change_pct": -0.61,
       "up": false
     },
     {
@@ -137,15 +137,15 @@
       {
         "name": "JSE (남아공)",
         "symbol": "^J203.JO",
-        "price": 108739.1,
-        "change_pct": 0.05,
-        "up": true
+        "price": 108574.22,
+        "change_pct": -0.1,
+        "up": false
       },
       {
         "name": "EGX30 (이집트)",
         "symbol": "^CASE30",
-        "price": 50024.7,
-        "change_pct": -0.18,
+        "price": 49811.9,
+        "change_pct": -0.61,
         "up": false
       },
       {
