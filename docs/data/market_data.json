@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 11:18",
+  "updated_at": "2026-12-14 11:26",
   "indices": [
     {
       "name": "S&P 500",
@@ -25,15 +25,15 @@
     {
       "name": "코스피",
       "symbol": "^KS11",
-      "price": 5127.15,
+      "price": 5127.63,
       "change_pct": -4.18,
       "up": false
     },
     {
       "name": "코스닥",
       "symbol": "^KQ11",
-      "price": 728.27,
-      "change_pct": -0.75,
+      "price": 729.53,
+      "change_pct": -0.58,
       "up": false
     },
     {
@@ -60,16 +60,16 @@
     {
       "name": "IDX (인도네시아)",
       "symbol": "^JKSE",
-      "price": 5233.02,
-      "change_pct": 0.74,
+      "price": 5233.21,
+      "change_pct": 0.75,
       "up": true
     },
     {
       "name": "PSEi (필리핀)",
       "symbol": "PSEI.PS",
-      "price": 5579.31,
-      "change_pct": 0.09,
-      "up": true
+      "price": 5568.79,
+      "change_pct": -0.1,
+      "up": false
     },
     {
       "name": "USD/NGN",
@@ -121,15 +121,15 @@
       {
         "name": "코스피",
         "symbol": "^KS11",
-        "price": 5127.15,
+        "price": 5127.63,
         "change_pct": -4.18,
         "up": false
       },
       {
         "name": "코스닥",
         "symbol": "^KQ11",
-        "price": 728.27,
-        "change_pct": -0.75,
+        "price": 729.53,
+        "change_pct": -0.58,
         "up": false
       }
     ],
@@ -158,16 +158,16 @@
       {
         "name": "IDX (인도네시아)",
         "symbol": "^JKSE",
-        "price": 5233.02,
-        "change_pct": 0.74,
+        "price": 5233.21,
+        "change_pct": 0.75,
         "up": true
       },
       {
         "name": "PSEi (필리핀)",
         "symbol": "PSEI.PS",
-        "price": 5579.31,
-        "change_pct": 0.09,
-        "up": true
+        "price": 5568.79,
+        "change_pct": -0.1,
+        "up": false
       }
     ],
     "fx": [
