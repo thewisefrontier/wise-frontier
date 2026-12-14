@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 07:11",
+  "updated_at": "2026-12-15 07:24",
   "indices": [
     {
       "name": "S&P 500",
@@ -81,16 +81,16 @@
     {
       "name": "USD/KES",
       "symbol": "USDKES=X",
-      "price": 130.0,
-      "change_pct": 0.72,
+      "price": 130.13,
+      "change_pct": 0.82,
       "up": true
     },
     {
       "name": "USD/ZAR",
       "symbol": "USDZAR=X",
       "price": 17.64,
-      "change_pct": 0.0,
-      "up": true
+      "change_pct": -0.04,
+      "up": false
     }
   ],
   "groups": {
@@ -181,16 +181,16 @@
       {
         "name": "USD/KES",
         "symbol": "USDKES=X",
-        "price": 130.0,
-        "change_pct": 0.72,
+        "price": 130.13,
+        "change_pct": 0.82,
         "up": true
       },
       {
         "name": "USD/ZAR",
         "symbol": "USDZAR=X",
         "price": 17.64,
-        "change_pct": 0.0,
-        "up": true
+        "change_pct": -0.04,
+        "up": false
       }
     ]
   },
