@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 10:26",
+  "updated_at": "2026-12-15 10:36",
   "indices": [
     {
       "name": "S&P 500",
@@ -25,15 +25,15 @@
     {
       "name": "코스피",
       "symbol": "^KS11",
-      "price": 5010.44,
-      "change_pct": -1.06,
+      "price": 4980.0,
+      "change_pct": -1.66,
       "up": false
     },
     {
       "name": "코스닥",
       "symbol": "^KQ11",
-      "price": 729.43,
-      "change_pct": 3.04,
+      "price": 725.32,
+      "change_pct": 2.46,
       "up": true
     },
     {
@@ -68,7 +68,7 @@
       "name": "PSEi (필리핀)",
       "symbol": "PSEI.PS",
       "price": 5580.13,
-      "change_pct": 0.1,
+      "change_pct": 0.0,
       "up": true
     },
     {
@@ -89,7 +89,7 @@
       "name": "USD/ZAR",
       "symbol": "USDZAR=X",
       "price": 17.63,
-      "change_pct": 1.01,
+      "change_pct": 0.99,
       "up": true
     }
   ],
@@ -121,15 +121,15 @@
       {
         "name": "코스피",
         "symbol": "^KS11",
-        "price": 5010.44,
-        "change_pct": -1.06,
+        "price": 4980.0,
+        "change_pct": -1.66,
         "up": false
       },
       {
         "name": "코스닥",
         "symbol": "^KQ11",
-        "price": 729.43,
-        "change_pct": 3.04,
+        "price": 725.32,
+        "change_pct": 2.46,
         "up": true
       }
     ],
@@ -166,7 +166,7 @@
         "name": "PSEi (필리핀)",
         "symbol": "PSEI.PS",
         "price": 5580.13,
-        "change_pct": 0.1,
+        "change_pct": 0.0,
         "up": true
       }
     ],
@@ -189,7 +189,7 @@
         "name": "USD/ZAR",
         "symbol": "USDZAR=X",
         "price": 17.63,
-        "change_pct": 1.01,
+        "change_pct": 0.99,
         "up": true
       }
     ]
