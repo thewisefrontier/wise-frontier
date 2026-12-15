@@ -1,5 +1,110 @@
 [
   {
+    "id": 343518,
+    "title_en": "[국제유가] WTI 배럴당 76달러…2027년 공급 과잉 우려",
+    "title_ko": "[국제유가] WTI 배럴당 76달러…2027년 공급 과잉 우려",
+    "summary_ko": "국제유가가 15일(현지시간) 하락했다. 시장 집계에 따르면 WTI 원유 선물은 뉴욕상업거래소(NYMEX)에서 배럴당 76.12달러에 거래를 마쳤으며, 전일 종가(77.52달러) 대비 1.81%(1.40달러) 하락했다.\n\n브렌트유 역시 약세를 보이며 배럴당 81.96달러를록했다. 전일 종가(84.78달러) 대비 3.33%(2.82달러) 하락한 수치이다.\n\n이번 유가 하락은 2027년 글로벌 원유 시장의 공급 과잉 전망과 수급 불균형 우려가 복합적으로 작용한 결과인 것으로 나타났다. 사우디아라비아가 산유량을 축소하고 있음에도 불구하고,",
+    "url": "internal://oil_price_2026-12-15",
+    "source": "NewsFinal",
+    "category": "경제",
+    "subcategory": "국제유가",
+    "region": "글로벌",
+    "country": "국제",
+    "country_flag": "🛢️",
+    "score": 1,
+    "created_at": "2026-12-16 07:07",
+    "countries": [
+      "미국",
+      "사우디아라비아",
+      "러시아"
+    ],
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/oil_2026_12_15_pid7202368.jpg",
+    "view_count": 0,
+    "first_published_at": "2026-12-16T07:07:00",
+    "update_log": [
+      {
+        "timestamp": "2026-12-16 07:07",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": {
+      "wti": {
+        "pct": -1.8059812999122737,
+        "prev": 77.5199966430664,
+        "price": 76.12,
+        "change": -1.3999966430664017
+      },
+      "date": "2026-12-15",
+      "brent": {
+        "pct": -3.3262548005432624,
+        "prev": 84.77999877929688,
+        "price": 81.96,
+        "change": -2.8199987792968813
+      },
+      "source": "Yahoo Finance"
+    },
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": true
+  },
+  {
+    "id": 343519,
+    "title_en": "[국제금값] 금 온스당 3724달러…저가 매수 유입에 상승",
+    "title_ko": "[국제금값] 금 온스당 3724달러…저가 매수 유입에 상승",
+    "summary_ko": "국제 금값이 15일(현지시간) 상승했다. 뉴욕 시장에서 금 선물은 온스당 3724.50달러에 거래를 마쳤다. 시장 집계에 따르면 이는 전일 종가(3689.60달러) 대비 0.95% 상승, 상승폭 34.90달러를 기록한 수치다.\n\n이날 금 선물은 장중 3673.30달러에서 3747.60달러 사이에서 움직였다. 최근 5거래일 동안 금 가격은 9일 종가 3801.80달러 대비 2.03% 하락한 흐름을 나타냈다. 또한 현재 가격은 52주 고점 5586.20달러 대비 33.33% 낮은 수준에 위치하고 있다.\n\n이날 외신 보도에 따르면 뉴욕 ",
+    "url": "internal://gold_price_2026-12-15",
+    "source": "NewsFinal",
+    "category": "경제",
+    "subcategory": "국제금값",
+    "region": "글로벌",
+    "country": "국제",
+    "country_flag": "🪙",
+    "score": 1,
+    "created_at": "2026-12-16 07:07",
+    "countries": [
+      "미국"
+    ],
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/gold_2026_12_15_pid8218390.jpg",
+    "view_count": 0,
+    "first_published_at": "2026-12-16T07:07:00",
+    "update_log": [
+      {
+        "timestamp": "2026-12-16 07:07",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": {
+      "pct": 0.945899322962386,
+      "date": "2026-12-15",
+      "prev": 3689.60009765625,
+      "price": 3724.5,
+      "change": 34.89990234375,
+      "source": "시장 집계",
+      "day_low": 3673.300048828125,
+      "day_high": 3747.60009765625,
+      "high_52w": 5586.2,
+      "week_pct": -2.0332486673504078,
+      "week_start": 3801.800048828125,
+      "from_high_pct": -33.32676953922165,
+      "week_start_date": "2026-12-09"
+    },
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": false
+  },
+  {
     "id": 343513,
     "title_en": "미국 마이애미서 G20 정상회의 개막…트럼프, 회원국들과 외교·통상 논의",
     "title_ko": "미국 마이애미서 G20 정상회의 개막…미·중, 관세 휴전 연장 논의",
