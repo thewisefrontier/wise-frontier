@@ -55,3 +55,9 @@ assert d2.strip_leaked_annotations("5억 달러[5억 달러] 이상") == "5억 �
 assert d2.strip_leaked_annotations("on Saturday[12월 5일(토)] said") == "on 12월 5일(토) said"
 assert d2.strip_leaked_annotations("대괄호 없는 문장[참고]") == "대괄호 없는 문장[참고]"
 print("ok4")
+# 343331/343332 (12/15): 고유명사 오표기 교정
+assert d2.fix_known_names("구글 지미니 에이전트") == "구글 제미나이 에이전트"
+assert d2.fix_known_names("디지털 은행 모조가 투자") == "디지털 은행 몬조가 투자"
+assert d2.fix_known_names("모조 은행은") == "몬조 은행은"
+assert d2.fix_known_names("모조품 판매") == "모조품 판매"
+print("ok5")
