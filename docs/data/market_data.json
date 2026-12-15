@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 10:56",
+  "updated_at": "2026-12-15 11:06",
   "indices": [
     {
       "name": "S&P 500",
@@ -25,15 +25,15 @@
     {
       "name": "코스피",
       "symbol": "^KS11",
-      "price": 4974.24,
-      "change_pct": -1.78,
+      "price": 4968.65,
+      "change_pct": -1.89,
       "up": false
     },
     {
       "name": "코스닥",
       "symbol": "^KQ11",
-      "price": 723.6,
-      "change_pct": 2.22,
+      "price": 724.21,
+      "change_pct": 2.31,
       "up": true
     },
     {
@@ -67,8 +67,8 @@
     {
       "name": "PSEi (필리핀)",
       "symbol": "PSEI.PS",
-      "price": 5573.97,
-      "change_pct": -0.11,
+      "price": 5571.8,
+      "change_pct": -0.15,
       "up": false
     },
     {
@@ -89,7 +89,7 @@
       "name": "USD/ZAR",
       "symbol": "USDZAR=X",
       "price": 17.63,
-      "change_pct": 1.02,
+      "change_pct": 1.01,
       "up": true
     }
   ],
@@ -121,15 +121,15 @@
       {
         "name": "코스피",
         "symbol": "^KS11",
-        "price": 4974.24,
-        "change_pct": -1.78,
+        "price": 4968.65,
+        "change_pct": -1.89,
         "up": false
       },
       {
         "name": "코스닥",
         "symbol": "^KQ11",
-        "price": 723.6,
-        "change_pct": 2.22,
+        "price": 724.21,
+        "change_pct": 2.31,
         "up": true
       }
     ],
@@ -165,8 +165,8 @@
       {
         "name": "PSEi (필리핀)",
         "symbol": "PSEI.PS",
-        "price": 5573.97,
-        "change_pct": -0.11,
+        "price": 5571.8,
+        "change_pct": -0.15,
         "up": false
       }
     ],
@@ -189,7 +189,7 @@
         "name": "USD/ZAR",
         "symbol": "USDZAR=X",
         "price": 17.63,
-        "change_pct": 1.02,
+        "change_pct": 1.01,
         "up": true
       }
     ]
@@ -199,8 +199,8 @@
       "name": "Aneka Tambang Tbk",
       "symbol": "ANTM.JK",
       "price": 2620.0,
-      "change_pct": -3.32,
-      "up": false
+      "change_pct": 0.0,
+      "up": true
     },
     "ACB": {
       "name": "Asia Commercial Joint Stock Bank",
