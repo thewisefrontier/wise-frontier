@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-15 23:52",
+  "updated_at": "2026-12-15 23:56",
   "indices": [
     {
       "name": "S&P 500",
       "symbol": "^GSPC",
-      "price": 7008.32,
-      "change_pct": -0.82,
+      "price": 6992.17,
+      "change_pct": -1.05,
       "up": false
     },
     {
       "name": "나스닥",
       "symbol": "^IXIC",
-      "price": 23482.02,
-      "change_pct": -0.45,
+      "price": 23411.02,
+      "change_pct": -0.75,
       "up": false
     },
     {
       "name": "다우존스",
       "symbol": "^DJI",
-      "price": 48472.31,
-      "change_pct": -1.06,
+      "price": 48371.64,
+      "change_pct": -1.27,
       "up": false
     },
     {
@@ -39,8 +39,8 @@
     {
       "name": "JSE (남아공)",
       "symbol": "^J203.JO",
-      "price": 107381.88,
-      "change_pct": -0.7,
+      "price": 107342.29,
+      "change_pct": -0.74,
       "up": false
     },
     {
@@ -89,7 +89,7 @@
       "name": "USD/ZAR",
       "symbol": "USDZAR=X",
       "price": 17.58,
-      "change_pct": 0.69,
+      "change_pct": 0.72,
       "up": true
     }
   ],
@@ -98,22 +98,22 @@
       {
         "name": "S&P 500",
         "symbol": "^GSPC",
-        "price": 7008.32,
-        "change_pct": -0.82,
+        "price": 6992.17,
+        "change_pct": -1.05,
         "up": false
       },
       {
         "name": "나스닥",
         "symbol": "^IXIC",
-        "price": 23482.02,
-        "change_pct": -0.45,
+        "price": 23411.02,
+        "change_pct": -0.75,
         "up": false
       },
       {
         "name": "다우존스",
         "symbol": "^DJI",
-        "price": 48472.31,
-        "change_pct": -1.06,
+        "price": 48371.64,
+        "change_pct": -1.27,
         "up": false
       }
     ],
@@ -137,8 +137,8 @@
       {
         "name": "JSE (남아공)",
         "symbol": "^J203.JO",
-        "price": 107381.88,
-        "change_pct": -0.7,
+        "price": 107342.29,
+        "change_pct": -0.74,
         "up": false
       },
       {
@@ -189,7 +189,7 @@
         "name": "USD/ZAR",
         "symbol": "USDZAR=X",
         "price": 17.58,
-        "change_pct": 0.69,
+        "change_pct": 0.72,
         "up": true
       }
     ]
