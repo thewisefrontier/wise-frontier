@@ -1,5 +1,320 @@
 [
   {
+    "id": 343358,
+    "title_en": "[글로벌 마켓 동향] 뉴욕증시 인공지능 우려 속 하락…프랑스증시 약보합",
+    "title_ko": "[글로벌 마켓 동향] 뉴욕증시 인공지능 우려 속 하락…프랑스증시 약보합",
+    "summary_ko": "◆ 뉴욕증시\n뉴욕증시(NYSE)에서 S&P500 지수는 14일(현지시간) 6984.58을 기록하며 전일 대비 1.16% 하락했다. 다우존스 지수 역시 48499.55로 마감해 전일 대비 1.01% 내렸다.\n\n이날 뉴욕증시는 인공지능(AI) 관련 우려가 지속되면서 주요 지수를 끌어내렸다. 투자 심리가 위축되면서 다우와 S&P500 등 주요 지수 모두 하락세를 나타냈다.\n\n◆ 주요국 증시\n같은 날 앞서 유럽 증시에서는 프랑스 CAC40 지수가 유로넥스트 파리에서 8216.08로 거래를 마쳤다. 전일 대비 0.17% 하락하며 약보합세를 ",
+    "url": "internal://frontier_markets_2026-12-14",
+    "source": "NewsFinal",
+    "category": "경제",
+    "subcategory": "글로벌마켓동향",
+    "region": "global",
+    "country": "",
+    "country_flag": "🌍",
+    "score": 1,
+    "created_at": "2026-12-15 09:27",
+    "countries": [
+      "미국",
+      "튀르키예",
+      "베트남",
+      "이스라엘",
+      "이집트"
+    ],
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/frontier_markets_2026_12_14_pid1863880.jpg",
+    "view_count": 0,
+    "first_published_at": "2026-12-15T09:27:00",
+    "update_log": [
+      {
+        "timestamp": "2026-12-15 09:27",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": {
+      "currencies": [
+        {
+          "pct": 0.1169,
+          "name": "리라",
+          "prev": 51.19105765360294,
+          "price": 51.2509,
+          "change": 0.059842346397061874,
+          "volume": 0,
+          "country": "튀르키예",
+          "day_low": 51.058,
+          "currency": "TRY",
+          "day_high": 51.2521,
+          "exchange": "",
+          "long_name": "USD/TRY",
+          "exchange_name": "CCY",
+          "fifty_two_week_low": 42.6618,
+          "fifty_two_week_high": 51.2521
+        },
+        {
+          "pct": 0.0,
+          "name": "동",
+          "prev": 26040.0,
+          "price": 26040.0,
+          "change": 0.0,
+          "volume": 0,
+          "country": "베트남",
+          "day_low": 26040.0,
+          "currency": "VND",
+          "day_high": 26040.0,
+          "exchange": "",
+          "long_name": "USD/VND",
+          "exchange_name": "CCY",
+          "fifty_two_week_low": 25469.0,
+          "fifty_two_week_high": 26374.0
+        },
+        {
+          "pct": 0.0,
+          "name": "루피",
+          "prev": 275.96,
+          "price": 275.96,
+          "change": 0.0,
+          "volume": 0,
+          "country": "파키스탄",
+          "day_low": 275.96,
+          "currency": "PKR",
+          "day_high": 275.96,
+          "exchange": "",
+          "long_name": "USD/PKR",
+          "exchange_name": "CCY",
+          "fifty_two_week_low": 266.5074,
+          "fifty_two_week_high": 281.9614
+        },
+        {
+          "pct": 0.0,
+          "name": "세디",
+          "prev": 11.9,
+          "price": 11.9,
+          "change": 0.0,
+          "volume": 0,
+          "country": "가나",
+          "day_low": 11.9,
+          "currency": "GHS",
+          "day_high": 11.9,
+          "exchange": "",
+          "long_name": "USD/GHS",
+          "exchange_name": "CCY",
+          "fifty_two_week_low": 10.4509,
+          "fifty_two_week_high": 11.9
+        },
+        {
+          "pct": 0.0,
+          "name": "페소",
+          "prev": 1628.0,
+          "price": 1628.0,
+          "change": 0.0,
+          "volume": 0,
+          "country": "아르헨티나",
+          "day_low": 1628.0,
+          "currency": "ARS",
+          "day_high": 1628.0,
+          "exchange": "",
+          "long_name": "USD/ARS",
+          "exchange_name": "CCY",
+          "fifty_two_week_low": 1345.8066,
+          "fifty_two_week_high": 1630.0637
+        },
+        {
+          "pct": 0.0,
+          "name": "루피아",
+          "prev": 18330.0,
+          "price": 18330.0,
+          "change": 0.0,
+          "volume": 0,
+          "country": "인도네시아",
+          "day_low": 18330.0,
+          "currency": "IDR",
+          "day_high": 18330.0,
+          "exchange": "",
+          "long_name": "USD/IDR",
+          "exchange_name": "CCY",
+          "fifty_two_week_low": 16487.2,
+          "fifty_two_week_high": 18446.0
+        }
+      ],
+      "major_indices": [
+        {
+          "pct": -1.155,
+          "name": "S&P500",
+          "prev": 7066.194547018058,
+          "price": 6984.58,
+          "change": -81.61454701805815,
+          "volume": 3395065000,
+          "country": "미국",
+          "day_low": 6983.69,
+          "currency": "USD",
+          "day_high": 7126.6,
+          "exchange": "뉴욕증시",
+          "long_name": "S&P 500",
+          "exchange_name": "SNP",
+          "fifty_two_week_low": 6316.91,
+          "fifty_two_week_high": 7844.52
+        },
+        {
+          "pct": -1.009,
+          "name": "다우존스",
+          "prev": 48993.89843521129,
+          "price": 48499.55,
+          "change": -494.3484352112864,
+          "volume": 575213409,
+          "country": "미국",
+          "day_low": 48495.06,
+          "currency": "USD",
+          "day_high": 49144.18,
+          "exchange": "뉴욕증시",
+          "long_name": "Dow Jones Industrial Average",
+          "exchange_name": "DJI",
+          "fifty_two_week_low": 45057.28,
+          "fifty_two_week_high": 54744.33
+        },
+        {
+          "pct": -0.173,
+          "name": "CAC40",
+          "prev": 8230.318450920091,
+          "price": 8216.08,
+          "change": -14.238450920091054,
+          "volume": 0,
+          "country": "프랑스",
+          "day_low": 8216.08,
+          "currency": "EUR",
+          "day_high": 8277.52,
+          "exchange": "유로넥스트 파리",
+          "long_name": "CAC 40",
+          "exchange_name": "Paris",
+          "fifty_two_week_low": 7505.27,
+          "fifty_two_week_high": 8755.03
+        }
+      ],
+      "frontier_indices": [
+        {
+          "pct": 1.844,
+          "name": "TA-125",
+          "prev": 4075.9003966851265,
+          "price": 4151.06,
+          "change": 75.15960331487395,
+          "volume": 0,
+          "country": "이스라엘",
+          "day_low": 4105.86,
+          "currency": "ILS",
+          "day_high": 4155.08,
+          "exchange": "텔아비브증권거래소(TASE)",
+          "long_name": "TA-125",
+          "exchange_name": "Tel Aviv",
+          "fifty_two_week_low": 3594.59,
+          "fifty_two_week_high": 4588.51
+        },
+        {
+          "pct": -0.897,
+          "name": "EGX30",
+          "prev": 50116.64631746768,
+          "price": 49667.1,
+          "change": -449.5463174676843,
+          "volume": 246743000,
+          "country": "이집트",
+          "day_low": 49254.9,
+          "currency": "EGP",
+          "day_high": 50263.8,
+          "exchange": "이집트증권거래소(EGX)",
+          "long_name": "EGX 30 Price Return Index",
+          "exchange_name": "EGX",
+          "fifty_two_week_low": 49254.9,
+          "fifty_two_week_high": 50263.8
+        }
+      ]
+    },
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": false
+  },
+  {
+    "id": 343357,
+    "title_en": "중앙아시아, 매서운 한파 속 영하권 추위",
+    "title_ko": "중앙아시아, 매서운 한파 속 영하권 추위",
+    "summary_ko": "15일(현지시간) 중앙아시아 주요국 수도는 최저기온 영하 27도에서 최고기온 4도를 기록할 것으로 예상된다. 지역별로 살펴보면 우즈베키스탄 타슈켄트가 최고기온 4도, 최저기온 영하 4도를 나타내며 가장 더운 곳으로 꼽힐 전망이다. 반면 카자흐스탄 아스타나는 최고기온 영하 21도, 최저기온 영하 27도로 가장 선선한 곳을 기록할 것으로 보인다.\n\n타슈켄트의 최고기온은 아스타나의 최고기온보다 25도가량 높아 지역 간 큰 기온 차를 보일 것으로 예상된다. 카자흐스탄 아스타나는 안개 날씨를 보이며 강수확률 0%, 강수량 0.0mm, 자외선",
+    "url": "internal://weather_group_중앙아시아_today20261215",
+    "source": "NewsFinal",
+    "category": "날씨",
+    "subcategory": "weather_group_중앙아시아_today20261215",
+    "region": "central_asia",
+    "country": "중앙아시아",
+    "country_flag": "",
+    "score": 1,
+    "created_at": "2026-12-15 09:25",
+    "countries": [
+      "카자흐스탄",
+      "우즈베키스탄",
+      "키르기스스탄"
+    ],
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/weather_20261215_pid331116_kazakhstan.jpg",
+    "view_count": 0,
+    "first_published_at": "2026-12-15T09:25:00",
+    "update_log": [
+      {
+        "timestamp": "2026-12-15 09:25",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": null,
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": true
+  },
+  {
+    "id": 343356,
+    "title_en": "남아시아, 스리랑카 뇌우·네팔 쌀쌀한 날씨…지역별 편차 뚜렷",
+    "title_ko": "남아시아, 스리랑카 뇌우·네팔 쌀쌀한 날씨…지역별 편차 뚜렷",
+    "summary_ko": "15일(현지시간) 남아시아 주요국 수도는 최저기온 6°C에서 최고기온 30°C 사이의 넓은 기온 분포를 보일 전망이다. 스리랑카 콜롬보는 최고기온 30°C, 최저기온 24°C를 나타내며 남아시아 주요국 수도 가운데 가장 더운 곳으로 꼽힐 것으로 보인다. 반면 네팔 카트만두와 파키스탄 이슬라마바드는 최저기온이 6°C까지 떨어지고, 특히 네팔 카트만두는 최고기온이 16°C에 머물러 가장 선선한 곳이 될 것으로 예상된다.\n\n콜롬보의 최고기온 30°C는 카트만두의 최고기온 16°C보다 14도 높아 지역 간 기온 편차가 클 것으로 전망된다.",
+    "url": "internal://weather_group_남아시아_today20261215",
+    "source": "NewsFinal",
+    "category": "날씨",
+    "subcategory": "weather_group_남아시아_today20261215",
+    "region": "south_asia",
+    "country": "남아시아",
+    "country_flag": "",
+    "score": 1,
+    "created_at": "2026-12-15 09:24",
+    "countries": [
+      "인도",
+      "방글라데시",
+      "파키스탄",
+      "스리랑카",
+      "네팔"
+    ],
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/weather_20261215_pid223498_india.jpg",
+    "view_count": 0,
+    "first_published_at": "2026-12-15T09:24:00",
+    "update_log": [
+      {
+        "timestamp": "2026-12-15 09:24",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": null,
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": true
+  },
+  {
     "id": 343354,
     "title_en": "애플, 사생활 침해 논란에… 스마트워치 AI 음성 기능 무기한 연기",
     "title_ko": "애플, 사생활 침해 논란에… 스마트워치 AI 음성 기능 무기한 연기",
@@ -260,6 +575,10 @@
       {
         "timestamp": "2026-12-15 07:07",
         "note": "최초 게시"
+      },
+      {
+        "timestamp": "2026-12-15 09:14",
+        "note": "내용 업데이트"
       }
     ],
     "byline": "뉴스파이널 편집국",
@@ -643,8 +962,8 @@
   {
     "id": 343337,
     "title_en": "Dune: Part Two",
-    "title_ko": "[오늘의 영화] 웅장한 사막 대서사시의 완성, 드니 빌뇌브의 〈듄: 파트 투〉",
-    "summary_ko": "2023년 제작된 〈듄: 파트 투〉는 압도적인 시각 효과와 영화 촬영법, 출연진의 뛰어난 연기로 평단의 전폭적인 호평을 끌어낸 작품이다. 전 세계적으로 6억 2600만 달러 이상의 수익을 거두며 2024년 최고 흥행 영화로 이름을 올렸다.\n\n프랭크 허버트(Frank Herbert)의 1965년 동명 소설을 각색한 이 SF 모험 영화는 전작 〈듄〉의 뒤를 이어 사막 행성 아라키스(Arrakis)를 배경으로 펼쳐진다. 아트레이데스 가문이 하코넨 가문의 공격으로 파괴된 후, 폴 아트레이데스(Timothée Chalamet)와 어머니 레이",
+    "title_ko": "[오늘의 영화] 웅장한 사막 대서사시의 완성, 드니 빌뇌브의 〈듄: 파트 2〉",
+    "summary_ko": "2024년 개봉한 〈듄: 파트 2〉는 압도적인 시각 효과와 영화 촬영법, 출연진의 뛰어난 연기로 평단의 전폭적인 호평을 끌어낸 작품이다. 전 세계적으로 약 7억 1500만 달러의 수익을 거두며 2024년 전 세계 흥행 7위에 올랐다.\n\n프랭크 허버트(Frank Herbert)의 1965년 동명 소설을 각색한 이 SF 모험 영화는 전작 〈듄〉의 뒤를 이어 사막 행성 아라키스(Arrakis)를 배경으로 펼쳐진다. 아트레이데스 가문이 하코넨 가문의 공격으로 파괴된 후, 폴 아트레이데스(Timothée Chalamet)와 어머니 레이디 제",
     "url": "internal://movie_Q109228991",
     "source": "NewsFinal",
     "category": "문화·예술",
@@ -665,6 +984,10 @@
       {
         "timestamp": "2026-12-15 05:16",
         "note": "최초 게시"
+      },
+      {
+        "timestamp": "2026-12-15 09:13",
+        "note": "내용 업데이트"
       }
     ],
     "byline": "뉴스파이널 편집국",
@@ -676,46 +999,6 @@
       "wikidata": "Q109228991"
     },
     "image_credit": "〈듄: 파트 투〉 공식 포스터 © 각 저작권자",
-    "continuation_of_id": null,
-    "summary_3lines_en": null,
-    "investment_idea_en": null,
-    "noindex": false
-  },
-  {
-    "id": 343335,
-    "title_en": "[기업 분석] 미국 클라우드 컴퓨팅 및 엔터프라이즈 소프트웨어 기업 마이크로소프트, 12월 13일 기준 클라우드와 인공지능 사업 성장세 지속",
-    "title_ko": "[기업 분석] 미국 클라우드 컴퓨팅 및 엔터프라이즈 소프트웨어 기업 마이크로소프트, 12월 13일 기준 클라우드와 인공지능 사업 성장세 지속",
-    "summary_ko": "[사업]\n- 마이크로소프트는 클라우드 컴퓨팅, 엔터프라이즈 소프트웨어, 깃허브 개발자 플랫폼을 주요 사업으로 운영한다.\n- 이 회사의 클라우드 컴퓨팅 사업은 최대 성장 동력 역할을 하고 있다.\n- 인공지능 에이전트 플랫폼 파운드리와 깃허브 개발자 플랫폼을 비롯한 엔터프라이즈 소프트웨어 사업은 인공지능 성장을 바탕으로 좋은 실적을 내고 있다.\n\n[최근 실적]\n- 지난 분기 애저 매출은 용량 추가 지연에도 불구하고 48% 늘어나 332억 달러를 기록했다.\n- 인공지능 에이전트 플랫폼 파운드리 매출은 세 배 이상 늘었다.\n- 마이크로소프",
-    "url": "internal://company_analysis_20261215_microsoft",
-    "source": "NewsFinal",
-    "category": "산업·기업",
-    "subcategory": "company_analysis_20261215_microsoft",
-    "region": "global",
-    "country": "",
-    "country_flag": "",
-    "score": 89,
-    "created_at": "2026-12-15 05:12",
-    "countries": null,
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/company_analysis_20261215_microsoft_pid10171006.jpg",
-    "view_count": 0,
-    "first_published_at": null,
-    "update_log": [
-      {
-        "timestamp": "2026-12-15 05:12",
-        "note": "최초 게시"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": {
-      "company": "Microsoft",
-      "src_ids": [
-        4891556
-      ]
-    },
-    "image_credit": "이미지 출처: Pixabay (기사 내용과 직접 관련 없는 예시 이미지)",
     "continuation_of_id": null,
     "summary_3lines_en": null,
     "investment_idea_en": null,
@@ -788,10 +1071,54 @@
     "noindex": true
   },
   {
+    "id": 343335,
+    "title_en": "[기업 분석] 미국 클라우드 컴퓨팅 및 엔터프라이즈 소프트웨어 기업 마이크로소프트, 12월 13일 기준 클라우드와 인공지능 사업 성장세 지속",
+    "title_ko": "[기업 분석] 미국 클라우드 컴퓨팅 및 엔터프라이즈 소프트웨어 기업 마이크로소프트, 12월 13일 기준 클라우드와 인공지능 사업 성장세 지속",
+    "summary_ko": "[사업]\n- 마이크로소프트는 클라우드 컴퓨팅, 엔터프라이즈 소프트웨어, 깃허브 개발자 플랫폼을 주요 사업으로 운영한다.\n- 이 회사의 클라우드 컴퓨팅 사업은 최대 성장 동력 역할을 하고 있다.\n- 인공지능 에이전트 플랫폼 파운드리와 깃허브 개발자 플랫폼을 비롯한 엔터프라이즈 소프트웨어 사업은 인공지능 성장을 바탕으로 좋은 실적을 내고 있다.\n\n[최근 실적]\n- 지난 분기 애저 매출은 용량 추가 지연에도 불구하고 48% 늘어나 332억 달러를 기록했다.\n- 인공지능 에이전트 플랫폼 파운드리 매출은 세 배 이상 늘었다.\n- 마이크로소프",
+    "url": "internal://company_analysis_20261215_microsoft",
+    "source": "NewsFinal",
+    "category": "산업·기업",
+    "subcategory": "company_analysis_20261215_microsoft",
+    "region": "global",
+    "country": "",
+    "country_flag": "",
+    "score": 89,
+    "created_at": "2026-12-15 05:12",
+    "countries": null,
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/company_analysis_20261215_microsoft_pid10171006.jpg",
+    "view_count": 0,
+    "first_published_at": null,
+    "update_log": [
+      {
+        "timestamp": "2026-12-15 05:12",
+        "note": "최초 게시"
+      },
+      {
+        "timestamp": "2026-12-15 09:14",
+        "note": "내용 업데이트"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": {
+      "company": "Microsoft",
+      "src_ids": [
+        4891556
+      ]
+    },
+    "image_credit": "이미지 출처: Pixabay (기사 내용과 직접 관련 없는 예시 이미지)",
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": false
+  },
+  {
     "id": 343334,
     "title_en": "Crossroads of Ravens",
     "title_ko": "[오늘의 책] 안제이 삽코프스키의 『Rozdroże Kruków』, 세계적 환상문학 거장이 되짚은 위처의 기원",
-    "summary_ko": "안제이 삽코프스키의 소설 『Rozdroże Kruków』는 전 세계에서 3000만 부 이상 팔리고 37개 언어로 번역되며 게임과 무대, 텔레비전 드라마로 확장된 위처 시리즈의 최신작이다. 2024년 11월 29일 폴란드에서 발표된 이 작품은 글로리아 아르티스 문화 훈장과 월드 판타지 공로상을 받은 작가가 오랜만에 선보인 서사로 전 세계 독자들의 큰 관심을 받았다.\n\n1948년 폴란드 우치(Łódź)에서 태어난 안제이 삽코프스키(Andrzej Sapkowski)는 슬라브 신화의 요소를 바탕으로 세계관을 구축하며 스타니스와프 렘(Sta",
+    "summary_ko": "안제이 삽코프스키의 소설 『Rozdroże Kruków』는 37개 언어로 번역되고 영화·텔레비전 드라마·게임으로 확장된 위처 시리즈의 최신작이다. 2024년 11월 29일 폴란드에서 발표된 이 작품은 글로리아 아르티스 문화 훈장과 월드 판타지 공로상을 받은 작가가 오랜만에 선보인 서사로 전 세계 독자들의 큰 관심을 받았다.\n\n1948년 폴란드 우치(Łódź)에서 태어난 안제이 삽코프스키(Andrzej Sapkowski)는 슬라브 신화의 요소를 바탕으로 세계관을 구축하며 스타니스와프 렘(Stanisław Lem)에 이어 널리 번역된 ",
     "url": "internal://literature_Q131303736",
     "source": "NewsFinal",
     "category": "문화·예술",
@@ -812,6 +1139,10 @@
       {
         "timestamp": "2026-12-15 05:08",
         "note": "최초 게시"
+      },
+      {
+        "timestamp": "2026-12-15 09:14",
+        "note": "내용 업데이트"
       }
     ],
     "byline": "뉴스파이널 편집국",
@@ -848,7 +1179,12 @@
     "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/newtech_digest_20261215_pid2138992.jpg",
     "view_count": 0,
     "first_published_at": null,
-    "update_log": [],
+    "update_log": [
+      {
+        "timestamp": "2026-12-15 09:16",
+        "note": "최초 게시"
+      }
+    ],
     "byline": "뉴스파이널 편집국",
     "is_travel": false,
     "source_published_at": null,
@@ -895,8 +1231,8 @@
   {
     "id": 343332,
     "title_en": "[오늘의 스타트업] 모조, 94억 달러 가치에 5억 달러 투자 유치 외 주요 벤처 소식",
-    "title_ko": "[오늘의 스타트업] 모조, 94억 달러 가치에 5억 달러 투자 유치 외 주요 벤처 소식",
-    "summary_ko": "[디지털 은행 모조, 94억 달러 가치에 5억 달러 투자 유치]\n- 영국 디지털 은행 모조가 유럽 시장 확장과 영국 내 점유율 확대를 위해 94억 달러 가치로 약 5억 달러 규모의 투자 라운드를 발표했다.\n- 이번 투자 라운드는 테크놀로지 임팩트 펀드와 알파벳의 성과를 이끌었으며 향후 2027년까지 흑자 전환을 목표로 하고 있다.\n- 모조는 최근 영국 런던에 새로운 본사를 마련하고 유럽 지역 진출을 본격화하고 있다.\n- 12월 14일(현지시간)에 해당 소식이 공개됐다.\n\n[헬스케어 스타트업 엔바이오셀, 프리A 투자 유치]\n- 서울대",
+    "title_ko": "[오늘의 스타트업] 몬조, 94억 달러 가치에 5억 달러 투자 유치 외 주요 벤처 소식",
+    "summary_ko": "[디지털 은행 몬조, 94억 달러 가치에 5억 달러 투자 유치]\n- 영국 디지털 은행 몬조가 유럽 시장 확장과 영국 내 점유율 확대를 위해 94억 달러 가치로 약 5억 달러 규모의 투자 라운드를 발표했다.\n- 이번 라운드는 신규 투자자 D. E. 쇼 벤처스가 주도했고, 아멕스 벤처스가 새로 참여했으며 기존 주주 아이코닉과 싱가포르 국부펀드 GIC도 함께했다.\n- 신주 발행과 기존 주식 매입을 합친 이번 자금은 4월 아일랜드, 10월 스페인 출시에 이은 유럽 확장에 쓰일 예정이다.\n- 12월 14일(현지시간)에 해당 소식이 공개됐다.",
     "url": "internal://startup_digest_20261215",
     "source": "NewsFinal",
     "category": "산업·기업",
@@ -911,7 +1247,16 @@
     "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/startup_digest_20261215_pid5281985.jpg",
     "view_count": 0,
     "first_published_at": null,
-    "update_log": [],
+    "update_log": [
+      {
+        "timestamp": "2026-12-15 09:16",
+        "note": "최초 게시"
+      },
+      {
+        "timestamp": "2026-12-15 09:17",
+        "note": "내용 업데이트"
+      }
+    ],
     "byline": "뉴스파이널 편집국",
     "is_travel": false,
     "source_published_at": null,
@@ -996,7 +1341,12 @@
     "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/ai_digest_20261215_pid3010309.jpg",
     "view_count": 0,
     "first_published_at": null,
-    "update_log": [],
+    "update_log": [
+      {
+        "timestamp": "2026-12-15 09:16",
+        "note": "최초 게시"
+      }
+    ],
     "byline": "뉴스파이널 편집국",
     "is_travel": false,
     "source_published_at": null,
@@ -1161,6 +1511,10 @@
       {
         "timestamp": "2026-12-15 05:02",
         "note": "최초 게시"
+      },
+      {
+        "timestamp": "2026-12-15 09:14",
+        "note": "내용 업데이트"
       }
     ],
     "byline": "뉴스파이널 편집국",
@@ -1869,66 +2223,6 @@
     "summary_3lines_en": "",
     "investment_idea_en": "",
     "noindex": false
-  },
-  {
-    "id": 342966,
-    "title_en": "가디 아이젠콧 이스라엘 총리, 20일 이후 미국 방문해 트럼프와 회담 추진",
-    "title_ko": "가디 아이젠콧 이스라엘 총리, 20일 이후 방미… 트럼프와 마라라고 회담",
-    "summary_ko": "가디 아이젠콧 이스라엘 신임 총리가 이달 20일 이후 미국 플로리다주를 방문해 도널드 트럼프 미국 대통령과 회담을 진행할 예정이라고 고위 이스라엘 관리가 13일(현지시간) 밝혔다. 이번 회담은 아이젠콧 총리가 의회의 승인을 얻어 취약한 소수 연정을 구성하며 취임한 이후 트럼프 대통령과 갖는 첫 대면이다. 미국 측 관계자도 트럼프 대통령의 별장이 있는 플로리다주 팜비치의 사교 클럽 마라라고에서 만남이 이루어질 것이라고 확인했다.\n\n이번 방미 일정은 베냐민 네타냐후 전 총리의 오랜 집권이 막을 내린 정국 변화 속에서 추진되었다. 이스라",
-    "url": "internal://cluster_20261214_50991355",
-    "source": "NewsFinal",
-    "category": "정치·외교",
-    "subcategory": "cluster_20261214_50991355",
-    "region": "middle_east",
-    "country": "이스라엘",
-    "country_flag": "",
-    "score": 11,
-    "created_at": "2026-12-14 09:15",
-    "countries": [
-      "이스라엘",
-      "미국"
-    ],
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/wiki_gadi_eisenkot.jpg",
-    "view_count": 0,
-    "first_published_at": "2026-12-14T05:15:00",
-    "update_log": [
-      {
-        "timestamp": "2026-12-14 05:15",
-        "note": "최초 게시"
-      },
-      {
-        "timestamp": "2026-12-14 07:19",
-        "note": "내용 업데이트"
-      },
-      {
-        "timestamp": "2026-12-14 09:15",
-        "note": "내용 업데이트"
-      },
-      {
-        "timestamp": "2026-12-14 20:46",
-        "note": "하마스 기습 실패 규명 조사위 승인"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": {
-      "src_ids": [
-        4893093,
-        4892858,
-        4892455,
-        4892455,
-        4891372,
-        4891191
-      ]
-    },
-    "image_credit": "사진: Mark Neyman (CC BY-SA 3.0, Wikimedia Commons)",
-    "continuation_of_id": null,
-    "summary_3lines_en": "",
-    "investment_idea_en": "",
-    "noindex": false,
-    "updated_at": "2026-12-14 20:46"
   },
   {
     "id": 341780,
@@ -2770,410 +3064,5 @@
     "summary_3lines_en": null,
     "investment_idea_en": null,
     "noindex": true
-  },
-  {
-    "id": 343058,
-    "title_en": "브라질 연방대법원, 주 5일·주 42시간 근무제 16일 시행 확정",
-    "title_ko": "브라질 연방대법원, 주 5일·주 42시간 근무제 16일 시행 확정",
-    "summary_ko": "브라질 연방대법원(STF)의 플라비우 디누 대법관은 13일(현지시간) 주 5일 근무제 전환과 주 42시간 근무제 시행을 오는 16일부터 그대로 유지해야 한다는 입장을 밝혔다. 디누 대법관은 이번 개정안이 의회의 정당한 입법권 행사이므로 사법부가 일반적인 시행 연기를 결정할 근거가 없다고 강조했다.\n\n이번 조치는 주당 최대 근로시간을 기존 44시간에서 점진적으로 단축하고 유급 주휴일을 이틀로 늘리는 헌법 개정안 제141호에 따른 것이다. 첫 단계인 주 42시간 근무제와 주 2일 휴무 제도는 임금 삭감 없이 오는 16일부터 적용되며, ",
-    "url": "internal://cluster_20261214_3fdb7d48",
-    "source": "NewsFinal",
-    "category": "사회",
-    "subcategory": "cluster_20261214_3fdb7d48",
-    "region": "latin_america",
-    "country": "브라질",
-    "country_flag": "",
-    "score": 1,
-    "created_at": "2026-12-14 09:20",
-    "countries": [
-      "브라질"
-    ],
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/article_pixabay_2980690.jpg",
-    "view_count": 0,
-    "first_published_at": "2026-12-14T09:20:00",
-    "update_log": [
-      {
-        "timestamp": "2026-12-14 09:20",
-        "note": "최초 게시"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": {
-      "src_ids": [
-        4894570,
-        4894517,
-        4894253,
-        4894199,
-        4894107,
-        4894166,
-        4893864
-      ]
-    },
-    "image_credit": "이미지 출처: Pixabay (기사 내용과 직접 관련 없는 예시 이미지)",
-    "continuation_of_id": null,
-    "summary_3lines_en": "",
-    "investment_idea_en": "",
-    "noindex": true
-  },
-  {
-    "id": 341168,
-    "title_en": "프랑스 노숙인 13년 새 두 배…34만 명 넘어",
-    "title_ko": "프랑스 본토 노숙인 34만 명 돌파…13년 새 두 배 증가",
-    "summary_ko": "프랑스 본토의 노숙인 인구가 지난 13년 동안 두 배로 증가한 것으로 나타났다. 프랑스 국립통계경제연구소(Insee)와 연구·학술·평가·통계국(Drees)이 공동으로 진행한 전국 노숙인 조사 결과에 따르면, 2025년 봄 기준 프랑스 본토에서 거주지 없이 지내는 사람은 총 34만 3000명으로 집계됐다.\n\n이는 비교 가능한 범위 내에서 직전 조사 시점인 2012년에 비해 두 배로 불어난 규모다. 2001년 첫 조사 당시의 8만 6000명과 비교하면 24년 만에 약 4배로 늘어났다. 이번 조사는 2025년 봄 인구 5000명 이상의 ",
-    "url": "internal://cluster_20261212_fadaa586",
-    "source": "NewsFinal",
-    "category": "사회",
-    "subcategory": "cluster_20261212_fadaa586",
-    "region": "global",
-    "country": "프랑스",
-    "country_flag": "",
-    "score": 4,
-    "created_at": "2026-12-14 09:20",
-    "countries": [
-      "프랑스"
-    ],
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/article_pixabay_1550501.jpg",
-    "view_count": 0,
-    "first_published_at": "2026-12-12T00:15:00",
-    "update_log": [
-      {
-        "timestamp": "2026-12-12 00:15",
-        "note": "최초 게시"
-      },
-      {
-        "timestamp": "2026-12-14 09:20",
-        "note": "내용 업데이트"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": {
-      "src_ids": [
-        4836309,
-        4835873,
-        4834751,
-        4834757,
-        4834731,
-        4834721,
-        4834682,
-        4834481,
-        4834481
-      ],
-      "kr_coverage_30d": 0
-    },
-    "image_credit": "이미지 출처: Pixabay (기사 내용과 직접 관련 없는 예시 이미지)",
-    "continuation_of_id": null,
-    "summary_3lines_en": "",
-    "investment_idea_en": "",
-    "noindex": false
-  },
-  {
-    "id": 342769,
-    "title_en": "세네갈 U-17 축구 대표팀, 프랑스 꺾고 월드컵 역사상 첫 동메달 획득",
-    "title_ko": "세네갈, 프랑스 꺾고 U-17 월드컵 3위…역사상 첫 시상대",
-    "summary_ko": "13일 카타르 도하 아스파이어 존에서 열린 2026 국제축구연맹(FIFA) U-17 월드컵 3위 결정전에서 세네갈이 프랑스를 1대 0으로 꺾고 동메달을 획득했다. 이번 대회에서 세네갈 축구 대표팀이 FIFA 주관 월드컵 대회 시상대에 오른 것은 역사상 처음이다.\n\n세네갈은 이번 대회 준결승전에서 스페인과 0대 0으로 맞선 뒤 승부차기에서 2대 4로 패하며 결승 진출이 좌절됐으나, 3위 결정전에서 프랑스를 상대로 집중력을 발휘해 반등에 성공했다. 이로써 세네갈은 아프리카 국가 중 나이지리아, 가나, 말리, 코트디부아르, 부르키나파소에",
-    "url": "internal://cluster_20261214_3eb2d712",
-    "source": "NewsFinal",
-    "category": "스포츠",
-    "subcategory": "cluster_20261214_3eb2d712",
-    "region": "africa",
-    "country": "세네갈",
-    "country_flag": "",
-    "score": 7,
-    "created_at": "2026-12-14 09:14",
-    "countries": [
-      "세네갈",
-      "프랑스"
-    ],
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/article_pixabay_488717.jpg",
-    "view_count": 0,
-    "first_published_at": "2026-12-14T02:05:00",
-    "update_log": [
-      {
-        "timestamp": "2026-12-14 02:05",
-        "note": "최초 게시"
-      },
-      {
-        "timestamp": "2026-12-14 09:14",
-        "note": "내용 업데이트"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": {
-      "src_ids": [
-        4889590,
-        4889293,
-        4889087,
-        4888609,
-        4887783,
-        4887714
-      ],
-      "kr_coverage_30d": 76
-    },
-    "image_credit": "이미지 출처: Pixabay (기사 내용과 직접 관련 없는 예시 이미지)",
-    "continuation_of_id": null,
-    "summary_3lines_en": "",
-    "investment_idea_en": "",
-    "noindex": false
-  },
-  {
-    "id": 343053,
-    "title_en": "중앙아시아, 영하의 추위 속 아스타나 영하 12도",
-    "title_ko": "중앙아시아, 영하의 추위 속 아스타나 영하 12도",
-    "summary_ko": "14일(현지시간) 중앙아시아 주요국 수도는 최저기온 영하 20도에서 최고기온 영상 5도의 분포를 보일 것으로 예상된다. 역내에서 가장 더운 곳은 최고기온 5도를 기록할 우즈베키스탄 타슈켄트인 반면, 가장 선선한 곳은 최고기온이 영하 12도에 머무는 카자흐스탄 아스타나로 두 지역 간에는 기온 차이가 나타날 것으로 보인다. 카자흐스탄 아스타나는 최저기온 영하 20도, 최고기온 영하 12도를 기록하며 약한 눈이 내릴 것으로 예상된다.\n\n이 지역의 강수확률은 2%, 강수량은 0.1mm, 자외선지수는 1.4를 나타낼 것으로 보이며 내일 최고",
-    "url": "internal://weather_group_중앙아시아_today20261214",
-    "source": "NewsFinal",
-    "category": "날씨",
-    "subcategory": "weather_group_중앙아시아_today20261214",
-    "region": "central_asia",
-    "country": "중앙아시아",
-    "country_flag": "",
-    "score": 1,
-    "created_at": "2026-12-14 09:07",
-    "countries": [
-      "카자흐스탄",
-      "우즈베키스탄",
-      "키르기스스탄"
-    ],
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/weather_20261214_pid98107_kazakhstan.jpg",
-    "view_count": 0,
-    "first_published_at": "2026-12-14T09:07:00",
-    "update_log": [
-      {
-        "timestamp": "2026-12-14 09:07",
-        "note": "최초 게시"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": null,
-    "image_credit": null,
-    "continuation_of_id": null,
-    "summary_3lines_en": null,
-    "investment_idea_en": null,
-    "noindex": true
-  },
-  {
-    "id": 343052,
-    "title_en": "남아시아, 지역별 뚜렷한 기온차…곳곳 비와 소나기",
-    "title_ko": "남아시아, 지역별 뚜렷한 기온차…곳곳 비와 소나기",
-    "summary_ko": "14일(현지시간) 남아시아 주요국 수도는 최저기온 6°C에서 최고기온 30°C의 넓은 기온 범위를 나타낼 것으로 보인다. 이 가운데 파키스탄 이슬라마바드가 최저기온 6°C, 최고기온 16°C로 가장 선선한 날씨를 보일 것으로 예상되는 반면, 스리랑카 콜롬보는 최고기온 30°C, 최저기온 24°C를 기록하며 가장 더운 지역이 될 전망이다. 콜롬보의 최고기온은 이슬라마바드보다 14°C 더 높게 나타나 국가별 기온 편차가 뚜렷할 것으로 보인다.\n\n각 지역별 날씨와 강수 상황을 보면, 방글라데시 다카는 최고기온 24°C, 최저기온 17°C",
-    "url": "internal://weather_group_남아시아_today20261214",
-    "source": "NewsFinal",
-    "category": "날씨",
-    "subcategory": "weather_group_남아시아_today20261214",
-    "region": "south_asia",
-    "country": "남아시아",
-    "country_flag": "",
-    "score": 1,
-    "created_at": "2026-12-14 09:06",
-    "countries": [
-      "인도",
-      "방글라데시",
-      "파키스탄",
-      "스리랑카",
-      "네팔"
-    ],
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/weather_20261214_pid405618_india.jpg",
-    "view_count": 0,
-    "first_published_at": "2026-12-14T09:06:00",
-    "update_log": [
-      {
-        "timestamp": "2026-12-14 09:06",
-        "note": "최초 게시"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": null,
-    "image_credit": null,
-    "continuation_of_id": null,
-    "summary_3lines_en": null,
-    "investment_idea_en": null,
-    "noindex": true
-  },
-  {
-    "id": 343051,
-    "title_en": "[오늘의 해킹] 식약처 및 모나쉬 IVF 등 글로벌 사이버 공격과 정보 유출 확산",
-    "title_ko": "[오늘의 해킹] 식약처 및 모나쉬 IVF 등 글로벌 사이버 공격과 정보 유출 확산",
-    "summary_ko": "[식약처, 의료인 등 118명 개인정보 유출]\n식약처는 지난 8일 식의약 데이터포털의 오픈 API 방식으로 개방 중인 의료제품 행정처분 정보 내 처분사유 항목에 개인정보 118건이 포함되어 민간 플랫폼에 공개된 사실을 확인했다고 밝혔다. 식약처는 노출 사실을 인지한 즉시 의료제품 행정처분 정보에서 위반내용 항목을 삭제하고 해당 민간 플랫폼에 게시된 공표 내용을 비공개 처리했다. 이번 유출은 2021년 3월 식의약 데이터포털 개설 이후 5년 9개월 만에 확인된 것이다.\n\n[모나쉬 IVF, 환자 민감 데이터 온라인 유출 피해]\n호주 난",
-    "url": "internal://hacking_digest_20261214",
-    "source": "NewsFinal",
-    "category": "IT·과학",
-    "subcategory": "hacking_digest_20261214",
-    "region": "global",
-    "country": "",
-    "country_flag": "",
-    "score": 15,
-    "created_at": "2026-12-14 09:03",
-    "countries": null,
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/hacking_digest_20261214_pid2851245.jpg",
-    "view_count": 4,
-    "first_published_at": null,
-    "update_log": [
-      {
-        "timestamp": "2026-12-14 09:03",
-        "note": "최초 게시"
-      },
-      {
-        "timestamp": "2026-12-14 09:13",
-        "note": "내용 업데이트"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": {
-      "sources": [
-        {
-          "urls": [
-            "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ySk1GSUlRbzZNZEhrVVNLVjNoR0dtSE9nOFM4NUotSld3eWVkdzJocU9tVm1YY05WSk9pYS1LZnJ5cC1xZHh4VVo5d1RrTTJoZ2JtTndjYk9BVkZl?oc=5",
-            "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DMnA5cmpqVUcwVEtsa0pXTlpnZmVQV3luY21pZXRIMXdqdVV2OWRpbnpwRUNmdE1Vd29FMHN5NlRlX0dfMHd3TUxmMmdWUzZrRDh2RGJMSW5Bajg?oc=5",
-            "https://news.google.com/rss/articles/CBMicEFVX3lxTFB0Vm54Vy0xb2tnekdXWG1uenZNbHRvT0t5eU03c29qa3M1LThTb2JmZVlPdjFsOHhaTXVpRWg5V3lKaTVtVnRmLWl5N1FtRHJPSF9HcW9jZHFDUFZRNklJZjZQUVRMNk9SbVRXVzI5V3E?oc=5",
-            "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9nNVBGQkQ1dW9ocmNXVkdpRUxGRTZvZE1heUlwSUxUdUtiZks2MXpJazBicXpLWGw0bXFxaE9fU2ZWT2p1ek9FbjZLNkp4UQ?oc=5",
-            "https://news.google.com/rss/articles/CBMiakFVX3lxTE9IWm00bjJZOWUweGlWS3JseDZHRTVrSlJlNDhwLXZ4Qm9jOU9CaXhpbU9rMk9yVjZac2ZJRnVTd1Ywa25nMzNzUlhMdVdvcDBaaDhLNG5wZ0FSM0NOU0lRMkM5UmgxcEpOOWfSAWZBVV95cUxPS3pxTmx4d0thTFFPcXlBTElYZDlCMnRTREE3WndnaWF1cC1FblVCZ19xNUZDbW9RVEhVanRRaEF1NjVZYmJEaFpRVF83SExySjU4LXh4WEI3a3g5Y1ctOUFVRFJQQkE?oc=5"
-          ],
-          "heading": "식약처, 의료인 등 118명 개인정보 유출"
-        },
-        {
-          "urls": [
-            "https://www.smh.com.au/business/companies/abhorrent-act-of-cruelty-monash-ivf-confirms-sensitive-patient-data-leaked-20261214-p61m5w.html",
-            "https://news.google.com/rss/articles/CBMiZEFVX3lxTE51Vmk3Ym1QYTk4c2lOSHlmT3dyZEppdzBwT0ZYY2Y3bW1mckFtbXI1U0N4WkpLalZTcWQzc0drX0o2RUxrczVuV0F1OUR3ejJTb3lmRGE0YkhBcVVoNFlJSm5GS0bSAWhBVV95cUxOb051NjkweW1LZ2FhczByTUhOelhHTTEtbGpnNTVvXzZNVzkwSUtVZUVfSjJfQ2xQWkEwdFpoNmpoRDdoTkRrdnduZ0RDUGwxaDUxbVU2NzJEbWRUd0RSZFZWQ3ZBZ2IwRQ?oc=5",
-            "https://news.google.com/rss/articles/CBMiakFVX3lxTFBNZmE3ZEZSdWVGbFBDNWVUMFh5SGNnMXpGYVdMRlhWd3lVWE5abEJlNXMzb25VaUxMYnJhQ05MZlVQX3hROWl1anBKOFZ5NGVKVGY3SnU5MmRxMzNtVDE2R3JoTEFwVm93aFE?oc=5",
-            "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5uWEpZeG9lQlJ2akpQSzRoUTA3Z3NwbEx3c0wyRERBYmRsSk1lU1QwOXNNMG5LWlZ2Y3JIYlhQNS04WDJSSnBUM3RtNXNSMG8tUTJsQVNwd0VPQWtSa09mT241WQ?oc=5"
-          ],
-          "heading": "모나쉬 IVF, 환자 민감 데이터 온라인 유출 피해"
-        },
-        {
-          "urls": [
-            "https://www.boannews.com/news/articleView.html?idxno=147899",
-            "https://news.google.com/rss/articles/CBMia0FVX3lxTE5aVWEwRkRoczJ2dW5FU0ZLTXJwUVlvMWQ1NFZ3ek9rS0ZOWEdKaXhzX1k1c01zVk5mMTc4cmRPTEdRR0tYSS1FekJTS0dTU21JWFFnX3R0X2ZPd1pEOG56ZXFiOUZjcFQ2aENB?oc=5"
-          ],
-          "heading": "미국 텍사스 인터내셔널뱅크오브커머스, 해커 협박 받아"
-        },
-        {
-          "urls": [
-            "https://www.dailysecu.com/news/articleView.html?idxno=210213",
-            "https://news.google.com/rss/articles/CBMibEFVX3lxTE8waklHdUFFX3R2VU1hZ2pnOVJVSFBoRmQ2MnBCZ3RzQmZ4WUJrVkd4d2pIUVZoOXQ3ajBMZnFOT3lQcGR0dVVpM3Q5aTZONVoyVjlWZmtuNkVsTThOLWs0Vk9pRkRjZU5vVk5Lbg?oc=5"
-          ],
-          "heading": "나이스정보통신, 가맹점 및 임직원 개인정보 유출"
-        },
-        {
-          "urls": [
-            "https://news.google.com/rss/articles/CBMidEFVX3lxTE42WExiS096aWRTWWxINWQ5aGhIQnVTSG4zeTY3ZGcyNFlEcWEta2ZxajdMeUNwR0oxM1A0U2lNZHdjbDB4cWVPT2xjRnpMbXF6Ujg5dDQ0Vi1QR3B6VVhsd0I4bU9jNnpBcEJEZmhYaE1HZHB6?oc=5",
-            "https://news.google.com/rss/articles/CBMia0FVX3lxTFBidVNhT0Zxd0c2SDRiaDR3R0ZaVm9RaVNSQVplTXNZbWVLWVByQ1lweW1mcDNsU25lZ2tvNENGc09JOVdNQnBra1JBMFRfM3o5RjFmclMxaThrdVNxMk52OWdTUkNJS3BydXBv?oc=5"
-          ],
-          "heading": "이브 온라인 개발사, 이용자 계정 정보 유출"
-        },
-        {
-          "urls": [
-            "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB3TTZRY2dSWmlkYmxpTEdpMlhFMWM2N1Q4M0FTWHpvb1dFTXRrWFZwMUY2ZHhYUWphSUZnZG1aUlJQSGU4WkY0M0RqSXdoLUx2YlVjTzFhWWh1Y3I1UFlzMNIBeEFVX3lxTFAxalh0eWJMN09Wb25uZmxyVDJzYkdjWFN6SmFiZi1HTXlCRWoyRHFBbnctd1g3WTZjQjhWVlFmWUZSNHpvek12eG0zMmk4NFlDTlNPc2hSSXRWdFR4NzBoMzM4dTloMDRrWFVuODdyTnVyY3JVZUpqdw?oc=5",
-            "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMlV5MVZzZEVFempFWUFzNkRGbUhoYlNWRUVDelBaN1FDVURIejdaYkRpTGNfOXVLbTZyaF9reDh2RHdtdjNQU1hKTnRabnpqOXREZU1ITU5UV1IwRFNXdzQyMGQydW5TUlFYYkNGTXpLcnRCWi01Q2l6LUVScTFlRnZraGN6dw?oc=5",
-            "https://news.google.com/rss/articles/CBMijwFBVV95cUxQY2I5cmY2Q3VDMmVxS2l2Z3JHc05Xd0JxYkZpR3lDQUMzQmJSWmFYTi00bFdTWl9JZEpKUExxWWRuUGltYzc1SHFHZE5jX2hjc2ZseGdmbXJsZGdLRndPMWJQU2U2amZZNjU0Z1ZQOFh0bmZJOUxlRkZZNENNTUdUaVBHQVN3NzlRcEYyNmlUbw?oc=5",
-            "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVGVONm9CWXE5a0J4ZzFRbnlrXzZzQld2UzZpak4tNkFBYy1Vb2JOMHlkMlp4NGZMbXl5STRsdkp1NlhjcFNCMGtPN3gycGY1dlNxVTBVNlpVNzZMN3FycVJxMnB3VThvR2dWM3diWW1JZXhoWXlRblNSWVJEYU1aUmFPdw?oc=5"
-          ],
-          "heading": "NHN 클라우드 여파로 기아샵 및 해외 서비스까지 피해 확산"
-        },
-        {
-          "urls": [
-            "https://news.google.com/rss/articles/CBMicEFVX3lxTE1xTU1GV0dHb09hRGt0V0ZKTnV5cGtkRkZ5em5HODQ4U2JYQzg2UEluVEhKLS1ha0Nzc1NrTlNjeXBBM0t5WUVBdXRCMzFKRWdpN2RmX0pieTNWMkVJcHQ1SkdmUHk1ZTc0RXdKMUkyWWjSAXRBVV95cUxNeVd2b2RuVnlhZkp6YUpBZzFFSFpBMklNUEpGai1ZczFsS3pEQ3dmc1lXQWxkUHJoZDVyTC0tT0prVDNEUVdSbFJPdTRCWDZEb1BkalVTTzZLVm56VHJXamp6MnZ0VFpMRG5nNnhBSDBrYzgzTw?oc=5",
-            "https://news.google.com/rss/articles/CBMiYEFVX3lxTE52ZzNSSmlmR3NOY25aaE56U3I3bG9Nc3hTbWE1aUZza0M0VEQtQ3hDNVJFcF9xMUxZTHM5NGVMMXdIb1MwWVdBYXl6SHItQ05OdHZpRTM3WUI3TG14Yks3Vg?oc=5"
-          ],
-          "heading": "풀무원 온라인 쇼핑몰, 고객 정보 및 주거 안전 정보 유출"
-        },
-        {
-          "urls": [
-            "https://www.irishmirror.ie/news/irish-news/education/trinity-college-hit-weekend-cyberattack-37973850"
-          ],
-          "heading": "트리니티 대학교, 주말 사이버 공격으로 컴퓨터 시험 중단"
-        },
-        {
-          "urls": [
-            "https://www.dailysecu.com/news/articleView.html?idxno=210214"
-          ],
-          "heading": "그린피스 후원자 개인정보 유출"
-        },
-        {
-          "urls": [
-            "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOXlQWjRERVlxWTg3bjdsM0U2elVIOGx0MVo5MHlMZWMtQi1XTDBWNmRKZ2c0dFZkZWoyb25wR0ZMNTg3QUo4eU1oR05ZUE9BdGo2dGo4cnJtWEFicExZTHlfcUdkVXlzU3c5VkVHTlhmNmRzTXpMYlpReE44Uy15V19wQTlHX0N1dnBINVA0ZndHZEJVaVBOX1RJVVRWVGo2V0pOOGZRajhBQ0NS?oc=5"
-          ],
-          "heading": "삼성전자 클라우드 협력사 해킹 및 삼성증권 계좌 비밀번호 유출"
-        },
-        {
-          "urls": [
-            "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html"
-          ],
-          "heading": "중국계 해킹 조직의 티베트 단체 대상 스피어 피싱 공격"
-        },
-        {
-          "urls": [
-            "https://www.abc.net.au/news/2026-12-14/wa-farmers-losses-grocery-runs-woolworths-hack/107494318",
-            "https://www.smh.com.au/business/companies/will-customers-punish-woolies-over-the-hacking-crisis-probably-not-20261214-p61lo0.html",
-            "https://www.perthnow.com.au/news/technology/woolworths-warns-supply-shortages-persist-as-it-restarts-systems-after-cyber-attack-c-23292008"
-          ],
-          "heading": "울워스 사이버 공격으로 주문 시스템 마비 및 물류 차단"
-        },
-        {
-          "urls": [
-            "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9oZkNyTllzcEtSVzVKc0hLLWNDbVVZQWJhcXBPelp5U0E2a2pTNTVVYjU5VlFwOXBQdzIzamhkOVcxWkN5WEtXTHRxb0dQbmpRdWx6R3AzanhDcTZn?oc=5",
-            "https://news.google.com/rss/articles/CBMigAFBVV95cUxPazMtUFFFbGNORVo0bHQ2ZlZfNlFaVGxDaHFWdlo2d3lTTVo4SHpiR2lSR2lON2NveXl2T2dSNXNRbEhlRkpCdHE0WU9XNGRVZGp3eEwzR0w3YkxSNGRPQUQxOUUwQTdwWDNWOTdUWGdkQ0ZBZjBTbWVJWHFvU3FsNg?oc=5"
-          ],
-          "heading": "NHN페이코 가맹점 정보 유출 여파로 카페24 신규 신청 중단"
-        }
-      ],
-      "used_titles": [
-        "식약처 포털서 118명 개인정보 유출…“삭제·비공개 조치”",
-        "식약처, 의료인 등 118명 개인정보 유출…5년 9개월 만에 확인",
-        "식약처 데이터포털서 의료인 118명 개인정보 유출",
-        "식약처 데이터포털서 118명 개인정보 유출…개설 5년 9개월 만에 확인",
-        "식약처 포털서 118명 개인정보 유출…\"공식 사과\"",
-        "식약처, 데이터포털서 118명 개인정보 유출…개설 5년 9개월 만에 발견",
-        "식약처 포털서 118명 개인정보 유출…의료인 실명도 노출",
-        "식약처 포털서 118명 개인정보 유출 5년여 지나 확인",
-        "식약처, 의료인 개인정보 유출 5년 넘게 몰랐다…API 관리 도마",
-        "식약처 포털에서 118명 개인정보 유출…5년 9개월만에 확인",
-        "기업은 처벌하는 식약처, 자신들의 개인정보 유출엔 어떤 책임 질까",
-        "'Abhorrent act of cruelty': Monash IVF confirms sensitive patient data leaked",
-        "[영상] '국책은행' 산업은행 고객 정보 유출, 무엇을 물어야 하나",
-        "언론중재위 해킹…피해 구제 신청자 신분증 사본까지 새 나갔을 수도",
-        "대기업 줄줄이 뚫렸다…AI가 바꾸는 해킹의 경제학",
-        "Woolworths hack means slashed strawberries and 1,000km grocery run in WA",
-        "Will customers punish Woolies over the hacking crisis? Probably not",
-        "Woolworths warns supply shortages persist as it restarts systems after cyber attack",
-        "직원 사칭한 해커에 클라우드 기록 털려... 미국 텍사스 은행, 고객정보 유출에 금전 협박까지",
-        "'이브 온라인' 이용자 정보 유출...일부 실명·생년월일 포함",
-        "펜리스 '이브 온라인' 해킹 발칵…수년 묵은 스파이망 붕괴 위기",
-        "페이코·기아샵부터 日 게임·야구단까지…NHN 해킹 후폭풍 확산",
-        "NHN클라우드 침해 사고, 페이코 정보 유출로 확산…보안 리스크 부각",
-        "NHN페이코 해킹 여파 확산…카페24, 간편결제 신규 신청 중단",
-        "NHN페이코 해킹 후폭풍…카페24·메이크샵 신규 신청 중단",
-        "NHN커머스 운영 '기아샵' 개인정보 유출…차대번호도 샜다 : 네이버 블로그",
-        "NHN 클라우드 뚫리자 기아·日 프로야구까지… 현실이 된 ‘해킹 도미노’",
-        "풀무원·CU까지…유통업계 잇단 개인정보 유출에 소비자 불안 확산",
-        "CU 고객센터 외부 침입에 개인정보 유출…성명·연락처 등 497건",
-        "Trinity College hit by weekend cyberattack as some computer exams set to switch to paper",
-        "그린피스도 메타엠 해킹 피해…위탁업무 종료 2년 지나도록 상담 이력 남아 있었다",
-        "삼성전자, 클라우드 협력사發 해킹 조사 착수… 8일간 국내 8개 기업 피해",
-        "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200"
-      ]
-    },
-    "image_credit": null,
-    "continuation_of_id": null,
-    "summary_3lines_en": null,
-    "investment_idea_en": null,
-    "noindex": false
   }
 ]
