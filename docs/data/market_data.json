@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 09:11",
+  "updated_at": "2026-12-15 09:30",
   "indices": [
     {
       "name": "S&P 500",
@@ -25,15 +25,15 @@
     {
       "name": "코스피",
       "symbol": "^KS11",
-      "price": 5131.24,
-      "change_pct": 1.32,
+      "price": 5084.34,
+      "change_pct": 0.4,
       "up": true
     },
     {
       "name": "코스닥",
       "symbol": "^KQ11",
-      "price": 734.17,
-      "change_pct": 3.71,
+      "price": 734.88,
+      "change_pct": 3.81,
       "up": true
     },
     {
@@ -121,15 +121,15 @@
       {
         "name": "코스피",
         "symbol": "^KS11",
-        "price": 5131.24,
-        "change_pct": 1.32,
+        "price": 5084.34,
+        "change_pct": 0.4,
         "up": true
       },
       {
         "name": "코스닥",
         "symbol": "^KQ11",
-        "price": 734.17,
-        "change_pct": 3.71,
+        "price": 734.88,
+        "change_pct": 3.81,
         "up": true
       }
     ],
