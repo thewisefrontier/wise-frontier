@@ -1,5 +1,110 @@
 [
   {
+    "id": 343628,
+    "title_en": "[국제유가] WTI 배럴당 79달러…중동 긴장·재고 감소",
+    "title_ko": "[국제유가] WTI 배럴당 79달러…중동 긴장·재고 감소",
+    "summary_ko": "국제유가가 16일(현지시간) 상승했다. 시장 집계에 따르면 WTI 원유 선물은 뉴욕상업거래소(NYMEX)에서 배럴당 78.72달러에 거래를 마쳤으며, 전일 종가(76.08달러) 대비 3.47%(2.64달러) 올랐다.\n\n브렌트유 역시 상승세를 보이며 배럴당 84.88달러를 기록했다. 브렌트유 전일 종가(83.17달러) 대비 2.06%(1.71달러) 상승한 수치다.\n\n이날 유가 상승은 미국 원유 재고의 예기치 않은 감소와 지정학적 리스크가 겹친 결과다. 중동 지역에서 유조선을 겨냥한 드론 공격이 이어지고 이라크 인근 해역에서 선박 피격",
+    "url": "internal://oil_price_2026-12-16",
+    "source": "NewsFinal",
+    "category": "경제",
+    "subcategory": "국제유가",
+    "region": "글로벌",
+    "country": "국제",
+    "country_flag": "🛢️",
+    "score": 1,
+    "created_at": "2026-12-17 07:08",
+    "countries": [
+      "미국",
+      "사우디아라비아",
+      "러시아"
+    ],
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/oil_2026_12_16_pid500711.jpg",
+    "view_count": 0,
+    "first_published_at": "2026-12-17T07:08:00",
+    "update_log": [
+      {
+        "timestamp": "2026-12-17 07:08",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": {
+      "wti": {
+        "pct": 3.470029055477368,
+        "prev": 76.08000183105469,
+        "price": 78.72,
+        "change": 2.6399981689453114
+      },
+      "date": "2026-12-16",
+      "brent": {
+        "pct": 2.056032065290074,
+        "prev": 83.16999816894531,
+        "price": 84.88,
+        "change": 1.710001831054683
+      },
+      "source": "Yahoo Finance"
+    },
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": true
+  },
+  {
+    "id": 343629,
+    "title_en": "[국제금값] 금 온스당 3678달러…달러 강세와 금리 전망에 하락",
+    "title_ko": "[국제금값] 금 온스당 3678달러…달러 강세와 금리 전망에 하락",
+    "summary_ko": "국제 금값이 16일(현지시간) 하락했다. 뉴욕 시장에서 금 선물은 온스당 3677.50달러에 거래를 마쳤다. 시장 집계에 따르면 이는 전일 종가(3738.10달러) 대비 1.62% 하락, 하락폭 60.60달러를 기록한 수치다.\n\n이날 금 선물은 장중 3632.70달러에서 3727.20달러 사이의 범위에서 움직였다. 최근 5거래일 동안의 흐름을 보면, 10일 종가 3745.80달러 대비 1.82% 하락한 수준을 나타냈다. 또한 이번 종가는 52주 고점 5586.20달러 대비 34.17% 낮은 수준에 위치했다.\n\n이번 가격 하락은 달러",
+    "url": "internal://gold_price_2026-12-16",
+    "source": "NewsFinal",
+    "category": "경제",
+    "subcategory": "국제금값",
+    "region": "글로벌",
+    "country": "국제",
+    "country_flag": "🪙",
+    "score": 1,
+    "created_at": "2026-12-17 07:08",
+    "countries": [
+      "미국"
+    ],
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/gold_2026_12_16_pid4212214.jpg",
+    "view_count": 0,
+    "first_published_at": "2026-12-17T07:08:00",
+    "update_log": [
+      {
+        "timestamp": "2026-12-17 07:08",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": {
+      "pct": -1.6211470017682412,
+      "date": "2026-12-16",
+      "prev": 3738.10009765625,
+      "price": 3677.5,
+      "change": -60.60009765625,
+      "source": "시장 집계",
+      "day_low": 3632.699951171875,
+      "day_high": 3727.199951171875,
+      "high_52w": 5586.2,
+      "week_pct": -1.823376793683707,
+      "week_start": 3745.800048828125,
+      "from_high_pct": -34.1681286026279,
+      "week_start_date": "2026-12-10"
+    },
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": false
+  },
+  {
     "id": 343627,
     "title_en": "[가상자산 동향] 리플 3.31% 하락…과매도 국면 진입",
     "title_ko": "[가상자산 동향] 리플 3.31% 하락…과매도 국면 진입",
@@ -2829,59 +2934,6 @@
     "noindex": true
   },
   {
-    "id": 343514,
-    "title_en": "미국 플로리다 불법 가정 어린이집서 생후 4개월 영아, 반려 너구리 습격으로 사망",
-    "title_ko": "미국 플로리다 불법 가정 어린이집서 생후 4개월 영아, 반려 너구리 습격으로 사망",
-    "summary_ko": "미국 플로리다주의 한 불법 가정 어린이집에서 생후 4개월 된 영아가 키우던 반려 너구리에게 물려 숨지는 참혹한 사고가 발생했다. 하일랜즈 카운티 보안관실은 15일(현지시간) 영아를 사망에 이르게 한 혐의로 어린이집 운영자 부부를 체포해 수사 중이라고 밝혔다.\n\n사고는 지난 14일 오전 플로리다주 중부 에이븐파크에 위치한 한 가정형 어린이집에서 발생했다. 4개월 된 아기는 응급실로 옮겨졌으나 중태에 빠졌고, 의료진의 응급 치료 끝에 헬기로 외상 센터로 이송됐으나 결국 사망했다.\n\n경찰에 따르면 이 어린이집에서 사육되던 너구리는 몸무게",
-    "url": "internal://cluster_20261216_d5d5164b",
-    "source": "NewsFinal",
-    "category": "사회",
-    "subcategory": "cluster_20261216_d5d5164b",
-    "region": "global",
-    "country": "미국",
-    "country_flag": "",
-    "score": 1,
-    "created_at": "2026-12-16 06:44",
-    "countries": [
-      "미국"
-    ],
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/article_pixabay_1078923.jpg",
-    "view_count": 0,
-    "first_published_at": "2026-12-16T06:44:00",
-    "update_log": [
-      {
-        "timestamp": "2026-12-16 06:44",
-        "note": "최초 게시"
-      },
-      {
-        "timestamp": "2026-12-16 08:47",
-        "note": "피해 영아가 수유 직후 홀로 방치된 것으로 조사됨"
-      },
-      {
-        "timestamp": "2026-12-16 10:46",
-        "note": "피해 영아 아들린 애슐리의 방치 사실 확인"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": {
-      "src_ids": [
-        4937488,
-        4937464,
-        4937074,
-        4936613
-      ]
-    },
-    "image_credit": "이미지 출처: Pixabay (기사 내용과 직접 관련 없는 예시 이미지)",
-    "continuation_of_id": null,
-    "summary_3lines_en": "",
-    "investment_idea_en": "",
-    "noindex": false,
-    "updated_at": "2026-12-16 10:46"
-  },
-  {
     "id": 343529,
     "title_en": "루마니아 상원 문화위원장 소린 라브릭, 여성 비하와 홀로코스트 발언 논란 속 사임 시사",
     "title_ko": "루마니아 상원 문화미디어위원장, 여성 비하 및 홀로코스트 발언 논란 속 사의 표명",
@@ -3517,240 +3569,5 @@
     "summary_3lines_en": null,
     "investment_idea_en": null,
     "noindex": false
-  },
-  {
-    "id": 343518,
-    "title_en": "[국제유가] WTI 배럴당 76달러…2027년 공급 과잉 우려",
-    "title_ko": "[국제유가] WTI 배럴당 76달러…2027년 공급 과잉 우려",
-    "summary_ko": "국제유가가 15일(현지시간) 하락했다. 시장 집계에 따르면 WTI 원유 선물은 뉴욕상업거래소(NYMEX)에서 배럴당 76.12달러에 거래를 마쳤으며, 전일 종가(77.52달러) 대비 1.81%(1.40달러) 하락했다.\n\n브렌트유 역시 약세를 보이며 배럴당 81.96달러를록했다. 전일 종가(84.78달러) 대비 3.33%(2.82달러) 하락한 수치이다.\n\n이번 유가 하락은 2027년 글로벌 원유 시장의 공급 과잉 전망과 수급 불균형 우려가 복합적으로 작용한 결과인 것으로 나타났다. 사우디아라비아가 산유량을 축소하고 있음에도 불구하고,",
-    "url": "internal://oil_price_2026-12-15",
-    "source": "NewsFinal",
-    "category": "경제",
-    "subcategory": "국제유가",
-    "region": "글로벌",
-    "country": "국제",
-    "country_flag": "🛢️",
-    "score": 1,
-    "created_at": "2026-12-16 07:07",
-    "countries": [
-      "미국",
-      "사우디아라비아",
-      "러시아"
-    ],
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/oil_2026_12_15_pid7202368.jpg",
-    "view_count": 0,
-    "first_published_at": "2026-12-16T07:07:00",
-    "update_log": [
-      {
-        "timestamp": "2026-12-16 07:07",
-        "note": "최초 게시"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": {
-      "wti": {
-        "pct": -1.8059812999122737,
-        "prev": 77.5199966430664,
-        "price": 76.12,
-        "change": -1.3999966430664017
-      },
-      "date": "2026-12-15",
-      "brent": {
-        "pct": -3.3262548005432624,
-        "prev": 84.77999877929688,
-        "price": 81.96,
-        "change": -2.8199987792968813
-      },
-      "source": "Yahoo Finance"
-    },
-    "image_credit": null,
-    "continuation_of_id": null,
-    "summary_3lines_en": null,
-    "investment_idea_en": null,
-    "noindex": true
-  },
-  {
-    "id": 343519,
-    "title_en": "[국제금값] 금 온스당 3724달러…저가 매수 유입에 상승",
-    "title_ko": "[국제금값] 금 온스당 3724달러…저가 매수 유입에 상승",
-    "summary_ko": "국제 금값이 15일(현지시간) 상승했다. 뉴욕 시장에서 금 선물은 온스당 3724.50달러에 거래를 마쳤다. 시장 집계에 따르면 이는 전일 종가(3689.60달러) 대비 0.95% 상승, 상승폭 34.90달러를 기록한 수치다.\n\n이날 금 선물은 장중 3673.30달러에서 3747.60달러 사이에서 움직였다. 최근 5거래일 동안 금 가격은 9일 종가 3801.80달러 대비 2.03% 하락한 흐름을 나타냈다. 또한 현재 가격은 52주 고점 5586.20달러 대비 33.33% 낮은 수준에 위치하고 있다.\n\n이날 외신 보도에 따르면 뉴욕 ",
-    "url": "internal://gold_price_2026-12-15",
-    "source": "NewsFinal",
-    "category": "경제",
-    "subcategory": "국제금값",
-    "region": "글로벌",
-    "country": "국제",
-    "country_flag": "🪙",
-    "score": 1,
-    "created_at": "2026-12-16 07:07",
-    "countries": [
-      "미국"
-    ],
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/gold_2026_12_15_pid8218390.jpg",
-    "view_count": 0,
-    "first_published_at": "2026-12-16T07:07:00",
-    "update_log": [
-      {
-        "timestamp": "2026-12-16 07:07",
-        "note": "최초 게시"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": {
-      "pct": 0.945899322962386,
-      "date": "2026-12-15",
-      "prev": 3689.60009765625,
-      "price": 3724.5,
-      "change": 34.89990234375,
-      "source": "시장 집계",
-      "day_low": 3673.300048828125,
-      "day_high": 3747.60009765625,
-      "high_52w": 5586.2,
-      "week_pct": -2.0332486673504078,
-      "week_start": 3801.800048828125,
-      "from_high_pct": -33.32676953922165,
-      "week_start_date": "2026-12-09"
-    },
-    "image_credit": null,
-    "continuation_of_id": null,
-    "summary_3lines_en": null,
-    "investment_idea_en": null,
-    "noindex": false
-  },
-  {
-    "id": 343516,
-    "title_en": "파키스탄 발로치스탄서 테러 소탕 작전…대원 및 민간인 11명 사망",
-    "title_ko": "파키스탄 발로치스탄서 테러 소탕 작전…대원 및 민간인 11명 사망",
-    "summary_ko": "파키스탄 군 홍보부대인 ISPR은 15일 발로치스탄주 파스니 지역에서 보안군의 소탕 작전 중 민간인 10명과 병사 1명이 숨지고 테러범 6명이 사망했다고 밝혔다. 군 당국에 따르면 인도의 지원을 받는 것으로 알려진 테러 조직 피트나 알 힌두스탄 소속 대원들이 과다르구 파스니 테실 지역의 코스탈 하이웨이 일대에서 테러 활동을 시도했다. 이들은 현지 주민과 교통 흐름을 위협하며 치안을 불안정하게 만들었다.\n\n위협을 감지한 보안 즉각 해당 지역 일대에서 소탕 작전을 개시했다. 치열한 교전 끝에 여성 테러범 1명을 포함한 인도 지원 테러범",
-    "url": "internal://cluster_20261216_98322c8a",
-    "source": "NewsFinal",
-    "category": "정치·외교",
-    "subcategory": "cluster_20261216_98322c8a",
-    "region": "south_asia",
-    "country": "파키스탄",
-    "country_flag": "",
-    "score": 1,
-    "created_at": "2026-12-16 06:51",
-    "countries": [
-      "파키스탄",
-      "인도"
-    ],
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/article_pixabay_469503.jpg",
-    "view_count": 0,
-    "first_published_at": "2026-12-16T06:51:00",
-    "update_log": [
-      {
-        "timestamp": "2026-12-16 06:51",
-        "note": "최초 게시"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": true,
-    "source_published_at": null,
-    "source_data": {
-      "src_ids": [
-        4936642,
-        4936179,
-        4935940,
-        4935684
-      ]
-    },
-    "image_credit": "이미지 출처: Pixabay (기사 내용과 직접 관련 없는 예시 이미지)",
-    "continuation_of_id": null,
-    "summary_3lines_en": "",
-    "investment_idea_en": "",
-    "noindex": true
-  },
-  {
-    "id": 343515,
-    "title_en": "크로아티아 연립정부 분열… Plenković 총리, Vlajčić 농업장관 해임 추진",
-    "title_ko": "크로아티아 연립정부 분열… Plenković 총리, Vlajčić 농업장관 해임 추진",
-    "summary_ko": "안드레이 플렌코비치(Andrej Plenković) 크로아티아 총리가 다비드 블라이치치(David Vlajčić) 농업·수산·산림부 장관 겸 부총리에 대한 해임 절차에 착수한다고 15일(현지시간) 밝혔다. 플렌코비치 총리는 이날 크로아티아민주연합(HDZ) 지도부 회의 직후 기자회견을 열어 당 지도부가 블라이치치 장관의 해임에 만장일치로 뜻을 모았다고 발표했다.\n\n이번 해임 결정은 연립정부 파트너인 HDZ와 조국운동(DP) 간의 심각한 정치적 갈등 속에서 이뤄졌다. 갈등의 도화선은 블라이치치 장관이 자그레브 아돌포브치(Adolfova",
-    "url": "internal://cluster_20261216_1c681355",
-    "source": "NewsFinal",
-    "category": "정치·외교",
-    "subcategory": "cluster_20261216_1c681355",
-    "region": "global",
-    "country": "크로아티아",
-    "country_flag": "",
-    "score": 1,
-    "created_at": "2026-12-16 06:45",
-    "countries": [
-      "크로아티아"
-    ],
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/article_pixabay_2813120.jpg",
-    "view_count": 0,
-    "first_published_at": "2026-12-16T06:45:00",
-    "update_log": [
-      {
-        "timestamp": "2026-12-16 06:45",
-        "note": "최초 게시"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": {
-      "src_ids": [
-        4937231,
-        4937221,
-        4937354,
-        4935437,
-        4935437,
-        4935202
-      ]
-    },
-    "image_credit": "이미지 출처: Pixabay (기사 내용과 직접 관련 없는 예시 이미지)",
-    "continuation_of_id": null,
-    "summary_3lines_en": "",
-    "investment_idea_en": "",
-    "noindex": false
-  },
-  {
-    "id": 343511,
-    "title_en": "중앙아프리카 북부 은델레서 러시아 민간군사기업 와그너 관련 방화로 대규모 농경지 파괴",
-    "title_ko": "중앙아프리카 북부 은델레서 러시아 민간군사기업 와그너 관련 방화로 대규모 농경지 파괴",
-    "summary_ko": "15일(현지시간) 중앙아프리카공화국 북부 바밍기방고란주의 주도인 은델레 인근에서 대규모 화재가 발생해 80개가 넘는 농경지와 삼림 속 가옥들이 전소되었다. 현지 주민들과 목격자들에 따르면 이번 화재는 자연발생적인 것이 아니었으며, 지역 내에 거주하는 러시아 민간군사기업 와그너 소속 대원들이 직접 불을 지른 것으로 확인되었다.\n\n이 지역에 거주하는 주민들은 와그너 대원들이 농경지에 고의로 불을 지르는 모습을 목격했다고 증언했다. 와그너는 그간 은델레 도심에 대규모 기지를 구축하고 주변 도로를 차단해 군사 통제구역으로 설정한 바 있다.",
-    "url": "internal://trend_중앙아프리카_2026121606",
-    "source": "NewsFinal",
-    "category": "정치·외교",
-    "subcategory": "trend_중앙아프리카",
-    "region": "global",
-    "country": "중앙아프리카공화국",
-    "country_flag": "",
-    "score": 2,
-    "created_at": "2026-12-16 06:28",
-    "countries": [
-      "중앙아프리카공화국",
-      "러시아",
-      "프랑스"
-    ],
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/article_pixabay_5053431.jpg",
-    "view_count": 0,
-    "first_published_at": "2026-12-16T06:28:00",
-    "update_log": [
-      {
-        "timestamp": "2026-12-16 06:28",
-        "note": "최초 게시"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": null,
-    "image_credit": "이미지 출처: Pixabay (기사 내용과 직접 관련 없는 예시 이미지)",
-    "continuation_of_id": null,
-    "summary_3lines_en": null,
-    "investment_idea_en": null,
-    "noindex": true
   }
 ]
