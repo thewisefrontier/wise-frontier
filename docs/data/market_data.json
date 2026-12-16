@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 12:46",
+  "updated_at": "2026-12-16 12:48",
   "indices": [
     {
       "name": "S&P 500",
@@ -25,15 +25,15 @@
     {
       "name": "코스피",
       "symbol": "^KS11",
-      "price": 5031.7,
-      "change_pct": -1.94,
+      "price": 5029.77,
+      "change_pct": -1.98,
       "up": false
     },
     {
       "name": "코스닥",
       "symbol": "^KQ11",
-      "price": 731.79,
-      "change_pct": -0.32,
+      "price": 731.53,
+      "change_pct": -0.36,
       "up": false
     },
     {
@@ -60,15 +60,15 @@
     {
       "name": "IDX (인도네시아)",
       "symbol": "^JKSE",
-      "price": 5088.11,
-      "change_pct": -0.63,
+      "price": 5083.97,
+      "change_pct": -0.71,
       "up": false
     },
     {
       "name": "PSEi (필리핀)",
       "symbol": "PSEI.PS",
-      "price": 5555.48,
-      "change_pct": -0.88,
+      "price": 5553.27,
+      "change_pct": -0.92,
       "up": false
     },
     {
@@ -121,15 +121,15 @@
       {
         "name": "코스피",
         "symbol": "^KS11",
-        "price": 5031.7,
-        "change_pct": -1.94,
+        "price": 5029.77,
+        "change_pct": -1.98,
         "up": false
       },
       {
         "name": "코스닥",
         "symbol": "^KQ11",
-        "price": 731.79,
-        "change_pct": -0.32,
+        "price": 731.53,
+        "change_pct": -0.36,
         "up": false
       }
     ],
@@ -158,15 +158,15 @@
       {
         "name": "IDX (인도네시아)",
         "symbol": "^JKSE",
-        "price": 5088.11,
-        "change_pct": -0.63,
+        "price": 5083.97,
+        "change_pct": -0.71,
         "up": false
       },
       {
         "name": "PSEi (필리핀)",
         "symbol": "PSEI.PS",
-        "price": 5555.48,
-        "change_pct": -0.88,
+        "price": 5553.27,
+        "change_pct": -0.92,
         "up": false
       }
     ],
@@ -205,8 +205,8 @@
     "ACB": {
       "name": "Asia Commercial Joint Stock Bank",
       "symbol": "ACB.VN",
-      "price": 19800.0,
-      "change_pct": 0.0,
+      "price": 19850.0,
+      "change_pct": 0.25,
       "up": true
     }
   }
