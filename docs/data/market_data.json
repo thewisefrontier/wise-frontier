@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 16:12",
+  "updated_at": "2026-12-16 16:18",
   "indices": [
     {
       "name": "S&P 500",
@@ -60,8 +60,8 @@
     {
       "name": "IDX (인도네시아)",
       "symbol": "^JKSE",
-      "price": 5071.79,
-      "change_pct": -0.95,
+      "price": 5069.35,
+      "change_pct": -1.0,
       "up": false
     },
     {
@@ -158,8 +158,8 @@
       {
         "name": "IDX (인도네시아)",
         "symbol": "^JKSE",
-        "price": 5071.79,
-        "change_pct": -0.95,
+        "price": 5069.35,
+        "change_pct": -1.0,
         "up": false
       },
       {
@@ -198,15 +198,15 @@
     "ANTM": {
       "name": "Aneka Tambang Tbk",
       "symbol": "ANTM.JK",
-      "price": 2560.0,
-      "change_pct": -1.54,
+      "price": 2570.0,
+      "change_pct": -1.15,
       "up": false
     },
     "ACB": {
       "name": "Asia Commercial Joint Stock Bank",
       "symbol": "ACB.VN",
-      "price": 19900.0,
-      "change_pct": 0.51,
+      "price": 19850.0,
+      "change_pct": 0.25,
       "up": true
     }
   }
