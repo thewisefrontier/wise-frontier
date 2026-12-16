@@ -99,7 +99,7 @@ _src = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "threads_ha
 assert "def is_verified" in _src and _src.index("is_verified(aid)") < _src.index("drop_covered(td.sections")
 
 # 12/8 원문 URL 저장: 대표+같은 사건 묶음, 중복·비http 제외, 원문 번호 범위 밖 무시
-c = [{"url": "https://a.kr/1", "_members": [{"url": "https://b.kr/2"}, {"url": "https://a.kr/1"}]}, {"url": "internal://x"}]
+c = [{"url": "https://a.kr/1", "title_ko": "한미약품 해킹", "_members": [{"url": "https://b.kr/2", "title_ko": "한미약품 유출"}, {"url": "https://a.kr/1", "title_ko": "한미약품 해킹"}]}, {"url": "internal://x"}]
 assert d.used_sources({"[A사 해킹]": [1, 9], "[B]": [2]}, c) == [{"heading": "A사 해킹", "urls": ["https://a.kr/1", "https://b.kr/2"]}]
 print("OK7")
 
