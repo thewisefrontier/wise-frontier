@@ -15,3 +15,22 @@ body = "[ClickHouse 투자]\n- 5억 달러를 유치했다.\n- 1억8000만 달�
 out, dropped = d.strip_unsupported_numbers(body, {"[ClickHouse 투자]": [1]}, c2)
 assert dropped and "1억8000만" not in out, (out, dropped)
 print("ok")
+
+# 모델이 단 원문 번호 검증(12/15 몬조에 ClickHouse, 12/16 클라우드플레어에 Anthropic)
+cands = [
+    {"title_en": "Monzo raises $60M led by D.E. Shaw", "full_text": "Monzo funding of $60 million 600000", "url": "u1"},
+    {"title_en": "ClickHouse raises $500M Series E", "full_text": "ClickHouse $500 million valuation $25 billion", "url": "u2"},
+]
+raw = "[몬조, 투자 유치] (원문 2 · Monzo)\n- 6000만 달러를 유치했다.\n\n[클릭하우스 투자] (원문 2 · ClickHouse)\n- 5억 달러를 유치했다.\n\n[없는회사] (원문 1 · Zyxel)\n- 3억 달러.\n"
+names = d.source_names(raw)
+assert names == {"[몬조, 투자 유치]": "Monzo", "[클릭하우스 투자]": "ClickHouse", "[없는회사]": "Zyxel"}, names
+body, tags = d.split_source_tags(raw)
+assert "원문" not in body and tags["[몬조, 투자 유치]"] == [2]
+body, tags, log = d.verify_source_tags(body, tags, names, cands)
+assert tags["[몬조, 투자 유치]"] == [1], tags          # 이름으로 번호 보정
+assert tags["[클릭하우스 투자]"] == [2]                  # 맞는 번호는 그대로
+assert "[없는회사]" not in body and len(log) == 2, (body, log)  # 어느 원문에도 없으면 삭제
+# 이름 없이 숫자만으로 보정
+b2, t2, l2 = d.verify_source_tags("[X 투자]\n- 5억 달러, 250억 달러.", {"[X 투자]": [1]}, {}, cands)
+assert t2["[X 투자]"] == [2], (t2, l2)
+print("ok tags")
