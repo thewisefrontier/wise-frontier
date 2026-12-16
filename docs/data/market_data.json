@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-17 04:23",
+  "updated_at": "2026-12-17 04:26",
   "indices": [
     {
       "name": "S&P 500",
       "symbol": "^GSPC",
-      "price": 6981.06,
-      "change_pct": -0.05,
+      "price": 6982.68,
+      "change_pct": -0.03,
       "up": false
     },
     {
       "name": "나스닥",
       "symbol": "^IXIC",
-      "price": 23472.02,
-      "change_pct": 0.7,
+      "price": 23484.13,
+      "change_pct": 0.75,
       "up": true
     },
     {
       "name": "다우존스",
       "symbol": "^DJI",
-      "price": 48025.53,
+      "price": 48023.15,
       "change_pct": -0.98,
       "up": false
     },
@@ -74,8 +74,8 @@
     {
       "name": "USD/NGN",
       "symbol": "USDNGN=X",
-      "price": 1373.0,
-      "change_pct": 0.33,
+      "price": 1373.67,
+      "change_pct": 0.38,
       "up": true
     },
     {
@@ -89,7 +89,7 @@
       "name": "USD/ZAR",
       "symbol": "USDZAR=X",
       "price": 17.74,
-      "change_pct": 0.7,
+      "change_pct": 0.72,
       "up": true
     }
   ],
@@ -98,21 +98,21 @@
       {
         "name": "S&P 500",
         "symbol": "^GSPC",
-        "price": 6981.06,
-        "change_pct": -0.05,
+        "price": 6982.68,
+        "change_pct": -0.03,
         "up": false
       },
       {
         "name": "나스닥",
         "symbol": "^IXIC",
-        "price": 23472.02,
-        "change_pct": 0.7,
+        "price": 23484.13,
+        "change_pct": 0.75,
         "up": true
       },
       {
         "name": "다우존스",
         "symbol": "^DJI",
-        "price": 48025.53,
+        "price": 48023.15,
         "change_pct": -0.98,
         "up": false
       }
@@ -174,8 +174,8 @@
       {
         "name": "USD/NGN",
         "symbol": "USDNGN=X",
-        "price": 1373.0,
-        "change_pct": 0.33,
+        "price": 1373.67,
+        "change_pct": 0.38,
         "up": true
       },
       {
@@ -189,7 +189,7 @@
         "name": "USD/ZAR",
         "symbol": "USDZAR=X",
         "price": 17.74,
-        "change_pct": 0.7,
+        "change_pct": 0.72,
         "up": true
       }
     ]
