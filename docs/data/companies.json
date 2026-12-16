@@ -4288,22 +4288,6 @@
     "updated_at": "2026-07-15 12:37"
   },
   {
-    "id": "vietnam_investment_and_development_bank",
-    "name": "Joint Stock Commercial Bank for Investment and Development of Vietnam",
-    "name_ko": "베트남투자개발은행",
-    "country": "베트남",
-    "country_flag": "🇻🇳",
-    "exchange": "HOSE",
-    "ticker": "BID",
-    "sector": "은행",
-    "description": "베트남투자개발은행은 1957년에 설립된 베트남의 국영 상업 은행으로, 현지 금융 시장에서 선도적인 위치를 차지하고 있습니다. 기업금융, 소매금융, 자산관리 등 다양한 은행 서비스를 제공하며 국가 경제 개발 프로젝트에 깊이 관여합니다. 베트남 증권거래소에 상장되어 대규모 자본을 운용하는 주요 금융기관입니다.",
-    "founded_year": 1957,
-    "headquarters": "하노이, 베트남",
-    "website": null,
-    "is_published": true,
-    "updated_at": "2026-12-03 11:40"
-  },
-  {
     "id": "bidv",
     "name": "Joint Stock Commercial Bank for Investment and Development of Vietnam",
     "name_ko": "베트남투자개발은행",
@@ -4318,6 +4302,22 @@
     "website": null,
     "is_published": true,
     "updated_at": "2026-08-06 19:34"
+  },
+  {
+    "id": "vietnam_investment_and_development_bank",
+    "name": "Joint Stock Commercial Bank for Investment and Development of Vietnam",
+    "name_ko": "베트남투자개발은행",
+    "country": "베트남",
+    "country_flag": "🇻🇳",
+    "exchange": "HOSE",
+    "ticker": "BID",
+    "sector": "은행",
+    "description": "베트남투자개발은행은 1957년에 설립된 베트남의 국영 상업 은행으로, 현지 금융 시장에서 선도적인 위치를 차지하고 있습니다. 기업금융, 소매금융, 자산관리 등 다양한 은행 서비스를 제공하며 국가 경제 개발 프로젝트에 깊이 관여합니다. 베트남 증권거래소에 상장되어 대규모 자본을 운용하는 주요 금융기관입니다.",
+    "founded_year": 1957,
+    "headquarters": "하노이, 베트남",
+    "website": null,
+    "is_published": true,
+    "updated_at": "2026-12-03 11:40"
   },
   {
     "id": "khanh_hoa_sanest",
@@ -5904,22 +5904,6 @@
     "updated_at": null
   },
   {
-    "id": "bank_of_the_philippine_islands",
-    "name": "Bank of the Philippine Islands",
-    "name_ko": "필리핀 제도은행",
-    "country": "필리핀",
-    "country_flag": "🇵🇭",
-    "exchange": "PSE",
-    "ticker": "BPI",
-    "sector": "은행",
-    "description": "1851년에 설립된 필리핀의 선도적인 대형 민간 상업 은행이다. 개인 및 기업 금융, 자산 관리, 보험 등 종합적인 금융 서비스를 제공한다. 필리핀 금융 시장에서 높은 신뢰도와 탄탄한 시장 지위를 유지하고 있다.",
-    "founded_year": 1851,
-    "headquarters": "마닐라, 필리핀",
-    "website": null,
-    "is_published": true,
-    "updated_at": "2026-07-30 02:38"
-  },
-  {
     "id": "bank_of_the_philippines_islands",
     "name": "Bank of the Philippine Islands",
     "name_ko": "필리핀 제도은행",
@@ -5934,6 +5918,22 @@
     "website": null,
     "is_published": true,
     "updated_at": "2026-08-07 13:12"
+  },
+  {
+    "id": "bank_of_the_philippine_islands",
+    "name": "Bank of the Philippine Islands",
+    "name_ko": "필리핀 제도은행",
+    "country": "필리핀",
+    "country_flag": "🇵🇭",
+    "exchange": "PSE",
+    "ticker": "BPI",
+    "sector": "은행",
+    "description": "1851년에 설립된 필리핀의 선도적인 대형 민간 상업 은행이다. 개인 및 기업 금융, 자산 관리, 보험 등 종합적인 금융 서비스를 제공한다. 필리핀 금융 시장에서 높은 신뢰도와 탄탄한 시장 지위를 유지하고 있다.",
+    "founded_year": 1851,
+    "headquarters": "마닐라, 필리핀",
+    "website": null,
+    "is_published": true,
+    "updated_at": "2026-07-30 02:38"
   },
   {
     "id": "basel_tiles",
@@ -8222,6 +8222,22 @@
     "website": null,
     "is_published": true,
     "updated_at": "2026-08-05 16:53"
+  },
+  {
+    "id": "fire_point",
+    "name": "Fire Point",
+    "name_ko": "파이어 포인트",
+    "country": "우크라이나",
+    "country_flag": "🌍",
+    "exchange": "",
+    "ticker": "",
+    "sector": "방위산업",
+    "description": "파이어 포인트는 우크라이나의 방산 기업으로 미사일 설계 및 관련 군사 기술 개발을 주력으로 합니다. 최근 유럽 국가들과의 공동 방공 프로젝트인 '프레이야' 체계의 미사일 설계를 맡으며 주목받고 있습니다. 우크라이나의 자주 국방력 강화에 기여하고 있습니다.",
+    "founded_year": null,
+    "headquarters": "키이우, 우크라이나",
+    "website": null,
+    "is_published": true,
+    "updated_at": "2026-12-16 22:10"
   },
   {
     "id": "motordetal_konotop",
