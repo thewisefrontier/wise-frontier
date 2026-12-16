@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-17 04:27",
+  "updated_at": "2026-12-17 04:52",
   "indices": [
     {
       "name": "S&P 500",
       "symbol": "^GSPC",
-      "price": 6981.57,
-      "change_pct": -0.04,
+      "price": 6975.48,
+      "change_pct": -0.13,
       "up": false
     },
     {
       "name": "나스닥",
       "symbol": "^IXIC",
-      "price": 23478.06,
-      "change_pct": 0.73,
+      "price": 23469.06,
+      "change_pct": 0.69,
       "up": true
     },
     {
       "name": "다우존스",
       "symbol": "^DJI",
-      "price": 48017.35,
-      "change_pct": -0.99,
+      "price": 47976.79,
+      "change_pct": -1.08,
       "up": false
     },
     {
@@ -81,15 +81,15 @@
     {
       "name": "USD/KES",
       "symbol": "USDKES=X",
-      "price": 130.24,
-      "change_pct": 0.84,
+      "price": 130.3,
+      "change_pct": 0.88,
       "up": true
     },
     {
       "name": "USD/ZAR",
       "symbol": "USDZAR=X",
       "price": 17.74,
-      "change_pct": 0.72,
+      "change_pct": 0.73,
       "up": true
     }
   ],
@@ -98,22 +98,22 @@
       {
         "name": "S&P 500",
         "symbol": "^GSPC",
-        "price": 6981.57,
-        "change_pct": -0.04,
+        "price": 6975.48,
+        "change_pct": -0.13,
         "up": false
       },
       {
         "name": "나스닥",
         "symbol": "^IXIC",
-        "price": 23478.06,
-        "change_pct": 0.73,
+        "price": 23469.06,
+        "change_pct": 0.69,
         "up": true
       },
       {
         "name": "다우존스",
         "symbol": "^DJI",
-        "price": 48017.35,
-        "change_pct": -0.99,
+        "price": 47976.79,
+        "change_pct": -1.08,
         "up": false
       }
     ],
@@ -181,15 +181,15 @@
       {
         "name": "USD/KES",
         "symbol": "USDKES=X",
-        "price": 130.24,
-        "change_pct": 0.84,
+        "price": 130.3,
+        "change_pct": 0.88,
         "up": true
       },
       {
         "name": "USD/ZAR",
         "symbol": "USDZAR=X",
         "price": 17.74,
-        "change_pct": 0.72,
+        "change_pct": 0.73,
         "up": true
       }
     ]
