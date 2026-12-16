@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 16:36",
+  "updated_at": "2026-12-16 17:11",
   "indices": [
     {
       "name": "S&P 500",
@@ -60,8 +60,8 @@
     {
       "name": "IDX (인도네시아)",
       "symbol": "^JKSE",
-      "price": 5079.63,
-      "change_pct": -0.8,
+      "price": 5075.37,
+      "change_pct": -0.88,
       "up": false
     },
     {
@@ -88,8 +88,8 @@
     {
       "name": "USD/ZAR",
       "symbol": "USDZAR=X",
-      "price": 17.65,
-      "change_pct": 0.2,
+      "price": 17.68,
+      "change_pct": 0.38,
       "up": true
     }
   ],
@@ -158,8 +158,8 @@
       {
         "name": "IDX (인도네시아)",
         "symbol": "^JKSE",
-        "price": 5079.63,
-        "change_pct": -0.8,
+        "price": 5075.37,
+        "change_pct": -0.88,
         "up": false
       },
       {
@@ -188,8 +188,8 @@
       {
         "name": "USD/ZAR",
         "symbol": "USDZAR=X",
-        "price": 17.65,
-        "change_pct": 0.2,
+        "price": 17.68,
+        "change_pct": 0.38,
         "up": true
       }
     ]
@@ -205,9 +205,9 @@
     "ACB": {
       "name": "Asia Commercial Joint Stock Bank",
       "symbol": "ACB.VN",
-      "price": 19850.0,
-      "change_pct": 0.25,
-      "up": true
+      "price": 19700.0,
+      "change_pct": -0.51,
+      "up": false
     }
   }
 }
