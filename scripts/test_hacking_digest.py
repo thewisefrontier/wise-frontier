@@ -102,3 +102,7 @@ assert "def is_verified" in _src and _src.index("is_verified(aid)") < _src.index
 c = [{"url": "https://a.kr/1", "_members": [{"url": "https://b.kr/2"}, {"url": "https://a.kr/1"}]}, {"url": "internal://x"}]
 assert d.used_sources({"[A사 해킹]": [1, 9], "[B]": [2]}, c) == [{"heading": "A사 해킹", "urls": ["https://a.kr/1", "https://b.kr/2"]}]
 print("OK7")
+
+# 12/16 343503: 법무부 소제목인데 "회사는", "유로폴과 유로폴의" (회귀)
+_p = d.bullets_to_prose("[법무부 홈페이지 해킹]\n- 유출됐다.\n- 회사는 조치를 실시했다.\n- 유로폴과 유로폴의 조율.")
+assert "법무부는 조치" in _p and "회사는" not in _p and "유로폴의 조율" in _p and "유로폴과 유로폴" not in _p
