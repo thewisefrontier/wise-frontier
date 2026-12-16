@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 18:23",
+  "updated_at": "2026-12-16 18:53",
   "indices": [
     {
       "name": "S&P 500",
@@ -46,9 +46,9 @@
     {
       "name": "EGX30 (이집트)",
       "symbol": "^CASE30",
-      "price": 49708.3,
-      "change_pct": 0.11,
-      "up": true
+      "price": 49488.3,
+      "change_pct": -0.33,
+      "up": false
     },
     {
       "name": "SET (태국)",
@@ -88,8 +88,8 @@
     {
       "name": "USD/ZAR",
       "symbol": "USDZAR=X",
-      "price": 17.69,
-      "change_pct": 0.42,
+      "price": 17.65,
+      "change_pct": 0.21,
       "up": true
     }
   ],
@@ -144,9 +144,9 @@
       {
         "name": "EGX30 (이집트)",
         "symbol": "^CASE30",
-        "price": 49708.3,
-        "change_pct": 0.11,
-        "up": true
+        "price": 49488.3,
+        "change_pct": -0.33,
+        "up": false
       },
       {
         "name": "SET (태국)",
@@ -188,8 +188,8 @@
       {
         "name": "USD/ZAR",
         "symbol": "USDZAR=X",
-        "price": 17.69,
-        "change_pct": 0.42,
+        "price": 17.65,
+        "change_pct": 0.21,
         "up": true
       }
     ]
