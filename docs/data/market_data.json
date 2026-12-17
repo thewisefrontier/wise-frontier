@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 09:56",
+  "updated_at": "2026-12-17 10:06",
   "indices": [
     {
       "name": "S&P 500",
@@ -25,15 +25,15 @@
     {
       "name": "코스피",
       "symbol": "^KS11",
-      "price": 5124.66,
-      "change_pct": 2.29,
+      "price": 5136.78,
+      "change_pct": 2.53,
       "up": true
     },
     {
       "name": "코스닥",
       "symbol": "^KQ11",
-      "price": 737.0,
-      "change_pct": -0.48,
+      "price": 739.57,
+      "change_pct": -0.13,
       "up": false
     },
     {
@@ -88,8 +88,8 @@
     {
       "name": "USD/ZAR",
       "symbol": "USDZAR=X",
-      "price": 17.71,
-      "change_pct": 0.47,
+      "price": 17.7,
+      "change_pct": 0.42,
       "up": true
     }
   ],
@@ -121,15 +121,15 @@
       {
         "name": "코스피",
         "symbol": "^KS11",
-        "price": 5124.66,
-        "change_pct": 2.29,
+        "price": 5136.78,
+        "change_pct": 2.53,
         "up": true
       },
       {
         "name": "코스닥",
         "symbol": "^KQ11",
-        "price": 737.0,
-        "change_pct": -0.48,
+        "price": 739.57,
+        "change_pct": -0.13,
         "up": false
       }
     ],
@@ -188,8 +188,8 @@
       {
         "name": "USD/ZAR",
         "symbol": "USDZAR=X",
-        "price": 17.71,
-        "change_pct": 0.47,
+        "price": 17.7,
+        "change_pct": 0.42,
         "up": true
       }
     ]
