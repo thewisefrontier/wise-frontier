@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 22:02",
+  "updated_at": "2026-12-17 22:06",
   "indices": [
     {
       "name": "S&P 500",
@@ -39,8 +39,8 @@
     {
       "name": "JSE (남아공)",
       "symbol": "^J203.JO",
-      "price": 107441.54,
-      "change_pct": -0.09,
+      "price": 107423.94,
+      "change_pct": -0.1,
       "up": false
     },
     {
@@ -89,7 +89,7 @@
       "name": "USD/ZAR",
       "symbol": "USDZAR=X",
       "price": 17.67,
-      "change_pct": 0.26,
+      "change_pct": 0.28,
       "up": true
     }
   ],
@@ -137,8 +137,8 @@
       {
         "name": "JSE (남아공)",
         "symbol": "^J203.JO",
-        "price": 107441.54,
-        "change_pct": -0.09,
+        "price": 107423.94,
+        "change_pct": -0.1,
         "up": false
       },
       {
@@ -189,7 +189,7 @@
         "name": "USD/ZAR",
         "symbol": "USDZAR=X",
         "price": 17.67,
-        "change_pct": 0.26,
+        "change_pct": 0.28,
         "up": true
       }
     ]
