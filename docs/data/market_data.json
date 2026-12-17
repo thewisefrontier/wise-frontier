@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 10:57",
+  "updated_at": "2026-12-17 11:06",
   "indices": [
     {
       "name": "S&P 500",
@@ -25,15 +25,15 @@
     {
       "name": "코스피",
       "symbol": "^KS11",
-      "price": 5145.06,
-      "change_pct": 2.69,
+      "price": 5137.25,
+      "change_pct": 2.54,
       "up": true
     },
     {
       "name": "코스닥",
       "symbol": "^KQ11",
-      "price": 740.76,
-      "change_pct": 0.03,
+      "price": 742.17,
+      "change_pct": 0.22,
       "up": true
     },
     {
@@ -61,14 +61,14 @@
       "name": "IDX (인도네시아)",
       "symbol": "^JKSE",
       "price": 5076.01,
-      "change_pct": -0.87,
+      "change_pct": -1.83,
       "up": false
     },
     {
       "name": "PSEi (필리핀)",
       "symbol": "PSEI.PS",
-      "price": 5539.48,
-      "change_pct": 0.31,
+      "price": 5541.89,
+      "change_pct": 0.35,
       "up": true
     },
     {
@@ -121,15 +121,15 @@
       {
         "name": "코스피",
         "symbol": "^KS11",
-        "price": 5145.06,
-        "change_pct": 2.69,
+        "price": 5137.25,
+        "change_pct": 2.54,
         "up": true
       },
       {
         "name": "코스닥",
         "symbol": "^KQ11",
-        "price": 740.76,
-        "change_pct": 0.03,
+        "price": 742.17,
+        "change_pct": 0.22,
         "up": true
       }
     ],
@@ -159,14 +159,14 @@
         "name": "IDX (인도네시아)",
         "symbol": "^JKSE",
         "price": 5076.01,
-        "change_pct": -0.87,
+        "change_pct": -1.83,
         "up": false
       },
       {
         "name": "PSEi (필리핀)",
         "symbol": "PSEI.PS",
-        "price": 5539.48,
-        "change_pct": 0.31,
+        "price": 5541.89,
+        "change_pct": 0.35,
         "up": true
       }
     ],
@@ -199,14 +199,14 @@
       "name": "Aneka Tambang Tbk",
       "symbol": "ANTM.JK",
       "price": 2550.0,
-      "change_pct": -1.92,
-      "up": false
+      "change_pct": 0.0,
+      "up": true
     },
     "ACB": {
       "name": "Asia Commercial Joint Stock Bank",
       "symbol": "ACB.VN",
       "price": 19700.0,
-      "change_pct": -0.51,
+      "change_pct": -1.01,
       "up": false
     }
   }
