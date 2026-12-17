@@ -2336,22 +2336,6 @@
     "updated_at": "2026-08-14 23:23"
   },
   {
-    "id": "singareni_collieries_company",
-    "name": "The Singareni Collieries Company Limited",
-    "name_ko": "싱가레니 콜리어리스",
-    "country": "인도",
-    "country_flag": "🌍",
-    "exchange": "NSE",
-    "ticker": "",
-    "sector": "에너지",
-    "description": "싱가레니 콜리어리스는 1920년에 설립된 인도 텔랑가나주의 국영 석탄 채굴 기업입니다. 주로 인도 남부 지역의 전력 및 산업 수요를 충족하기 위해 석탄을 공급하며, 지역 경제에서 중요한 위치를 차지하고 있습니다. 토목 및 인프라 개발과 관련된 지역 사회 공헌 활동도 함께 수행하고 있습니다.",
-    "founded_year": 1920,
-    "headquarters": "코다구뎀, 인도",
-    "website": null,
-    "is_published": true,
-    "updated_at": "2026-08-08 01:12"
-  },
-  {
     "id": "singareni_collieries",
     "name": "The Singareni Collieries Company Limited",
     "name_ko": "싱가레니 콜리어리스",
@@ -2366,6 +2350,22 @@
     "website": null,
     "is_published": true,
     "updated_at": "2026-07-30 17:03"
+  },
+  {
+    "id": "singareni_collieries_company",
+    "name": "The Singareni Collieries Company Limited",
+    "name_ko": "싱가레니 콜리어리스",
+    "country": "인도",
+    "country_flag": "🌍",
+    "exchange": "NSE",
+    "ticker": "",
+    "sector": "에너지",
+    "description": "싱가레니 콜리어리스는 1920년에 설립된 인도 텔랑가나주의 국영 석탄 채굴 기업입니다. 주로 인도 남부 지역의 전력 및 산업 수요를 충족하기 위해 석탄을 공급하며, 지역 경제에서 중요한 위치를 차지하고 있습니다. 토목 및 인프라 개발과 관련된 지역 사회 공헌 활동도 함께 수행하고 있습니다.",
+    "founded_year": 1920,
+    "headquarters": "코다구뎀, 인도",
+    "website": null,
+    "is_published": true,
+    "updated_at": "2026-08-08 01:12"
   },
   {
     "id": "tata_power",
@@ -4288,22 +4288,6 @@
     "updated_at": "2026-07-15 12:37"
   },
   {
-    "id": "vietnam_investment_and_development_bank",
-    "name": "Joint Stock Commercial Bank for Investment and Development of Vietnam",
-    "name_ko": "베트남투자개발은행",
-    "country": "베트남",
-    "country_flag": "🇻🇳",
-    "exchange": "HOSE",
-    "ticker": "BID",
-    "sector": "은행",
-    "description": "베트남투자개발은행은 1957년에 설립된 베트남의 국영 상업 은행으로, 현지 금융 시장에서 선도적인 위치를 차지하고 있습니다. 기업금융, 소매금융, 자산관리 등 다양한 은행 서비스를 제공하며 국가 경제 개발 프로젝트에 깊이 관여합니다. 베트남 증권거래소에 상장되어 대규모 자본을 운용하는 주요 금융기관입니다.",
-    "founded_year": 1957,
-    "headquarters": "하노이, 베트남",
-    "website": null,
-    "is_published": true,
-    "updated_at": "2026-12-03 11:40"
-  },
-  {
     "id": "bidv",
     "name": "Joint Stock Commercial Bank for Investment and Development of Vietnam",
     "name_ko": "베트남투자개발은행",
@@ -4318,6 +4302,22 @@
     "website": null,
     "is_published": true,
     "updated_at": "2026-08-06 19:34"
+  },
+  {
+    "id": "vietnam_investment_and_development_bank",
+    "name": "Joint Stock Commercial Bank for Investment and Development of Vietnam",
+    "name_ko": "베트남투자개발은행",
+    "country": "베트남",
+    "country_flag": "🇻🇳",
+    "exchange": "HOSE",
+    "ticker": "BID",
+    "sector": "은행",
+    "description": "베트남투자개발은행은 1957년에 설립된 베트남의 국영 상업 은행으로, 현지 금융 시장에서 선도적인 위치를 차지하고 있습니다. 기업금융, 소매금융, 자산관리 등 다양한 은행 서비스를 제공하며 국가 경제 개발 프로젝트에 깊이 관여합니다. 베트남 증권거래소에 상장되어 대규모 자본을 운용하는 주요 금융기관입니다.",
+    "founded_year": 1957,
+    "headquarters": "하노이, 베트남",
+    "website": null,
+    "is_published": true,
+    "updated_at": "2026-12-03 11:40"
   },
   {
     "id": "khanh_hoa_sanest",
@@ -5296,22 +5296,6 @@
     "updated_at": "2026-11-22 16:15"
   },
   {
-    "id": "stoneco",
-    "name": "StoneCo Ltd.",
-    "name_ko": "스톤코",
-    "country": "브라질",
-    "country_flag": "🌍",
-    "exchange": "NASDAQ",
-    "ticker": "STNE",
-    "sector": "핀테크",
-    "description": "2012년에 설립된 브라질의 대표적인 핀테크 및 디지털 결제 기업으로, 가맹점을 위한 결제 처리 및 금융 소프트웨어 솔루션을 제공합니다. 최근 디지털 결제 자회사인 파가르미를 단일 앱으로 통합하는 등 플랫폼 경쟁력을 강화하고 있습니다. 브라질 내에서 중소상공인을 위한 핵심 금융 인프라로 자리 잡고 있습니다.",
-    "founded_year": 2012,
-    "headquarters": "상파울루, 브라질",
-    "website": null,
-    "is_published": true,
-    "updated_at": "2026-07-29 20:49"
-  },
-  {
     "id": "stone_co",
     "name": "StoneCo Ltd.",
     "name_ko": "스톤",
@@ -5326,6 +5310,22 @@
     "website": null,
     "is_published": true,
     "updated_at": "2026-07-22 23:37"
+  },
+  {
+    "id": "stoneco",
+    "name": "StoneCo Ltd.",
+    "name_ko": "스톤코",
+    "country": "브라질",
+    "country_flag": "🌍",
+    "exchange": "NASDAQ",
+    "ticker": "STNE",
+    "sector": "핀테크",
+    "description": "2012년에 설립된 브라질의 대표적인 핀테크 및 디지털 결제 기업으로, 가맹점을 위한 결제 처리 및 금융 소프트웨어 솔루션을 제공합니다. 최근 디지털 결제 자회사인 파가르미를 단일 앱으로 통합하는 등 플랫폼 경쟁력을 강화하고 있습니다. 브라질 내에서 중소상공인을 위한 핵심 금융 인프라로 자리 잡고 있습니다.",
+    "founded_year": 2012,
+    "headquarters": "상파울루, 브라질",
+    "website": null,
+    "is_published": true,
+    "updated_at": "2026-07-29 20:49"
   },
   {
     "id": "usina_central_do_parana",
@@ -5774,6 +5774,22 @@
     "website": null,
     "is_published": true,
     "updated_at": "2026-12-15 16:42"
+  },
+  {
+    "id": "telesat",
+    "name": "Telesat",
+    "name_ko": "텔레사트",
+    "country": "캐나다",
+    "country_flag": "🌍",
+    "exchange": "NASDAQ",
+    "ticker": "TSAT",
+    "sector": "통신",
+    "description": "텔레사트는 1969년에 설립된 캐나다의 위성 통신 서비스 기업으로, 민간 및 군사 목적의 광대역 위성 서비스를 제공합니다. 차세대 저궤도(LEO) 위성 통신망 구축을 추진하며 글로벌 위성 통신 시장에서 경쟁력을 확대하고 있습니다. 스페이스X의 스타링크 등과 경쟁하는 주요 위성 통신 사업자 중 하나입니다.",
+    "founded_year": 1969,
+    "headquarters": "오타와, 캐나다",
+    "website": null,
+    "is_published": true,
+    "updated_at": "2026-12-17 11:36"
   },
   {
     "id": "thyssenkrupp_marine_systems",
