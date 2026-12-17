@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 13:48",
+  "updated_at": "2026-12-17 13:56",
   "indices": [
     {
       "name": "S&P 500",
@@ -25,15 +25,15 @@
     {
       "name": "코스피",
       "symbol": "^KS11",
-      "price": 5127.17,
-      "change_pct": 2.34,
+      "price": 5124.72,
+      "change_pct": 2.29,
       "up": true
     },
     {
       "name": "코스닥",
       "symbol": "^KQ11",
-      "price": 737.26,
-      "change_pct": -0.44,
+      "price": 737.3,
+      "change_pct": -0.43,
       "up": false
     },
     {
@@ -53,15 +53,15 @@
     {
       "name": "SET (태국)",
       "symbol": "^SET.BK",
-      "price": 1441.22,
-      "change_pct": -0.02,
+      "price": 1441.47,
+      "change_pct": -0.0,
       "up": false
     },
     {
       "name": "IDX (인도네시아)",
       "symbol": "^JKSE",
-      "price": 5071.56,
-      "change_pct": -0.09,
+      "price": 5064.36,
+      "change_pct": -0.23,
       "up": false
     },
     {
@@ -121,15 +121,15 @@
       {
         "name": "코스피",
         "symbol": "^KS11",
-        "price": 5127.17,
-        "change_pct": 2.34,
+        "price": 5124.72,
+        "change_pct": 2.29,
         "up": true
       },
       {
         "name": "코스닥",
         "symbol": "^KQ11",
-        "price": 737.26,
-        "change_pct": -0.44,
+        "price": 737.3,
+        "change_pct": -0.43,
         "up": false
       }
     ],
@@ -151,15 +151,15 @@
       {
         "name": "SET (태국)",
         "symbol": "^SET.BK",
-        "price": 1441.22,
-        "change_pct": -0.02,
+        "price": 1441.47,
+        "change_pct": -0.0,
         "up": false
       },
       {
         "name": "IDX (인도네시아)",
         "symbol": "^JKSE",
-        "price": 5071.56,
-        "change_pct": -0.09,
+        "price": 5064.36,
+        "change_pct": -0.23,
         "up": false
       },
       {
@@ -198,8 +198,8 @@
     "ANTM": {
       "name": "Aneka Tambang Tbk",
       "symbol": "ANTM.JK",
-      "price": 2570.0,
-      "change_pct": 0.78,
+      "price": 2580.0,
+      "change_pct": 1.18,
       "up": true
     },
     "ACB": {
