@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 13:56",
+  "updated_at": "2026-12-17 14:45",
   "indices": [
     {
       "name": "S&P 500",
@@ -25,15 +25,15 @@
     {
       "name": "코스피",
       "symbol": "^KS11",
-      "price": 5124.72,
-      "change_pct": 2.29,
+      "price": 5130.01,
+      "change_pct": 2.39,
       "up": true
     },
     {
       "name": "코스닥",
       "symbol": "^KQ11",
-      "price": 737.3,
-      "change_pct": -0.43,
+      "price": 738.96,
+      "change_pct": -0.21,
       "up": false
     },
     {
@@ -53,21 +53,21 @@
     {
       "name": "SET (태국)",
       "symbol": "^SET.BK",
-      "price": 1441.47,
-      "change_pct": -0.0,
+      "price": 1439.72,
+      "change_pct": -0.12,
       "up": false
     },
     {
       "name": "IDX (인도네시아)",
       "symbol": "^JKSE",
-      "price": 5064.36,
-      "change_pct": -0.23,
+      "price": 5066.91,
+      "change_pct": -0.18,
       "up": false
     },
     {
       "name": "PSEi (필리핀)",
       "symbol": "PSEI.PS",
-      "price": 5561.1,
+      "price": 5561.43,
       "change_pct": 0.7,
       "up": true
     },
@@ -121,15 +121,15 @@
       {
         "name": "코스피",
         "symbol": "^KS11",
-        "price": 5124.72,
-        "change_pct": 2.29,
+        "price": 5130.01,
+        "change_pct": 2.39,
         "up": true
       },
       {
         "name": "코스닥",
         "symbol": "^KQ11",
-        "price": 737.3,
-        "change_pct": -0.43,
+        "price": 738.96,
+        "change_pct": -0.21,
         "up": false
       }
     ],
@@ -151,21 +151,21 @@
       {
         "name": "SET (태국)",
         "symbol": "^SET.BK",
-        "price": 1441.47,
-        "change_pct": -0.0,
+        "price": 1439.72,
+        "change_pct": -0.12,
         "up": false
       },
       {
         "name": "IDX (인도네시아)",
         "symbol": "^JKSE",
-        "price": 5064.36,
-        "change_pct": -0.23,
+        "price": 5066.91,
+        "change_pct": -0.18,
         "up": false
       },
       {
         "name": "PSEi (필리핀)",
         "symbol": "PSEI.PS",
-        "price": 5561.1,
+        "price": 5561.43,
         "change_pct": 0.7,
         "up": true
       }
