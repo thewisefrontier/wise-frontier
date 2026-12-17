@@ -8,3 +8,10 @@ assert f("유출 시점은 2026년 경부터 경까지이며 한국 법인은 �
 assert f("스피이크시티·뉴 메들랜즈·트라이브 캐피털") == "스피크이지·뉴 메도랜즈·스라이브 캐피털"
 assert f("지미니와 제미나이") == "제미나이와 제미나이"
 print("ok")
+# 343616 OK저축은행: 국내 출처 소식의 "(현지시간)" 삭제, 해외 소식은 유지
+from ai_digest import strip_domestic_local_time
+cands = [{"url": "https://www.dailysecu.com/a", "title_en": "OK저축은행 유출"}, {"url": "https://x.com/a", "title_en": "Swee Lee breach"}]
+body = "[OK저축은행]\n- 16일(현지시간) 제공했다.\n\n[Swee Lee]\n- 16일(현지시간) 밝혔다."
+out, n = strip_domestic_local_time(body, {"[OK저축은행]": [1], "[Swee Lee]": [2]}, cands)
+assert n == 1 and "16일 제공" in out and "16일(현지시간) 밝혔다" in out
+print("ok2")
