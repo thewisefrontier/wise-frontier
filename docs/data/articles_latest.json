@@ -1,5 +1,42 @@
 [
   {
+    "id": 343918,
+    "title_en": "한국, 전국·주말 영하권 추위 속 비·눈…부산·대구·광주·제주 강수확률",
+    "title_ko": "한국, 전국·주말 영하권 추위 속 비·눈…부산·대구·광주·제주 강수확률",
+    "summary_ko": "19일 이번 주말 한국의 날씨는 전국이 대체로 흐린 가운데 동쪽 지역을 중심으로 비 또는 눈이 내릴 것으로 예상된다. 기상청에 따르면 이번 주말 동안 서울의 토요일 날씨는 오전 구름많고 오후 흐린 날씨를 보일 것으로 예상되며, 기온은 최저 -4도, 최고 2도를 기록할 것으로 보인다. 서울의 일요일 날씨는 오전 흐리고 오후 구름많을 것으로 예상되며, 기온은 최저 -5도, 최고 4도를 나타낼 것으로 전망된다.\n\n주말 동안 부산, 대구, 광주, 제주 지역은 강수확률이 60% 이상을 기록하며 토요일과 일요일 중 하루 이상 비 또는 눈 소식",
+    "url": "internal://weather_한국_weekend20261219",
+    "source": "NewsFinal",
+    "category": "날씨",
+    "subcategory": "weather_한국_weekend20261219",
+    "region": "global",
+    "country": "한국",
+    "country_flag": "",
+    "score": 1,
+    "created_at": "2026-12-19 05:23",
+    "countries": [
+      "한국"
+    ],
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/weather_20261219_pid2267397_south_korea.jpg",
+    "view_count": 0,
+    "first_published_at": "2026-12-19T05:23:00",
+    "update_log": [
+      {
+        "timestamp": "2026-12-19 05:23",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": null,
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": true
+  },
+  {
     "id": 343917,
     "title_en": "[국내유가] 휘발유 리터당 1817원…전국 평균 소폭 하락",
     "title_ko": "[국내유가] 휘발유 리터당 1817원…전국 평균 소폭 하락",
@@ -3481,56 +3518,5 @@
     "summary_3lines_en": null,
     "investment_idea_en": null,
     "noindex": true
-  },
-  {
-    "id": 343679,
-    "title_en": "나이지리아 전국 전력망 붕괴…대규모 정전 속 대체 에너지로 이탈 가속",
-    "title_ko": "나이지리아 24시간 만에 국가 전력망 또다시 붕괴… 2억 4000만 인구 대정전",
-    "summary_ko": "17일(현지시간) 나이지리아 전역에서 국가 전력망이 다시 붕괴하면서 2억 4000명이 넘는 전체 인구가 이틀 연속 대규모 정전 사태에 직면했다. 전날 발생한 전력망 사고로 전국이 암흑에 빠진 지 불과 24시간 만에 추가 붕괴가 발생하면서 시민들의 불편과 피해가 가중됐다.\n\n나이지리아 독립계통운영자(NISO)에 따르면 이번 사태는 우겔리에서 베닌과 사펠로를 연결하는 주요 330킬로볼트 송전선과 오크파이-오니차 송전선이 동시에 트립되면서 발생했다. 이로 인해 델타 전력 콤플렉스와 오크파이 전력 콤플렉스에서 각각 408.9메가와트와 42",
-    "url": "internal://cluster_20261217_1b7bb478",
-    "source": "NewsFinal",
-    "category": "자원·에너지",
-    "subcategory": "cluster_20261217_1b7bb478",
-    "region": "africa",
-    "country": "나이지리아",
-    "country_flag": "",
-    "score": 5,
-    "created_at": "2026-12-18 05:16",
-    "countries": [
-      "나이지리아"
-    ],
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/article_pixabay_7562996.jpg",
-    "view_count": 0,
-    "first_published_at": "2026-12-17T17:15:00",
-    "update_log": [
-      {
-        "timestamp": "2026-12-17 17:15",
-        "note": "최초 게시"
-      },
-      {
-        "timestamp": "2026-12-17 19:18",
-        "note": "내용 업데이트"
-      },
-      {
-        "timestamp": "2026-12-18 05:16",
-        "note": "내용 업데이트"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": {
-      "src_ids": [
-        4965043,
-        4964591
-      ],
-      "kr_coverage_30d": 0
-    },
-    "image_credit": "이미지 출처: Pixabay (기사 내용과 직접 관련 없는 예시 이미지)",
-    "continuation_of_id": null,
-    "summary_3lines_en": "",
-    "investment_idea_en": "",
-    "noindex": false
   }
 ]
