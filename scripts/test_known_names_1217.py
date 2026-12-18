@@ -15,3 +15,10 @@ body = "[OK저축은행]\n- 16일(현지시간) 제공했다.\n\n[Swee Lee]\n- 1
 out, n = strip_domestic_local_time(body, {"[OK저축은행]": [1], "[Swee Lee]": [2]}, cands)
 assert n == 1 and "16일 제공" in out and "16일(현지시간) 밝혔다" in out
 print("ok2")
+# 2026-12-18 343721·343724·343726 회귀
+from ai_digest import foreign_words
+assert f("대만적체전력제조(TSMC)가 담당, 알 알파벳, 상원은비은행위원회") == "TSMC가 담당, 알파벳, 상원 은행위원회"
+assert f("헝가리의 한 öntözőrendszer 제어") == "헝가리의 한 관개 시스템 제어"
+assert foreign_words("Z-Alliance가 öntözőrendszer와 Orlen") == ["öntözőrendszer"]
+assert foreign_words("오를렌 Orlen Płock") == ["Płock"]
+print("ok3")
