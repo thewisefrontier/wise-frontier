@@ -1,5 +1,598 @@
 [
   {
+    "id": 343917,
+    "title_en": "[국내유가] 휘발유 리터당 1817원…전국 평균 소폭 하락",
+    "title_ko": "[국내유가] 휘발유 리터당 1817원…전국 평균 소폭 하락",
+    "summary_ko": "한국석유공사 오피넷이 19일 공개한 자료에 따르면 국내 주유소 휘발유 평균 판매가격은 리터당 1817원으로 집계됐다.\n\n이날 공개된 오피넷 집계에 따르면 휘발유 평균가는 전일 대비 0.87원 내린 1817.14원을 기록했다. 경유 역시 리터당 1808.79원으로 전일 대비 1.26원 하락했다. 반면 LPG(부탄)는 리터당 1178.00원으로 전일 대비 0.07원 상승했다.\n\n이번 유가 하락세는 최근 국제유가 변동 추이와 정유사 공급가격의 시차 반영 등이 복합적으로 작용한 결과로 풀이된다. 통상 국제유가 등락은 일정 기간을 두고 국내",
+    "url": "internal://opinet_price_2026-12-19",
+    "source": "NewsFinal",
+    "category": "경제",
+    "subcategory": "국내유가",
+    "region": "global",
+    "country": "한국",
+    "country_flag": "🇰🇷",
+    "score": 1,
+    "created_at": "2026-12-19 05:13",
+    "countries": [
+      "한국"
+    ],
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/opinet_2026_12_19_pid8626683.jpg",
+    "view_count": 0,
+    "first_published_at": "2026-12-19T05:13:00",
+    "update_log": [
+      {
+        "timestamp": "2026-12-19 05:13",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": {
+      "date": "2026-12-19",
+      "prices": {
+        "B027": {
+          "diff": -0.87,
+          "name": "휘발유",
+          "price": 1817.14
+        },
+        "B034": {
+          "diff": -1.64,
+          "name": "고급휘발유",
+          "price": 2247.82
+        },
+        "C004": {
+          "diff": -0.78,
+          "name": "실내등유",
+          "price": 1548.11
+        },
+        "D047": {
+          "diff": -1.26,
+          "name": "경유",
+          "price": 1808.79
+        },
+        "K015": {
+          "diff": 0.07,
+          "name": "LPG(부탄)",
+          "price": 1178.0
+        }
+      }
+    },
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": true
+  },
+  {
+    "id": 343915,
+    "title_en": "[기업 분석] 미국 다국적 기술 기업 오라클, 11월 말 마감 회계연도 2분기 클라우드 매출 80% 급증 힘입어 전체 매출 38% 늘고 주가 일주일간 23% 상승",
+    "title_ko": "[기업 분석] 미국 다국적 기술 기업 오라클, 11월 말 마감 회계연도 2분기 클라우드 매출 80% 급증 힘입어 전체 매출 38% 늘고 주가 일주일간 23% 상승",
+    "summary_ko": "[사업]\n- 오라클은 미국 텍사스주 오스틴에 본사를 둔 미국의 다국적 기술 기업이다.\n- 오라클의 클라우드 인프라 부문은 데이터센터 컴퓨팅 파워를 임대하는 사업을 한다.\n- 오라클은 알파벳의 구글, 메타 플랫폼스 등과 새로운 인프라 계약을 맺었다.\n\n[최근 실적]\n- 오라클은 11월 30일에 마감한 회계연도 2분기 매출이 221억 달러를 기록해 예상치를 넘어섰다.\n- 전체 클라우드 매출은 80% 늘었다.\n- 클라우드 인프라 매출은 100억 달러로 146% 증가했다.\n- 서명된 향후 작업 백로그는 6380억 달러에 도달했다.\n\n[주가",
+    "url": "internal://company_analysis_20261219_oracle",
+    "source": "NewsFinal",
+    "category": "산업·기업",
+    "subcategory": "company_analysis_20261219_oracle",
+    "region": "global",
+    "country": "",
+    "country_flag": "",
+    "score": 25,
+    "created_at": "2026-12-19 05:12",
+    "countries": null,
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/company_analysis_20261219_oracle_pid7304257.jpg",
+    "view_count": 0,
+    "first_published_at": null,
+    "update_log": [
+      {
+        "timestamp": "2026-12-19 05:12",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": {
+      "company": "Oracle",
+      "src_ids": [
+        4995661
+      ]
+    },
+    "image_credit": "이미지 출처: Pixabay (기사 내용과 직접 관련 없는 예시 이미지)",
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": false
+  },
+  {
+    "id": 343916,
+    "title_en": "Avatar (2009 film)",
+    "title_ko": "[오늘의 영화] 제임스 카메론의 〈아바타〉, 3D 영상 혁명과 거대한 생태적 서사가 빚어낸 이정표",
+    "summary_ko": "2009년 공개된 제임스 카메론(James Cameron) 감독의 〈아바타〉는 2010년 골든글로브 시상식에서 드라마 부문 작품상을 수상하며 기술적 성취뿐만 아니라 서사적 완성도까지 공인받은 SF 대작이다. 입체 영상의 새로운 시대를 열어젖히며 전 세계 시각 매체의 패러다임을 바꾼 기념비적 작품이라는 점에서 오늘날에도 다시 살펴볼 가치가 충분하다.\n\n카메론 감독은 1994년에 이미 80쪽 분량의 트리트먼트를 작성했으나 당시의 기술적 한계로 연출을 미루다가 2000년대 중반에 이르러 본격적인 각본 집필과 판도라(Pandora)의 세계",
+    "url": "internal://movie_Q24871",
+    "source": "NewsFinal",
+    "category": "문화·예술",
+    "subcategory": "오늘의영화",
+    "region": "global",
+    "country": "미국",
+    "country_flag": "🇺🇸",
+    "score": 1,
+    "created_at": "2026-12-19 05:12",
+    "countries": [
+      "미국"
+    ],
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/movie_q24871.jpg",
+    "view_count": 0,
+    "first_published_at": "2026-12-19T05:12:00",
+    "update_log": [
+      {
+        "timestamp": "2026-12-19 05:12",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": {
+      "enwiki": "Avatar (2009 film)",
+      "kowiki": "아바타 (2009년 영화)",
+      "wikidata": "Q24871"
+    },
+    "image_credit": "〈아바타〉 공식 포스터 © 각 저작권자",
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": false
+  },
+  {
+    "id": 343914,
+    "title_en": "[오늘의 해킹] 델로이트, 9월 해킹 사고로 임직원 급여 기록 등 대규모 개인정보 노출",
+    "title_ko": "[오늘의 해킹] 델로이트, 9월 해킹 사고로 임직원 급여 기록 등 대규모 개인정보 노출",
+    "summary_ko": "[델로이트, 9월 해킹 사고로 임직원 급여 기록 등 대규모 개인정보 노출]\n회계법인 델로이트는 9월에 발생한 해킹으로 거의 39만명에 달하는 임직원의 급여 데이터가 도난당했다고 밝혔다. 회사는 무단 제3자가 내부 인원 급여 기록 관련 데이터에 접근한 사고를 식별하고 즉시 접근을 차단했다.\n\n델로이트는 외부 사이버 보안 전문가들의 지원을 받아 사고 조사를 진행하고 법 집행 기관에 통보했으며, 18일에 피해 직원들에게 통지서를 발송했다. 텍사스주 법무부 장관실에 제출된 자료에 따르면 이번 침해로 총 38만9450명이 영향을 받았으며, ",
+    "url": "internal://hacking_digest_20261219",
+    "source": "NewsFinal",
+    "category": "IT·과학",
+    "subcategory": "hacking_digest_20261219",
+    "region": "global",
+    "country": "",
+    "country_flag": "",
+    "score": 13,
+    "created_at": "2026-12-19 05:09",
+    "countries": null,
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/hacking_digest_20261219_pid2851201.jpg",
+    "view_count": 0,
+    "first_published_at": null,
+    "update_log": [
+      {
+        "timestamp": "2026-12-19 05:09",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": {
+      "sources": [
+        {
+          "urls": [
+            "https://www.dailysecu.com/news/articleView.html?idxno=210335",
+            "https://www.dailysecu.com/news/articleView.html?idxno=210352",
+            "https://www.dailysecu.com/news/articleView.html?idxno=210318",
+            "https://news.google.com/rss/articles/CBMibEFVX3lxTE53ZXlpN29oRW9JYzdKcURMeDFwQ2JYc3Fkb1RVZzdxVE9xMDFScjVwaXZHTkd2NkQ4MjhsTVliWDF2TjhUbkZ1YjlhcG4xaHJHaHROZmNwYVhqcjF5Y210WF95TzFxbWE3eHBZcA?oc=5"
+          ],
+          "heading": "콘텐츠 플랫폼 라이키, 믹스패널 취약점 악용한 외부 공격으로 이용자 정보 유출"
+        },
+        {
+          "urls": [
+            "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/"
+          ],
+          "heading": "델로이트, 9월 해킹 사고로 임직원 급여 기록 등 대규모 개인정보 노출"
+        },
+        {
+          "urls": [
+            "https://therecord.media/british-tax-agency-hacked-and-never-told-victims"
+          ],
+          "heading": "영국 국세청, 서버 취약점 방치로 850만 명 개인정보 해킹 피해"
+        },
+        {
+          "urls": [
+            "https://news.google.com/rss/articles/CBMia0FVX3lxTE5xcFVLcDJhY0pfYldsaW9BdkNYdVZaVG5fdkVoNmt6RTFRb3BtNzBMa3pPS2w5andUWU5ONzRCWFVoalhSMmdEOHp6QVdFU3Y4VUIwQVZnUzJaU1p2aHI5ZFVFTWcyZFBBbFJR0gFvQVVfeXFMT05keWtQa3pweEdvYWRqU1ZaaDFzdEIwWVNVYmVvQXNCTzRKQTZTdUswQ2h3YVBEVDB3Zkltb2lxY013c0xUZFAtVnBMN0NRYWQ0THMwTlFrQnptRWpDaWZFaE9Kbi1UZzQyelRZQ2xV?oc=5"
+          ],
+          "heading": "해줌·쿠루, 외부 비정상 접근으로 한전 파워플래너 로그인 정보 등 유출"
+        },
+        {
+          "urls": [
+            "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions"
+          ],
+          "heading": "폴란드 에너지 기업 오를렌과 타우론 사이버 공격으로 카드 결제 중단 및 데이터 유출 우려"
+        },
+        {
+          "urls": [
+            "https://dialogos.com.cy/spyware-kata-dimosiografon-toy-politico-stis-vryxelles-ypoklapike-synomilia-me-axiomatoycho-tis-ee/",
+            "https://vrtnws.be/p.w70nYebpM"
+          ],
+          "heading": "폴리티코 기자 스마트폰 스파이웨어 감염으로 EU 고위 관계자 대화 유출"
+        }
+      ],
+      "used_titles": [
+        "Spyware κατά δημοσιογράφων του Politico στις Βρυξέλλες - Υποκλάπηκε συνομιλία με αξιωματούχο της ΕΕ",
+        "Spyware ontdekt op smartphones van Politico-journalisten: telefoongesprek met EU-functionaris onderschept en gelekt",
+        "British tax agency was hacked and never told 8.5M people their data was stolen",
+        "Deloitte data breach exposed info of nearly 390,000 employees"
+      ]
+    },
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": false
+  },
+  {
+    "id": 343913,
+    "title_en": "The Road to Sampo",
+    "title_ko": "[오늘의 책] 황석영의 『삼포 가는 길』, 1970년대 산업화 속 떠돌이들의 연대를 그린 여로형 소설",
+    "summary_ko": "『삼포 가는 길』은 1973년 신동아에 발표된 이후 산업화가 남긴 상처와 고향 상실의 아픔을 리얼리즘 기법으로 형상화하여 지금까지 깊은 울림을 전하는 작품이다. 이 소설은 여로형이자 선적구조형 형식을 취하며, 짧은 순간의 동행을 통해 인간적인 유대와 진솔한 본성을 그려낸다.\n\n이야기는 공사장이 끝나 떠날 준비를 하던 영달이 고향으로 향하는 정씨를 우연히 만나 길을 나서면서 시작된다. 눈 덮인 겨울 들판을 지나며 두 사람은 각자의 떠돌이 삶과 과거를 나누고, 도중에 도망친 술집 여자 백화가 합류하여 셋이 함께 걷는다. 이들은 고단한 ",
+    "url": "internal://literature_Q12600368",
+    "source": "NewsFinal",
+    "category": "문화·예술",
+    "subcategory": "오늘의책",
+    "region": "asia",
+    "country": "한국",
+    "country_flag": "🇰🇷",
+    "score": 1,
+    "created_at": "2026-12-19 05:08",
+    "countries": [
+      "한국"
+    ],
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/literature_q12600368.jpg",
+    "view_count": 0,
+    "first_published_at": "2026-12-19T05:08:00",
+    "update_log": [
+      {
+        "timestamp": "2026-12-19 05:08",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": {
+      "enwiki": null,
+      "kowiki": "삼포 가는 길",
+      "source": "curated",
+      "wikidata": "Q12600368"
+    },
+    "image_credit": "이미지 출처: Wikimedia Commons · MediaChangbi미디어창비 · CC BY 3.0",
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": false
+  },
+  {
+    "id": 343912,
+    "title_en": "[오늘의 신기술] 국제우주정거장서 일본 최초 우주 맥주 양조 위한 첫 실험 시작",
+    "title_ko": "[오늘의 신기술] 국제우주정거장서 일본 최초 우주 맥주 양조 위한 첫 실험 시작",
+    "summary_ko": "[국제우주정거장서 일본 최초 우주 맥주 양조 위한 첫 실험 시작]\n- 국제우주정거장의 우주비행사가 플라스틱 병의 캡을 비틀어 흔드는 동작으로 일본 최초의 우주 맥주 양조 과정을 시작했다.\n- 일본 우주항공연구개발기관 특수 라인을 통해 지상의 기술자들이 지켜보는 가운데 5개의 맞춤형 플라스크 캡에서 효모를 방출해 내부 액체와 혼합하는 첫 단계가 진행됐다.\n- 나고야 소재 전기엔지니어링 기업 다카사고 일렉트릭과 수제 맥주 양조장 이세카도가 맥아 곡물 추출물인 맥즙과 효모를 지난달 스페이스X 팰콘 9 로켓을 통해 국제우주정거장으로 보냈다",
+    "url": "internal://newtech_digest_20261219",
+    "source": "NewsFinal",
+    "category": "IT·과학",
+    "subcategory": "newtech_digest_20261219",
+    "region": "global",
+    "country": "",
+    "country_flag": "",
+    "score": 18,
+    "created_at": "2026-12-19 05:07",
+    "countries": null,
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/newtech_digest_20261219_pid1866945.jpg",
+    "view_count": 0,
+    "first_published_at": null,
+    "update_log": [
+      {
+        "timestamp": "2026-12-19 05:07",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": {
+      "sources": [
+        {
+          "urls": [
+            "https://www.nasa.gov/image-article/space-station-festivities/",
+            "https://www.thehindubusinessline.com/news/science/japan-brews-its-first-beer-in-space-aboard-international-space-station/article71829718.ece"
+          ],
+          "heading": "국제우주정거장서 일본 최초 우주 맥주 양조 위한 첫 실험 시작"
+        },
+        {
+          "urls": [
+            "https://www.thehindu.com/business/Industry/china1-strategy-puts-india-in-focus-for-global-robotics-maker-teradyne/article71831984.ece",
+            "https://interestingengineering.com/ai-robotics/robotics-institute-china-seahi-ceorion"
+          ],
+          "heading": "테라다인 로보틱스, 중국 플러스 원 전략으로 인도 시장 확장"
+        },
+        {
+          "urls": [
+            "https://thenextweb.com/news/amazon-fauna-sprout-humanoid-hundreds-shipped-demo"
+          ],
+          "heading": "아마존 자회사 파우나 로보틱스, 휴머노이드 스라우트 수백 대 선적"
+        },
+        {
+          "urls": [
+            "https://interestingengineering.com/ai-robotics/3d-printed-liquid-filled-artificial-muscles-soft-robots"
+          ],
+          "heading": "노스웨스턴 대학, 3D 프린팅 인공 근육 개발"
+        },
+        {
+          "urls": [
+            "https://interestingengineering.com/science/new-superconductor-family-predicted-transition-temperature"
+          ],
+          "heading": "코넬 대학 연구진, 머신러닝으로 신소재 초전도체 예측"
+        },
+        {
+          "urls": [
+            "https://www.trendingtopics.eu/physical-intelligence-funding-pi1/"
+          ],
+          "heading": "피지컬 인텔리전스, 로봇 브레인 개발 위해 15억 달러 투자 유치"
+        }
+      ],
+      "used_titles": [
+        "Space Station Festivities",
+        "Japan brews its first beer in space aboard International Space Station",
+        "China+1 strategy puts India in focus for global robotics maker Teradyne",
+        "China opens deep-sea robotics institute with model covering 12 underwater tasks",
+        "Amazon's Sprout humanoid still stumbles as Fauna ships hundreds",
+        "3D-printed artificial muscles let soft robots bend and move like living creatures",
+        "Machine-learning model finds new superconductor among 185,000 crystal structures"
+      ]
+    },
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": false
+  },
+  {
+    "id": 343911,
+    "title_en": "[오늘의 스타트업] 데이터브릭스 40억 달러 투자 유치 및 기업가치 2360억 달러 기록 외 주요 벤처 투자 소식",
+    "title_ko": "[오늘의 스타트업] 데이터브릭스 40억 달러 투자 유치 및 기업가치 2360억 달러 기록 외 주요 벤처 투자 소식",
+    "summary_ko": "[데이터브릭스, 40억 달러 투자 유치로 기업가치 2360억 달러 기록]\n- 데이터브릭스는 12월 18일 40억 달러 규모의 투자를 유치하며 기업가치가 2360억 달러로 평가받았다.\n- 이번 투자는 투자사 TPG가 주도했으며 클레이레이크 캐피털, JP모건 자산운용, T 로웨 프라이스 자문 펀드 등이 공동으로 참여했다.\n- 회사는 지난 8월 50억 달러를 유치했을 당시의 1900억 달러에서 기업가치가 상승했다.\n- 3분기 기준 연환산 매출 실행률은 80억 달러 이상을 기록했다.\n- 회사는 확보한 자금을 기업용 AI 에이전트 제품인 제",
+    "url": "internal://startup_digest_20261219",
+    "source": "NewsFinal",
+    "category": "산업·기업",
+    "subcategory": "startup_digest_20261219",
+    "region": "global",
+    "country": "",
+    "country_flag": "",
+    "score": 33,
+    "created_at": "2026-12-19 05:06",
+    "countries": null,
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/startup_digest_20261219_pid1979261.jpg",
+    "view_count": 0,
+    "first_published_at": null,
+    "update_log": [
+      {
+        "timestamp": "2026-12-19 05:06",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": {
+      "sources": [
+        {
+          "urls": [
+            "https://www.trendingtopics.eu/databricks-4-billion-236-billion-valuation/"
+          ],
+          "heading": "데이터브릭스, 40억 달러 투자 유치로 기업가치 2360억 달러 기록"
+        },
+        {
+          "urls": [
+            "https://thenextweb.com/news/crux-series-c-100m-clean-energy-financing-ai"
+          ],
+          "heading": "클린에너지 금융 플랫폼 크룩스, 1억 달러 시리즈 C 투자 유치"
+        },
+        {
+          "urls": [
+            "https://inc42.com/buzz/truecaller-to-acquire-ai-calling-startup-taskgenie/"
+          ],
+          "heading": "트루컬러주, AI 통화 스타트업 태스크지니 인수 발표"
+        },
+        {
+          "urls": [
+            "https://www.startupdaily.net/other/alcohol-detox-startup-clean-slate-clinic-lands-9-3-million-series-a/"
+          ],
+          "heading": "알코올 해독 스타트업 클린 슬레이트 클리닉, 930만 달러 시리즈 A 투자 유치"
+        }
+      ],
+      "used_titles": [
+        "Databricks Raises $4 Billion and Is Now Worth $236 Billion",
+        "Physical Intelligence Raises $1.5 Billion for a Robot Brain",
+        "Coinflow raises $42M led by HSG as its payment run-rate passes $12 billion",
+        "Crux raises $100M to finance clean energy as AI drives power demand",
+        "Truecaller To Acquire AI Calling Startup TaskGenie",
+        "Alcohol detox startup Clean Slate Clinic lands $9.3 million Series A"
+      ]
+    },
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": false
+  },
+  {
+    "id": 343910,
+    "title_en": "[오늘의 AI 소식] 월스트리트, AI 수요 회복 기대감 속 반도체주 중심 급등",
+    "title_ko": "[오늘의 AI 소식] 월스트리트, AI 수요 회복 기대감 속 반도체주 중심 급등",
+    "summary_ko": "[월스트리트, AI 수요 회복 기대감 속 반도체주 중심 급등]\n- 12월 17일 미국 증시에서 나스닥 종합지수는 4.14% 상승했고 S&P 500 지수는 3.19% 올랐다.\n- 다우존스 산업평균지수는 2.21% 상승하며 월스트리트 전반의 강력한 반등을 이끌었다.\n- 반도체 주식이 상승세를 주도했으며 기술 부문이 가장 성과가 좋은 시장 섹터로 나타났다.\n- 엔비디아 주가는 엔비디아의 170억 달러 규모 칩 구매 잠재 보도와 미국 반도체 수출 통제 관련 소식에 힘입어 약 12% 올랐다.\n- 암 홀딩스는 12.77% 상승하며 반등 흐름에",
+    "url": "internal://ai_digest_20261219",
+    "source": "NewsFinal",
+    "category": "IT·과학",
+    "subcategory": "ai_digest_20261219",
+    "region": "global",
+    "country": "",
+    "country_flag": "",
+    "score": 39,
+    "created_at": "2026-12-19 05:03",
+    "countries": null,
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/ai_digest_20261219_pid1340649.jpg",
+    "view_count": 0,
+    "first_published_at": null,
+    "update_log": [
+      {
+        "timestamp": "2026-12-19 05:03",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": {
+      "sources": [
+        {
+          "urls": [
+            "https://decrypt.co/385368/morning-minute-anthropic-offers-100m-to-test-claudes-biology-ideas",
+            "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+            "https://www.infobae.com/tecno/2026/12/18/daniela-y-dario-amodei-los-hermanos-que-crearon-anthropic-y-claude-las-personas-del-ano-2026-segun-financial-times/",
+            "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/anthropic-avalia-se-o-claude-pode-desenvolver-consciencia-e-ter-direitos.shtml",
+            "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses"
+          ],
+          "heading": "앤스로픽, 1억 달러 투입해 클로드 생물학 가설 검증 착수"
+        },
+        {
+          "urls": [
+            "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNY0R0Ty1MT2I1V09ZenBLRmd3Q3NsR0NGN0xBVXVETmF1MUN5N2w1SU16MXM3V1E4ZHVLTVM1VG5ZU3R4enZSaFNMNGFNYklBZXYtOFpYM3NpMmZNb1R3dmJsQ1FnQUlUb3hUZlV6OW5QcEJhVTM1YkNlenN0d2d3b2JiZTlqV3U1TDVUb2h2OGFYaEdjNEQ0Q0pFOEIyaHVxbURXdk9EUk1TMWx6M0tUUUEwT0UxTnhEN0JGRE93U09LQ2xrS3FTdUlEUkVjZ0ZoVmYwTUVXSzJzcDhrRzROeENCVHRaUHctMERhV1pocHM",
+            "https://www.livemint.com/market/micron-shares-crash-11-after-sales-outlook-fails-to-impress-investors-why-are-nvidia-amd-and-other-ai-stocks-falling-11797608025612.html",
+            "https://www.fool.com/investing/2026/12/18/not-nvidia-not-alphabet-ai-stock-buy-with-usd5000-before-2027-broadcom/",
+            "https://www.thestar.com/news/world/asian-benchmarks-mostly-rise-after-an-ai-stock-rally-sent-wall-street-higher/article_7b5a1294-2df9-5b50-b775-7623bd859149.html",
+            "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZXp3ek9uZXdVbElkbW1wNHBiNU5MTklvLTRiTXcyM0w4WERSeUFyYzlkOUVXbkV1ZjRmZ1FIYW9HZ0RTcEw1bzVqUXFBX3EyeVV1Q1o4SE1tLTcxTnlIVG5zX181bXhxc3M4bnUxa0M4LXJ4U0pPbXZlay1ZRjRDSDZIck9GT3lYT1ZmRTRMZjdNTTY4dF9vS3luVlhhNXlMbnRZQmllWnpBS1FaZ1E"
+          ],
+          "heading": "월스트리트, AI 수요 회복 기대감 속 반도체주 중심 급등"
+        },
+        {
+          "urls": [
+            "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQnhxaUVuLXlac3FLZ09uN25ET0ZWS1FZNzd0a3liSmZwalJvaGpkaGFyX3JmejZqSk0yc1NKRVkwN1g2eENlX19lMEk0emc5ejI2dFhKazc5eUFXMVZBaFpOMEVTUUVkWkg4RnNib3JtRkx4WWhBdnk4aVJ5ZmtmZ2Q2N2Y0eDFJdmVSLWZqcHBLenJaaGJvaHFSeUF6UHlTQlJHeEZoTlZ6MWZpNnlF",
+            "https://news.google.com/rss/articles/CBMizAJBVV95cUxOdmRnRmpjelVaU3RHdks3UTFKZUJMUjFCNG0tVW1WSGNuRDVaZ3FZNDJsakhZa0NWekFCSmsyQ2YyUkZGazhLdGMxSjlBTkp5eHpEek4wMDV5RTN6TDc2anE4WjBqX2M1V0hSUmF5SlBJdkhDNWIteDFGTW9vWWhacm9sOW55YVN6S1RHdklzalFrdUd6V1Nxcmx6Y19pbG10TmVYYVVOb0x6cVpBMzVCZWgxbHhzQTFybkZZbDJJak1TWjY5a1hKdG5vWUZnYzl1d29aSUtNc2lTdzZOSVYxRUxjOW1qWTl5SUhXcVdvalVRbm9iSGRSTWRCdHV1LXZrY2VEY3ZwSV9WZ3V2cDVEX1dORlZEY2JoRnlSMXgzdEM3VVpnaFlsWUhnV2FEZDZicmpSa1ZSb253N0lTY2IzUklWa3AybnFScEdNSw",
+            "https://www.pbs.org/newshour/politics/4-key-takeaways-from-howard-lutnicks-testimony-about-nvidia-ai-and-china",
+            "https://decrypt.co/385333/senate-panel-threatens-nvidia-board-testify-ai-chip-exports-china",
+            "https://www.pbs.org/newshour/politics/watch-do-you-take-any-accountability-blunt-rochester-asks-lutnick-on-china-chip-exports-ai-race"
+          ],
+          "heading": "미 상무장관, AI 칩 대중 수출 통제 관련 상원 청문회 출석"
+        },
+        {
+          "urls": [
+            "https://www.brecorder.com/news/40454285/huawei-targets-over-2-million-ai-chips-in-2027-but-memory-shortage-threatens-goal-sources-say",
+            "https://www.cryptopolitan.com/huawei2-million-chips-2027-hbm-shortage/",
+            "https://www.channelnewsasia.com/east-asia/huawei-targets-ai-chips-2027-memory-shortage-6725011",
+            "https://www.straitstimes.com/business/huawei-targets-over-2-million-ai-chips-in-2027-but-memory-shortage-threatens-goal-sources-say",
+            "https://decrypt.co/385333/senate-panel-threatens-nvidia-board-testify-ai-chip-exports-china"
+          ],
+          "heading": "화웨이, 2027년 AI 칩 200만 개 이상 출하 목표 설정"
+        }
+      ],
+      "used_titles": [
+        "Micron shares crash 11% after sales outlook fails to impress investors; why are Nvidia, AMD and other AI stocks falling?",
+        "Stock Market Today, Dec. 17: Stocks Surge as Nvidia Jumps Nearly 12%. Is Wall Street's AI Sell-Off Over? - The Motley Fool",
+        "Not Nvidia. Not Alphabet. This Is the AI Stock I'd Buy With $5,000 Before 2027.",
+        "Asian benchmarks mostly rise after an AI stock rally sent Wall Street higher",
+        "Nvidia or Anthropic? Here's Which Stock Analysts Expect to Perform Better by the End of 2027. - Nasdaq",
+        "Global Market Today: Asian stocks gain on AI trade bounce, bonds drop",
+        "US stocks surge as tech and AI powers rally",
+        "Senate Panel Threatens to Compel Nvidia's Board Chair to Testify Over AI Chip Exports to China",
+        "Nvidia se disparó 11% en Wall Street ante una posible compra de chips por parte de Anthropic",
+        "Commerce Secretary Lutnick shifts blame over Nvidia AI chip sales in combative Senate hearing - AP News",
+        "OpenAI banned nearly 10,000 accounts over election interference attempts",
+        "Howard Lutnick shifts blame over Nvidia AI chip sales in combative Senate hearing - CTV News",
+        "Mistral 5 Flash vies for the crown as top open AI model outside China with Nvidia's help - Tom's Hardware",
+        "4 key takeaways from Howard Lutnick's testimony about Nvidia, AI and China - PBS",
+        "4 key takeaways from Howard Lutnick's testimony about Nvidia, AI and China",
+        "WATCH: 'Do you take any accountability?' Blunt Rochester asks Lutnick on China chip exports, AI race",
+        "Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say",
+        "Huawei looking to double AI chip shipments to 2 million in 2027"
+      ]
+    },
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": false
+  },
+  {
+    "id": 343908,
+    "title_en": "[데일리 글로벌 브리핑] 주요국 고강도 규제와 지정학적 충돌 및 감염병 확산",
+    "title_ko": "[데일리 글로벌 브리핑] 주요국 고강도 규제와 지정학적 충돌 및 감염병 확산",
+    "summary_ko": "[글로벌 빅테크 및 인프라 대상 사법·규제 압박 심화]\n- 미국 4개 주 정부는 16일 로드아일랜드 연방법원에 OpenAI, 앤트로픽, 구글 모회사 알파벳, 메타 등 9개 주요 AI 개발사를 상대로 고위험 AI 모델 개발 및 출시 중단 소송을 제기했다. (18일 발행)\n- 프랑스 정부는 18일 하원 본회의에서 헌법 제49조 3항을 동원해 2027년도 국가 예산안과 사회보장 예산안의 처리를 강행했다. (19일 발행)\n- 오스트리아 연방헌법재판소는 18일 국가안전보장국법(SNG)에 포함된 메신저 감시 조항에 대해 일부 위헌 결정을 내렸",
+    "url": "internal://digest_20261219",
+    "source": "NewsFinal",
+    "category": "다이제스트",
+    "subcategory": "digest_20261219",
+    "region": "global",
+    "country": "",
+    "country_flag": "",
+    "score": 72,
+    "created_at": "2026-12-19 05:02",
+    "countries": null,
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/digest_20261219_pid7233485.jpg",
+    "view_count": 0,
+    "first_published_at": null,
+    "update_log": [],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": null,
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": true
+  },
+  {
+    "id": 343909,
+    "title_en": "View of Emmerich",
+    "title_ko": "[오늘의 그림] 얀 반 고옌의 《에머리히의 풍경》, 17세기 네덜란드 풍속화의 대가가 담아낸 라인강의 일상",
+    "summary_ko": "1645년에 제작된 《에머리히의 풍경》(View of Emmerich)은 17세기 네덜란드의 저명한 풍경화가 얀 반 고옌(Jan van Goyen)이 그린 작품이다. 현재 클리블랜드 미술관에 소장되어 있는 이 작품은 날씨와 공간, 그리고 대지와 물, 빛과 공기가 상호작용하는 인상을 사실적으로 기록하고 있다.\n\n작가인 얀 반 고옌은 1596년에 태어나 1656년에 사망한 네덜란드의 대표적인 풍경화가다. 생전에 산림 풍경, 해경, 강 풍경, 해변 풍경, 겨울 풍경, 도시 풍경, 건축적 시각 등 매우 넓은 범위의 풍경화를 다루었다. 레이",
+    "url": "internal://art_weekly_2026-12-19",
+    "source": "NewsFinal",
+    "category": "문화·예술",
+    "subcategory": "오늘의그림",
+    "region": "europe",
+    "country": "",
+    "country_flag": "",
+    "score": 1,
+    "created_at": "2026-12-19 05:02",
+    "countries": [
+      ""
+    ],
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/art_weekly_viewofemmerich.jpg",
+    "view_count": 0,
+    "first_published_at": "2026-12-19T05:02:00",
+    "update_log": [
+      {
+        "timestamp": "2026-12-19 05:02",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": null,
+    "image_credit": "이미지 출처: The Cleveland Museum of Art (CC0 퍼블릭 도메인)",
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": false
+  },
+  {
     "id": 343904,
     "title_en": "170년 역사 파리 백화점 BHV, 법정 청산 위기…650명 해고 위직",
     "title_ko": "170년 역사 파리 백화점 BHV, 법정 청산 위기…650명 해고 위직",
@@ -2267,237 +2860,6 @@
     "noindex": true
   },
   {
-    "id": 343724,
-    "title_en": "[오늘의 신기술] 암 백신 임상 호조와 초고압 초전도체 연구 성과 달성",
-    "title_ko": "[오늘의 신기술] 암 백신 임상 호조와 초고압 초전도체 연구 성과 달성",
-    "summary_ko": "[머크와 모더나, 방광암 백신 임상시험에서 긍정적 초기 결과 확인]\n- 머크와 모더나는 17일(현지시간) 방광암 환자를 대상으로 진행한 개인맞춤형 암 백신과 키트루다 병용 임상시험에서 긍정적인 초기 경향을 확인했다고 밝혔다.\n- 해당 백신은 수술을 마친 방광암 환자들을 대상으로 진행한 임상 분석에서 프로그램 지속을 허용하기에 충분히 긍정적인 결과를 보였다.\n- 양사는 아직 생존 기간 등에 대한 구체적인 세부 임상 결과는 공개하지 않았으며, 모든 임상시험이 완료된 후 최종 결과를 공개할 예정이다.\n- 이번 방광암 임상 결과는 앞서 흑",
-    "url": "internal://newtech_digest_20261218",
-    "source": "NewsFinal",
-    "category": "IT·과학",
-    "subcategory": "newtech_digest_20261218",
-    "region": "global",
-    "country": "",
-    "country_flag": "",
-    "score": 22,
-    "created_at": "2026-12-18 05:05",
-    "countries": null,
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/newtech_digest_20261218_pid2030265.jpg",
-    "view_count": 0,
-    "first_published_at": null,
-    "update_log": [
-      {
-        "timestamp": "2026-12-18 09:00",
-        "note": "최초 게시"
-      },
-      {
-        "timestamp": "2026-12-18 10:00",
-        "note": "내용 업데이트"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": {
-      "sources": [
-        {
-          "urls": [
-            "https://www.livemint.com/market/stock-market-news/moderna-shares-surge-28-to-5-year-high-after-cancer-vaccine-trial-update-with-merck-stock-rallies-over-800-in-2026-11797529681404.html",
-            "https://www.ctvnews.ca/health/article/moderna-and-merck-say-mid-stage-bladder-cancer-vaccine-trial-results-encouraging-shares-jump/",
-            "https://coinpedia.org/price-analysis/moderna-stock-gains-40-on-cancer-vaccine-news-is-a-bigger-rally-ahead/",
-            "https://www.benzinga.com/trading-ideas/movers/26/12/64239179/merck-and-moderna-cant-stockpile-skin-cancer-vaccine-face-complex-manufacturing-hurdles",
-            "https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html"
-          ],
-          "heading": "머크와 모더나, 방광암 백신 임상시험에서 긍정적 초기 결과 확인"
-        },
-        {
-          "urls": [
-            "https://phys.org/news/2026-12-frontier-supercomputer-secret-fusion-plasma.html",
-            "https://interestingengineering.com/science/researchers-simulate-molten-salt-structure"
-          ],
-          "heading": "프론티어 슈퍼컴퓨터, 자체 가열 융합 플라즈마의 난기류 억제 원리 규명"
-        },
-        {
-          "urls": [
-            "https://thenextweb.com/news/orca-computing-series-b-32m-quantum-data-centres"
-          ],
-          "heading": "ORCA 컴퓨팅, 데이터 센터 내 양자 컴퓨터 보급 위해 3200만 파운드 투자 유치"
-        },
-        {
-          "urls": [
-            "https://interestingengineering.com/science/room-temperature-superconductivity-breakthrough"
-          ],
-          "heading": "길린 대학교 연구팀, 27도 환경에서 작동하는 고압 수소화물 초전도체 개발"
-        },
-        {
-          "urls": [
-            "https://www.fool.com/investing/2026/12/16/alphabet-just-landed-its-first-on-site-quantum-computer-customer-here-s-why-that-matters-for-investors-in-this-market-sell-off/"
-          ],
-          "heading": "알파벳 산하 구글 퀀텀 AI, MIT와 첫 현장 설치형 양자 컴퓨터 상용 계약 체결"
-        }
-      ],
-      "used_titles": [
-        "Moderna shares surge 28% to 5-year high after cancer vaccine trial update with Merck; stock rallies over 800% in 2026",
-        "Moderna and Merck say mid-stage bladder cancer vaccine trial results encouraging, shares jump",
-        "Moderna Stock Gains 40% on Cancer Vaccine News: Is a Bigger Rally Ahead?",
-        "Merck and Moderna Can't Stockpile Skin Cancer Vaccine, Face Complex Manufacturing Hurdles",
-        "Moderna, Merck say individualized cancer vaccine showed promising early signs in bladder cancer trial",
-        "Merck, Moderna Unveil New Cancer Vaccine Results - But Not In Kidney Cancer",
-        "Nuclear fusion record smashed as Chinese company sustains superhot plasma for 5.5 hours",
-        "US: Scientists use Frontier supercomputer for advanced simulations of nuclear fuel",
-        "Frontier supercomputer shines new light on the secret to self-heating fusion plasma",
-        "ORCA Computing raises £32m to put more quantum computers in data centres",
-        "Cardano's 'mini-PQ' - Inside its emergency plan for quantum computers!",
-        "New hydrogen-based material hits 27°F, nearing room-temperature superconductivity",
-        "Alphabet Just Landed Its First On-Site Quantum Computer Customer. Here's Why That Matters for Investors in This Market Sell-Off."
-      ]
-    },
-    "image_credit": null,
-    "continuation_of_id": null,
-    "summary_3lines_en": null,
-    "investment_idea_en": null,
-    "noindex": false,
-    "updated_at": "2026-12-18 10:00"
-  },
-  {
-    "id": 343721,
-    "title_en": "[오늘의 AI 소식] 미국 4개 주 정부, 9개 주요 AI 개발사의 고위험 AI 모델 개발 및 출시 중단 소송 제기",
-    "title_ko": "[오늘의 AI 소식] 미국 4개 주 정부, 9개 주요 AI 개발사의 고위험 AI 모델 개발 및 출시 중단 소송 제기",
-    "summary_ko": "[미국 4개 주 정부, 9개 주요 AI 개발사의 고위험 AI 모델 개발 및 출시 중단 소송 제기]\n- 뉴멕시코·로드아일랜드·켄터키·뉴햄프셔 등 미국 4개 주는 12월 16일(수) 로드아일랜드 연방법원에 OpenAI, 앤트로픽, 구글 모회사 알파벳, 메타, 스페이스X, 알리바바, 딥시크, 문샷AI, Z.ai 등 9개 AI 개발사를 상대로 소송을 제기했다.\n- 이들 주는 AI 개발사들의 행위를 초위험 활동으로 규정했다.\n- 원고 측은 독립적인 평가를 통해 차기 고위험 AI 모델이 합리적으로 안전하다고 판정될 때까지 신규 모델의 훈련과 ",
-    "url": "internal://ai_digest_20261218",
-    "source": "NewsFinal",
-    "category": "IT·과학",
-    "subcategory": "ai_digest_20261218",
-    "region": "global",
-    "country": "",
-    "country_flag": "",
-    "score": 40,
-    "created_at": "2026-12-18 05:03",
-    "countries": null,
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/ai_digest_20261218_pid7540203.jpg",
-    "view_count": 0,
-    "first_published_at": null,
-    "update_log": [
-      {
-        "timestamp": "2026-12-18 05:03",
-        "note": "최초 게시"
-      },
-      {
-        "timestamp": "2026-12-18 09:00",
-        "note": "내용 업데이트"
-      },
-      {
-        "timestamp": "2026-12-18 10:00",
-        "note": "내용 업데이트"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": {
-      "sources": [
-        {
-          "urls": [
-            "https://fortune.com/2026/12/16/russian-roulette-attorney-general-25-billion-meta-openai-google-anthropic/",
-            "https://www.independent.co.uk/news/uk/politics/meta-muse-ai-government-lisa-kenevan-son-b3104832.html",
-            "https://www.saastr.com/20vc-x-saastr-meta-locks-out-instinct-openai-misses-by-42-and-why-i-wont-invest-in-human-centric-software-in-2027/",
-            "https://www.fool.com/investing/2026/12/17/openai-s-usd750-billion-bill-could-become-a-usd105-billion-problem-for-nvidia/",
-            "https://www.klix.ba/scitech/tehnologija/cetiri-americke-drzave-tuzile-openai-anthropic-google-i-metu-zbog-opasnosti-od-umjetne-inteligencije/261217190"
-          ],
-          "heading": "미국 4개 주 정부, 9개 주요 AI 개발사의 고위험 AI 모델 개발 및 출시 중단 소송 제기"
-        },
-        {
-          "urls": [
-            "https://iol.co.za/technology/2026-12-17-google-fined-1bn-over-child-privacy-as-schools-get-ai-search-opt-out/",
-            "https://rt-english.com/news/650278-google-ftc-gemini-kids-privacy/",
-            "https://www.channelstv.com/2026/12/17/google-to-pay-1b-penalty-let-schools-turn-off-ai-search-features/",
-            "https://www.moneyweb.co.za/news-fast-news/google-to-pay-1bn-let-schools-limit-ai-in-searches/",
-            "https://www.cnet.com/tech/services-and-software/google-ftc-settlement-schools-opt-out-ai-search/"
-          ],
-          "heading": "구글, 아동 프라이버시 법 위반으로 10억 달러 벌금 합의 및 학교 대상 AI 검색 선택권 제공"
-        },
-        {
-          "urls": [
-            "https://www.thehindubusinessline.com/news/science/anthropic-offers-100-million-to-test-ai-generated-biological-research-discoveries/article71828564.ece",
-            "https://thenextweb.com/news/anthropic-claude-conjectures-biology-100m-grants",
-            "https://fortune.com/2026/12/16/anthropic-economic-index-ai-productivity-solow-paradox-missing-raise/",
-            "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/"
-          ],
-          "heading": "앤스로픽, 생물학 연구 가설 검증 위해 1억 달러 연구 지원금 발표"
-        },
-        {
-          "urls": [
-            "https://www.nbcnews.com/video/what-senators-learned-from-lutnick-s-testimony-on-nvidia-ai-chip-exports-275454021816",
-            "https://pravdareport.com/news/world/177445-us-ai-chip-export-restrictions-china/",
-            "https://nypost.com/2026/12/17/us-news/howard-lutnick-scott-bessent-wrong-to-blame-me-for-chinas-ai-chip-smuggling/",
-            "https://www.independent.co.uk/news/world/americas/us-politics/lutnick-nvidia-china-ai-chips-b3104574.html",
-            "https://www.today.com/video/lutnick-to-face-grilling-over-nvidia-chips-smuggled-into-china-275430469708"
-          ],
-          "heading": "미국 상원은비은행위원회, 엔비디아의 대중국 AI 칩 수출 관련 청문회 개최"
-        },
-        {
-          "urls": [
-            "https://www.cryptopolitan.com/spacexs-broadcom-chip-plan-tests-nvidias-place-in-musks-ai-buildout/",
-            "https://www.today.com/video/lutnick-to-face-grilling-over-nvidia-chips-smuggled-into-china-275430469708",
-            "https://thenextweb.com/news/musk-denies-spacex-broadcom-ai-chip-report",
-            "https://economictimes.indiatimes.com/markets/us-stocks/news/anthropic-eyes-17-billion-debt-for-nvidia-chips/articleshow/136807497.cms",
-            "https://www.channelnewsasia.com/business/exclusive-spacex-developing-in-house-ai-chip-broadcom-sources-say-6721486"
-          ],
-          "heading": "스페이스X, 엔비디아 의존도 축소를 위해 브로드컴과 자체 AI 칩 개발 추진"
-        }
-      ],
-      "used_titles": [
-        "Meta warned after image of mother's late son used in Muse AI advert",
-        "20VC x SaaStr: Meta Locks Out Instinct, OpenAI Misses by 42%, and Why I Won't Invest in Human-Centric Software in 2027",
-        "OpenAI's $750 Billion Bill Could Become a $105 Billion Problem for Nvidia",
-        "Četiri američke države tužile OpenAI, Anthropic, Google i Metu zbog opasnosti od umjetne inteligencije",
-        "Anthropic and Google on the hook as TeraWulf finances $5.25B Kentucky AI data center",
-        "Nscale Just Paused a $45 Billion Anthropic Data Center While It Looks for Financing. Here's What That Means for Nvidia.",
-        "Anthropic eyes $17 billion debt for Nvidia chips",
-        "Anthropic halts work with AI data startup Mercor after cyberattack, Forbes reports",
-        "Four US states seek to halt OpenAI, Anthropic model development without safety checks",
-        "Meta launches Muse AI agent in India, days after booting rival agents off WhatsApp - The Star",
-        "'Russian roulette with the lives of every resident': The attorney general who won $25 billion from Meta is going after OpenAI, Google and Anthropic",
-        "Google agrees to $1 billion children's privacy settlement over AI search",
-        "OpenAI's latest round remains unfilled as investors see Anthropic as a safer bet",
-        "Inteligența artificială, folosită pentru recrutarea străinilor în armata rusă: Schema dezvăluită de OpenAI, Anthropic și Meta",
-        "Google scraps AI search requirement for schools in $1 billion FTC settlement",
-        "Google to pay US$1 billion, let schools opt out of AI mode in US settlement",
-        "US maintains technological ceiling on AI chip exports to China",
-        "What senators learned from Lutnick's testimony on Nvidia AI chip exports",
-        "Scott Bessent 'wrong' to blame me for China's AI chip smuggling, Howard Lutnick says in defiant Senate testimony",
-        "Lutnick set to testify in Congress as bipartisan senators grill him over Nvidia AI chip flows to China",
-        "Lutnick to Testify on Nvidia, Jensen Huang and Smuggled AI Chips",
-        "Nvidia Premarket Price Surges 5% as $17B AI Chip Deal Emerges",
-        "US caps AI chip sales to China at Nvidia's H200 level, says Treasury Secretary",
-        "Dow Jones Futures: AI Leads Market Bounce With Micron Earnings, Lutnick Testimony Due; Tesla's Big California Move",
-        "Watch: Tillis presses Lutnick about export licenses for advance AI chips to China",
-        "Live Updates: Commerce Secretary Lutnick testifies in Senate hearing on AI chips and China",
-        "State Dept. officials warned AI chips were being smuggled to China at 'industrial-scale': report",
-        "Telangana High Court sets aside 30 Jangaon revenue orders over allegations of AI use",
-        "Music labels seek to overturn OpenAI's landmark court win in India",
-        "States Sue AI Companies Over 'Catastrophic' Risks",
-        "More U.S. states sue AI companies, citing 'threat to humanity' from 'high-risk' technology",
-        "Four US states seek court-ordered halt to high-risk AI development at nine major tech companies",
-        "Elon Musk denies report that SpaceX is developing an AI chip with Broadcom",
-        "SpaceX reportedly taps Broadcom to develop custom AI chips alongside Nvidia hardware",
-        "Exclusive-SpaceX developing in-house AI chip with Broadcom, sources say",
-        "Anthropic offers $100 million to test AI-generated biological research discoveries",
-        "Anthropic offers $100M to test hundreds of biology ideas found by Claude",
-        "You can see the AI age everywhere except more money in your pocket: how Anthropic research reverses the famous Solow's paradox",
-        "A new fund to help scientists validate AI-generated ideas",
-        "Anthropic Wants to Solve Biology. It Needs Scientists' Help"
-      ]
-    },
-    "image_credit": null,
-    "continuation_of_id": null,
-    "summary_3lines_en": null,
-    "investment_idea_en": null,
-    "noindex": false,
-    "updated_at": "2026-12-18 10:00"
-  },
-  {
     "id": 343756,
     "title_en": "우니베르시타테아 크라이오바, FC 코펜하겐에 3-0 완패…플레이오프 진출 확정",
     "title_ko": "우니베르시타테아 크라이오바, FC 코펜하겐에 3-0 완패…플레이오프 진출 확정",
@@ -3170,530 +3532,5 @@
     "summary_3lines_en": "",
     "investment_idea_en": "",
     "noindex": false
-  },
-  {
-    "id": 343733,
-    "title_en": "프랑스 헌재, 경찰 무기 사용 적법 추정법 합헌 결정… \"표현의 자유 침해 아냐\"",
-    "title_ko": "프랑스 헌재, 경찰 무기 사용 적법 추정법 합헌 결정… \"표현의 자유 침해 아냐\"",
-    "summary_ko": "17일(현지시간) 프랑스 헌법재판소는 경찰과 헌병이 무기를 사용할 때 적법한 절차에 따라 행동한 것으로 추정하는 법안에 대해 합헌 결정을 내렸다. 로랑 누녜스 내무장관과 경찰 노조의 환영을 받은 이번 결정으로, 치안 당국의 공권력 집행에 대한 법적 안정성이 한층 강화될 전망이다.\n\n해당 법안은 '경찰의 무기 사용이 정당방위의 테두리 안에서 이뤄졌다'는 점을 법적으로 추정하는 내용을 담고 있다. 좌파 야당과 인권 단체들은 이 법안이 사실상 '살인 면허'를 부여하는 것과 다름없다며 강하게 반발해 왔다.\n\n헌법재판소는 좌파 의원들의 제소",
-    "url": "internal://cluster_20261218_a9e452eb",
-    "source": "NewsFinal",
-    "category": "사회",
-    "subcategory": "cluster_20261218_a9e452eb",
-    "region": "global",
-    "country": "프랑스",
-    "country_flag": "",
-    "score": 1,
-    "created_at": "2026-12-18 05:13",
-    "countries": [
-      "프랑스"
-    ],
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/article_pixabay_4212403.jpg",
-    "view_count": 0,
-    "first_published_at": "2026-12-18T05:13:00",
-    "update_log": [
-      {
-        "timestamp": "2026-12-18 05:13",
-        "note": "최초 게시"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": {
-      "src_ids": [
-        4978826,
-        4978818,
-        4977710,
-        4977794,
-        4976770,
-        4976645,
-        4976770
-      ]
-    },
-    "image_credit": "이미지 출처: Pixabay (기사 내용과 직접 관련 없는 예시 이미지)",
-    "continuation_of_id": null,
-    "summary_3lines_en": "",
-    "investment_idea_en": "",
-    "noindex": true
-  },
-  {
-    "id": 343734,
-    "title_en": "Oldboy",
-    "title_ko": "[오늘의 영화] 인간 심연을 응시한 파격의 복수극, 박찬욱 감독의 〈올드보이〉",
-    "summary_ko": "2003년에 개봉한 영화 〈올드보이〉는 2004년 프랑스 칸 영화제(Cannes Film Festival)에서 한국 영화 최초로 심사위원대상을 수상하며 전 세계의 주목을 받은 작품이다. 심사위원장이었던 퀜틴 타란티노(Quentin Tarantino) 감독의 찬사를 이끌어냈을 뿐만 아니라, 2020년 영국 일간지 더 가디언(The Guardian)이 선정한 현대 한국 영화 고전 3위에 오르며 지금까지도 기념비적인 성취로 회자되고 있다.\n\n츠치야 가론(Garon Tsuchiya)과 미네기시 노부아키(Nobuaki Minegishi)의 ",
-    "url": "internal://movie_Q475693",
-    "source": "NewsFinal",
-    "category": "문화·예술",
-    "subcategory": "오늘의영화",
-    "region": "asia",
-    "country": "한국",
-    "country_flag": "🇰🇷",
-    "score": 1,
-    "created_at": "2026-12-18 05:13",
-    "countries": [
-      "한국"
-    ],
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/movie_q475693.jpg",
-    "view_count": 1,
-    "first_published_at": "2026-12-18T05:13:00",
-    "update_log": [
-      {
-        "timestamp": "2026-12-18 05:13",
-        "note": "최초 게시"
-      },
-      {
-        "timestamp": "2026-12-18 09:00",
-        "note": "내용 업데이트"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": {
-      "enwiki": "Oldboy (2003 film)",
-      "kowiki": "올드보이",
-      "wikidata": "Q475693"
-    },
-    "image_credit": "〈올드보이〉 공식 포스터 © 각 저작권자",
-    "continuation_of_id": null,
-    "summary_3lines_en": null,
-    "investment_idea_en": null,
-    "noindex": false
-  },
-  {
-    "id": 343731,
-    "title_en": "Son of the Morning",
-    "title_ko": "[오늘의 책] 아콰에케 에메지의 『Son of the Morning』, 신화와 정체성을 결합한 스페큘러티브 로맨타지",
-    "summary_ko": "『Son of the Morning』은 2025년 미국 하퍼콜린스(HarperCollins) 산하의 에이본(Avon)에서 출간되며 뉴욕타임스(The New York Times)가 주목한 2025년 11월의 기대작 목록에 오른 소설이다. 이 작품은 마법과 환상, 정체성과 운명이라는 주제를 로맨스와 결합하여 발표 당시 주요 서평 매체의 주목을 받았다.\n\n소설의 중심인물 갈릴리(Galilee)는 킨케이드(Kincaid) 가문의 흑인 여성들 손에서 자라며 어린 시절부터 자신이 남들과 다르고 존재에 비밀이 얽혀 있음을 느끼며 살아간다. 갈릴",
-    "url": "internal://literature_Q137433247",
-    "source": "NewsFinal",
-    "category": "문화·예술",
-    "subcategory": "오늘의책",
-    "region": "global",
-    "country": "나이지리아",
-    "country_flag": "🇳🇬",
-    "score": 1,
-    "created_at": "2026-12-18 05:12",
-    "countries": [
-      "나이지리아"
-    ],
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/literature_q137433247.jpg",
-    "view_count": 1,
-    "first_published_at": "2026-12-18T05:12:00",
-    "update_log": [
-      {
-        "timestamp": "2026-12-18 05:12",
-        "note": "최초 게시"
-      },
-      {
-        "timestamp": "2026-12-18 09:00",
-        "note": "내용 업데이트"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": {
-      "enwiki": "Son of the Morning (Emezi novel)",
-      "kowiki": null,
-      "source": "recent",
-      "wikidata": "Q137433247"
-    },
-    "image_credit": "이미지 출처: Wikimedia Commons · National Book Foundation · CC BY-SA 4.0",
-    "continuation_of_id": null,
-    "summary_3lines_en": null,
-    "investment_idea_en": null,
-    "noindex": false
-  },
-  {
-    "id": 343732,
-    "title_en": "[국내유가] 휘발유 리터당 1821원…전국 유가 전반 하락세",
-    "title_ko": "[국내유가] 휘발유 리터당 1821원…전국 유가 전반 하락세",
-    "summary_ko": "한국석유공사 오피넷이 18일 공개한 자료에 따르면 국내 주유소 휘발유 평균 판매가격은 리터당 1821원으로 집계됐다. 이번에 발표된 수치는 전날과 비교해 소폭 내림세를 보이며 안정 조짐을 나타냈다.\n\n이날 오피넷에 따르면 경유 판매가격은 리터당 1812.17원으로 전일 대비 1.63원 하락했다. LPG 부탄 역시 리터당 1177.88원으로 전일보다 0.14원 내리며 전 유종이 하락세를 기록했다.\n\n최근 국내 유가는 국제유가 가격 변동과 환율 움직임 등이 시차를 두고 반영되면서 완만한 조정을 거치고 있다. 통상 국제석유제품 가격의 등",
-    "url": "internal://opinet_price_2026-12-18",
-    "source": "NewsFinal",
-    "category": "경제",
-    "subcategory": "국내유가",
-    "region": "global",
-    "country": "한국",
-    "country_flag": "🇰🇷",
-    "score": 1,
-    "created_at": "2026-12-18 05:12",
-    "countries": [
-      "한국"
-    ],
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/opinet_2026_12_18_pid8272496.jpg",
-    "view_count": 0,
-    "first_published_at": "2026-12-18T05:12:00",
-    "update_log": [
-      {
-        "timestamp": "2026-12-18 05:12",
-        "note": "최초 게시"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": {
-      "date": "2026-12-18",
-      "prices": {
-        "B027": {
-          "diff": -1.34,
-          "name": "휘발유",
-          "price": 1820.58
-        },
-        "B034": {
-          "diff": -2.01,
-          "name": "고급휘발유",
-          "price": 2252.77
-        },
-        "C004": {
-          "diff": -1.14,
-          "name": "실내등유",
-          "price": 1551.15
-        },
-        "D047": {
-          "diff": -1.63,
-          "name": "경유",
-          "price": 1812.17
-        },
-        "K015": {
-          "diff": -0.14,
-          "name": "LPG(부탄)",
-          "price": 1177.88
-        }
-      }
-    },
-    "image_credit": null,
-    "continuation_of_id": null,
-    "summary_3lines_en": null,
-    "investment_idea_en": null,
-    "noindex": true
-  },
-  {
-    "id": 343730,
-    "title_en": "미 법원, 니콜라스 마두로 면책특권 심리 연기…미국 인정 여부 쟁점",
-    "title_ko": "미 법원, 니콜라스 마두로 면책특권 심리 연기…미국 인정 여부 쟁점",
-    "summary_ko": "미국 뉴욕 남부 연방지방법원의 아날리사 토레스 판사는 17일(현지시간) 베네수엘라의 실각한 대통령 니콜라스 마두로와 그의 아내 실리아 플로레스가 청구한 주권 면책특권에 대한 결정을 연기했다. 이날 재판부는 1시간 넘게 이어진 심리에서 변호인단과 검찰의 주장을 청문한 뒤 추후 결정을 내리겠다고 밝혔다.\n\n재판에서 마두로 측 변호인인 배리 폴락은 두 피고인이 각각 국가원수와 퍼스트레이디의 지위를 가졌으며, 직무 수행 중 행한 행위에 대해서도 면책특권이 적용된다고 주장했다. 폴락은 델시 로드리게스가 임시 대통령직을 맡고 있어 마두로가 여",
-    "url": "internal://cluster_20261218_0c318f67",
-    "source": "NewsFinal",
-    "category": "정치·외교",
-    "subcategory": "cluster_20261218_0c318f67",
-    "region": "latin_america",
-    "country": "베네수엘라",
-    "country_flag": "",
-    "score": 1,
-    "created_at": "2026-12-18 05:11",
-    "countries": [
-      "베네수엘라",
-      "미국"
-    ],
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/article_pixabay_7499911.jpg",
-    "view_count": 0,
-    "first_published_at": "2026-12-18T05:11:00",
-    "update_log": [
-      {
-        "timestamp": "2026-12-18 05:11",
-        "note": "최초 게시"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": {
-      "src_ids": [
-        4979299,
-        4979208,
-        4978243,
-        4977964,
-        4977458,
-        4976937
-      ]
-    },
-    "image_credit": "이미지 출처: Pixabay (기사 내용과 직접 관련 없는 예시 이미지)",
-    "continuation_of_id": null,
-    "summary_3lines_en": "",
-    "investment_idea_en": "",
-    "noindex": false
-  },
-  {
-    "id": 343728,
-    "title_en": "[기업 분석] 미국 미디어·부동산 정보 기업 뉴스 코프, 2027 회계연도 1분기 총부문 EBITDA 전년 동기 대비 19% 늘어난 4억300만 달러 기록",
-    "title_ko": "[기업 분석] 미국 미디어·부동산 정보 기업 뉴스 코프, 2027 회계연도 1분기 총부문 EBITDA 전년 동기 대비 19% 늘어난 4억300만 달러 기록",
-    "summary_ko": "[사업]\n- 뉴스 코프는 다우 존스(Dow Jones)를 통해 금융 뉴스 및 B2B(기업 간 거래) 데이터를 제공하고 리얼터닷컴(Realtor.com)을 통해 미국 주거용 부동산 포털을 운영한다.\n- 다우 존스의 리스크 앤 컴플라이언스(Risk & Compliance) 구독 소프트웨어 부문은 금융 기관의 규제 위반을 방지하는 서비스를 제공한다.\n- 리얼터닷컴은 운영 워크플로에 자동화 도구를 내장하고 인공지능을 통합해 비용 효율성을 추구한다.\n\n[최근 실적]\n- 2026년 11월 4일에 열린 2027 회계연도 1분기 실적 발표에서 뉴",
-    "url": "internal://company_analysis_20261218_news",
-    "source": "NewsFinal",
-    "category": "산업·기업",
-    "subcategory": "company_analysis_20261218_news",
-    "region": "global",
-    "country": "",
-    "country_flag": "",
-    "score": 200,
-    "created_at": "2026-12-18 05:09",
-    "countries": null,
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/company_analysis_20261218_news_pid22039.jpg",
-    "view_count": 0,
-    "first_published_at": null,
-    "update_log": [
-      {
-        "timestamp": "2026-12-18 05:09",
-        "note": "최초 게시"
-      },
-      {
-        "timestamp": "2026-12-18 09:00",
-        "note": "내용 업데이트"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": {
-      "company": "News",
-      "src_ids": [
-        4977385
-      ]
-    },
-    "image_credit": "이미지 출처: Pixabay (기사 내용과 직접 관련 없는 예시 이미지)",
-    "continuation_of_id": null,
-    "summary_3lines_en": null,
-    "investment_idea_en": null,
-    "noindex": false
-  },
-  {
-    "id": 343726,
-    "title_en": "[오늘의 해킹] 폴란드 정유사 및 국내 은행권 등 글로벌 사이버 공격 잇따라 발생",
-    "title_ko": "[오늘의 해킹] 폴란드 정유사 및 국내 은행권 등 글로벌 사이버 공격 잇따라 발생",
-    "summary_ko": "[폴란드 정유사 오를렌 사이버 공격으로 정유 시스템 분리 및 가스 거래 중단] (원문 17일(목) · Orlen)\n폴란드 에너지 그룹 오를렌이 17일(목) 사이버 공격을 받아 플로크 정유소가 IT 시스템과 단절됐고 폴란드 전력 거래소의 가스 거래가 중단됐다. 정유소는 IT 시스템과 분리된 고립 모드로 가동되면서 생산 자체는 정상적으로 유지되고 있다. 일부 바르샤바 주유소 등에서는 카드 결제가 차단되고 현금만 수용되는 등 일반 고객의 결제 서비스에도 영향이 나타났다.\n\n[스페인 공항 운영사 아에나 외부 침해사고로 개인정보 노출] (원",
-    "url": "internal://hacking_digest_20261218",
-    "source": "NewsFinal",
-    "category": "IT·과학",
-    "subcategory": "hacking_digest_20261218",
-    "region": "global",
-    "country": "",
-    "country_flag": "",
-    "score": 15,
-    "created_at": "2026-12-18 05:06",
-    "countries": null,
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/hacking_digest_20261218_pid3342696.jpg",
-    "view_count": 2,
-    "first_published_at": null,
-    "update_log": [
-      {
-        "timestamp": "2026-12-18 05:06",
-        "note": "최초 게시"
-      },
-      {
-        "timestamp": "2026-12-18 09:00",
-        "note": "내용 업데이트"
-      },
-      {
-        "timestamp": "2026-12-18 10:00",
-        "note": "내용 업데이트"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": {
-      "sources": [
-        {
-          "urls": [
-            "https://www.dailysecu.com/news/articleView.html?idxno=210317",
-            "https://news.google.com/rss/articles/CBMibEFVX3lxTE5KZmJyN0NhdGM1NU52VUY0RDZBZUhWZGl1dEVmQ25pZXBaWUNsQ0pzMm42WVVlclJxRXFNSW8yQjhfeVpKdldIdzBvSXhYWEpQUUdKZDlUY3dBOFZXdXVKTm1pNWhHZnJNR25uUw?oc=5"
-          ],
-          "heading": "스마트 사료관리 플랫폼 마이피드 해킹으로 이용자 정보 노출"
-        },
-        {
-          "urls": [
-            "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/"
-          ],
-          "heading": "애보트 해킹으로 1450만여 명 개인정보 유출"
-        },
-        {
-          "urls": [
-            "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/"
-          ],
-          "heading": "국내 제약·바이오업계 잇따른 해킹 및 기술 유출 사고 발생"
-        },
-        {
-          "urls": [
-            "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html"
-          ],
-          "heading": "해커들의 콘텐츠 전송 네트워크 악용한 웹기반 결제 카드 탈취 멀웨어 유포"
-        }
-      ],
-      "used_titles": [
-        "스마트 사료관리 플랫폼 마이피드 해킹…회원·사전등록자 개인정보 유출",
-        "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
-        "Abbott Data Breach Reportedly Impacts 14.5 Million People"
-      ]
-    },
-    "image_credit": null,
-    "continuation_of_id": null,
-    "summary_3lines_en": null,
-    "investment_idea_en": null,
-    "noindex": false
-  },
-  {
-    "id": 343722,
-    "title_en": "[오늘의 스타트업] 로봇 AI 기업 피지컬 인텔리전스, 15억 달러 투자 유치",
-    "title_ko": "[오늘의 스타트업] 로봇 AI 기업 피지컬 인텔리전스, 15억 달러 투자 유치",
-    "summary_ko": "[로봇 AI 스타트업 피지컬 인텔리전스, 15억 달러 투자 유치]\n- 포브스와 로이터는 16일 피지컬 인텔리전스가 기업가치 206억 달러로 15억 달러의 투자금을 유치했다고 보도했다. 회사는 아직 투자 유치를 공식 발표하지 않았다.\n- 기존 투자자인 에베니르와 룩스 캐피털이 주도한 것으로 알려졌다.\n- 이번 투자로 회사의 총 누적 투자금은 35억 달러를 넘어선 것으로 전해졌다.\n- 회사는 이번 투자 유치와 함께 언어, 이미지, 비디오, 로봇 행동을 함께 학습하는 최신 모델 π1을 발표했다.\n- 이 모델의 핵심 이해 구성 요소는 80",
-    "url": "internal://startup_digest_20261218",
-    "source": "NewsFinal",
-    "category": "산업·기업",
-    "subcategory": "startup_digest_20261218_crypto",
-    "region": "global",
-    "country": "",
-    "country_flag": "",
-    "score": 20,
-    "created_at": "2026-12-18 05:04",
-    "countries": null,
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/startup_digest_20261218_pid3308188.jpg",
-    "view_count": 0,
-    "first_published_at": null,
-    "update_log": [
-      {
-        "timestamp": "2026-12-18 05:04",
-        "note": "최초 게시"
-      },
-      {
-        "timestamp": "2026-12-18 09:00",
-        "note": "내용 업데이트"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": {
-      "sources": [
-        {
-          "urls": [
-            "https://thenextweb.com/news/physical-intelligence-1-5bn-20-6bn-valuation-pi1"
-          ],
-          "heading": "로봇 AI 스타트업 피지컬 인텔리전스, 15억 달러 투자 유치"
-        },
-        {
-          "urls": [
-            "https://fortune.com/2026/12/17/exclusive-circle-cofounder-startup-catena-hires-first-cfo-build-bank-ai-agents/"
-          ],
-          "heading": "AI 에이전트 금융 플랫폼 카테나, 첫 최고재무책임자 영입"
-        },
-        {
-          "urls": [
-            "https://ventureburn.com/tera-ai-raises-24m-gps-denied-navigation/",
-            "https://ventureburn.com/ramp-raises-3b-ai-financial-platform/"
-          ],
-          "heading": "GPS 차단 환경 내비게이션 테라 AI, 2400만 달러 투자 유치"
-        },
-        {
-          "urls": [
-            "https://inc42.com/buzz/mens-fashion-startup-drip-club-raises-9-mn-at-30-mn-valuation/"
-          ],
-          "heading": "남성 패션 스타트업 드립 클럽, 900만 달러 투자 유치"
-        },
-        {
-          "urls": [
-            "https://inc42.com/buzz/d2c-jewellery-brand-jewelbox-raises-3-9-mn-to-scale-store-network/"
-          ],
-          "heading": "보석 브랜드 주얼박스, 390만 달러 투자 유치"
-        }
-      ],
-      "used_titles": [
-        "Exclusive: Circle cofounder's startup Catena hires first CFO to help build a bank for AI agents",
-        "A Startup Collected $17 Million to Build Backyard Homes. Prosecutors Say Most Were Never Even Started",
-        "Men's Fashion Startup Drip Club Raises $9 Mn At $30 Mn Valuation",
-        "Startup Roundup: MEST puts US$300,000 into three AI startups, Axis raises US$34.5m",
-        "Tera AI Raises $24M to Expand GPS-Denied Navigation",
-        "Ramp Raises $3B to Expand Financial Platform and AI Tools",
-        "Physical Intelligence reportedly raises $1.5bn at $20.6bn as it launches π1",
-        "D2C Jewellery Brand Jewelbox Raises $3.9 Mn To Scale Store Network"
-      ]
-    },
-    "image_credit": null,
-    "continuation_of_id": null,
-    "summary_3lines_en": null,
-    "investment_idea_en": null,
-    "noindex": false
-  },
-  {
-    "id": 343723,
-    "title_en": "Christ Carrying the Cross",
-    "title_ko": "[오늘의 그림] 세바스티아노 델 피옴보의 《십자가를 지고 가시는 그리스도》, 하이레네상스 로마와 베네치아의 결합",
-    "summary_ko": "《십자가를 지고 가시는 그리스도》(Christ Carrying the Cross)는 1515년부터 1517년 사이 하이레네상스와 초기 매너리즘 시기에 활동한 이탈리아 화가 세바스티아노 델 피옴보(Sebastiano del Piombo)가 제작한 작품이다. 이탈리아 출신의 이 작가는 고향인 베네치아에서 베네치아 화파의 색채를 익혔고, 1511년 로마로 이동한 뒤에는 로마 화파의 기념비적인 양식을 온전히 받아들였다. 베네치아 화파의 화려한 색채 감각과 로마 화파의 웅장한 형태를 결합한 당시의 주요 작가로 널리 알려져 있다.\n\n로마 체류",
-    "url": "internal://art_weekly_2026-12-18",
-    "source": "NewsFinal",
-    "category": "문화·예술",
-    "subcategory": "오늘의그림",
-    "region": "europe",
-    "country": "",
-    "country_flag": "",
-    "score": 1,
-    "created_at": "2026-12-18 05:04",
-    "countries": [
-      ""
-    ],
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/art_weekly_christ_carrying_the_cross.jpg",
-    "view_count": 1,
-    "first_published_at": "2026-12-18T05:04:00",
-    "update_log": [
-      {
-        "timestamp": "2026-12-18 05:04",
-        "note": "최초 게시"
-      },
-      {
-        "timestamp": "2026-12-18 09:00",
-        "note": "내용 업데이트"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": null,
-    "image_credit": "이미지 출처: Wikimedia Commons",
-    "continuation_of_id": null,
-    "summary_3lines_en": null,
-    "investment_idea_en": null,
-    "noindex": false
-  },
-  {
-    "id": 343720,
-    "title_en": "[데일리 다이제스트] 글로벌 기술 규제 강화와 지정학적 리스크 심화",
-    "title_ko": "[데일리 다이제스트] 글로벌 기술 규제 강화와 지정학적 리스크 심화",
-    "summary_ko": "[글로벌 빅테크 규제와 사법 조치 가속화]\n- 미국 4개 주 법무장관들은 16일(현지시간) 로드아일랜드 연방지방법원에 앤트로픽, 오픈AI, 메타, 알파벳 등 주요 인공지능 기업들을 상대로 소송을 제기했다.\n- 유럽연합(EU) 집행위원회는 17일 아동 보호 의무 위반과 중독 유발 앱 디자인 방치를 이유로 틱톡에 디지털서비스법 역대 최고액인 19억 1천만 유로의 과징금을 부과했다.\n- 브라질 상원은 16일 대형 기술 기업의 시장 경쟁을 규제하고 행정경제방위위원회의 독점 방지 권한을 확대하는 법안을 가결했다.\n\n[신흥국 정치 격변과 탄핵",
-    "url": "internal://digest_20261218",
-    "source": "NewsFinal",
-    "category": "다이제스트",
-    "subcategory": "digest_20261218",
-    "region": "global",
-    "country": "",
-    "country_flag": "",
-    "score": 66,
-    "created_at": "2026-12-18 05:01",
-    "countries": null,
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/digest_20261218_pid719066.jpg",
-    "view_count": 0,
-    "first_published_at": null,
-    "update_log": [],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": null,
-    "image_credit": null,
-    "continuation_of_id": null,
-    "summary_3lines_en": null,
-    "investment_idea_en": null,
-    "noindex": true
   }
 ]
