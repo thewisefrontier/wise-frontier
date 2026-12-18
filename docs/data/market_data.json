@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 16:15",
+  "updated_at": "2026-12-18 16:33",
   "indices": [
     {
       "name": "S&P 500",
@@ -39,9 +39,9 @@
     {
       "name": "JSE (남아공)",
       "symbol": "^J203.JO",
-      "price": 107333.93,
-      "change_pct": -0.02,
-      "up": false
+      "price": 107525.99,
+      "change_pct": 0.16,
+      "up": true
     },
     {
       "name": "EGX30 (이집트)",
@@ -53,15 +53,15 @@
     {
       "name": "SET (태국)",
       "symbol": "^SET.BK",
-      "price": 1439.34,
+      "price": 1439.4,
       "change_pct": -0.03,
       "up": false
     },
     {
       "name": "IDX (인도네시아)",
       "symbol": "^JKSE",
-      "price": 5178.56,
-      "change_pct": 2.32,
+      "price": 5163.8,
+      "change_pct": 2.03,
       "up": true
     },
     {
@@ -88,8 +88,8 @@
     {
       "name": "USD/ZAR",
       "symbol": "USDZAR=X",
-      "price": 17.68,
-      "change_pct": -0.14,
+      "price": 17.7,
+      "change_pct": -0.05,
       "up": false
     }
   ],
@@ -137,9 +137,9 @@
       {
         "name": "JSE (남아공)",
         "symbol": "^J203.JO",
-        "price": 107333.93,
-        "change_pct": -0.02,
-        "up": false
+        "price": 107525.99,
+        "change_pct": 0.16,
+        "up": true
       },
       {
         "name": "EGX30 (이집트)",
@@ -151,15 +151,15 @@
       {
         "name": "SET (태국)",
         "symbol": "^SET.BK",
-        "price": 1439.34,
+        "price": 1439.4,
         "change_pct": -0.03,
         "up": false
       },
       {
         "name": "IDX (인도네시아)",
         "symbol": "^JKSE",
-        "price": 5178.56,
-        "change_pct": 2.32,
+        "price": 5163.8,
+        "change_pct": 2.03,
         "up": true
       },
       {
@@ -188,8 +188,8 @@
       {
         "name": "USD/ZAR",
         "symbol": "USDZAR=X",
-        "price": 17.68,
-        "change_pct": -0.14,
+        "price": 17.7,
+        "change_pct": -0.05,
         "up": false
       }
     ]
@@ -205,8 +205,8 @@
     "ACB": {
       "name": "Asia Commercial Joint Stock Bank",
       "symbol": "ACB.VN",
-      "price": 19800.0,
-      "change_pct": 0.51,
+      "price": 19750.0,
+      "change_pct": 0.25,
       "up": true
     }
   }
