@@ -54,6 +54,8 @@ import threading
 _FLUSH_EVERY = 15
 _FLUSH_SECONDS = 20
 _usage_buf: dict = {}
+# 2026-12-20: 소비처 추적 — (날짜,모델,키,스크립트)별로 모아 gemini_usage_script 표에도 쌓는다(RPC가 처리).
+_SCRIPT_NAME = (os.path.basename(__import__("sys").argv[0]) if __import__("sys").argv and __import__("sys").argv[0] else "?") or "?"
 _usage_events = 0
 _usage_first_ts = 0.0
 _usage_lock = threading.Lock()
@@ -66,7 +68,7 @@ def _flush_usage() -> None:
     with _usage_lock:
         if not _usage_buf:
             return
-        rows = [{"date": d, "model": m, "key_index": k, **c} for (d, m, k), c in _usage_buf.items()]
+        rows = [{"date": d, "model": m, "key_index": k, "script": sc, **c} for (d, m, k, sc), c in _usage_buf.items()]
         _usage_buf.clear()
         _usage_events = 0
         _usage_first_ts = 0.0
@@ -114,7 +116,7 @@ def _log_usage(model: str, key_index: int, outcome: str,
     if outcome in ("success", "429"):
         _local_counts[model][0 if outcome == "success" else 1] += 1
     with _usage_lock:
-        c = _usage_buf.setdefault((day, model, key_index), defaultdict(int))
+        c = _usage_buf.setdefault((day, model, key_index, _SCRIPT_NAME), defaultdict(int))
         c[field] += 1
         c["prompt"] += prompt_tokens
         c["completion"] += completion_tokens
