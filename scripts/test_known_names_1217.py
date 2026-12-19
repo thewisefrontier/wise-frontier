@@ -22,3 +22,9 @@ assert f("헝가리의 한 öntözőrendszer 제어") == "헝가리의 한 관�
 assert foreign_words("Z-Alliance가 öntözőrendszer와 Orlen") == ["öntözőrendszer"]
 assert foreign_words("오를렌 Orlen Płock") == ["Płock"]
 print("ok3")
+# 2026-12-19 343911·343914
+import ai_digest as _a
+_t="클레이레이크 캐피털과 우엉가리 현안"
+for _rx,_ko in _a._NAME_FIXES: _t=_rx.sub(_ko,_t)
+assert _t=="클리어레이크 캐피털과 헝가리 현안",_t
+print("ok4")
