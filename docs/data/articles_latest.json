@@ -1,5 +1,111 @@
 [
   {
+    "id": 344824,
+    "title_en": "[국내유가] 휘발유 리터당 1815원…전국 주유소 유종별 가격 소폭 하락",
+    "title_ko": "[국내유가] 휘발유 리터당 1815원…전국 주유소 유종별 가격 소폭 하락",
+    "summary_ko": "한국석유공사 오피넷이 20일 공개한 자료에 따르면 국내 주유소 휘발유 평균 판매가격은 리터당 1815원으로 집계됐다.\n\n이날 오피넷 집계에 따르면 경유 평균 판매가격은 리터당 1807.01원, LPG 부탄은 리터당 1177.86원을 기록했다. 전일과 비교하면 휘발유는 0.41원, 경유는 0.73원, LPG 부탄은 0.09원 각각 내렸다. 세 유종 모두 전일 대비 가격이 소폭 하락세를 나타냈다.\n\n국내 유가 변동은 통상 시차를 두고 반영되는 국제유가 및 환율 변동 등의 복합적인 요인의 영향을 받는다. 최근 국제유가 시장의 완만한 흐름",
+    "url": "internal://opinet_price_2026-12-20",
+    "source": "NewsFinal",
+    "category": "경제",
+    "subcategory": "국내유가",
+    "region": "global",
+    "country": "한국",
+    "country_flag": "🇰🇷",
+    "score": 1,
+    "created_at": "2026-12-20 05:11",
+    "countries": [
+      "한국"
+    ],
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/opinet_2026_12_20_pid6999638.jpg",
+    "view_count": 0,
+    "first_published_at": "2026-12-20T05:11:00",
+    "update_log": [
+      {
+        "timestamp": "2026-12-20 05:11",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": {
+      "date": "2026-12-20",
+      "prices": {
+        "B027": {
+          "diff": -0.41,
+          "name": "휘발유",
+          "price": 1815.38
+        },
+        "B034": {
+          "diff": -0.24,
+          "name": "고급휘발유",
+          "price": 2244.56
+        },
+        "C004": {
+          "diff": -0.56,
+          "name": "실내등유",
+          "price": 1546.18
+        },
+        "D047": {
+          "diff": -0.73,
+          "name": "경유",
+          "price": 1807.01
+        },
+        "K015": {
+          "diff": -0.09,
+          "name": "LPG(부탄)",
+          "price": 1177.86
+        }
+      }
+    },
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": true
+  },
+  {
+    "id": 344823,
+    "title_en": "[기업 분석] 광산 기업 에로, 2026년 3분기 기준 사상 최대 영업 현금흐름 1억9100만 달러 기록하고 순부채 비율 0.5배로 낮춰",
+    "title_ko": "[기업 분석] 광산 기업 에로, 2026년 3분기 기준 사상 최대 영업 현금흐름 1억9100만 달러 기록하고 순부채 비율 0.5배로 낮춰",
+    "summary_ko": "[사업]\n- 에로는 광산 운영을 통해 구리를 생산하고 광석 매장량을 개발하는 광산 기업이다.\n- 광산 운영 비용의 상승 압박에 대응해 아로(Arrow) 이니셔티브와 외환 헤지 전략을 활용해 비용 절감을 추진하고 있다.\n- 저장된 광물 폐기물 처리를 통해 저비용으로 금을 생산하며 지하 광산 개발 진행 공정을 뒷받침하고 있다.\n\n[최근 실적]\n- 2026년 11월 3일에 개최한 2026년 3분기 실적 컨퍼런스 콜에서 에로는 분기 기준 사상 최대인 1억9100만 달러의 영업 현금흐름을 기록했다고 밝혔다.\n- 3분기 동안 순부채는 9900",
+    "url": "internal://company_analysis_20261220_ero",
+    "source": "NewsFinal",
+    "category": "산업·기업",
+    "subcategory": "company_analysis_20261220_ero",
+    "region": "global",
+    "country": "",
+    "country_flag": "",
+    "score": 200,
+    "created_at": "2026-12-20 05:09",
+    "countries": null,
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/company_analysis_20261220_ero_pid7671908.jpg",
+    "view_count": 0,
+    "first_published_at": null,
+    "update_log": [
+      {
+        "timestamp": "2026-12-20 05:09",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": {
+      "company": "Ero",
+      "src_ids": [
+        5003459
+      ]
+    },
+    "image_credit": "이미지 출처: Pixabay (기사 내용과 직접 관련 없는 예시 이미지)",
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": false
+  },
+  {
     "id": 344822,
     "title_en": "Avatar: Fire and Ash",
     "title_ko": "[오늘의 영화] 제임스 카메론의 〈아바타: 불과 재〉, 기술적 성취와 거대한 스케일로 돌아온 판도라의 서사",
@@ -2452,150 +2558,6 @@
     "summary_3lines_en": "",
     "investment_idea_en": "",
     "noindex": true
-  },
-  {
-    "id": 343914,
-    "title_en": "[오늘의 해킹] 델로이트, 9월 해킹 사고로 임직원 급여 기록 등 대규모 개인정보 노출",
-    "title_ko": "[오늘의 해킹] 델로이트, 9월 해킹 사고로 임직원 급여 기록 등 대규모 개인정보 노출",
-    "summary_ko": "[델로이트, 9월 해킹 사고로 임직원 급여 기록 등 대규모 개인정보 노출]\n회계법인 델로이트는 9월에 발생한 해킹으로 거의 39만명에 달하는 임직원의 급여 데이터가 도난당했다고 밝혔다. 회사는 무단 제3자가 내부 인원 급여 기록 관련 데이터에 접근한 사고를 식별하고 즉시 접근을 차단했다.\n\n델로이트는 외부 사이버 보안 전문가들의 지원을 받아 사고 조사를 진행하고 법 집행 기관에 통보했으며, 11일부터 피해 직원들에게 통지서를 발송했다. 텍사스주 법무부 장관실에 제출된 자료에 따르면 이번 침해로 총 38만9450명이 영향을 받았으며,",
-    "url": "internal://hacking_digest_20261219",
-    "source": "NewsFinal",
-    "category": "IT·과학",
-    "subcategory": "hacking_digest_20261219",
-    "region": "global",
-    "country": "",
-    "country_flag": "",
-    "score": 13,
-    "created_at": "2026-12-19 05:09",
-    "countries": null,
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/hacking_digest_20261219_pid2851201.jpg",
-    "view_count": 0,
-    "first_published_at": null,
-    "update_log": [
-      {
-        "timestamp": "2026-12-19 05:09",
-        "note": "최초 게시"
-      },
-      {
-        "timestamp": "2026-12-19 13:19",
-        "note": "내용 업데이트"
-      },
-      {
-        "timestamp": "2026-12-19 16:10",
-        "note": "내용 업데이트"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": {
-      "sources": [
-        {
-          "urls": [
-            "https://www.dailysecu.com/news/articleView.html?idxno=210335",
-            "https://www.dailysecu.com/news/articleView.html?idxno=210352",
-            "https://www.dailysecu.com/news/articleView.html?idxno=210318",
-            "https://news.google.com/rss/articles/CBMibEFVX3lxTE53ZXlpN29oRW9JYzdKcURMeDFwQ2JYc3Fkb1RVZzdxVE9xMDFScjVwaXZHTkd2NkQ4MjhsTVliWDF2TjhUbkZ1YjlhcG4xaHJHaHROZmNwYVhqcjF5Y210WF95TzFxbWE3eHBZcA?oc=5"
-          ],
-          "heading": "콘텐츠 플랫폼 라이키, 믹스패널 취약점 악용한 외부 공격으로 이용자 정보 유출"
-        },
-        {
-          "urls": [
-            "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/"
-          ],
-          "heading": "델로이트, 9월 해킹 사고로 임직원 급여 기록 등 대규모 개인정보 노출"
-        },
-        {
-          "urls": [
-            "https://therecord.media/british-tax-agency-hacked-and-never-told-victims"
-          ],
-          "heading": "영국 국세청, 서버 취약점 방치로 850만 명 개인정보 해킹 피해"
-        },
-        {
-          "urls": [
-            "https://news.google.com/rss/articles/CBMia0FVX3lxTE5xcFVLcDJhY0pfYldsaW9BdkNYdVZaVG5fdkVoNmt6RTFRb3BtNzBMa3pPS2w5andUWU5ONzRCWFVoalhSMmdEOHp6QVdFU3Y4VUIwQVZnUzJaU1p2aHI5ZFVFTWcyZFBBbFJR0gFvQVVfeXFMT05keWtQa3pweEdvYWRqU1ZaaDFzdEIwWVNVYmVvQXNCTzRKQTZTdUswQ2h3YVBEVDB3Zkltb2lxY013c0xUZFAtVnBMN0NRYWQ0THMwTlFrQnptRWpDaWZFaE9Kbi1UZzQyelRZQ2xV?oc=5"
-          ],
-          "heading": "해줌·쿠루, 외부 비정상 접근으로 한전 파워플래너 로그인 정보 등 유출"
-        },
-        {
-          "urls": [
-            "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions"
-          ],
-          "heading": "폴란드 에너지 기업 오를렌과 타우론 사이버 공격으로 카드 결제 중단 및 데이터 유출 우려"
-        },
-        {
-          "urls": [
-            "https://dialogos.com.cy/spyware-kata-dimosiografon-toy-politico-stis-vryxelles-ypoklapike-synomilia-me-axiomatoycho-tis-ee/",
-            "https://vrtnws.be/p.w70nYebpM"
-          ],
-          "heading": "폴리티코 기자 스마트폰 스파이웨어 감염으로 EU 고위 관계자 대화 유출"
-        }
-      ],
-      "used_titles": [
-        "Spyware κατά δημοσιογράφων του Politico στις Βρυξέλλες - Υποκλάπηκε συνομιλία με αξιωματούχο της ΕΕ",
-        "Spyware ontdekt op smartphones van Politico-journalisten: telefoongesprek met EU-functionaris onderschept en gelekt",
-        "British tax agency was hacked and never told 8.5M people their data was stolen",
-        "Deloitte data breach exposed info of nearly 390,000 employees"
-      ]
-    },
-    "image_credit": null,
-    "continuation_of_id": null,
-    "summary_3lines_en": null,
-    "investment_idea_en": null,
-    "noindex": false,
-    "updated_at": "2026-12-19 16:10"
-  },
-  {
-    "id": 343913,
-    "title_en": "The Road to Sampo",
-    "title_ko": "[오늘의 책] 황석영의 『삼포 가는 길』, 1970년대 산업화 속 떠돌이들의 연대를 그린 여로형 소설",
-    "summary_ko": "『삼포 가는 길』은 1973년 신동아에 발표된 이후 산업화가 남긴 상처와 고향 상실의 아픔을 리얼리즘 기법으로 형상화하여 지금까지 깊은 울림을 전하는 작품이다. 이 소설은 여로형이자 선적구조형 형식을 취하며, 짧은 순간의 동행을 통해 인간적인 유대와 진솔한 본성을 그려낸다.\n\n이야기는 공사장이 끝나 떠날 준비를 하던 영달이 고향으로 향하는 정씨를 우연히 만나 길을 나서면서 시작된다. 눈 덮인 겨울 들판을 지나며 두 사람은 각자의 떠돌이 삶과 과거를 나누고, 도중에 도망친 술집 여자 백화가 합류하여 셋이 함께 걷는다. 이들은 고단한 ",
-    "url": "internal://literature_Q12600368",
-    "source": "NewsFinal",
-    "category": "문화·예술",
-    "subcategory": "오늘의책",
-    "region": "asia",
-    "country": "한국",
-    "country_flag": "🇰🇷",
-    "score": 1,
-    "created_at": "2026-12-19 05:08",
-    "countries": [
-      "한국"
-    ],
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/literature_q12600368.jpg",
-    "view_count": 1,
-    "first_published_at": "2026-12-19T05:08:00",
-    "update_log": [
-      {
-        "timestamp": "2026-12-19 05:08",
-        "note": "최초 게시"
-      },
-      {
-        "timestamp": "2026-12-19 13:19",
-        "note": "내용 업데이트"
-      },
-      {
-        "timestamp": "2026-12-19 16:10",
-        "note": "내용 업데이트"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": {
-      "enwiki": null,
-      "kowiki": "삼포 가는 길",
-      "source": "curated",
-      "wikidata": "Q12600368"
-    },
-    "image_credit": "이미지 출처: Wikimedia Commons · MediaChangbi미디어창비 · CC BY 3.0",
-    "continuation_of_id": null,
-    "summary_3lines_en": null,
-    "investment_idea_en": null,
-    "noindex": false,
-    "updated_at": "2026-12-19 16:10"
   },
   {
     "id": 344477,
