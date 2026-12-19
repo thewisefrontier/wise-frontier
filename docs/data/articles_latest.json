@@ -1,5 +1,42 @@
 [
   {
+    "id": 344825,
+    "title_en": "서울, 영하권 추위 속 기온 변화 심해",
+    "title_ko": "서울, 영하권 추위 속 기온 변화 심해",
+    "summary_ko": "20일 기준 다음 주 한국의 날씨는 기상청에 따르면 요일별로 뚜렷한 기온 변화와 함께 구름이 많거나 흐린 날씨가 이어질 것으로 예상된다. 월요일인 첫날 서울은 아침 최저기온 영하 4도, 낮 최고기온 2도를 기록할 것으로 보이며, 이후 주중으로 갈수록 기온이 점차 오를 전망이다.\n\n화요일에는 구름이 많아지면서 서울의 아침 최저기온 영하 1도, 낮 최고기온 6도를 나타낼 것으로 보인다. 수요일에도 구름 많은 날씨가 이어지는 가운데 아침 최저기온 1도, 낮 최고기온 8도로 한 주 중 가장 높은 낮 기온을 기록할 것으로 예상된다. 목요일은",
+    "url": "internal://weather_한국_weekly20261220",
+    "source": "NewsFinal",
+    "category": "날씨",
+    "subcategory": "weather_한국_weekly20261220",
+    "region": "global",
+    "country": "한국",
+    "country_flag": "",
+    "score": 1,
+    "created_at": "2026-12-20 05:23",
+    "countries": [
+      "한국"
+    ],
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/weather_20261220_pid1085846_south_korea.jpg",
+    "view_count": 0,
+    "first_published_at": "2026-12-20T05:23:00",
+    "update_log": [
+      {
+        "timestamp": "2026-12-20 05:23",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": null,
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": true
+  },
+  {
     "id": 344824,
     "title_en": "[국내유가] 휘발유 리터당 1815원…전국 주유소 유종별 가격 소폭 하락",
     "title_ko": "[국내유가] 휘발유 리터당 1815원…전국 주유소 유종별 가격 소폭 하락",
@@ -3877,160 +3914,5 @@
     "summary_3lines_en": null,
     "investment_idea_en": null,
     "noindex": true
-  },
-  {
-    "id": 343917,
-    "title_en": "[국내유가] 휘발유 리터당 1817원…전국 평균 소폭 하락",
-    "title_ko": "[국내유가] 휘발유 리터당 1817원…전국 평균 소폭 하락",
-    "summary_ko": "한국석유공사 오피넷이 19일 공개한 자료에 따르면 국내 주유소 휘발유 평균 판매가격은 리터당 1817원으로 집계됐다.\n\n이날 공개된 오피넷 집계에 따르면 휘발유 평균가는 전일 대비 0.87원 내린 1817.14원을 기록했다. 경유 역시 리터당 1808.79원으로 전일 대비 1.26원 하락했다. 반면 LPG(부탄)는 리터당 1178.00원으로 전일 대비 0.07원 상승했다.\n\n이번 유가 하락세는 최근 국제유가 변동 추이와 정유사 공급가격의 시차 반영 등이 복합적으로 작용한 결과로 풀이된다. 통상 국제유가 등락은 일정 기간을 두고 국내",
-    "url": "internal://opinet_price_2026-12-19",
-    "source": "NewsFinal",
-    "category": "경제",
-    "subcategory": "국내유가",
-    "region": "global",
-    "country": "한국",
-    "country_flag": "🇰🇷",
-    "score": 1,
-    "created_at": "2026-12-19 05:13",
-    "countries": [
-      "한국"
-    ],
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/opinet_2026_12_19_pid8626683.jpg",
-    "view_count": 0,
-    "first_published_at": "2026-12-19T05:13:00",
-    "update_log": [
-      {
-        "timestamp": "2026-12-19 05:13",
-        "note": "최초 게시"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": {
-      "date": "2026-12-19",
-      "prices": {
-        "B027": {
-          "diff": -0.87,
-          "name": "휘발유",
-          "price": 1817.14
-        },
-        "B034": {
-          "diff": -1.64,
-          "name": "고급휘발유",
-          "price": 2247.82
-        },
-        "C004": {
-          "diff": -0.78,
-          "name": "실내등유",
-          "price": 1548.11
-        },
-        "D047": {
-          "diff": -1.26,
-          "name": "경유",
-          "price": 1808.79
-        },
-        "K015": {
-          "diff": 0.07,
-          "name": "LPG(부탄)",
-          "price": 1178.0
-        }
-      }
-    },
-    "image_credit": null,
-    "continuation_of_id": null,
-    "summary_3lines_en": null,
-    "investment_idea_en": null,
-    "noindex": true
-  },
-  {
-    "id": 343915,
-    "title_en": "[기업 분석] 미국 다국적 기술 기업 오라클, 11월 말 마감 회계연도 2분기 클라우드 매출 80% 급증 힘입어 전체 매출 38% 늘고 주가 일주일간 23% 상승",
-    "title_ko": "[기업 분석] 미국 다국적 기술 기업 오라클, 11월 말 마감 회계연도 2분기 클라우드 매출 80% 급증 힘입어 전체 매출 38% 늘고 주가 일주일간 23% 상승",
-    "summary_ko": "[사업]\n- 오라클은 미국 텍사스주 오스틴에 본사를 둔 미국의 다국적 기술 기업이다.\n- 오라클의 클라우드 인프라 부문은 데이터센터 컴퓨팅 파워를 임대하는 사업을 한다.\n- 오라클은 알파벳의 구글, 메타 플랫폼스 등과 새로운 인프라 계약을 맺었다.\n\n[최근 실적]\n- 오라클은 11월 30일에 마감한 회계연도 2분기 매출이 221억 달러를 기록해 예상치를 넘어섰다.\n- 전체 클라우드 매출은 80% 늘었다.\n- 클라우드 인프라 매출은 100억 달러로 146% 증가했다.\n- 서명된 향후 작업 백로그는 6380억 달러에 도달했다.\n\n[주가",
-    "url": "internal://company_analysis_20261219_oracle",
-    "source": "NewsFinal",
-    "category": "산업·기업",
-    "subcategory": "company_analysis_20261219_oracle",
-    "region": "global",
-    "country": "",
-    "country_flag": "",
-    "score": 25,
-    "created_at": "2026-12-19 05:12",
-    "countries": null,
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/company_analysis_20261219_oracle_pid7304257.jpg",
-    "view_count": 0,
-    "first_published_at": null,
-    "update_log": [
-      {
-        "timestamp": "2026-12-19 05:12",
-        "note": "최초 게시"
-      },
-      {
-        "timestamp": "2026-12-19 13:19",
-        "note": "내용 업데이트"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": {
-      "company": "Oracle",
-      "src_ids": [
-        4995661
-      ]
-    },
-    "image_credit": "이미지 출처: Pixabay (기사 내용과 직접 관련 없는 예시 이미지)",
-    "continuation_of_id": null,
-    "summary_3lines_en": null,
-    "investment_idea_en": null,
-    "noindex": false
-  },
-  {
-    "id": 343916,
-    "title_en": "Avatar (2009 film)",
-    "title_ko": "[오늘의 영화] 제임스 카메론의 〈아바타〉, 3D 영상 혁명과 거대한 생태적 서사가 빚어낸 이정표",
-    "summary_ko": "2009년 공개된 제임스 카메론(James Cameron) 감독의 〈아바타〉는 2010년 골든글로브 시상식에서 드라마 부문 작품상을 수상하며 기술적 성취뿐만 아니라 서사적 완성도까지 공인받은 SF 대작이다. 입체 영상의 새로운 시대를 열어젖히며 전 세계 시각 매체의 패러다임을 바꾼 기념비적 작품이라는 점에서 오늘날에도 다시 살펴볼 가치가 충분하다.\n\n카메론 감독은 1994년에 이미 80쪽 분량의 트리트먼트를 작성했으나 당시의 기술적 한계로 연출을 미루다가 2000년대 중반에 이르러 본격적인 각본 집필과 판도라(Pandora)의 세계",
-    "url": "internal://movie_Q24871",
-    "source": "NewsFinal",
-    "category": "문화·예술",
-    "subcategory": "오늘의영화",
-    "region": "global",
-    "country": "미국",
-    "country_flag": "🇺🇸",
-    "score": 1,
-    "created_at": "2026-12-19 05:12",
-    "countries": [
-      "미국"
-    ],
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/movie_q24871.jpg",
-    "view_count": 1,
-    "first_published_at": "2026-12-19T05:12:00",
-    "update_log": [
-      {
-        "timestamp": "2026-12-19 05:12",
-        "note": "최초 게시"
-      },
-      {
-        "timestamp": "2026-12-19 13:19",
-        "note": "내용 업데이트"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": {
-      "enwiki": "Avatar (2009 film)",
-      "kowiki": "아바타 (2009년 영화)",
-      "wikidata": "Q24871"
-    },
-    "image_credit": "〈아바타〉 공식 포스터 © 각 저작권자",
-    "continuation_of_id": null,
-    "summary_3lines_en": null,
-    "investment_idea_en": null,
-    "noindex": false
   }
 ]
