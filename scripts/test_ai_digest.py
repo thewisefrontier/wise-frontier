@@ -144,3 +144,11 @@ allowed = d._allowed_money([{"title_en": "Vegapay", "full_text": "Prosus will in
 out, dropped, _ = d.strip_unverified_money("[베가페이]\n- 프로수스가 2억8800만루피를 투자한다.\n- 28억8000만루피를 투자한다.", allowed)
 assert dropped == ["- 28억8000만루피를 투자한다."] and "2억8800만루피" in out, (out, dropped)
 print("rupee ok")
+
+# 2026-12-20 344818 회귀: 원문 "on Monday"(발행 금 12/19 → 월요일=21일)인데 본문이 "14일에 편입됐다"로 발행. 요일은 가장 가까운 날만, 월 없는 "N일에"도 검사.
+_c = {"title_en": "Anthropic joins the Nasdaq-100 on Monday", "source_published_at": "2026-12-19T06:50:00+00:00", "full_text": "Anthropic will join the Nasdaq-100 when the market opens on Monday."}
+_o, _r = d.strip_unsupported_dates("[앤스로픽]\n- 패스트 엔트리 규정을 통해 14일에 나스닥-100 지수에 편입됐다.", {"[앤스로픽]": [1]}, [_c])
+assert "14일" not in _o and len(_r) == 1, (_o, _r)
+_o, _r = d.strip_unsupported_dates("[앤스로픽]\n- 21일에 나스닥-100 지수에 편입된다.\n- 3일에 한 번 점검한다.", {"[앤스로픽]": [1]}, [_c])
+assert _r == [], (_o, _r)
+print("bare-day gate ok")
