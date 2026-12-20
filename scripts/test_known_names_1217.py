@@ -28,3 +28,8 @@ _t="클레이레이크 캐피털과 우엉가리 현안"
 for _rx,_ko in _a._NAME_FIXES: _t=_rx.sub(_ko,_t)
 assert _t=="클리어레이크 캐피털과 헝가리 현안",_t
 print("ok4")
+# 2026-12-20 344819 프렘지 인베스트
+_t="프리미 투자, 아시아나 펀드"
+for _rx,_ko in _a._NAME_FIXES: _t=_rx.sub(_ko,_t)
+assert _t=="프렘지 인베스트, 아시아나 펀드",_t
+print("ok5")
