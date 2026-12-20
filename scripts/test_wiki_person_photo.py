@@ -80,3 +80,11 @@ assert not a.is_unfit_stock("ambulance, emergency, rescue")
 assert a._has_avoid_word("file:sergio moro signature.png", a._WIKI_TITLE_AVOID_WORDS)
 assert a._has_avoid_word("usgs shakemap vrancea", a._WIKI_TITLE_AVOID_WORDS)
 print("11/21 사진 규칙 ok")
+
+
+# 2026-12-20 #345329: 인물 사진 크레딧은 사진 속 인물을 먼저 밝힌다(촬영자 이름만 나가던 문제)
+import article_image as _ai
+_ai._PERSON_INFO_CACHE["Gadi Eisenkot"] = (True, "가디 아이젠코트")
+assert _ai.credit_with_subject("사진: Mark Neyman (CC BY-SA 3.0, Wikimedia Commons)", "Gadi Eisenkot") == "사진: 가디 아이젠코트 · 촬영 Mark Neyman (CC BY-SA 3.0, Wikimedia Commons)"
+assert _ai.credit_with_subject("", "Gadi Eisenkot") == ""
+print("credit_with_subject ok")

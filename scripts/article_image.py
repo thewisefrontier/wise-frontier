@@ -120,6 +120,22 @@ _WIKI_MULTI_PERSON_WORDS = (" and ", " & ", " with ", " meet ", " meets", " meet
                             "bilateral", "delegation", "impersonat", " visit to ")
 
 
+def credit_with_subject(credit: str, name: str) -> str:
+    """인물 사진 크레딧 맨 앞에 사진 속 인물을 붙인다.
+    2026-12-20 #345329: "사진: Mark Neyman (CC BY-SA 3.0, Wikimedia Commons)"처럼 촬영자 이름만 나가 누구 사진인지 알 수 없었다
+    → "사진: 가디 아이젠코트 · 촬영 Mark Neyman (CC BY-SA 3.0, Wikimedia Commons)". 표기 의무 없는 사진("이미지 출처: …")은 "사진: 인물 (…)"로."""
+    name = (name or "").split("|")[0].strip()
+    if not credit or not name:
+        return credit or ""
+    _, ko = _wiki_person_info(name)
+    who = (ko or name).split(" (")[0]
+    if credit.startswith("사진: Wikimedia Commons"):
+        return f"사진: {who} · " + credit[len("사진: "):]
+    if credit.startswith("사진: "):
+        return f"사진: {who} · 촬영 " + credit[len("사진: "):]
+    return f"사진: {who} · {credit.replace('이미지 출처: ', '')}"
+
+
 def fetch_wikimedia_image(query: str, allow_artwork: bool = False, file_title: str = ""):
     """위키미디어 커먼즈에서 CC/PD 라이선스 이미지를 검색한다.
 
@@ -745,6 +761,7 @@ def fetch_article_image(title: str, body: str, entity: str, call_gemini_fn) -> t
     _disease = bool(re.search(r"에볼라|콜레라|감염병|전염병|바이러스|엠폭스|홍역|독감|팬데믹|역병|방역|확진|사망자|질병|질환|말라리아|뎅기|결핵|HIV|에이즈", title or ""))
     if entity and not _disease and entity.lower() not in _WIKIMEDIA_UNRELIABLE_ENTITIES:
         wiki_url, wiki_credit = fetch_wikimedia_image(entity)
+        wiki_credit = credit_with_subject(wiki_credit, entity) if wiki_url else wiki_credit
         if wiki_url and not photo_subject_ok(entity, _text):
             print(f"  ⛔ 사진 인물이 기사에 없음 → 위키 사진 제외: {entity}")
             wiki_url = ""
@@ -794,6 +811,7 @@ def fetch_article_image(title: str, body: str, entity: str, call_gemini_fn) -> t
         # 동명이인으로 돌아간다(실측).
         lead = wikipedia_lead_file(name, occ)
         wiki_url, wiki_credit = fetch_wikimedia_image(name, file_title=lead) if lead else (None, None)
+        wiki_credit = credit_with_subject(wiki_credit, name) if wiki_url else wiki_credit
         # 2026-11-30 실사고(id=329168 브라질 보건 담당자 기사에 미 해군 수병 사진): 위키백과 문서가 없는 인물은
         # 커먼즈 이름 검색이 동명이인을 집어온다 — 문서가 있는 인물만 위키 사진을 쓰고 아니면 Pixabay로 넘긴다.
         person = name

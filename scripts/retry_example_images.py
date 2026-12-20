@@ -17,7 +17,7 @@ from datetime import datetime, timedelta
 
 import psycopg2
 
-from article_image import (fetch_wikimedia_image, parse_person_and_keywords, photo_subject_ok, wikipedia_lead_file)
+from article_image import (credit_with_subject, fetch_wikimedia_image, parse_person_and_keywords, photo_subject_ok, wikipedia_lead_file)
 from db_write_guard import wait_wal_drain
 from image_store import store_image
 
@@ -54,7 +54,7 @@ def find_photo(title: str, body: str, call_gemini_fn):
     url, credit = fetch_wikimedia_image(name, file_title=lead)
     if not url:
         return None
-    return (store_image(url, key_hint=f"wiki_{name}") or url), (credit or ""), name
+    return (store_image(url, key_hint=f"wiki_{name}") or url), credit_with_subject(credit or "", name), name
 
 
 def run(dry_run: bool = False):
