@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 16:19",
+  "updated_at": "2026-12-21 16:22",
   "indices": [
     {
       "name": "S&P 500",
@@ -39,8 +39,8 @@
     {
       "name": "JSE (남아공)",
       "symbol": "^J203.JO",
-      "price": 109264.94,
-      "change_pct": 0.95,
+      "price": 109411.96,
+      "change_pct": 1.08,
       "up": true
     },
     {
@@ -53,15 +53,15 @@
     {
       "name": "SET (태국)",
       "symbol": "^SET.BK",
-      "price": 1449.3,
+      "price": 1449.23,
       "change_pct": 0.56,
       "up": true
     },
     {
       "name": "IDX (인도네시아)",
       "symbol": "^JKSE",
-      "price": 5185.21,
-      "change_pct": -0.12,
+      "price": 5187.11,
+      "change_pct": -0.08,
       "up": false
     },
     {
@@ -89,7 +89,7 @@
       "name": "USD/ZAR",
       "symbol": "USDZAR=X",
       "price": 17.75,
-      "change_pct": 0.48,
+      "change_pct": 0.52,
       "up": true
     }
   ],
@@ -137,8 +137,8 @@
       {
         "name": "JSE (남아공)",
         "symbol": "^J203.JO",
-        "price": 109264.94,
-        "change_pct": 0.95,
+        "price": 109411.96,
+        "change_pct": 1.08,
         "up": true
       },
       {
@@ -151,15 +151,15 @@
       {
         "name": "SET (태국)",
         "symbol": "^SET.BK",
-        "price": 1449.3,
+        "price": 1449.23,
         "change_pct": 0.56,
         "up": true
       },
       {
         "name": "IDX (인도네시아)",
         "symbol": "^JKSE",
-        "price": 5185.21,
-        "change_pct": -0.12,
+        "price": 5187.11,
+        "change_pct": -0.08,
         "up": false
       },
       {
@@ -189,7 +189,7 @@
         "name": "USD/ZAR",
         "symbol": "USDZAR=X",
         "price": 17.75,
-        "change_pct": 0.48,
+        "change_pct": 0.52,
         "up": true
       }
     ]
