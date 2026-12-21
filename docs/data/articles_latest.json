@@ -1,5 +1,110 @@
 [
   {
+    "id": 346472,
+    "title_en": "[국제금값] 금 온스당 3636달러…금리 인상 전망과 달러 강세에 하락",
+    "title_ko": "[국제금값] 금 온스당 3636달러…금리 인상 전망과 달러 강세에 하락",
+    "summary_ko": "국제 금값이 21일(현지시간) 하락했다. 뉴욕 시장에서 금 선물은 온스당 3636.00달러에 거래를 마쳤다. 시장 집계에 따르면 이는 전일 종가(3677.90달러) 대비 1.14% 하락한 수치이며, 하락폭은 41.90달러를 기록했다.\n\n이날 금 선물은 장중 최저 3629.10달러에서 최고 3708.00달러 사이에서 움직였다. 최근 5거래일 동안의 흐름을 보면, 15일 종가 3738.10달러 대비 2.73% 하락했다. 아울러 52주 고점인 5586.20달러와 비교하면 34.91% 낮은 수준에서 거래를 마감했다.\n\n이 같은 가격 하락은",
+    "url": "internal://gold_price_2026-12-21",
+    "source": "NewsFinal",
+    "category": "경제",
+    "subcategory": "국제금값",
+    "region": "글로벌",
+    "country": "국제",
+    "country_flag": "🪙",
+    "score": 1,
+    "created_at": "2026-12-22 07:07",
+    "countries": [
+      "미국"
+    ],
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/gold_2026_12_21_pid4886221.jpg",
+    "view_count": 0,
+    "first_published_at": "2026-12-22T07:07:00",
+    "update_log": [
+      {
+        "timestamp": "2026-12-22 07:07",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": {
+      "pct": -1.1392344396607748,
+      "date": "2026-12-21",
+      "prev": 3677.89990234375,
+      "price": 3636.0,
+      "change": -41.89990234375,
+      "source": "시장 집계",
+      "day_low": 3629.10009765625,
+      "day_high": 3708.0,
+      "high_52w": 5586.2,
+      "week_pct": -2.731336641313209,
+      "week_start": 3738.10009765625,
+      "from_high_pct": -34.911030754358954,
+      "week_start_date": "2026-12-15"
+    },
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": false
+  },
+  {
+    "id": 346471,
+    "title_en": "[국제유가] WTI 배럴당 82달러…중동 리스크 반영",
+    "title_ko": "[국제유가] WTI 배럴당 82달러…중동 리스크 반영",
+    "summary_ko": "국제유가가 21일(현지시간) 혼조세를 보인 가운데, 서부텍사스산원유(WTI)는 상승 마감했다. 시장 집계에 따르면 WTI 원유 선물은 뉴욕상업거래소(NYMEX)에서 배럴당 81.80달러에 거래를 마쳤으며, 전일 종가(81.25달러) 대비 0.68%(0.55달러) 올랐다.\n\n반면 브렌트유는 하락세를 나타냈다. 브렌트유는 배럴당 88.72달러를 기록해, 전일 종가(90.02달러) 대비 1.44%(1.30달러) 내렸다.\n\n이날 유가 변동은 중동 지역의 지정학적 리스크 프리미엄이 시장에 재유입되고 산유국들의 정책 변화가 맞물린 결과로 풀이",
+    "url": "internal://oil_price_2026-12-21",
+    "source": "NewsFinal",
+    "category": "경제",
+    "subcategory": "국제유가",
+    "region": "글로벌",
+    "country": "국제",
+    "country_flag": "🛢️",
+    "score": 1,
+    "created_at": "2026-12-22 07:06",
+    "countries": [
+      "미국",
+      "사우디아라비아",
+      "러시아"
+    ],
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/oil_2026_12_21_pid112445.jpg",
+    "view_count": 0,
+    "first_published_at": "2026-12-22T07:06:00",
+    "update_log": [
+      {
+        "timestamp": "2026-12-22 07:06",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": {
+      "wti": {
+        "pct": 0.6769230769230734,
+        "prev": 81.25,
+        "price": 81.8,
+        "change": 0.5499999999999972
+      },
+      "date": "2026-12-21",
+      "brent": {
+        "pct": -1.4441198528599775,
+        "prev": 90.0199966430664,
+        "price": 88.72,
+        "change": -1.2999966430664074
+      },
+      "source": "Yahoo Finance"
+    },
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": true
+  },
+  {
     "id": 346470,
     "title_en": "[가상자산 동향] 비트코인 3.40% 하락…월스트리트 회복세 동참 난항",
     "title_ko": "[가상자산 동향] 비트코인 3.40% 하락…월스트리트 회복세 동참 난항",
@@ -3977,138 +4082,5 @@
     "summary_3lines_en": null,
     "investment_idea_en": null,
     "noindex": true
-  },
-  {
-    "id": 345833,
-    "title_en": "프랑스 열차 내 아랍어 안내방송 두고 공방…극우파 반발 속 승무원 지지 이어져",
-    "title_ko": "프랑스 열차 내 아랍어 안내방송 두고 공방…극우파 반발 속 승무원 지지 이어져",
-    "summary_ko": "프랑스의 한 열차 안에서 승무원이 아랍어로 안내방송을 진행한 것을 두고 인종차별적 공격과 이에 맞서는 지지 운동이 벌어지는 등 사회적 공방이 가열되고 있다.\n\n프랑스 국유 철도(SNCF) 소속 승무원 야신 렘키티는 지난 12일 보르도를 출발해 마르세유로 향하는 인터시테(Intercites) 열차 안에서 프랑스어와 영어, 스페인어에 이어 아랍어로 안내방송을 했다. 외국인 승객들을 환영하고 길을 안내하기 위한 목적이었다.\n\n그러나 극우 성향의 인플루언서 요한 파웨어가 방송 일부가 담긴 영상을 사회관계망서비스(SNS)에 공유하며 승무원이",
-    "url": "internal://cluster_20261221_00a901a7",
-    "source": "NewsFinal",
-    "category": "사회",
-    "subcategory": "cluster_20261221_00a901a7",
-    "region": "global",
-    "country": "프랑스",
-    "country_flag": "",
-    "score": 1,
-    "created_at": "2026-12-21 06:36",
-    "countries": [
-      "프랑스"
-    ],
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/article_pixabay_7376194.jpg",
-    "view_count": 0,
-    "first_published_at": "2026-12-21T06:36:00",
-    "update_log": [
-      {
-        "timestamp": "2026-12-21 06:36",
-        "note": "최초 게시"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": {
-      "src_ids": [
-        5033007,
-        5031540,
-        5031532
-      ],
-      "kr_coverage_30d": 0
-    },
-    "image_credit": "이미지 출처: Pixabay (기사 내용과 직접 관련 없는 예시 이미지)",
-    "continuation_of_id": null,
-    "summary_3lines_en": "",
-    "investment_idea_en": "",
-    "noindex": true
-  },
-  {
-    "id": 345739,
-    "title_en": "토론토 뮤지션 피살 사건 공범인 10대 소년 체포… 주택 침입 강력범죄 급증",
-    "title_ko": "토론토 뮤지션 피살 사건…경찰, 10대 소년 두 번째로 체포",
-    "summary_ko": "캐나다 토론토에서 발생한 30대 뮤지션 피살 사건과 관련해 현지 경찰이 20일 두 번째 용의자인 10대 소년을 체포해 2급 살인 혐의로 기소했다. 토론토 경찰국은 브램턴 출신의 16세 소년이 전날 체포되어 구금 중이라고 공식 발표했다. 청소년형사사법법에 따라 이 소년의 신원은 공개되지 않았다.\n\n피해자인 39세 뮤지션 마이클 에커트는 지난달 25일 오전 2시 30분경 토론토 카사 로마 인근의 팝라 플레인스 로드 주거지에서 가족들과 함께 있던 중 최소 두 명의 괴한이 침입하자 마주쳤고, 이 과정에서 총에 맞아 숨졌다. 현장에 출동한 ",
-    "url": "internal://cluster_20261221_d0b4362a",
-    "source": "NewsFinal",
-    "category": "사회",
-    "subcategory": "cluster_20261221_d0b4362a",
-    "region": "global",
-    "country": "캐나다",
-    "country_flag": "",
-    "score": 2,
-    "created_at": "2026-12-21 06:33",
-    "countries": [
-      "캐나다"
-    ],
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/article_pixabay_3243661.jpg",
-    "view_count": 0,
-    "first_published_at": "2026-12-21T04:36:00",
-    "update_log": [
-      {
-        "timestamp": "2026-12-21 04:36",
-        "note": "최초 게시"
-      },
-      {
-        "timestamp": "2026-12-21 06:33",
-        "note": "내용 업데이트"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": true,
-    "source_published_at": null,
-    "source_data": {
-      "src_ids": [
-        5031856,
-        5031891,
-        5031778,
-        5031601,
-        5031444,
-        5031524,
-        5031444,
-        5031006,
-        5031006
-      ],
-      "kr_coverage_30d": 7
-    },
-    "image_credit": "이미지 출처: Pixabay (기사 내용과 직접 관련 없는 예시 이미지)",
-    "continuation_of_id": null,
-    "summary_3lines_en": "",
-    "investment_idea_en": "",
-    "noindex": false
-  },
-  {
-    "id": 345829,
-    "title_en": "[가상자산 동향] 리플 1.40% 하락…두바이 규제 주시",
-    "title_ko": "[가상자산 동향] 리플 1.40% 하락…두바이 규제 주시",
-    "summary_ko": "◆ 가격 동향\n\n21일 06:27(한국시간) 야후 파이낸스에 따르면 리플 가격은 0.78달러로 전일 대비 1.40% 하락했다. 두바이가 새로운 스테이블코인 규제를 도입하면서 리플의 달러 연동 스테이블코인인 알엘유에스디(RLUSD)가 테더(USDT) 대비 경쟁 우위를 확보할 수 있다는 분석이 제기됐다. 리플 레저와 베이스 네트워크 간의 알엘유에스디 스와프 비용 비교 등 관련 생태계 확장 움직임도 이어졌다.\n\n다만 미국 상원에서 증권거래위원회와 상품선물거래위원회 위원 인준이 진행되는 등 규제 환경 변화 속에서 전반적인 가상자산 관련 주",
-    "url": "internal://crypto_news_2026-12-21",
-    "source": "NewsFinal",
-    "category": "금융",
-    "subcategory": "가상자산동향_crypto",
-    "region": "global",
-    "country": "글로벌",
-    "country_flag": "🌐",
-    "score": 1,
-    "created_at": "2026-12-21 06:28",
-    "countries": [],
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/crypto_news_2026_12_21_pid3085139.jpg",
-    "view_count": 0,
-    "first_published_at": "2026-12-21T06:28:00",
-    "update_log": [
-      {
-        "timestamp": "2026-12-21 06:28",
-        "note": "최초 게시"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": null,
-    "image_credit": null,
-    "continuation_of_id": null,
-    "summary_3lines_en": null,
-    "investment_idea_en": null,
-    "noindex": false
   }
 ]
