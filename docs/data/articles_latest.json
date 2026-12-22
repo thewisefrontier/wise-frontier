@@ -1,5 +1,49 @@
 [
   {
+    "id": 346586,
+    "title_en": "동남아, 33도 불볕더위 속 곳곳 뇌우",
+    "title_ko": "동남아, 33도 불볕더위 속 곳곳 뇌우",
+    "summary_ko": "23일(현지시간) 동남아시아 주요국 수도는 최저기온 15°C에서 최고기온 33°C 사이의 기온 분포를 보일 것으로 예상된다. 가장 더운 곳은 태국 방콕으로 최고기온이 33°C까지 오를 전망이며, 가장 선선한 곳은 베트남 하노이로 최저 15°C·최고 19°C에 머물 것으로 보인다. 특히 하노이는 방콕보다 최고기온이 14°C 낮아 뚜렷한 기온 차를 보일 것으로 예상된다.\n\n그 밖의 주요 도시 최고기온은 미얀마 네피도 28°C, 말레이시아 쿠알라룸푸르 29°C, 싱가포르 30°C, 인도네시아 자카르타와 캄보디아 프놈펜 31°C, 필리핀 ",
+    "url": "internal://weather_group_동남아시아_today20261223",
+    "source": "NewsFinal",
+    "category": "날씨",
+    "subcategory": "weather_group_동남아시아_today20261223",
+    "region": "southeast_asia",
+    "country": "동남아시아",
+    "country_flag": "",
+    "score": 1,
+    "created_at": "2026-12-23 07:24",
+    "countries": [
+      "베트남",
+      "인도네시아",
+      "태국",
+      "필리핀",
+      "미얀마",
+      "캄보디아",
+      "말레이시아",
+      "싱가포르"
+    ],
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/weather_20261223_pid3465931_indonesia.jpg",
+    "view_count": 0,
+    "first_published_at": "2026-12-23T07:24:00",
+    "update_log": [
+      {
+        "timestamp": "2026-12-23 07:24",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": null,
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": true
+  },
+  {
     "id": 346585,
     "title_en": "[국제유가] WTI 배럴당 85달러…중동 지정학적 리스크 고조",
     "title_ko": "[국제유가] WTI 배럴당 85달러…중동 지정학적 리스크 고조",
@@ -3876,61 +3920,6 @@
           "fifty_two_week_high": 50519.5
         }
       ]
-    },
-    "image_credit": null,
-    "continuation_of_id": null,
-    "summary_3lines_en": null,
-    "investment_idea_en": null,
-    "noindex": false
-  },
-  {
-    "id": 346472,
-    "title_en": "[국제금값] 금 온스당 3636달러…금리 인상 전망과 달러 강세에 하락",
-    "title_ko": "[국제금값] 금 온스당 3636달러…금리 인상 전망과 달러 강세에 하락",
-    "summary_ko": "국제 금값이 21일(현지시간) 하락했다. 뉴욕 시장에서 금 선물은 온스당 3636.00달러에 거래를 마쳤다. 시장 집계에 따르면 이는 전일 종가(3677.90달러) 대비 1.14% 하락한 수치이며, 하락폭은 41.90달러를 기록했다.\n\n이날 금 선물은 장중 최저 3629.10달러에서 최고 3708.00달러 사이에서 움직였다. 최근 5거래일 동안의 흐름을 보면, 15일 종가 3738.10달러 대비 2.73% 하락했다. 아울러 52주 고점인 5586.20달러와 비교하면 34.91% 낮은 수준에서 거래를 마감했다.\n\n이 같은 가격 하락은",
-    "url": "internal://gold_price_2026-12-21",
-    "source": "NewsFinal",
-    "category": "경제",
-    "subcategory": "국제금값",
-    "region": "글로벌",
-    "country": "국제",
-    "country_flag": "🪙",
-    "score": 1,
-    "created_at": "2026-12-22 07:07",
-    "countries": [
-      "미국"
-    ],
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/gold_2026_12_21_pid4886221.jpg",
-    "view_count": 0,
-    "first_published_at": "2026-12-22T07:07:00",
-    "update_log": [
-      {
-        "timestamp": "2026-12-22 07:07",
-        "note": "최초 게시"
-      },
-      {
-        "timestamp": "2026-12-22 10:18",
-        "note": "내용 업데이트"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": {
-      "pct": -1.1392344396607748,
-      "date": "2026-12-21",
-      "prev": 3677.89990234375,
-      "price": 3636.0,
-      "change": -41.89990234375,
-      "source": "시장 집계",
-      "day_low": 3629.10009765625,
-      "day_high": 3708.0,
-      "high_52w": 5586.2,
-      "week_pct": -2.731336641313209,
-      "week_start": 3738.10009765625,
-      "from_high_pct": -34.911030754358954,
-      "week_start_date": "2026-12-15"
     },
     "image_credit": null,
     "continuation_of_id": null,
