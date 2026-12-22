@@ -152,3 +152,9 @@ assert "14일" not in _o and len(_r) == 1, (_o, _r)
 _o, _r = d.strip_unsupported_dates("[앤스로픽]\n- 21일에 나스닥-100 지수에 편입된다.\n- 3일에 한 번 점검한다.", {"[앤스로픽]": [1]}, [_c])
 assert _r == [], (_o, _r)
 print("bare-day gate ok")
+
+# 2026-12-22 비영어권 AI 제목
+import ai_digest as _a
+for _t in ["EUA estudam usar inteligência artificial no controle do tráfego aéreo", "Intelligence artificielle : la FAA veut l'intégrer", "Los empleos amenazados por la inteligencia artificial"]:
+    assert _a._matches(_a.TOPICS["ai"], {"title_en": _t, "title_ko": ""}), _t
+print("ai multilang ok")
