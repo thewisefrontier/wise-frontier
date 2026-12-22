@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 12:11",
+  "updated_at": "2026-12-22 12:17",
   "indices": [
     {
       "name": "S&P 500",
@@ -25,14 +25,14 @@
     {
       "name": "코스피",
       "symbol": "^KS11",
-      "price": 5197.0,
-      "change_pct": 0.9,
+      "price": 5203.5,
+      "change_pct": 1.03,
       "up": true
     },
     {
       "name": "코스닥",
       "symbol": "^KQ11",
-      "price": 748.09,
+      "price": 748.11,
       "change_pct": 0.16,
       "up": true
     },
@@ -53,22 +53,22 @@
     {
       "name": "SET (태국)",
       "symbol": "^SET.BK",
-      "price": 1451.74,
-      "change_pct": 0.73,
+      "price": 1453.95,
+      "change_pct": 0.15,
       "up": true
     },
     {
       "name": "IDX (인도네시아)",
       "symbol": "^JKSE",
-      "price": 5167.08,
-      "change_pct": -0.48,
+      "price": 5165.2,
+      "change_pct": -0.51,
       "up": false
     },
     {
       "name": "PSEi (필리핀)",
       "symbol": "PSEI.PS",
-      "price": 5567.98,
-      "change_pct": 0.73,
+      "price": 5564.6,
+      "change_pct": 0.67,
       "up": true
     },
     {
@@ -121,14 +121,14 @@
       {
         "name": "코스피",
         "symbol": "^KS11",
-        "price": 5197.0,
-        "change_pct": 0.9,
+        "price": 5203.5,
+        "change_pct": 1.03,
         "up": true
       },
       {
         "name": "코스닥",
         "symbol": "^KQ11",
-        "price": 748.09,
+        "price": 748.11,
         "change_pct": 0.16,
         "up": true
       }
@@ -151,22 +151,22 @@
       {
         "name": "SET (태국)",
         "symbol": "^SET.BK",
-        "price": 1451.74,
-        "change_pct": 0.73,
+        "price": 1453.95,
+        "change_pct": 0.15,
         "up": true
       },
       {
         "name": "IDX (인도네시아)",
         "symbol": "^JKSE",
-        "price": 5167.08,
-        "change_pct": -0.48,
+        "price": 5165.2,
+        "change_pct": -0.51,
         "up": false
       },
       {
         "name": "PSEi (필리핀)",
         "symbol": "PSEI.PS",
-        "price": 5567.98,
-        "change_pct": 0.73,
+        "price": 5564.6,
+        "change_pct": 0.67,
         "up": true
       }
     ],
@@ -198,15 +198,15 @@
     "ANTM": {
       "name": "Aneka Tambang Tbk",
       "symbol": "ANTM.JK",
-      "price": 2550.0,
-      "change_pct": 0.0,
-      "up": true
+      "price": 2540.0,
+      "change_pct": -0.39,
+      "up": false
     },
     "ACB": {
       "name": "Asia Commercial Joint Stock Bank",
       "symbol": "ACB.VN",
-      "price": 19250.0,
-      "change_pct": -2.78,
+      "price": 19200.0,
+      "change_pct": -3.03,
       "up": false
     }
   }
