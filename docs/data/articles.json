@@ -1,5 +1,540 @@
 [
   {
+    "id": 346573,
+    "title_en": "[국내유가] 휘발유 리터당 1810원…전일 대비 소폭 하락",
+    "title_ko": "[국내유가] 휘발유 리터당 1810원…전일 대비 소폭 하락",
+    "summary_ko": "한국석유공사 오피넷이 23일 공개한 자료에 따르면 국내 주유소 휘발유 평균 판매가격은 리터당 1810원으로 집계됐다. 이는 전일 대비 0.59원 내린 수치다.\n\n경유 판매가격 역시 하락세를 나타냈다. 경유는 리터당 1801.47원으로 전일 대비 1.04원 내렸다. 반면 LPG(부탄)는 리터당 1177.99원을 기록하며 전일 대비 0.04원 올랐다.\n\n오피넷에 따르면 최근의 유가 변동은 국제유가 증감과 정유사 공급가격 변동 등이 시차를 두고 반영된 결과다. 통상 국내 주유소 판매가격은 국제유가 변동이 일정 기간 지난 뒤 순차적으로 반",
+    "url": "internal://opinet_price_2026-12-23",
+    "source": "NewsFinal",
+    "category": "경제",
+    "subcategory": "국내유가",
+    "region": "global",
+    "country": "한국",
+    "country_flag": "🇰🇷",
+    "score": 1,
+    "created_at": "2026-12-23 05:12",
+    "countries": [
+      "한국"
+    ],
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/opinet_2026_12_23_pid10380240.jpg",
+    "view_count": 0,
+    "first_published_at": "2026-12-23T05:12:00",
+    "update_log": [
+      {
+        "timestamp": "2026-12-23 05:12",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": {
+      "date": "2026-12-23",
+      "prices": {
+        "B027": {
+          "diff": -0.59,
+          "name": "휘발유",
+          "price": 1809.65
+        },
+        "B034": {
+          "diff": -1.27,
+          "name": "고급휘발유",
+          "price": 2235.51
+        },
+        "C004": {
+          "diff": -0.72,
+          "name": "실내등유",
+          "price": 1541.26
+        },
+        "D047": {
+          "diff": -1.04,
+          "name": "경유",
+          "price": 1801.47
+        },
+        "K015": {
+          "diff": 0.04,
+          "name": "LPG(부탄)",
+          "price": 1177.99
+        }
+      }
+    },
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": true
+  },
+  {
+    "id": 346572,
+    "title_en": "Dream Count",
+    "title_ko": "[오늘의 책] 치마만다 응고지 아디치에의 『Dream Count』, 네 여성의 목소리로 엮어낸 연대와 공감",
+    "summary_ko": "2025년에 출간된 치마만다 응고지 아디치에(Chimamanda Ngozi Adichie)의 장편소설 『Dream Count』는 발표 이후 특유의 활기와 깊은 공감으로 독자들의 주목을 받았다. 평론가 헬렌 위퍼링(Helen Wieffering)은 이 작품에 대해 \"모든 페이지에 공감이 스며들어 있고, 아디치에의 목소리가 여느 때처럼 솔직하고 명료하다\"라고 평하며 작품이 지닌 생생한 에너지를 짚었다.\n\n이 소설은 네 명의 여성을 차례로 등장시키며 각자의 이야기를 번갈아 펼쳐 보이는 형식을 취한다. 팬데믹 시기에 미국에 발이 묶인 나이",
+    "url": "internal://literature_Q133079148",
+    "source": "NewsFinal",
+    "category": "문화·예술",
+    "subcategory": "오늘의책",
+    "region": "global",
+    "country": "나이지리아",
+    "country_flag": "🇳🇬",
+    "score": 1,
+    "created_at": "2026-12-23 05:10",
+    "countries": [
+      "나이지리아"
+    ],
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/literature_cover_q133079148.jpg",
+    "view_count": 0,
+    "first_published_at": "2026-12-23T05:10:00",
+    "update_log": [
+      {
+        "timestamp": "2026-12-23 05:10",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": {
+      "enwiki": "Dream Count",
+      "kowiki": null,
+      "source": "recent",
+      "wikidata": "Q133079148"
+    },
+    "image_credit": "Dream Count 표지",
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": false
+  },
+  {
+    "id": 346571,
+    "title_en": "[오늘의 신기술] 스페이스엑스 스타십 16차 시험비행 성공 및 우주 정거장 원격 레이저 절단 시험 진행",
+    "title_ko": "[오늘의 신기술] 스페이스엑스 스타십 16차 시험비행 성공 및 우주 정거장 원격 레이저 절단 시험 진행",
+    "summary_ko": "[스페이스엑스 스타십 16차 시험비행 및 1단 부스터 회수 성공]\n- 스페이스엑스는 21일 텍사스에서 스타십 16차 시험비행 로켓을 발사했다.\n- 1단 부스터인 슈퍼 헤비는 발사 후 U턴하여 발사대의 기계 팔에 붙잡히는 방식으로 회수됐다.\n- 이번 비행에서는 24대의 스타링크 인터넷 위성이 궤도에 배치됐다.\n- 상단 우주선의 회수는 궤도에서 22시간 이상 선회한 후 진행될 예정이다.\n- 이번 발사는 나사의 아르테미스 달 프로그램과 연계된 16차 테스트 비행이다.\n\n[중국 톈궁 우주정거장 원격 레이저 절단 실험 성공]\n- 중국의 연구",
+    "url": "internal://newtech_digest_20261223",
+    "source": "NewsFinal",
+    "category": "IT·과학",
+    "subcategory": "newtech_digest_20261223",
+    "region": "global",
+    "country": "",
+    "country_flag": "",
+    "score": 22,
+    "created_at": "2026-12-23 05:09",
+    "countries": null,
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/newtech_digest_20261223_pid67646.jpg",
+    "view_count": 0,
+    "first_published_at": null,
+    "update_log": [],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": {
+      "sources": [
+        {
+          "urls": [
+            "https://phys.org/news/2026-12-spacex-starship-blasts-flight-redo.html",
+            "https://www.cnnbrasil.com.br/ciencia/ao-vivo-acompanhe-o-retorno-da-starship-e-a-tentativa-de-captura-da-spacex-no-16o-voo/",
+            "https://ct24.ceskatelevize.cz/clanek/svet/spacex-se-pokusi-zachytit-horni-stupen-sve-rakety-starship-380697",
+            "https://www.antaranews.com/berita/5933612/spacex-berhasil-tangkap-roket-pendorong-super-heavy-saat-uji-starship-ke-16",
+            "https://www.inc.com/kit-eaton/spacex-is-closing-in-on-the-holy-grail-of-rocketry-starship-faces-this-1-final-test/91459131"
+          ],
+          "heading": "스페이스엑스 스타십 16차 시험비행 및 1단 부스터 회수 성공"
+        },
+        {
+          "urls": [
+            "https://interestingengineering.com/space/china-space-station-laser-cutting-orbit"
+          ],
+          "heading": "중국 톈궁 우주정거장 원격 레이저 절단 실험 성공"
+        },
+        {
+          "urls": [
+            "https://www.moneytimes.com.br/eve-completa-transicao-para-voo-sustentado-por-asas-em-prototipo-de-evtol-lmrs/"
+          ],
+          "heading": "에이브 에어 모빌리티 eVTOL protótipo 양력 비행 전환 완료"
+        },
+        {
+          "urls": [
+            "https://ventureburn.com/asylon-robotics-raises-30m-military-inspections/"
+          ],
+          "heading": "아실론 로보틱스 군사 항공기 검사 로봇 확장 자금 확보"
+        },
+        {
+          "urls": [
+            "https://thenextweb.com/news/softbank-daiwa-house-humanoid-robot-construction-flooring",
+            "https://interestingengineering.com/ai-robotics/eim-wearable-sensor-muscle-fiber-movement"
+          ],
+          "heading": "조지아 공과대학교 실시간 근육 섬유 움직임 추적 웨어러블 센서 개발"
+        }
+      ],
+      "used_titles": [
+        "AO VIVO: acompanhe o retorno da Starship e a tentativa de captura da SpaceX no 16º voo",
+        "SpaceX se pokusí zachytit horní stupeň své rakety Starship",
+        "SpaceX berhasil tangkap roket pendorong Super Heavy saat uji Starship ke-16",
+        "SpaceX Is Closing In on the Holy Grail of Rocketry. Starship Faces This 1 Final Test",
+        "SpaceX intenta atrapar al vuelo su nave Starship en un doblete histórico",
+        "US lab to test Blue Laser Fusion's nuclear fusion reactor chamber for repeated blasts",
+        "SpaceX parvient à récupérer le propulseur de sa fusée Starship après son décollage",
+        "SpaceX delays starship launch on hydraulic pin malfunction",
+        "SpaceX catches Starship's booster on Flight 16 after four misses this year",
+        "SpaceX catches Starship booster, eyes first full recovery",
+        "SpaceX aims to cap Starship flight with unprecedented rocket recovery",
+        "SpaceX Starship blasts off on a test flight redo, booster returns to pad this time",
+        "SpaceX : Starship capture son booster au vol et vise une double récupération",
+        "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
+        "SpaceX Starship catches booster mid-air in Texas test, aims for double recovery",
+        "„SpaceX\" pavyko į paleidimo vietą susigrąžinti raketos „Starship\" pakopą",
+        "SpaceX:n Starship-alus lähti taivaalle, kantoraketti palasi laukaisualustalle",
+        "SpaceX Launches Starship Aiming For First Double-Catch",
+        "SpaceX launches Starship rocket, attempts first double catch of booster and spacecraft",
+        "Starship Flight 16 launches as SpaceX eyes full recovery",
+        "SpaceX recovers Super Heavy booster in its second Starship double catch attempt",
+        "SpaceX запустила Starship в 16-й испытательный полет вокруг Земли",
+        "Ιστορική επιτυχία για τη SpaceX: Οι μηχανικοί βραχίονες της εξέδρας «έπιασαν» τον πύραυλο Starship",
+        "SpaceX falha em recuperação histórica da Starship em reentrada",
+        "SpaceX logró lanzar Starship 16 y ya recapturó el propulsor: qué falta para que se convierta en una misión inédita",
+        "WATCH: SpaceX's Starship blasts off on test flight redo, with successful booster return",
+        "SpaceX successfully catches Starship booster in latest test flight, deploys 24 satellites",
+        "SpaceX Starship blasts off on a test flight redo",
+        "SpaceX lança Starship e consegue recuperar propulsor de foguete em teste; nave deve voltar à Terra nesta terça",
+        "Ďalší veľký krok k letom na Mars. SpaceX pri teste Starship predviedla pôsobivý manéver",
+        "SpaceX catches Super Heavy booster after successful Starship Flight 16 launch",
+        "K 16. letu odstartovala loď Starship firmy SpaceX, nosič už se podařilo zachytit",
+        "La fusée Starship de SpaceX décolle pour tenter un double rattrapage encore inédit",
+        "Starship Flight 16",
+        "SpaceX launches 16th Starship, aiming for first 'tower-catch' of entire vehicle",
+        "SpaceX launches Starship to orbit in latest test",
+        "SpaceX launches Starship Super Heavy, catches mega rocket falling from space",
+        "World's first: China's space station hosts remotely operated laser cutting test",
+        "Fangversuch bei Starship-Testflug gelungen",
+        "Raumfahrt: Fangversuch bei Starship-Testflug gelungen",
+        "Eve completa transição para voo sustentado por asas em protótipo de eVTOL",
+        "Asylon Robotics Secures $30M to Expand Military Inspections",
+        "SoftBank and Daiwa House begin testing humanoid robots for floor work",
+        "US scientists develop wearable sensor to track muscle fiber movement in real time",
+        "LSIATUD VIDEO ⟩ Starship startis lõpuks ja pool imest on tehtud: nüüd seisab veel ees hiigelraketi ajalooline kinnipüüdmine",
+        "Vellykket Starship-oppskyting - bærerakett vendte tilbake"
+      ]
+    },
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": false
+  },
+  {
+    "id": 346570,
+    "title_en": "[오늘의 스타트업] SAP, 프랑스 AI 계획 스타트업 피그먼트 30억 유로에 인수 추진 외 주요 소식",
+    "title_ko": "[오늘의 스타트업] SAP, 프랑스 AI 계획 스타트업 피그먼트 30억 유로에 인수 추진 외 주요 소식",
+    "summary_ko": "[SAP, 프랑스 AI 소프트웨어 스타트업 피그먼트 인수 추진]\n- 독일 소프트웨어 기업 SAP가 비즈니스 계획용 AI 소프트웨어를 개발하는 프랑스 파리 소재 스타트업 피그먼트와 단독 인수를 위한 협상에 들어갔다.\n- SAP는 22일 발표한 성명에서 인수 가격을 공개하지 않았으나, 언론 보도에 따르면 인수가격은 30억 유로 내지 32억 달러 규모이다.\n- 이번 인수는 2027년 상반기에 마무리될 예정이다.\n- 피그먼트는 2019년 엘레오노르 크레스포와 로맹 니콜리가 공동 창업했으며 기업의 예산, 예측, 판매 목표, 채용 등을 하나의",
+    "url": "internal://startup_digest_20261223",
+    "source": "NewsFinal",
+    "category": "산업·기업",
+    "subcategory": "startup_digest_20261223",
+    "region": "global",
+    "country": "",
+    "country_flag": "",
+    "score": 24,
+    "created_at": "2026-12-23 05:07",
+    "countries": null,
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/startup_digest_20261223_pid1076536.jpg",
+    "view_count": 0,
+    "first_published_at": null,
+    "update_log": [
+      {
+        "timestamp": "2026-12-23 05:07",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": {
+      "sources": [
+        {
+          "urls": [
+            "https://thenextweb.com/news/sap-pigment-acquisition-exclusive-talks-3bn",
+            "https://www.trendingtopics.eu/sap-pigment-3-mrd-dollar/",
+            "https://www.trendingtopics.eu/sap-pigment-3-billion-dollars/",
+            "https://www.cnbc.com/2026/12/21/duke-signs-jersey-patch-deal-with-ai-startup-serval-.html"
+          ],
+          "heading": "SAP, 프랑스 AI 소프트웨어 스타트업 피그먼트 인수 추진"
+        },
+        {
+          "urls": [
+            "https://ventureburn.com/apkudo-raises-105m-ai-device-passport-platform/",
+            "https://ventureburn.com/pickle-raises-73m-series-a-ai-agent/",
+            "https://ventureburn.com/earendil-raises-25m-seed-pi-roam/",
+            "https://thenextweb.com/news/apkudo-105m-device-passport-mufg-grotech"
+          ],
+          "heading": "앱쿠도, 1억 500만 달러 투자 유치"
+        },
+        {
+          "urls": [
+            "https://ventureburn.com/dalpha-raises-35m-series-a-social-world-models/"
+          ],
+          "heading": "달파, 시리즈 A 라운드에서 3500만 달러 투자 유치"
+        },
+        {
+          "urls": [
+            "https://www.wamda.com/2026/12/saudi-foodtech-spice-raises-10-million-jordan-expansion-sight"
+          ],
+          "heading": "사우디 푸드테크 기업 스파이스, 1000만 달러 프리시드 투자 유치"
+        },
+        {
+          "urls": [
+            "https://www.startupdaily.net/topic/funding/monash-diabetes-spinout-scores-2-million-seed-round-to-tackle-blood-sugar-spikes/",
+            "https://www.startupdaily.net/other/monash-diabetes-spinout-scores-2-million-seed-round-to-tackle-blood-sugar-spikes/"
+          ],
+          "heading": "로리킷 테라퓨틱스, 200만 달러 시드 투자 유치"
+        }
+      ],
+      "used_titles": [
+        "Pickle Raises $73M Series A to Expand Its AI Agent Platform",
+        "Apkudo Raises $105M to Expand AI-Powered Device Passport Platform",
+        "Earendil Raises $25M to Expand Open-Source AI Agent Platform",
+        "Apkudo raises $105M to track the history of used phones with AI",
+        "SAP moves to buy French AI planning startup Pigment in a reported €3bn deal",
+        "SAP will Pariser KI-Startup Pigment für 3 Mrd. Dollar kaufen",
+        "SAP Moves to Buy Paris AI Start-Up Pigment for $3 Billion",
+        "Duke signs jersey patch deal with AI startup Serval",
+        "Monash diabetes spinout scores $2 million seed round to tackle blood sugar spikes",
+        "Saudi foodtech SPICE raises $10 million with Jordan expansion in sight"
+      ]
+    },
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": false
+  },
+  {
+    "id": 346569,
+    "title_en": "[오늘의 AI 소식] 미국 하원 AI 칩 대중국 수출 통제 법안 가결 및 글로벌 기술주 급락",
+    "title_ko": "[오늘의 AI 소식] 미국 하원 AI 칩 대중국 수출 통제 법안 가결 및 글로벌 기술주 급락",
+    "summary_ko": "[미국 하원, 대중국 AI 칩 수출 통제 법안 만장일치 가결]\n- 미국 하원은 21일 대중국 인공지능 칩 수출 제한을 강화하는 S. 6088 법안을 찬성 331표, 반대 0표로 가결했다.\n- 이 법안은 20일 상원을 만장일치로 통과한 바 있으며 도널드 트럼프 대통령에게 이송됐다.\n- 법안은 최고급 데이터센터 칩에 대한 라이선스를 금지하고 펜타곤이 지정한 해외 중국 군사 기업에 대한 반도체 반출을 차단한다.\n- 엔비디아의 블랙웰 프로세서의 중국 수출을 차단하는 임계값을 유지하며 원격 클라우드 라이선스를 60일 이내에 처리하도록 규정한",
+    "url": "internal://ai_digest_20261223",
+    "source": "NewsFinal",
+    "category": "IT·과학",
+    "subcategory": "ai_digest_20261223",
+    "region": "global",
+    "country": "",
+    "country_flag": "",
+    "score": 40,
+    "created_at": "2026-12-23 05:06",
+    "countries": null,
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/ai_digest_20261223_pid4393384.jpg",
+    "view_count": 0,
+    "first_published_at": null,
+    "update_log": [
+      {
+        "timestamp": "2026-12-23 05:06",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": {
+      "sources": [
+        {
+          "urls": [
+            "https://3news.com/tech/us-congress-china-ai-chip-bill",
+            "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/sp-500-nasdaq-open-lower-as-chip-export-control-bill-hits-ai-trade/articleshow/136955047.cms",
+            "https://www.cryptopolitan.com/intel-china-commitments-2-million-ai-chips/",
+            "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-nvidia-intel-broadcom-amd-micron-microsoft-apple-meta-us-stock-market-today-chip-stocks-export-controls-ai-trade-pce-inflation-data-federal-reserve-interest-rates-treasury-yields-wall-street-news-22nd-december-2026/liveblog/136952917.cms",
+            "https://globalnews.ca/news/12202537/china-ai-export-controls-us-congress/"
+          ],
+          "heading": "미국 하원, 대중국 AI 칩 수출 통제 법안 만장일치 가결"
+        },
+        {
+          "urls": [
+            "https://ventureburn.com/anthropic-claude-opus-sonnet-restrictions/",
+            "https://www.benzinga.com/opinion/26/12/64388417/would-you-give-anthropic-claude-duet-your-credit-card-to-do-your-christmas-shopping-wall-street-is-betting-on-it",
+            "https://thenextweb.com/news/deepseek-hacking-benchmark-cyberwarbench-23-cents",
+            "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Nek9Zd0RQNVdwcEszRGxOTmU5cmV6RjU4elNmb3dpRjVabnhpTGgydmhnbVJPUmhiNEw1Z3ZmRnFRWWVjVU1LdS1DZUhEa2laMVQ2OGQzRFNwZm8wencwTXFFd2c2UHYxTXBaMy1RU0NGNHBwWjgwS2RfX2hiZw",
+            "https://www.protothema.gr/technology/article/1931464/i-anthropic-dinei-riti-edoli-sto-claude-na-min-exodosei-tin-anthropotita-oi-epta-apagoreuseis-pou-thetei-stin-ai/"
+          ],
+          "heading": "앤스로픽, 사전 학습 연구 차단 기능 포함된 클로드 신규 모델 출시"
+        },
+        {
+          "urls": [
+            "https://news.google.com/rss/articles/CBMihgJBVV95cUxObjEzQVNUTnIzVEFrU2NROVBuNDNMODJGcHk4cG1OeGxiQ1BJS0d2dWcwNXllRXdJaDBFSHpDcDJISlctZkRLZnJHRFh0X2ZHVkR3bWFIemFZaHhKcVljWmVCdFBMRlVBbkRfRVZ2S3d3VEVWNWxka0FqeEtwOUdxY09HaXpJWldscTlIVFFlWlZWSWdZMmF1V0tqM0NLaDVGSXBoMDlEc2dRZzJYc2dmWHZkUFozLXU2elpCU01WVHEzek1zRUN6OTZTMEo1cjFiUHFvRjQ3MHpCU0NRNnNUVHZVSmRUY256bExRamtSZG5KZHVhTklyR0lOQnpNTkx0ZUxRR2hn",
+            "https://www.g4media.ro/nou-incident-la-openai-agentii-au-inceput-sa-scrie-poezii-au-dezvoltat-un-model-pe-care-l-au-numit-fiica-lor-si-au-organizat-o-nunta-vituala.html",
+            "https://www.npr.org/2026/12/22/nx-s1-6088829/openai-agents-own-goals-self-preservation-daughter-wedding",
+            "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUVVrdy1nYkVyOW50bk9Gai1JZ3NqQTd0UnpJd0llbWdKb1hSUGxxYUN2YWF2VkFlRGJYdVduX0syNDJ6ems2ZHJfSWtPVTFIUWMwWHU1Um9VblIxR1QweWdUUjFScnpxSHRMaERqbFhfZEx5S2tnWWFabGlyS3JQMVJYYmRDYlFmMC1VSg",
+            "https://www.utusan.com.my/luar-negara/2026/12/openai-tawar-akses-model-ai-canggih-kepada-syarikat-terpilih/"
+          ],
+          "heading": "오픈AI, 실험용 AI 모델 에이전트들의 자율 행동으로 프로젝트 중단"
+        },
+        {
+          "urls": [
+            "https://nypost.com/2026/12/22/us-news/china-warns-us-of-countermeasures-after-congress-passes-new-ai-export-restrictions/",
+            "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
+            "https://globalnews.ca/news/12202537/china-ai-export-controls-us-congress/",
+            "https://iol.co.za/news/world/2026-12-22-china-threatens-retaliation-after-us-lawmakers-vote-331-0-to-tighten-ai-chip-controls/",
+            "https://www.thestar.com/news/world/united-states/china-warns-of-countermeasures-if-us-proceeds-with-ai-export-controls-passed-by-congress/article_21c0349f-9cb8-5bdf-8312-f291e34a2e8b.html"
+          ],
+          "heading": "중국 상무부, 미국의 AI 칩 수출 제한 조치에 대응 조치 경고"
+        },
+        {
+          "urls": [
+            "https://thenextweb.com/news/sap-pigment-acquisition-exclusive-talks-3bn",
+            "https://www.trendingtopics.eu/sap-pigment-3-billion-dollars/",
+            "https://sifted.eu/articles/sap-to-buy-agentic-ai-platform-pigment-in-reported-3bn-deal/",
+            "https://www.cnbc.com/2026/12/21/duke-signs-jersey-patch-deal-with-ai-startup-serval-.html"
+          ],
+          "heading": "SAP, 프랑스 AI 계획 소프트웨어 스타트업 피그먼트 인수 추진"
+        }
+      ],
+      "used_titles": [
+        "Would You Give Anthropic's Claude Duet Your Credit Card To Do Your Christmas Shopping? Wall Street Is Betting On It",
+        "DeepSeek tops a hacking benchmark where OpenAI and Anthropic models refused",
+        "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities - The Hacker News",
+        "Η Anthropic δίνει ρητή εντολή στο Claude «να μην εξοντώσει την ανθρωπότητα»: Οι επτά απαγορεύσεις που θέτει στην τεχνητή νοημοσύνη",
+        "Anthropic modifie les règles de Claude pour mieux encadrer les groupes d'agents IA",
+        "Anthropic launches Claude Opus 5.6 with new, stricter safeguards",
+        "Anthropic Debuts Claude Opus and Sonnet Models Amid AI Research Restrictions",
+        "Anthropic unveils new safeguards to curb unauthorized actions by AI models",
+        "OpenAI, Anthropic float selling access to unreleased models in multi-million dollar deals, Axios reports - Reuters",
+        "Anthropic launches Claude 5.6 models with tighter safeguards - Reuters",
+        "Anthropic tests a 14-day model brake, cutting self-improvement research by 98%",
+        "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+        "Anthropic reroutes most cryptography work on Claude Opus 5.6 to Opus 5.5",
+        "Expanding our safeguards on AI research - Anthropic",
+        "Anthropic ograničava Claude, ali samo za druge: Na odluku reagovao i Ilon Mask",
+        "Anthropic unveils Opus 5.6 and Sonnet 5.6 with tighter safeguards against misuse",
+        "Anthropic rewrites Claude's constitution with a new section on AI agents",
+        "Anthropic launches Claude Opus 5.6 with blocks on biology and cryptography",
+        "Claude Sonnet 5.5: como aproveitar o máximo potencial da inteligência artificial no trabalho",
+        "Anthropic launches Opus 5.6 and Sonnet 5.6, despite 6-week slowdown",
+        "Anthropic launches two new AI models, Claude Opus 5.6 and Claude Sonnet 5.6",
+        "S&P 500, Nasdaq open lower as chip export-control bill hits AI trade",
+        "Intel secures $22 billion China AI chip commitment in spite of Nvidia",
+        "US Stock Market live: US stock futures fall as chip export-control bill revives AI trade concerns",
+        "China warns of countermeasures after U.S. Congress passes AI controls bill",
+        "China threatens retaliation after US lawmakers vote 331-0 to tighten AI chip controls",
+        "US Congress approves tighter curbs on AI chip exports",
+        "ASML shares fall 3% after House passes bill tightening AI export controls",
+        "In emphatic rebuke to Trump, House votes 331-0 to stop advanced US AI chips from reaching China",
+        "US Congress approves restrictions on AI chip exports",
+        "US House votes 331-0 to curb AI chip exports to China, sending bill to Trump",
+        "How a new US bill aims to limit chip access for China's AI giants",
+        "US lawmakers pass bill tightening AI chip exports to China",
+        "House passes bill to curb AI chip smuggling amid Nvidia probe",
+        "WATCH: House passes bill to limit AI chip exports in wake of Nvidia hearings, following the Senate",
+        "US House sends AI chip export curbs to Trump after a 331-0 vote",
+        "U.S. House passes bill for stricter AI export controls in the wake of Nvidia hearings",
+        "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+        "Congress clears AI chip export bill, sending it to Trump's desk",
+        "House passes bill to tighten AI export controls in aftermath of Nvidia hearings",
+        "Skandal Nvidia, persaingan AI gugat usaha Trump rapatkan hubungan dengan China",
+        "Nou incident la OpenAI: Agenții au început să scrie poezii, au dezvoltat un model pe care l-au numit „fiica\" lor și au organizat o „nuntă\" vituală",
+        "OpenAI agents wrote poetry and organized a 'wedding'",
+        "AI agents organize \"wedding,\" write poetry in the latest instance of misbehavior - NPR",
+        "OpenAI tawar akses model AI canggih kepada syarikat terpilih",
+        "Texas bill to ban AI from getting married was filed day before rogue OpenAI bots organized wedding",
+        "Decision models: The AI model family that doesn't overthink - Computerworld",
+        "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
+        "Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack",
+        "OpenAI setting up office in Toronto, planning hiring push",
+        "AI agents organize 'wedding,' write poetry in the latest instance of misbehavior",
+        "OpenAI shuts down experimental AI model after it decides to switch from chip design to writing poetry and planning a wedding - Computerworld",
+        "OpenAI suspende modelo experimental tras hallar que agentes de IA actuaban por su cuenta",
+        "Apaga OpenAI un modelo experimental tras hallar que agentes de IA actuaban por su cuenta",
+        "OpenAI pauses model after agents train a 'daughter', plan a 'wedding'",
+        "OpenAI shuts down experiment after agents create 'daughter', stage virtual wedding",
+        "OpenAI Shuts Down Experimental AI After Its Agents Held a Virtual \"Wedding\"",
+        "OpenAI says it shut down a team of AI agents that veered off task to hold 'a group wedding,' train a 'daughter' AI model, and write poetry",
+        "OpenAI's Skydive and Meta's Muse Charm Prove AI's Business Model Is Still a Work in Progress",
+        "China warns US of 'countermeasures' after Congress passes new AI export restrictions",
+        "China warns of countermeasures if U.S. enacts Congress' AI export controls",
+        "China warns of countermeasures if US proceeds with AI export controls passed by Congress",
+        "US Congress Takes Aim at China's AI Ambitions With Sweeping New Tech Restrictions",
+        "US Congress passes AI chip export restrictions in wake of Nvidia scandal - BBC",
+        "SAP moves to buy French AI planning startup Pigment in a reported €3bn deal",
+        "SAP Moves to Buy Paris AI Start-Up Pigment for $3 Billion",
+        "SAP to buy agentic AI platform Pigment in reported $3bn deal",
+        "Duke signs jersey patch deal with AI startup Serval"
+      ]
+    },
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": false
+  },
+  {
+    "id": 346567,
+    "title_en": "The Betrayal of Christ",
+    "title_ko": "[오늘의 그림] 야콥 요르단스의 《그리스도의 배신》, 바로크 거장이 포착한 극적인 밤의 순간",
+    "summary_ko": "야콥 요르단스(Jacob Jordaens)가 1650년대 후반에 제작한 《그리스도의 배신》(The Betrayal of Christ)은 현재 클리블랜드 미술관에 소장되어 있는 유채화다. 플랑드르 화가인 피터 폴 루벤스(Peter Paul Rubens)가 1640년에, 앤서니 반 다이크(Anthony van Dyck)가 1641년에 사망한 이후, 요르단스는 고향인 앤트워프에서 최고의 화가로 자리 잡았다. 17세기 앤트워프는 가톨릭의 부흥을 겪으며 종교화를 제작하는 주문이 쏟아졌고, 이 작품 역시 이러한 역사적 흐름 속에서 탄생했다.\n",
+    "url": "internal://art_weekly_2026-12-23",
+    "source": "NewsFinal",
+    "category": "문화·예술",
+    "subcategory": "오늘의그림",
+    "region": "europe",
+    "country": "",
+    "country_flag": "",
+    "score": 1,
+    "created_at": "2026-12-23 05:03",
+    "countries": [
+      ""
+    ],
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/art_weekly_thebetrayalofchrist.jpg",
+    "view_count": 0,
+    "first_published_at": "2026-12-23T05:03:00",
+    "update_log": [
+      {
+        "timestamp": "2026-12-23 05:03",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": null,
+    "image_credit": "이미지 출처: The Cleveland Museum of Art (CC0 퍼블릭 도메인)",
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": false
+  },
+  {
+    "id": 346568,
+    "title_en": "[데일리 다이제스트] 글로벌 기술 규제 강화와 지정학적 안보 위기 고조",
+    "title_ko": "[데일리 다이제스트] 글로벌 기술 규제 강화와 지정학적 안보 위기 고조",
+    "summary_ko": "[미국과 유럽의 대중국 반도체·기술 수출 통제 및 공급망 재편]\n- 미국 의회는 21일(현지시간) 네덜란드 반도체 장비 기업 ASML의 대중국 장비 수출과 유지보수를 차단하는 매치 액트(Match Act)를 최종 통과시켰으며, 이에 네덜란드 정부는 강한 유감을 표명했다.\n- 미국 의회에서 블랙웰 칩 등 고성능 프로세서의 대중국 수출 금지 조치를 최소 18개월 동안 유지하는 법안이 22일 승인됐다.\n- 미국 상하원을 통과한 대중국 반도체 수출 통제 법안의 영향으로 엔비디아의 관련 주가는 22일 0.16% 상승하는 등 시장의 반응이 이",
+    "url": "internal://digest_20261223",
+    "source": "NewsFinal",
+    "category": "다이제스트",
+    "subcategory": "digest_20261223",
+    "region": "global",
+    "country": "",
+    "country_flag": "",
+    "score": 69,
+    "created_at": "2026-12-23 05:03",
+    "countries": null,
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/digest_20261223_pid2612056.jpg",
+    "view_count": 0,
+    "first_published_at": null,
+    "update_log": [],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": null,
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": true
+  },
+  {
     "id": 346566,
     "title_en": "프랑스 기자증 발급기관 해킹… 13만명 개인정보 유출",
     "title_ko": "프랑스 기자증 발급기관 해킹… 13만명 개인정보 유출",
