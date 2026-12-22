@@ -106,3 +106,11 @@ print("OK7")
 # 12/16 343503: 법무부 소제목인데 "회사는", "유로폴과 유로폴의" (회귀)
 _p = d.bullets_to_prose("[법무부 홈페이지 해킹]\n- 유출됐다.\n- 회사는 조치를 실시했다.\n- 유로폴과 유로폴의 조율.")
 assert "법무부는 조치" in _p and "회사는" not in _p and "유로폴의 조율" in _p and "유로폴과 유로폴" not in _p
+
+# 2026-12-22 비영어권 제목 키워드(롤렉스 Le Temps "vol de données" 누락)
+import ai_digest as _a
+_t = _a.TOPICS["hacking"]
+assert _a._matches(_t, {"title_en": "Rolex, dernière victime d'une vague de vol de données sans précédent", "title_ko": ""})
+assert _a._matches(_t, {"title_en": "Cyberaanval bij FOD Financiën treft 600.000 Belgen", "title_ko": ""})
+assert not _a._matches(_t, {"title_en": "Solidarity wins election", "title_ko": ""})
+print("multilang kw ok")
