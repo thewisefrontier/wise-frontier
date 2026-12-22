@@ -1,5 +1,59 @@
 [
   {
+    "id": 346585,
+    "title_en": "[국제유가] WTI 배럴당 85달러…중동 지정학적 리스크 고조",
+    "title_ko": "[국제유가] WTI 배럴당 85달러…중동 지정학적 리스크 고조",
+    "summary_ko": "국제유가가 22일(현지시간) 상승했다. WTI 원유 선물은 시장 집계에 따르면 뉴욕상업거래소(NYMEX)에서 배럴당 84.54달러에 거래를 마쳤으며, 전일 종가(81.94달러) 대비 3.17%(2.60달러) 올랐다.\n\n브렌트유 선물은 배럴당 91.47달러로 마감되었으며, 전일 종가(90.61달러) 대비 0.95%(0.86달러) 상승했다.\n\n중동 지역의 해상 운송 리스크가 고조되고 관련 공격 우려가 부각되면서 원유 가격 상승세를 견인했다. 아울러 사우디아라비아의 원유 수출량이 8개월 만에 최고치를 기록하는 등 공급 측면의 요인도 복합",
+    "url": "internal://oil_price_2026-12-22",
+    "source": "NewsFinal",
+    "category": "경제",
+    "subcategory": "국제유가",
+    "region": "글로벌",
+    "country": "국제",
+    "country_flag": "🛢️",
+    "score": 1,
+    "created_at": "2026-12-23 07:06",
+    "countries": [
+      "미국",
+      "사우디아라비아",
+      "러시아"
+    ],
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/oil_2026_12_22_pid1242111.jpg",
+    "view_count": 0,
+    "first_published_at": "2026-12-23T07:06:00",
+    "update_log": [
+      {
+        "timestamp": "2026-12-23 07:06",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": {
+      "wti": {
+        "pct": 3.173050379700642,
+        "prev": 81.94000244140625,
+        "price": 84.54,
+        "change": 2.5999975585937563
+      },
+      "date": "2026-12-22",
+      "brent": {
+        "pct": 0.9491219334018937,
+        "prev": 90.61000061035156,
+        "price": 91.47,
+        "change": 0.8599993896484364
+      },
+      "source": "Yahoo Finance"
+    },
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": true
+  },
+  {
     "id": 346584,
     "title_en": "[가상자산 동향] 이더리움 4.04% 상승…포스트 양자 얼라이언스 결성",
     "title_ko": "[가상자산 동향] 이더리움 4.04% 상승…포스트 양자 얼라이언스 결성",
@@ -3878,95 +3932,6 @@
       "from_high_pct": -34.911030754358954,
       "week_start_date": "2026-12-15"
     },
-    "image_credit": null,
-    "continuation_of_id": null,
-    "summary_3lines_en": null,
-    "investment_idea_en": null,
-    "noindex": false
-  },
-  {
-    "id": 346471,
-    "title_en": "[국제유가] WTI 배럴당 82달러…중동 리스크 반영",
-    "title_ko": "[국제유가] WTI 배럴당 82달러…중동 리스크 반영",
-    "summary_ko": "국제유가가 21일(현지시간) 혼조세를 보인 가운데, 서부텍사스산원유(WTI)는 상승 마감했다. 시장 집계에 따르면 WTI 원유 선물은 뉴욕상업거래소(NYMEX)에서 배럴당 81.80달러에 거래를 마쳤으며, 전일 종가(81.25달러) 대비 0.68%(0.55달러) 올랐다.\n\n반면 브렌트유는 하락세를 나타냈다. 브렌트유는 배럴당 88.72달러를 기록해, 전일 종가(90.02달러) 대비 1.44%(1.30달러) 내렸다.\n\n이날 유가 변동은 중동 지역의 지정학적 리스크 프리미엄이 시장에 재유입되고 산유국들의 정책 변화가 맞물린 결과로 풀이",
-    "url": "internal://oil_price_2026-12-21",
-    "source": "NewsFinal",
-    "category": "경제",
-    "subcategory": "국제유가",
-    "region": "글로벌",
-    "country": "국제",
-    "country_flag": "🛢️",
-    "score": 1,
-    "created_at": "2026-12-22 07:06",
-    "countries": [
-      "미국",
-      "사우디아라비아",
-      "러시아"
-    ],
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/oil_2026_12_21_pid112445.jpg",
-    "view_count": 0,
-    "first_published_at": "2026-12-22T07:06:00",
-    "update_log": [
-      {
-        "timestamp": "2026-12-22 07:06",
-        "note": "최초 게시"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": {
-      "wti": {
-        "pct": 0.6769230769230734,
-        "prev": 81.25,
-        "price": 81.8,
-        "change": 0.5499999999999972
-      },
-      "date": "2026-12-21",
-      "brent": {
-        "pct": -1.4441198528599775,
-        "prev": 90.0199966430664,
-        "price": 88.72,
-        "change": -1.2999966430664074
-      },
-      "source": "Yahoo Finance"
-    },
-    "image_credit": null,
-    "continuation_of_id": null,
-    "summary_3lines_en": null,
-    "investment_idea_en": null,
-    "noindex": true
-  },
-  {
-    "id": 346470,
-    "title_en": "[가상자산 동향] 비트코인 3.40% 하락…월스트리트 회복세 동참 난항",
-    "title_ko": "[가상자산 동향] 비트코인 3.40% 하락…월스트리트 회복세 동참 난항",
-    "summary_ko": "◆ 가격 동향 22일 06:27(한국시간) 야후 파이낸스에 따르면 비트코인 가격은 금리 인상 전망과 보안 우려가 겹치면서 하락세를 나타냈다. 월스트리트의 증시 회복 흐름에도 불구하고 비트코인은 연동되지 못하고 고전을 면치 못하는 양상이다.\n\n블랙록의 비트코인 상장지수펀드 공매도 잔고가 사상 최고치를 기록하는 등 하락 베팅이 증가했다. 장기 투자자와 억만장자들의 매도세가 이어졌으며 블록체인 기업의 고객 데이터 유출과 피싱 위험도 부담으로 작용했다. ◆ 주요 지표\n\n시가총액 순위는 1위이며 시가총액은 9250억2192만7355달러를 기",
-    "url": "internal://crypto_news_2026-12-22",
-    "source": "NewsFinal",
-    "category": "금융",
-    "subcategory": "가상자산동향_crypto",
-    "region": "global",
-    "country": "글로벌",
-    "country_flag": "🌐",
-    "score": 1,
-    "created_at": "2026-12-22 06:27",
-    "countries": [],
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/crypto_news_2026_12_22_pid3369039.jpg",
-    "view_count": 0,
-    "first_published_at": "2026-12-22T06:27:00",
-    "update_log": [
-      {
-        "timestamp": "2026-12-22 06:27",
-        "note": "최초 게시"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": null,
     "image_credit": null,
     "continuation_of_id": null,
     "summary_3lines_en": null,
