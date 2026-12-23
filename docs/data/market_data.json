@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-23 09:06",
+  "updated_at": "2026-12-23 09:12",
   "indices": [
     {
       "name": "S&P 500",
       "symbol": "^GSPC",
-      "price": 7318.07,
-      "change_pct": 0.23,
+      "price": 7349.16,
+      "change_pct": 0.66,
       "up": true
     },
     {
@@ -18,8 +18,8 @@
     {
       "name": "다우존스",
       "symbol": "^DJI",
-      "price": 49781.23,
-      "change_pct": 0.42,
+      "price": 49799.8,
+      "change_pct": 0.45,
       "up": true
     },
     {
@@ -32,16 +32,16 @@
     {
       "name": "코스닥",
       "symbol": "^KQ11",
-      "price": 744.27,
-      "change_pct": -1.97,
-      "up": false
+      "price": 759.19,
+      "change_pct": 0.0,
+      "up": true
     },
     {
       "name": "JSE (남아공)",
       "symbol": "^J203.JO",
-      "price": 109810.7,
-      "change_pct": 0.34,
-      "up": true
+      "price": 109436.0,
+      "change_pct": -0.0,
+      "up": false
     },
     {
       "name": "EGX30 (이집트)",
@@ -98,8 +98,8 @@
       {
         "name": "S&P 500",
         "symbol": "^GSPC",
-        "price": 7318.07,
-        "change_pct": 0.23,
+        "price": 7349.16,
+        "change_pct": 0.66,
         "up": true
       },
       {
@@ -112,8 +112,8 @@
       {
         "name": "다우존스",
         "symbol": "^DJI",
-        "price": 49781.23,
-        "change_pct": 0.42,
+        "price": 49799.8,
+        "change_pct": 0.45,
         "up": true
       }
     ],
@@ -128,18 +128,18 @@
       {
         "name": "코스닥",
         "symbol": "^KQ11",
-        "price": 744.27,
-        "change_pct": -1.97,
-        "up": false
+        "price": 759.19,
+        "change_pct": 0.0,
+        "up": true
       }
     ],
     "frontier": [
       {
         "name": "JSE (남아공)",
         "symbol": "^J203.JO",
-        "price": 109810.7,
-        "change_pct": 0.34,
-        "up": true
+        "price": 109436.0,
+        "change_pct": -0.0,
+        "up": false
       },
       {
         "name": "EGX30 (이집트)",
