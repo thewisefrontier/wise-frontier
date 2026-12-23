@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-23 13:48",
+  "updated_at": "2026-12-23 14:12",
   "indices": [
     {
       "name": "S&P 500",
       "symbol": "^GSPC",
-      "price": 7349.16,
-      "change_pct": 0.66,
+      "price": 7318.07,
+      "change_pct": 0.23,
       "up": true
     },
     {
@@ -18,22 +18,22 @@
     {
       "name": "다우존스",
       "symbol": "^DJI",
-      "price": 49799.8,
-      "change_pct": 0.45,
+      "price": 49781.23,
+      "change_pct": 0.42,
       "up": true
     },
     {
       "name": "코스피",
       "symbol": "^KS11",
-      "price": 5210.33,
-      "change_pct": -1.51,
+      "price": 5226.2,
+      "change_pct": -1.21,
       "up": false
     },
     {
       "name": "코스닥",
       "symbol": "^KQ11",
-      "price": 738.11,
-      "change_pct": -2.78,
+      "price": 742.0,
+      "change_pct": -2.26,
       "up": false
     },
     {
@@ -53,15 +53,15 @@
     {
       "name": "SET (태국)",
       "symbol": "^SET.BK",
-      "price": 1457.31,
-      "change_pct": 0.18,
+      "price": 1455.34,
+      "change_pct": 0.05,
       "up": true
     },
     {
       "name": "IDX (인도네시아)",
       "symbol": "^JKSE",
-      "price": 5219.24,
-      "change_pct": 0.53,
+      "price": 5222.36,
+      "change_pct": 0.59,
       "up": true
     },
     {
@@ -88,8 +88,8 @@
     {
       "name": "USD/ZAR",
       "symbol": "USDZAR=X",
-      "price": 17.85,
-      "change_pct": 0.79,
+      "price": 17.86,
+      "change_pct": 0.84,
       "up": true
     }
   ],
@@ -98,8 +98,8 @@
       {
         "name": "S&P 500",
         "symbol": "^GSPC",
-        "price": 7349.16,
-        "change_pct": 0.66,
+        "price": 7318.07,
+        "change_pct": 0.23,
         "up": true
       },
       {
@@ -112,8 +112,8 @@
       {
         "name": "다우존스",
         "symbol": "^DJI",
-        "price": 49799.8,
-        "change_pct": 0.45,
+        "price": 49781.23,
+        "change_pct": 0.42,
         "up": true
       }
     ],
@@ -121,15 +121,15 @@
       {
         "name": "코스피",
         "symbol": "^KS11",
-        "price": 5210.33,
-        "change_pct": -1.51,
+        "price": 5226.2,
+        "change_pct": -1.21,
         "up": false
       },
       {
         "name": "코스닥",
         "symbol": "^KQ11",
-        "price": 738.11,
-        "change_pct": -2.78,
+        "price": 742.0,
+        "change_pct": -2.26,
         "up": false
       }
     ],
@@ -151,15 +151,15 @@
       {
         "name": "SET (태국)",
         "symbol": "^SET.BK",
-        "price": 1457.31,
-        "change_pct": 0.18,
+        "price": 1455.34,
+        "change_pct": 0.05,
         "up": true
       },
       {
         "name": "IDX (인도네시아)",
         "symbol": "^JKSE",
-        "price": 5219.24,
-        "change_pct": 0.53,
+        "price": 5222.36,
+        "change_pct": 0.59,
         "up": true
       },
       {
@@ -188,8 +188,8 @@
       {
         "name": "USD/ZAR",
         "symbol": "USDZAR=X",
-        "price": 17.85,
-        "change_pct": 0.79,
+        "price": 17.86,
+        "change_pct": 0.84,
         "up": true
       }
     ]
@@ -198,8 +198,8 @@
     "ANTM": {
       "name": "Aneka Tambang Tbk",
       "symbol": "ANTM.JK",
-      "price": 2550.0,
-      "change_pct": 0.79,
+      "price": 2540.0,
+      "change_pct": 0.4,
       "up": true
     }
   }
