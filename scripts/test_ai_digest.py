@@ -158,3 +158,7 @@ import ai_digest as _a
 for _t in ["EUA estudam usar inteligência artificial no controle do tráfego aéreo", "Intelligence artificielle : la FAA veut l'intégrer", "Los empleos amenazados por la inteligencia artificial"]:
     assert _a._matches(_a.TOPICS["ai"], {"title_en": _t, "title_ko": ""}), _t
 print("ai multilang ok")
+# 12/23 346576: 제목 '롤렉스·현대차증권·SC제일은행 등'인데 본문엔 롤렉스뿐 → 없는 이름 제거
+assert d.drop_unsupported_title_names("[오늘의 해킹] 롤렉스·현대차증권·SC제일은행 등 국내외 잇따른 해킹", "[롤렉스 유출]\n- x\n[마이풀 해킹]") == "[오늘의 해킹] 롤렉스 등 국내외 잇따른 해킹"
+assert d.drop_unsupported_title_names("[오늘의 해킹] 롤렉스·마이풀 해킹", "[롤렉스]\n[마이풀]") == "[오늘의 해킹] 롤렉스·마이풀 해킹"
+print("title names gate ok")
