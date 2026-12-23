@@ -1,5 +1,56 @@
 [
   {
+    "id": 347028,
+    "title_en": "[국제금값] 금 온스당 3640달러…상승",
+    "title_ko": "[국제금값] 금 온스당 3640달러…상승",
+    "summary_ko": "국제 금값이 23일(현지시간) 상승했다. 뉴욕 시장에서 금 선물은 온스당 3639.70달러에 거래를 마쳤다. 시장 집계에 따르면 이는 전일 종가(3607.30달러) 대비 0.90% 상승, 상승폭 32.40달러를 기록한 것이다.\n\n이날 장중 범위는 3581.60달러에서 3641.30달러 사이를 오갔다. 최근 5거래일 동안은 17일 종가 3734.60달러 대비 2.54% 하락했다. 52주 고점 5586.20달러 대비해서는 34.84% 낮은 수준을 나타내고 있다.\n\n이날 뉴욕 시장에서는 미국 인플레이션 지표 발표와 연이어 제기되는 기준금",
+    "url": "internal://gold_price_2026-12-23",
+    "source": "NewsFinal",
+    "category": "경제",
+    "subcategory": "국제금값",
+    "region": "글로벌",
+    "country": "국제",
+    "country_flag": "🪙",
+    "score": 1,
+    "created_at": "2026-12-24 07:07",
+    "countries": [
+      "미국"
+    ],
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/gold_2026_12_23_pid2467833.jpg",
+    "view_count": 0,
+    "first_published_at": "2026-12-24T07:07:00",
+    "update_log": [
+      {
+        "timestamp": "2026-12-24 07:07",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": {
+      "pct": 0.8981759738637627,
+      "date": "2026-12-23",
+      "prev": 3607.300048828125,
+      "price": 3639.699951171875,
+      "change": 32.39990234375,
+      "source": "시장 집계",
+      "day_low": 3581.60009765625,
+      "day_high": 3641.300048828125,
+      "high_52w": 5586.2,
+      "week_pct": -2.5411059819746744,
+      "week_start": 3734.60009765625,
+      "from_high_pct": -34.84479697877135,
+      "week_start_date": "2026-12-17"
+    },
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": false
+  },
+  {
     "id": 347027,
     "title_en": "[가상자산 동향] 솔라나 4.02% 하락…유럽연합 제재 우려와 규제 불확실성 영향",
     "title_ko": "[가상자산 동향] 솔라나 4.02% 하락…유럽연합 제재 우려와 규제 불확실성 영향",
@@ -3130,94 +3181,5 @@
     "summary_3lines_en": null,
     "investment_idea_en": null,
     "noindex": true
-  },
-  {
-    "id": 346585,
-    "title_en": "[국제유가] WTI 배럴당 85달러…중동 지정학적 리스크 고조",
-    "title_ko": "[국제유가] WTI 배럴당 85달러…중동 지정학적 리스크 고조",
-    "summary_ko": "국제유가가 22일(현지시간) 상승했다. WTI 원유 선물은 시장 집계에 따르면 뉴욕상업거래소(NYMEX)에서 배럴당 84.54달러에 거래를 마쳤으며, 전일 종가(81.94달러) 대비 3.17%(2.60달러) 올랐다.\n\n브렌트유 선물은 배럴당 91.47달러로 마감되었으며, 전일 종가(90.61달러) 대비 0.95%(0.86달러) 상승했다.\n\n중동 지역의 해상 운송 리스크가 고조되고 관련 공격 우려가 부각되면서 원유 가격 상승세를 견인했다. 아울러 사우디아라비아의 원유 수출량이 8개월 만에 최고치를 기록하는 등 공급 측면의 요인도 복합",
-    "url": "internal://oil_price_2026-12-22",
-    "source": "NewsFinal",
-    "category": "경제",
-    "subcategory": "국제유가",
-    "region": "글로벌",
-    "country": "국제",
-    "country_flag": "🛢️",
-    "score": 1,
-    "created_at": "2026-12-23 07:06",
-    "countries": [
-      "미국",
-      "사우디아라비아",
-      "러시아"
-    ],
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/oil_2026_12_22_pid1242111.jpg",
-    "view_count": 0,
-    "first_published_at": "2026-12-23T07:06:00",
-    "update_log": [
-      {
-        "timestamp": "2026-12-23 07:06",
-        "note": "최초 게시"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": {
-      "wti": {
-        "pct": 3.173050379700642,
-        "prev": 81.94000244140625,
-        "price": 84.54,
-        "change": 2.5999975585937563
-      },
-      "date": "2026-12-22",
-      "brent": {
-        "pct": 0.9491219334018937,
-        "prev": 90.61000061035156,
-        "price": 91.47,
-        "change": 0.8599993896484364
-      },
-      "source": "Yahoo Finance"
-    },
-    "image_credit": null,
-    "continuation_of_id": null,
-    "summary_3lines_en": null,
-    "investment_idea_en": null,
-    "noindex": true
-  },
-  {
-    "id": 346584,
-    "title_en": "[가상자산 동향] 이더리움 4.04% 상승…포스트 양자 얼라이언스 결성",
-    "title_ko": "[가상자산 동향] 이더리움 4.04% 상승…포스트 양자 얼라이언스 결성",
-    "summary_ko": "◆ 가격 동향 23일 06:26(한국시간) 야후 파이낸스에 따르면 이더리움 가격은 1535.22달러를 기록하며 전일 대비 4.04% 상승했다. 비트마인, 코인베이스, 은행 거인 비엔와이가 이더리움 포스트 양자 얼라이언스를 결성했다는 소식이 전해졌다.\n\n다만 비트마인은 이더리움 보유량 목표치 5%에 도달한 후 매수를 중단할 가능성이 제기됐다. 제이미와 코인베이스 등의 관련 협력 소식이 시장에 복합적인 영향을 미쳤다. ◆ 주요 지표\n\n이더리움의 당일 거래 범위는 1447.74에서 1530.98달러 사이에서 형성됐다. 52주 최고가는 3",
-    "url": "internal://crypto_news_2026-12-23",
-    "source": "NewsFinal",
-    "category": "금융",
-    "subcategory": "가상자산동향_crypto",
-    "region": "global",
-    "country": "글로벌",
-    "country_flag": "🌐",
-    "score": 1,
-    "created_at": "2026-12-23 06:27",
-    "countries": [],
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/crypto_news_2026_12_23_pid3440455.jpg",
-    "view_count": 0,
-    "first_published_at": "2026-12-23T06:27:00",
-    "update_log": [
-      {
-        "timestamp": "2026-12-23 06:27",
-        "note": "최초 게시"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": null,
-    "image_credit": null,
-    "continuation_of_id": null,
-    "summary_3lines_en": null,
-    "investment_idea_en": null,
-    "noindex": false
   }
 ]
