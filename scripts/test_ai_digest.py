@@ -162,3 +162,8 @@ print("ai multilang ok")
 assert d.drop_unsupported_title_names("[오늘의 해킹] 롤렉스·현대차증권·SC제일은행 등 국내외 잇따른 해킹", "[롤렉스 유출]\n- x\n[마이풀 해킹]") == "[오늘의 해킹] 롤렉스 등 국내외 잇따른 해킹"
 assert d.drop_unsupported_title_names("[오늘의 해킹] 롤렉스·마이풀 해킹", "[롤렉스]\n[마이풀]") == "[오늘의 해킹] 롤렉스·마이풀 해킹"
 print("title names gate ok")
+# 12/23 346571·346574·346551
+assert d.fix_known_names("eVTOL protótipo 양력") == "eVTOL 프로토타입 양력"
+assert d.fix_known_names("1시 36분 기준 8.6% 내린 7.90% 하락을 기록하며 이틀") == "1시 36분 기준 8.6% 하락하며 이틀"
+assert d.fix_known_names("3월 1년부터 전면 적용") == "3월 1일부터 전면 적용" and d.fix_known_names("2026년 3월 1일부터") == "2026년 3월 1일부터"
+print("known names 1223 ok")
