@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-24 05:19",
+  "updated_at": "2026-12-24 05:24",
   "indices": [
     {
       "name": "S&P 500",
       "symbol": "^GSPC",
-      "price": 7363.89,
-      "change_pct": 0.2,
+      "price": 7364.4,
+      "change_pct": 0.21,
       "up": true
     },
     {
       "name": "나스닥",
       "symbol": "^IXIC",
-      "price": 24972.97,
-      "change_pct": -0.18,
+      "price": 24979.57,
+      "change_pct": -0.15,
       "up": false
     },
     {
       "name": "다우존스",
       "symbol": "^DJI",
-      "price": 50025.6,
+      "price": 50021.65,
       "change_pct": 0.45,
       "up": true
     },
@@ -98,21 +98,21 @@
       {
         "name": "S&P 500",
         "symbol": "^GSPC",
-        "price": 7363.89,
-        "change_pct": 0.2,
+        "price": 7364.4,
+        "change_pct": 0.21,
         "up": true
       },
       {
         "name": "나스닥",
         "symbol": "^IXIC",
-        "price": 24972.97,
-        "change_pct": -0.18,
+        "price": 24979.57,
+        "change_pct": -0.15,
         "up": false
       },
       {
         "name": "다우존스",
         "symbol": "^DJI",
-        "price": 50025.6,
+        "price": 50021.65,
         "change_pct": 0.45,
         "up": true
       }
