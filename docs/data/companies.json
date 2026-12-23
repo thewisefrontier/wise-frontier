@@ -6128,22 +6128,6 @@
     "updated_at": null
   },
   {
-    "id": "bank_of_the_philippine_islands",
-    "name": "Bank of the Philippine Islands",
-    "name_ko": "필리핀 제도은행",
-    "country": "필리핀",
-    "country_flag": "🇵🇭",
-    "exchange": "PSE",
-    "ticker": "BPI",
-    "sector": "은행",
-    "description": "1851년에 설립된 필리핀의 선도적인 대형 민간 상업 은행이다. 개인 및 기업 금융, 자산 관리, 보험 등 종합적인 금융 서비스를 제공한다. 필리핀 금융 시장에서 높은 신뢰도와 탄탄한 시장 지위를 유지하고 있다.",
-    "founded_year": 1851,
-    "headquarters": "마닐라, 필리핀",
-    "website": null,
-    "is_published": true,
-    "updated_at": "2026-07-30 02:38"
-  },
-  {
     "id": "bank_of_the_philippines_islands",
     "name": "Bank of the Philippine Islands",
     "name_ko": "필리핀 제도은행",
@@ -6158,6 +6142,22 @@
     "website": null,
     "is_published": true,
     "updated_at": "2026-08-07 13:12"
+  },
+  {
+    "id": "bank_of_the_philippine_islands",
+    "name": "Bank of the Philippine Islands",
+    "name_ko": "필리핀 제도은행",
+    "country": "필리핀",
+    "country_flag": "🇵🇭",
+    "exchange": "PSE",
+    "ticker": "BPI",
+    "sector": "은행",
+    "description": "1851년에 설립된 필리핀의 선도적인 대형 민간 상업 은행이다. 개인 및 기업 금융, 자산 관리, 보험 등 종합적인 금융 서비스를 제공한다. 필리핀 금융 시장에서 높은 신뢰도와 탄탄한 시장 지위를 유지하고 있다.",
+    "founded_year": 1851,
+    "headquarters": "마닐라, 필리핀",
+    "website": null,
+    "is_published": true,
+    "updated_at": "2026-07-30 02:38"
   },
   {
     "id": "basel_tiles",
@@ -9278,6 +9278,38 @@
     "website": null,
     "is_published": true,
     "updated_at": "2026-10-22 17:37"
+  },
+  {
+    "id": "al_ahli",
+    "name": "Al Ahli Saudi FC",
+    "name_ko": "알아흘리 FC",
+    "country": "사우디아라비아",
+    "country_flag": "🌍",
+    "exchange": "",
+    "ticker": "",
+    "sector": "스포츠 및 엔터테인먼트",
+    "description": "1937년에 설립된 사우디아라비아 지다 연고의 전통 있는 프로 축구 클럽이다. 사우디 프로페셔널리그의 강호로서 국내외 대회에서 다수의 트로피를 들어 올린 바 있다. 탄탄한 팬덤과 구단 자산을 바탕으로 사우디 축구 산업 성장을 견인하고 있다.",
+    "founded_year": 1937,
+    "headquarters": "지다, 사우디아라비아",
+    "website": null,
+    "is_published": true,
+    "updated_at": "2026-12-24 06:06"
+  },
+  {
+    "id": "al_nassr",
+    "name": "Al Nassr FC",
+    "name_ko": "알나스르 FC",
+    "country": "사우디아라비아",
+    "country_flag": "🌍",
+    "exchange": "",
+    "ticker": "",
+    "sector": "스포츠 및 엔터테인먼트",
+    "description": "1955년에 설립된 사우디아라비아 리야드 기반의 명문 프로 축구 클럽이다. 사우디 프로페셔널리그에서 다수의 우승을 차지하며 중동 지역을 대표하는 스포츠 구단으로 자리 잡고 있다. 최근 세계적인 선수들을 영입하며 글로벌 미디어와 스폰서십 시장에서 영향력을 확대하고 있다.",
+    "founded_year": 1955,
+    "headquarters": "리야드, 사우디아라비아",
+    "website": null,
+    "is_published": true,
+    "updated_at": "2026-12-24 06:06"
   },
   {
     "id": "etihad_airways",
