@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 10:57",
+  "updated_at": "2026-12-23 11:06",
   "indices": [
     {
       "name": "S&P 500",
@@ -25,15 +25,15 @@
     {
       "name": "코스피",
       "symbol": "^KS11",
-      "price": 5212.42,
-      "change_pct": -1.47,
+      "price": 5218.17,
+      "change_pct": -1.36,
       "up": false
     },
     {
       "name": "코스닥",
       "symbol": "^KQ11",
-      "price": 737.43,
-      "change_pct": -2.87,
+      "price": 737.67,
+      "change_pct": -2.83,
       "up": false
     },
     {
@@ -67,8 +67,8 @@
     {
       "name": "PSEi (필리핀)",
       "symbol": "PSEI.PS",
-      "price": 5606.79,
-      "change_pct": 0.21,
+      "price": 5610.45,
+      "change_pct": 0.27,
       "up": true
     },
     {
@@ -88,8 +88,8 @@
     {
       "name": "USD/ZAR",
       "symbol": "USDZAR=X",
-      "price": 17.81,
-      "change_pct": 0.59,
+      "price": 17.82,
+      "change_pct": 0.61,
       "up": true
     }
   ],
@@ -121,15 +121,15 @@
       {
         "name": "코스피",
         "symbol": "^KS11",
-        "price": 5212.42,
-        "change_pct": -1.47,
+        "price": 5218.17,
+        "change_pct": -1.36,
         "up": false
       },
       {
         "name": "코스닥",
         "symbol": "^KQ11",
-        "price": 737.43,
-        "change_pct": -2.87,
+        "price": 737.67,
+        "change_pct": -2.83,
         "up": false
       }
     ],
@@ -165,8 +165,8 @@
       {
         "name": "PSEi (필리핀)",
         "symbol": "PSEI.PS",
-        "price": 5606.79,
-        "change_pct": 0.21,
+        "price": 5610.45,
+        "change_pct": 0.27,
         "up": true
       }
     ],
@@ -188,8 +188,8 @@
       {
         "name": "USD/ZAR",
         "symbol": "USDZAR=X",
-        "price": 17.81,
-        "change_pct": 0.59,
+        "price": 17.82,
+        "change_pct": 0.61,
         "up": true
       }
     ]
@@ -199,8 +199,8 @@
       "name": "Aneka Tambang Tbk",
       "symbol": "ANTM.JK",
       "price": 2530.0,
-      "change_pct": -0.78,
-      "up": false
+      "change_pct": 0.0,
+      "up": true
     }
   }
 }
