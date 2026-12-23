@@ -1,5 +1,44 @@
 [
   {
+    "id": 347026,
+    "title_en": "동아시아, 영하 30도 혹한부터 16도 비까지…극단적 기온차",
+    "title_ko": "동아시아, 영하 30도 혹한부터 16도 비까지…극단적 기온차",
+    "summary_ko": "24일(현지시간) 동아시아 주요국 수도의 기온은 최저 -30°C에서 최고 16°C의 넓은 분포를 보일 것으로 예상된다. 일본 도쿄는 최고기온 16°C, 최저기온 5°C를 기록하며 이번 조사 지역 중 가장 더운 곳이 될 것으로 보인다. 도쿄에는 비 소식이 있으며, 강수확률 100%와 함께 18.6mm의 강수량이 관측되고 자외선지수는 3.1을 나타낼 전망이다.\n\n반면 몽골 울란바토르는 최고기온 -22°C, 최저기온 -30°C로 가장 선선한 곳이 될 것으로 보이며 흐린 날씨 속에 강수량은 0.0mm를 기록할 것으로 예상된다. 도쿄는 울란",
+    "url": "internal://weather_group_동아시아_today20261224",
+    "source": "NewsFinal",
+    "category": "날씨",
+    "subcategory": "weather_group_동아시아_today20261224",
+    "region": "east_asia",
+    "country": "동아시아",
+    "country_flag": "",
+    "score": 1,
+    "created_at": "2026-12-24 06:22",
+    "countries": [
+      "일본",
+      "중국",
+      "몽골"
+    ],
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/weather_20261224_pid673087_china.jpg",
+    "view_count": 0,
+    "first_published_at": "2026-12-24T06:22:00",
+    "update_log": [
+      {
+        "timestamp": "2026-12-24 06:22",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": null,
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": true
+  },
+  {
     "id": 346994,
     "title_en": "브라질 루바 4기 내각 발표…카밀루 산타나 수석장관 임명",
     "title_ko": "브라질 루바 4기 내각 발표…카밀루 산타나 수석장관 임명",
@@ -3184,51 +3223,5 @@
     "summary_3lines_en": null,
     "investment_idea_en": null,
     "noindex": true
-  },
-  {
-    "id": 346580,
-    "title_en": "우크라이나, 자국산 탄도미사일 'FP-7' 첫 실전 타격 성공…사거리 250km",
-    "title_ko": "우크라이나, 자국산 탄도미사일 'FP-7' 첫 실전 타격 성공…사거리 250km",
-    "summary_ko": "볼로디미르 젤렌스키 우크라이나 대통령은 22일(현지시간) 자국산 탄도미사일 'FP-7'을 이용해 러시아군 목표물을 상대로 첫 100% 성공적인 타격을 기록했다고 발표했다. 젤렌스키 대통령은 소셜미디어를 통해 미사일 타격 장면이 담긴 영상과 함께 개발자와 제조사, 정확한 타격을 수행한 장병들에게 감사를 전했다.\n\n오픈소스 정보그룹 키베로보슈노에 따르면 이번 미사일은 러시아가 점령 중인 헤르손 지역의 라주르네와 프리모르스케 사이에 위치한 포세이돈 및 타브리아 휴양지의 러시아군 주둔지를 타격했다. 이 지점은 최전선에서 약 50킬로미터 떨",
-    "url": "internal://cluster_20261223_0442fb8f",
-    "source": "NewsFinal",
-    "category": "정치·외교",
-    "subcategory": "cluster_20261223_0442fb8f",
-    "region": "global",
-    "country": "우크라이나",
-    "country_flag": "",
-    "score": 1,
-    "created_at": "2026-12-23 06:18",
-    "countries": [
-      "우크라이나",
-      "러시아"
-    ],
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/wiki_volodymyr_zelenskyy.jpg",
-    "view_count": 0,
-    "first_published_at": "2026-12-23T06:18:00",
-    "update_log": [
-      {
-        "timestamp": "2026-12-23 06:18",
-        "note": "최초 게시"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": {
-      "src_ids": [
-        5074410,
-        5074244,
-        5073617,
-        5072243,
-        5072094
-      ]
-    },
-    "image_credit": "사진: 볼로디미르 젤렌스키 · 촬영 Press Service of the President of Ukraine (CC BY 4.0, Wikimedia Commons)",
-    "continuation_of_id": null,
-    "summary_3lines_en": "",
-    "investment_idea_en": "",
-    "noindex": false
   }
 ]
