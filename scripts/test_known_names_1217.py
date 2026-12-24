@@ -51,3 +51,8 @@ _b="회사는 차단했다. 경영진은 시스템의 uretmæssige adgang을 즉
 _o=_a.strip_untranslated_sentences(_b)
 assert "uretmæssige" not in _o and "Płock 공장이 멈췄다." in _o and "회사는 차단했다." in _o,_o
 print("ok8")
+# 2026-12-24 346982 Petrichor·346985 Paul Henreid
+_t="페트리코가 투자, 페트리코르는 유지, 폴 헌레이드"
+for _rx,_ko in _a._NAME_FIXES: _t=_rx.sub(_ko,_t)
+assert _t=="페트리코르가 투자, 페트리코르는 유지, 폴 헨리드",_t
+print("ok9")
