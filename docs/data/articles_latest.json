@@ -1,5 +1,110 @@
 [
   {
+    "id": 347475,
+    "title_en": "[국제유가] WTI 배럴당 81달러…지정학적 리스크 완화 영향",
+    "title_ko": "[국제유가] WTI 배럴당 81달러…지정학적 리스크 완화 영향",
+    "summary_ko": "국제유가가 24일(현지시간) 하락했다. 시장 집계에 따르면 WTI 원유 선물은 뉴욕상업거래소(NYMEX)에서 배럴당 80.93달러에 거래를 마쳤으며, 전일 종가(81.29달러) 대비 0.44%(0.36달러) 내렸다.\n\n브렌트유 역시 하락세를 나타냈다. 런던 등 글로벌 시장에서 거래된 브렌트유는 배럴당 88.22달러를 기록했으며, 전일 종가(90.65달러) 대비 2.68%(2.43달러) 하락했다.\n\n이번 유가 하락은 중동 지역의 지정학적 긴장이 일부 완화된 데 따른 영향으로 분석된다. 최근 유조선 피격 사건 등으로 급등했던 유가에서 ",
+    "url": "internal://oil_price_2026-12-24",
+    "source": "NewsFinal",
+    "category": "경제",
+    "subcategory": "국제유가",
+    "region": "글로벌",
+    "country": "국제",
+    "country_flag": "🛢️",
+    "score": 1,
+    "created_at": "2026-12-25 07:07",
+    "countries": [
+      "미국",
+      "사우디아라비아",
+      "러시아"
+    ],
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/oil_2026_12_24_pid3400043.jpg",
+    "view_count": 0,
+    "first_published_at": "2026-12-25T07:07:00",
+    "update_log": [
+      {
+        "timestamp": "2026-12-25 07:07",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": {
+      "wti": {
+        "pct": -0.44286002149444254,
+        "prev": 81.29000091552734,
+        "price": 80.93,
+        "change": -0.36000091552733693
+      },
+      "date": "2026-12-24",
+      "brent": {
+        "pct": -2.6806414616387917,
+        "prev": 90.6500015258789,
+        "price": 88.22,
+        "change": -2.4300015258789074
+      },
+      "source": "Yahoo Finance"
+    },
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": true
+  },
+  {
+    "id": 347476,
+    "title_en": "[국제금값] 금 온스당 3647달러…달러 약세 등에 상승",
+    "title_ko": "[국제금값] 금 온스당 3647달러…달러 약세 등에 상승",
+    "summary_ko": "국제 금값이 24일(현지시간) 상승했다. 시장 집계에 따르면 뉴욕 시장에서 금 선물은 온스당 3646.70달러에 거래를 마쳤다. 전일 종가(3618.60달러) 대비 0.78% 상승, 상승폭 28.10달러를 기록했다.\n\n이날 장중 범위는 3621.40달러에서 3677.60달러 사이를 기록했다. 최근 5거래일 기준으로는 18일 종가 3677.90달러 대비 0.85% 하락했다. 52주 고점 5586.20달러 대비 34.72% 낮은 수준에서 움직였다.\n\n외신 보도에 따르면 이번 주 금 시장은 연방준비제도의 금리 인상 우려와 인플레이션 둔화",
+    "url": "internal://gold_price_2026-12-24",
+    "source": "NewsFinal",
+    "category": "경제",
+    "subcategory": "국제금값",
+    "region": "글로벌",
+    "country": "국제",
+    "country_flag": "🪙",
+    "score": 1,
+    "created_at": "2026-12-25 07:07",
+    "countries": [
+      "미국"
+    ],
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/gold_2026_12_24_pid1179838.jpg",
+    "view_count": 0,
+    "first_published_at": "2026-12-25T07:07:00",
+    "update_log": [
+      {
+        "timestamp": "2026-12-25 07:07",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": {
+      "pct": 0.776539345528265,
+      "date": "2026-12-24",
+      "prev": 3618.60009765625,
+      "price": 3646.699951171875,
+      "change": 28.099853515625,
+      "source": "시장 집계",
+      "day_low": 3621.39990234375,
+      "day_high": 3677.60009765625,
+      "high_52w": 5586.2,
+      "week_pct": -0.8483088719188023,
+      "week_start": 3677.89990234375,
+      "from_high_pct": -34.71948818209382,
+      "week_start_date": "2026-12-18"
+    },
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": false
+  },
+  {
     "id": 347474,
     "title_en": "[가상자산 동향] 리플 3.74% 상승... 토큰화 주식 데뷔 기대감",
     "title_ko": "[가상자산 동향] 리플 3.74% 상승... 토큰화 주식 데뷔 기대감",
@@ -3089,41 +3194,6 @@
       "from_high_pct": -34.84479697877135,
       "week_start_date": "2026-12-17"
     },
-    "image_credit": null,
-    "continuation_of_id": null,
-    "summary_3lines_en": null,
-    "investment_idea_en": null,
-    "noindex": false
-  },
-  {
-    "id": 347027,
-    "title_en": "[가상자산 동향] 솔라나 4.02% 하락…유럽연합 제재 우려와 규제 불확실성 영향",
-    "title_ko": "[가상자산 동향] 솔라나 4.02% 하락…유럽연합 제재 우려와 규제 불확실성 영향",
-    "summary_ko": "◆ 가격 동향\n\n24일 06:27(한국시간) 야후 파이낸스에 따르면 솔라나 가격은 58.66달러를 기록하며 전일 대비 4.02% 하락했다. 최근 유럽연합의 가상자산 제재 강화 방침과 미국 규제 기관을 둘러싼 정치적 압박이 시장 전반의 투자 심리를 위축시켰다.\n\n특히 유럽연합이 기존에 지정하지 않은 거래소까지 겨냥한 가상자산 제재 조치를 추진하면서 위험 자산 회피 심리가 확산됐다. 미국 증권거래위원회와 상품선물거래위원회 역시 가상자산 규제 재편 과정에서 정치적 역풍에 직면하며 시장의 불확실성을 높였다.\n\n◆ 주요 지표\n\n솔라나의 당일",
-    "url": "internal://crypto_news_2026-12-24",
-    "source": "NewsFinal",
-    "category": "금융",
-    "subcategory": "가상자산동향_crypto",
-    "region": "global",
-    "country": "글로벌",
-    "country_flag": "🌐",
-    "score": 1,
-    "created_at": "2026-12-24 06:27",
-    "countries": [],
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/crypto_news_2026_12_24_pid7116854.jpg",
-    "view_count": 0,
-    "first_published_at": "2026-12-24T06:27:00",
-    "update_log": [
-      {
-        "timestamp": "2026-12-24 06:27",
-        "note": "최초 게시"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": null,
     "image_credit": null,
     "continuation_of_id": null,
     "summary_3lines_en": null,
