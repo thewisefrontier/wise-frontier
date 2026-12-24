@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 11:50",
+  "updated_at": "2026-12-24 11:52",
   "indices": [
     {
       "name": "S&P 500",
@@ -25,15 +25,15 @@
     {
       "name": "코스피",
       "symbol": "^KS11",
-      "price": 5260.07,
-      "change_pct": 1.68,
+      "price": 5257.05,
+      "change_pct": 1.62,
       "up": true
     },
     {
       "name": "코스닥",
       "symbol": "^KQ11",
-      "price": 737.05,
-      "change_pct": -0.97,
+      "price": 736.69,
+      "change_pct": -1.02,
       "up": false
     },
     {
@@ -74,8 +74,8 @@
     {
       "name": "USD/NGN",
       "symbol": "USDNGN=X",
-      "price": 1396.75,
-      "change_pct": 0.03,
+      "price": 1397.5,
+      "change_pct": 0.08,
       "up": true
     },
     {
@@ -89,7 +89,7 @@
       "name": "USD/ZAR",
       "symbol": "USDZAR=X",
       "price": 17.75,
-      "change_pct": -0.21,
+      "change_pct": -0.22,
       "up": false
     }
   ],
@@ -121,15 +121,15 @@
       {
         "name": "코스피",
         "symbol": "^KS11",
-        "price": 5260.07,
-        "change_pct": 1.68,
+        "price": 5257.05,
+        "change_pct": 1.62,
         "up": true
       },
       {
         "name": "코스닥",
         "symbol": "^KQ11",
-        "price": 737.05,
-        "change_pct": -0.97,
+        "price": 736.69,
+        "change_pct": -1.02,
         "up": false
       }
     ],
@@ -174,8 +174,8 @@
       {
         "name": "USD/NGN",
         "symbol": "USDNGN=X",
-        "price": 1396.75,
-        "change_pct": 0.03,
+        "price": 1397.5,
+        "change_pct": 0.08,
         "up": true
       },
       {
@@ -189,7 +189,7 @@
         "name": "USD/ZAR",
         "symbol": "USDZAR=X",
         "price": 17.75,
-        "change_pct": -0.21,
+        "change_pct": -0.22,
         "up": false
       }
     ]
