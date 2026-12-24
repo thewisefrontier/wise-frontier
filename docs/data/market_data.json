@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 12:12",
+  "updated_at": "2026-12-24 12:17",
   "indices": [
     {
       "name": "S&P 500",
@@ -25,15 +25,15 @@
     {
       "name": "코스피",
       "symbol": "^KS11",
-      "price": 5268.97,
-      "change_pct": 1.85,
+      "price": 5258.94,
+      "change_pct": 1.65,
       "up": true
     },
     {
       "name": "코스닥",
       "symbol": "^KQ11",
-      "price": 738.23,
-      "change_pct": -0.81,
+      "price": 737.14,
+      "change_pct": -0.96,
       "up": false
     },
     {
@@ -53,9 +53,9 @@
     {
       "name": "SET (태국)",
       "symbol": "^SET.BK",
-      "price": 1453.43,
-      "change_pct": -0.08,
-      "up": false
+      "price": 1458.29,
+      "change_pct": 0.33,
+      "up": true
     },
     {
       "name": "IDX (인도네시아)",
@@ -89,7 +89,7 @@
       "name": "USD/ZAR",
       "symbol": "USDZAR=X",
       "price": 17.75,
-      "change_pct": -0.25,
+      "change_pct": -0.23,
       "up": false
     }
   ],
@@ -121,15 +121,15 @@
       {
         "name": "코스피",
         "symbol": "^KS11",
-        "price": 5268.97,
-        "change_pct": 1.85,
+        "price": 5258.94,
+        "change_pct": 1.65,
         "up": true
       },
       {
         "name": "코스닥",
         "symbol": "^KQ11",
-        "price": 738.23,
-        "change_pct": -0.81,
+        "price": 737.14,
+        "change_pct": -0.96,
         "up": false
       }
     ],
@@ -151,9 +151,9 @@
       {
         "name": "SET (태국)",
         "symbol": "^SET.BK",
-        "price": 1453.43,
-        "change_pct": -0.08,
-        "up": false
+        "price": 1458.29,
+        "change_pct": 0.33,
+        "up": true
       },
       {
         "name": "IDX (인도네시아)",
@@ -189,7 +189,7 @@
         "name": "USD/ZAR",
         "symbol": "USDZAR=X",
         "price": 17.75,
-        "change_pct": -0.25,
+        "change_pct": -0.23,
         "up": false
       }
     ]
