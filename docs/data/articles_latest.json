@@ -1,5 +1,42 @@
 [
   {
+    "id": 347462,
+    "title_en": "한국, 서울·제주·찬 공기 남하 속 강풍·비…전국 영하권 추위",
+    "title_ko": "한국, 서울·제주·찬 공기 남하 속 강풍·비…전국 영하권 추위",
+    "summary_ko": "25일 한국의 날씨는 전국이 대체로 흐리다가 오후부터 차차 맑아질 전망이나, 충남권과 전라권, 제주도는 대체로 흐린 날씨를 보일 것으로 예상된다.\n\n기상청에 따르면 서울은 오전 구름많고 오후 맑을 것으로 보이며, 최저기온 -8°C, 최고기온 2°C를 기록할 것으로 예상된다. 서울의 오전 강수확률은 30%, 오후 강수확률은 20%, 최대풍속은 21km/h를 보일 것으로 전망된다. 광주와 제주는 강수확률이 60% 이상을 나타낼 것으로 보이며, 제주에는 40km/h 이상의 강풍이 불 것으로 예상된다.\n\n지역별 상세 날씨를 보면 부산은 오",
+    "url": "internal://weather_한국_today20261225",
+    "source": "NewsFinal",
+    "category": "날씨",
+    "subcategory": "weather_한국_today20261225",
+    "region": "global",
+    "country": "한국",
+    "country_flag": "",
+    "score": 1,
+    "created_at": "2026-12-25 05:26",
+    "countries": [
+      "한국"
+    ],
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/weather_20261225_pid10225510_south_korea.jpg",
+    "view_count": 0,
+    "first_published_at": "2026-12-25T05:26:00",
+    "update_log": [
+      {
+        "timestamp": "2026-12-25 05:26",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": null,
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": true
+  },
+  {
     "id": 347461,
     "title_en": "[국내유가] 휘발유 리터당 1807원…전국 유가 약보합세",
     "title_ko": "[국내유가] 휘발유 리터당 1807원…전국 유가 약보합세",
@@ -2478,153 +2515,6 @@
     "noindex": true
   },
   {
-    "id": 346986,
-    "title_en": "[오늘의 해킹] 프랑스 기자증 발급 기관 CCIJP 해킹 관련 19세 용의자 체포",
-    "title_ko": "[오늘의 해킹] 프랑스 기자증 발급 기관 CCIJP 해킹 관련 19세 용의자 체포",
-    "summary_ko": "[프랑스 기자증 발급 기관 CCIJP 해킹 관련 19세 용의자 체포]\n프랑스 기자증 및 신분증 발급 위원회(CCIJP)를 겨냥한 사이버 공격과 관련해 19세 용의자가 23일(현지시간) 투르에서 체포됐다. 파리 검찰청은 자동화 데이터 처리 시스템 침해 혐의로 사이버범죄수사대에 수사를 맡겼다. 언론 보도에 따르면 체포된 해킹 용의자의 신원은 발음상 뱅상 B. 또는 발랭탱 B.로 알려졌으며 프랑스 기자들의 개인정보가 유포된 다음 날 검거됐다.\n\n[한국신용카드결제 정산 시스템 해킹으로 카드번호 등 개인정보 유출]\n한국신용카드결제(KOCES",
-    "url": "internal://hacking_digest_20261224",
-    "source": "NewsFinal",
-    "category": "IT·과학",
-    "subcategory": "hacking_digest_20261224",
-    "region": "global",
-    "country": "",
-    "country_flag": "",
-    "score": 13,
-    "created_at": "2026-12-24 05:14",
-    "countries": null,
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/hacking_digest_20261224_pid5028024.jpg",
-    "view_count": 4,
-    "first_published_at": null,
-    "update_log": [
-      {
-        "timestamp": "2026-12-24 05:14",
-        "note": "최초 게시"
-      },
-      {
-        "timestamp": "2026-12-24 09:12",
-        "note": "내용 업데이트"
-      },
-      {
-        "timestamp": "2026-12-24 10:17",
-        "note": "내용 업데이트"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": {
-      "sources": [
-        {
-          "urls": [
-            "https://www.huffingtonpost.fr/france/article/un-suspect-de-19-ans-interpelle-apres-la-cyberattaque-de-la-commission-de-la-carte-de-presse_377555.html",
-            "https://www.lefigaro.fr/faits-divers/un-suspect-interpelle-pour-la-cyberattaque-de-la-commission-de-la-carte-de-presse-20261223",
-            "https://www.bfmtv.com/police-justice/cyberattaque-de-la-commission-de-la-carte-de-presse-un-suspect-interpelle-a-tours_AD-202612230560.html",
-            "https://www.lemonde.fr/pixels/article/2026/12/23/piratage-de-la-commission-de-la-carte-de-presse-un-jeune-homme-de-19-ans-interpelle-a-tours_6824898_4408996.html"
-          ],
-          "heading": "프랑스 기자증 발급 기관 CCIJP 해킹 관련 19세 용의자 체포"
-        },
-        {
-          "urls": [
-            "https://www.irishmirror.ie/news/irish-news/irish-radio-stations-cash-machine-38008069",
-            "https://www.irishtimes.com/ireland/2026/12/23/customer-data-stolen-in-hack-of-popular-cash-machine-radio-game/"
-          ],
-          "heading": "바우어 미디어 캐시 머신 참여자 데이터 해킹으로 고객 정보 노출"
-        },
-        {
-          "urls": [
-            "https://www.theglobeandmail.com/canada/alberta/article-alberta-cyberattack-government-portals-digital-systems/",
-            "https://www.theglobeandmail.com/canada/article-alberta-government-systems-websites-cyberattack-december-22/"
-          ],
-          "heading": "영국 피델리티 인터내셔널 고객 개인정보 유출 사이버 공격 발생"
-        },
-        {
-          "urls": [
-            "https://www.1news.co.nz/2026/12/23/rural-insurer-fmg-hit-by-cyberattack-more-than-13000-files-accessed/",
-            "https://www.rnz.co.nz/news/business/3318894/rural-insurer-fmg-hit-by-cyber-attack"
-          ],
-          "heading": "뉴질랜드 농업 보험사 FMG 사이버 공격으로 13242개 파일 접근 허용"
-        },
-        {
-          "urls": [
-            "https://www.dailysecu.com/news/articleView.html?idxno=210452",
-            "https://news.google.com/rss/articles/CBMibEFVX3lxTE56QXJ1cHc1RFU2VHNvX0NvV0xTcHlOc1dOeG1JMTYtY2tKdDAtNUJ5bGY2aG5mZGg3bFpsN3NFQ0JCSHpYNFlxVXFkbnhERUM5Y1NWLTlWYk1zTHdaOFFtb19UTjlLQktzWEx1TQ?oc=5"
-          ],
-          "heading": "랜섬웨어 조직 건라, 국내 채용 전문기업 커리어넷 해킹 및 50GB 데이터 유출 주장"
-        },
-        {
-          "urls": [
-            "https://www.berlingske.dk/business/op-mod-175000-medarbejdere-i-salling-group-er-omfattet-af-hackerangreb"
-          ],
-          "heading": "살링 그룹, 덴마크·독일·폴란드 직원 및 고객 개인정보 해킹 피해 발생"
-        },
-        {
-          "urls": [
-            "https://www.breakingbelizenews.com/2026/12/23/pm-says-he-is-awaiting-central-bank-report-following-suspected-cyberattack-on-belize-bank/"
-          ],
-          "heading": "벨리즈 뱅크 사이버 공격으로 디지털 뱅킹 서비스 중단"
-        },
-        {
-          "urls": [
-            "https://www.cityam.com/cyberattack-on-fidelity-breaches-customer-data-as-hacking-epidemic-deepens/",
-            "https://therecord.media/fidelity-uk-investment-platform-data-breach"
-          ],
-          "heading": "피델리티 인터내셔널, 사이버 공격으로 고객 개인정보 유출"
-        },
-        {
-          "urls": [
-            "https://www.boannews.com/news/articleView.html?idxno=148203",
-            "https://www.dailysecu.com/news/articleView.html?idxno=210469",
-            "https://n.news.naver.com/article/018/0006430249"
-          ],
-          "heading": "한국신용카드결제 정산 시스템 해킹으로 카드번호 등 개인정보 유출"
-        },
-        {
-          "urls": [
-            "https://n.news.naver.com/mnews/article/079/0004223590",
-            "https://n.news.naver.com/mnews/article/214/0001544191"
-          ],
-          "heading": "한국전력 해킹으로 비공개 군사자료 6건 유출"
-        },
-        {
-          "urls": [
-            "https://www.dailysecu.com/news/articleView.html?idxno=210454"
-          ],
-          "heading": "스마트카라 A/S 접수 관리시스템 해킹으로 고객정보 유출, 기존 시스템 폐쇄"
-        },
-        {
-          "urls": [
-            "https://www.dailysecu.com/news/articleView.html?idxno=210453"
-          ],
-          "heading": "교보문고 학회 홈페이지 해킹 여파로 한국외국어교육학회 회원 정보 유출"
-        }
-      ],
-      "used_titles": [
-        "Un suspect de 19 ans interpellé après la cyberattaque de la Commission de la carte de presse",
-        "Un suspect interpellé à Tours pour la cyberattaque de la Commission de la carte de presse",
-        "Cyberattaque de la Commission de la carte de presse: un suspect interpellé à Tours",
-        "Piratage de la Commission de la carte de presse : un jeune homme de 19 ans interpellé à Tours",
-        "프랑스서 기자 3만5천명 정보 유출…유통업체도 해킹 공격",
-        "프랑스서 기자 3만5천명 정보 유출…유통업체도 잇단 해킹 피해",
-        "프랑스서 해킹 공격 계속…기자 3만5000명 개인정보 유출",
-        "Bezprecedentný únik údajov vo Francúzsku. Hackeri sa dostali k osobným informáciám takmer 157-tisíc ľudí",
-        "Hackerangriff auf Journalistendatenbank in Frankreich",
-        "[단독] 랜섬웨어 조직 ‘건라’, 국내 채용 전문기업 해킹 주장…50GB 데이터 유출 의혹",
-        "Cyberattack on Fidelity breaches customer data as hacking epidemic deepens",
-        "Fidelity becomes latest UK investment platform to report data breach",
-        "Op mod 175.000 medarbejdere i Salling Group er omfattet af hackerangreb",
-        "Nyt hackerangreb rammer Føtex og Bilka: Både kunder og medarbejderes oplysninger lækket",
-        "PM says he is awaiting Central Bank report following suspected cyberattack on Belize Bank"
-      ]
-    },
-    "image_credit": null,
-    "continuation_of_id": null,
-    "summary_3lines_en": null,
-    "investment_idea_en": null,
-    "noindex": false,
-    "updated_at": "2026-12-24 10:17"
-  },
-  {
     "id": 347233,
     "title_en": "미국 강타한 크리스마스 폭풍…항공편 7천여편 결항·지연에 비상사태 선포",
     "title_ko": "미국 강타한 크리스마스 폭풍…항공편 7천여편 결항·지연에 비상사태 선포",
@@ -3232,355 +3122,5 @@
     "summary_3lines_en": "",
     "investment_idea_en": "",
     "noindex": false
-  },
-  {
-    "id": 346988,
-    "title_en": "서울, 오가는 구름 속 전국 한파…제주 비 소식",
-    "title_ko": "서울, 오가는 구름 속 전국 한파…제주 비 소식",
-    "summary_ko": "24일 한국의 날씨는 전국이 가끔 구름많다가 밤부터 흐려질 것으로 예상되는 가운데, 제주도에는 비가 내릴 것으로 보인다. 기상청에 따르면 전국 최저기온은 1°C, 최고기온은 13°C를 기록할 것으로 예상된다.\n\n서울은 오전 흐림, 오후 맑음 날씨를 보일 것으로 보이며, 최저기온 1°C, 최고기온 5°C를 나타낼 것으로 전망된다. 서울의 오전과 오후 강수확률은 모두 30%, 최대풍속은 6km/h로 예상된다.\n\n다른 지역의 상세한 예보를 보면, 부산은 오전과 오후 모두 맑을 것으로 보이며 최저 3°C, 최고 12°C, 오전 강수확률 0",
-    "url": "internal://weather_한국_today20261224",
-    "source": "NewsFinal",
-    "category": "날씨",
-    "subcategory": "weather_한국_today20261224",
-    "region": "global",
-    "country": "한국",
-    "country_flag": "",
-    "score": 1,
-    "created_at": "2026-12-24 05:24",
-    "countries": [
-      "한국"
-    ],
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/weather_20261224_pid7523474_south_korea.jpg",
-    "view_count": 0,
-    "first_published_at": "2026-12-24T05:24:00",
-    "update_log": [
-      {
-        "timestamp": "2026-12-24 05:24",
-        "note": "최초 게시"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": null,
-    "image_credit": null,
-    "continuation_of_id": null,
-    "summary_3lines_en": null,
-    "investment_idea_en": null,
-    "noindex": true
-  },
-  {
-    "id": 346987,
-    "title_en": "[기업 분석] 우주항공 제조 및 우주 운송 서비스 기업 스페이스엑스, 12월 23일 스타십 비행 16 성공으로 주가 5.6% 상승",
-    "title_ko": "[기업 분석] 우주항공 제조 및 우주 운송 서비스 기업 스페이스엑스, 12월 23일 스타십 비행 16 성공으로 주가 5.6% 상승",
-    "summary_ko": "[사업]\n- 스페이스엑스는 항공우주 제조업체이자 우주 운송, 통신, 인프라, 인공지능(AI) 서비스 제공업체인 미국 기업이다.\n- 스페이스엑스는 텍사스주 스타베이스에 본사를 두고 있다.\n\n[주가 움직임]\n- 12월 23일 오전 거래에서 스페이스엑스 주가는 5.6% 올랐다.\n- 월스트리트 애널리스트들이 운영 리스크를 줄이고 비용 감소를 시사하는 주요 이정표를 달성했다고 평가하면서 주가가 올랐다.\n\n[최근 실적]\n- 스페이스엑스는 스타십 비행 16(Starship Flight 16) 임무에서 처음으로 스타십 부스터와 상단 단을 모두 회",
-    "url": "internal://company_analysis_20261224_spacex",
-    "source": "NewsFinal",
-    "category": "산업·기업",
-    "subcategory": "company_analysis_20261224_spacex",
-    "region": "global",
-    "country": "",
-    "country_flag": "",
-    "score": 200,
-    "created_at": "2026-12-24 05:17",
-    "countries": null,
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/company_analysis_20261224_spacex_pid67643.jpg",
-    "view_count": 0,
-    "first_published_at": null,
-    "update_log": [
-      {
-        "timestamp": "2026-12-24 05:17",
-        "note": "최초 게시"
-      },
-      {
-        "timestamp": "2026-12-24 09:16",
-        "note": "내용 업데이트"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": {
-      "company": "SpaceX",
-      "src_ids": [
-        5090795
-      ]
-    },
-    "image_credit": "이미지 출처: Pixabay (기사 내용과 직접 관련 없는 예시 이미지)",
-    "continuation_of_id": null,
-    "summary_3lines_en": null,
-    "investment_idea_en": null,
-    "noindex": false
-  },
-  {
-    "id": 346985,
-    "title_en": "Casablanca",
-    "title_ko": "[오늘의 영화] 시대의 비극을 넘어서는 낭만과 결단, 마이클 커티즈의 〈카사블랑카〉",
-    "summary_ko": "아카데미 시상식에서 작품상과 감독상, 각색상을 석권한 영화 〈카사블랑카〉(Casablanca)는 할리우드 고전 영화사에서 가장 뛰어난 작품 중 하나로 꼽힌다. 제2차 세계대전이라는 비극적 시대 상황 속에서 펼쳐지는 낭만과 개인의 결단을 밀도 있게 그려낸 점에서 지금도 감상할 가치가 충분하다.\n\n이 영화는 1942년에 머리 버넷(Murray Burnett)과 조앤 앨리슨(Joan Alison)의 미공연 희곡 〈모두가 릭의 카페로 온다〉를 원작으로 제작되었다. 실제 모로코 카사블랑카가 아닌 캘리포니아주 버뱅크(Burbank)의 스튜디오",
-    "url": "internal://movie_Q132689",
-    "source": "NewsFinal",
-    "category": "문화·예술",
-    "subcategory": "오늘의영화",
-    "region": "global",
-    "country": "미국",
-    "country_flag": "🇺🇸",
-    "score": 1,
-    "created_at": "2026-12-24 05:13",
-    "countries": [
-      "미국"
-    ],
-    "is_published": true,
-    "image_url": "",
-    "view_count": 2,
-    "first_published_at": "2026-12-24T05:13:00",
-    "update_log": [
-      {
-        "timestamp": "2026-12-24 05:13",
-        "note": "최초 게시"
-      },
-      {
-        "timestamp": "2026-12-24 09:16",
-        "note": "내용 업데이트"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": {
-      "enwiki": "Casablanca (film)",
-      "kowiki": "카사블랑카 (영화)",
-      "wikidata": "Q132689"
-    },
-    "image_credit": "",
-    "continuation_of_id": null,
-    "summary_3lines_en": null,
-    "investment_idea_en": null,
-    "noindex": false
-  },
-  {
-    "id": 346983,
-    "title_en": "[오늘의 신기술] 스페이스X 스타십 전 단계 회수 성공 및 주요 신기술 동향",
-    "title_ko": "[오늘의 신기술] 스페이스X 스타십 전 단계 회수 성공 및 주요 신기술 동향",
-    "summary_ko": "[스페이스X, 스타십 로켓 최초로 전 단계 회수 성공]\n- 스페이스X는 16번째 스타십 테스트 비행에서 슈퍼 헤비 부스터와 스타십 상단 우주선을 모두 회수하는 데 성공했다.\n- 스타십 우주선은 22일(화) 22.5시간 동안 지구를 여러 차례 선회한 뒤 발사대의 기계식 로봇 팔에 붙잡혔다.\n- 스타십은 비행 중 24개의 스타링크 위성을 궤도에 배치했다.\n- 슈퍼 헤비 부스터는 21일(월) 발사 직후 발사대로 돌아와 기계식 팔에 의해 포획됐다.\n- 이번 비행은 궤도 로켓 시스템 전체를 완전히 회수완료한 역사상 최초의 사례이다.\n\n[국제",
-    "url": "internal://newtech_digest_20261224",
-    "source": "NewsFinal",
-    "category": "IT·과학",
-    "subcategory": "newtech_digest_20261224",
-    "region": "global",
-    "country": "",
-    "country_flag": "",
-    "score": 25,
-    "created_at": "2026-12-24 05:11",
-    "countries": null,
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/newtech_digest_20261224_pid67649.jpg",
-    "view_count": 0,
-    "first_published_at": null,
-    "update_log": [
-      {
-        "timestamp": "2026-12-24 05:11",
-        "note": "최초 게시"
-      },
-      {
-        "timestamp": "2026-12-24 09:16",
-        "note": "내용 업데이트"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": {
-      "sources": [
-        {
-          "urls": [
-            "https://www.cryptopolitan.com/spacex-recovers-starship-rocket-first-time/",
-            "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
-            "https://techcentral.co.za/starship-lands-first-full-recovery-orbital-rocket/289833/",
-            "https://www.nur.kz/world/2471484-spacex-vpervye-v-istorii-vernula-na-zemlyu-vsyu-raketu-starship/",
-            "https://thenextweb.com/news/starship-double-catch-flight-16-full-recovery"
-          ],
-          "heading": "스페이스X, 스타십 로켓 최초로 전 단계 회수 성공"
-        },
-        {
-          "urls": [
-            "https://www.kleinezeitung.at/artikel/41576039/tesla-waymo-and-co-wollen-robotaxis-in-mehreren-staedten-ausrollen",
-            "https://thenextweb.com/news/waymo-7000-robotaxis-15-us-cities-2026-review",
-            "https://www.infobae.com/estados-unidos/2026/12/23/california-propone-una-multa-de-usd-25-millones-a-waymo-por-transportar-menores-en-sus-robotaxis/",
-            "https://www.tagesspiegel.de/wirtschaft/reuters-gesprache-mit-tesla-uber-und-waymo-hamburg-will-offenbar-100-selbstfahrende-robotaxis-zulassen-16447555.html",
-            "https://www.latimes.com/business/story/2026-12-22/tesla-applies-for-permit-to-test-its-autonomous-vehicles-in-california"
-          ],
-          "heading": "웨이모와 테슬라, 무인 로보택시 서비스 도시 및 운행 규모 확대"
-        },
-        {
-          "urls": [
-            "https://thenextweb.com/news/christmas-eve-spacewalk-space-station-cooling-loop-repair"
-          ],
-          "heading": "국제우주정거장 냉각 시스템 이상으로 우주비행사 우주보행 예정"
-        },
-        {
-          "urls": [
-            "https://interestingengineering.com/ai-robotics/humanoid-robot-alpha-wheeled-2027",
-            "https://interestingengineering.com/ai-robotics/knr-systems-super-humanoid-industrial-robot"
-          ],
-          "heading": "휴머노이드, 알파 로봇 태스크 수행 건수 공개 및 신규 모델 예고"
-        },
-        {
-          "urls": [
-            "https://interestingengineering.com/energy/us-researchers-boost-green-hydrogen"
-          ],
-          "heading": "MIT 연구진, 친환경 수소 생산 효율 개선 및 장비 손상 저감 AI 기술 개발"
-        }
-      ],
-      "used_titles": [
-        "Starship's triumph in Texas this week is a victory for NASA, too",
-        "SpaceX catches Starship, completing first-ever full rocket recovery",
-        "SpaceX впервые в истории вернула на Землю всю ракету Starship",
-        "SpaceX catches both Starship stages on one flight for the first time",
-        "SpaceX shënon histori në eksplorimin hapësinor/ Starship rikthehet në Tokë dhe kapet nga krahët robotikë të kullës",
-        "LISATUD VIDEO ⟩ SpaceX tegigi ajalugu: kosmosest naasnud Starship püüti kinni hiiglaslike robotkätega",
-        "SpaceX pirmo reizi atgūst visus raķetes Starship posmus",
-        "Új mérföldkő: először sikerült a SpaceX-nek befognia a Starship mindkét fokozatát egyetlen tesztrepülés során - Telex",
-        "SpaceX scores its first double catch of Starship in Elon Musk's drive for full rocket reusability",
-        "SpaceX franchit une étape majeure en réussissant à rattraper le deuxième étage de sa mégafusée Starship",
-        "SpaceX recovers its entire Starship launch vehicle for the first time",
-        "SpaceX se poprvé při návratu podařilo zachytit obě části systému Starship - Seznam Zprávy",
-        "SpaceX впервые вернула обе ступени Starship на стартовую площадку",
-        "SpaceX recovers entire Starship rocket after first of its kind test flight launch in Texas",
-        "In beeld: SpaceX vangt Starship-raket op",
-        "SpaceX vangt voor het eerst beide delen van Starship op: 'Absolute perfectie'",
-        "SpaceX achieves first full recovery of an orbital launch vehicle with Starship Flight 16",
-        "Raumfahrt: Bei Starship-Test: Erstmals beide Raketenstufen aufgefangen",
-        "SpaceX réussit une première mondiale : la récupération totale de Starship",
-        "Stock Market Today, Dec. 22: SpaceX Falls as Tech Stocks Sell Off Amid Starship's Historic Return",
-        "Une première historique: SpaceX réussit une avancée majeure en récupérant deux étages de sa megafusée Starship",
-        "SpaceX successfully lands Starship upper stage in major step towards fully reusable rockets",
-        "Svatý raketový grál. SpaceX poprvé při návratu chytil obě části systému Starship - iDNES.cz",
-        "SpaceX's Starship lands in Texas",
-        "SpaceX: Πρώτη επιτυχημένη ανάκτηση και των δύο βαθμίδων του Starship - Ορόσημο για τις διαστημικές αποστολές",
-        "K 16. letu odstartovala loď Starship firmy SpaceX, nosič už se podařilo zachytit - Seznam Zprávy",
-        "SpaceX réussit un doublé historique en récupérant le deuxième étage de sa mégafusée Starship",
-        "SpaceX lands Starship upper stage and booster in major advance",
-        "SpaceX franchit une étape majeure en rattrapant le 2e étage de sa fusée Starship",
-        "SpaceX makes rocket history with first-ever 'double catch' of Starship and booster",
-        "Double catch! SpaceX makes history as both Starship stages return to the launch tower",
-        "Greifarme fangen Raketenstufen: SpaceX gelingt beim 16. Starship-Testflug Meilenstein",
-        "SpaceX réussit à récupérer les deux étages de sa mégafusée Starship, une étape majeure vers des fusées entièrement réutilisables",
-        "SpaceX Starship Achieves 'Holy Grail of Rocketry' With a 'Double Catch'",
-        "SpaceX впервые вернула обе ступени Starship на стартовую площадку. Видео",
-        "Supera el megacohete Starship de SpaceX con éxito la primera fase de su decimosexto vuelo de prueba",
-        "SpaceX recovers full Starship rocket for first time",
-        "Watch: SpaceX catches both Starship rocket stages for first time",
-        "SpaceX réalise un exploit historique en rattrapant pour la première fois le deuxième étage de sa fusée Starship",
-        "SpaceX successfully recovers Starship rocket's two stages for first time",
-        "SpaceX réalise une prouesse scientifique en parvenant à rattraper le deuxième étage de sa mégafusée Starship",
-        "Η SpaceX γράφει ιστορία με το Starship: Ανακτήθηκαν για πρώτη φορά και τα δύο τμήματα του πυραύλου στην ίδια αποστολή",
-        "Ιστορικό βήμα για τη SpaceX: Προσγειώθηκε με επιτυχία και το ανώτερο στάδιο του Starship",
-        "SpaceX se poprvé při návratu podařilo zachytit obě části systému Starship",
-        "SpaceX dosiahla ďalší míľnik. Kozmickú loď Starship úspešne zachytili ramená štartovacej veže",
-        "SpaceX completes historic double catch of Starship upper stage and booster",
-        "SpaceX's Starship lands, orbital rocket fully recovered",
-        "Erfolg für Elon Musk - SpaceX fängt erstmals beide Starship-Raketenstufen wieder auf",
-        "SpaceX makes history with 'double-catch' of Starship rocket",
-        "Starship, da Space X, pousa no Texas em 1ª recuperação completa de um foguete orbital",
-        "Raumfahrt: Erstmals beide Raketenstufen bei Starship-Test aufgefangen",
-        "SpaceX recupera la segunda etapa de su megacohete Starship; lo consigue por primera vez",
-        "🔴 SpaceX réussit une récupération intégrale de sa fusée Starship, une première historique",
-        "SpaceX:n Starship-alus teki avaruushistoriaa",
-        "SpaceX fängt erstmals beide Stufen von „Starship\"-Rakete ein",
-        "SpaceX réalise un exploit historique avec sa mégafusée Starship (VIDÉO)",
-        "🔴 SpaceX completes historic Starship double-catch in major breakthrough",
-        "Elon Musk's SpaceX makes history, catches both Starship and Super Heavy rocket",
-        "Elo am Livestream: SpaceX wëll fir d'éischte Kéier béid Deeler vu Starship-Rakéit opfänken",
-        "SpaceX recovers Starship's booster and spacecraft for the first time in test flight",
-        "SpaceX achieves historic milestone in bid for fully reusable rockets",
-        "Astronauts plan a Christmas Eve spacewalk to fix space station cooling",
-        "NASA schedules emergency spacewalks for space station due to thermal issue",
-        "International Space Station faces unexpected trouble in critical system",
-        "Pierwszy taki lot w historii. SpaceX odzyskał Starshipa i rakietę",
-        "Spektakularny chwyt w ramiona. Starship wrócił, to był pierwszy w historii taki lot",
-        "SpaceX prvi put nakon leta uhvatio oba dijela Starshipa: Vraćeni i letjelica i raketni potisnik",
-        "Voor het eerst keren twee delen van Starship-raket succesvol terug op basis",
-        "Primeur in ruimtevaart: SpaceX vangt bovenste én onderste trap Starshipraket op na vlucht in ruimte",
-        "Шестнадцатый полет Starship: первое возвращение всех ступеней ракеты в истории пока идет по плану - Naked Science",
-        "Uhvaćene obje faze rakete Starship, otvara se put ka jeftinijim letovima u svemir",
-        "US researchers could boost green hydrogen production, slash material loss by 60%",
-        "Történelmi siker: elkapták a Starship másik rakétáját is - videó",
-        "Starship Caught",
-        "Корабль Starship совершил посадку на стартовой площадке с помощью манипуляторлв"
-      ]
-    },
-    "image_credit": null,
-    "continuation_of_id": null,
-    "summary_3lines_en": null,
-    "investment_idea_en": null,
-    "noindex": false
-  },
-  {
-    "id": 346984,
-    "title_en": "[국내유가] 휘발유 리터당 1808원…전국 유가 전종목 하락세",
-    "title_ko": "[국내유가] 휘발유 리터당 1808원…전국 유가 전종목 하락세",
-    "summary_ko": "한국석유공사 오피넷이 24일 공개한 자료에 따르면 국내 주유소 휘발유 평균 판매가격은 리터당 1808원으로 집계됐다. 오피넷에 따르면 이번에 공개된 전국 평균가는 전일 판매가격을 집계한 결과로, 휘발유는 리터당 1808.31원을 기록해 전일 대비 0.45원 하락했다.\n\n경유와 LPG 부탄을 비롯한 다른 주요 유종의 가격도 동반 하락세를 나타냈다. 경유는 리터당 1800.12원으로 전일보다 0.87원 내려갔으며, LPG 부탄은 리터당 1178.00원으로 전일 대비 0.08원 하락했다. 모든 유종의 가격이 전일 대비 소폭 낮아진 흐름을",
-    "url": "internal://opinet_price_2026-12-24",
-    "source": "NewsFinal",
-    "category": "경제",
-    "subcategory": "국내유가",
-    "region": "global",
-    "country": "한국",
-    "country_flag": "🇰🇷",
-    "score": 1,
-    "created_at": "2026-12-24 05:11",
-    "countries": [
-      "한국"
-    ],
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/opinet_2026_12_24_pid2157211.jpg",
-    "view_count": 0,
-    "first_published_at": "2026-12-24T05:11:00",
-    "update_log": [
-      {
-        "timestamp": "2026-12-24 05:11",
-        "note": "최초 게시"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": {
-      "date": "2026-12-24",
-      "prices": {
-        "B027": {
-          "diff": -0.45,
-          "name": "휘발유",
-          "price": 1808.31
-        },
-        "B034": {
-          "diff": -0.86,
-          "name": "고급휘발유",
-          "price": 2232.56
-        },
-        "C004": {
-          "diff": -0.54,
-          "name": "실내등유",
-          "price": 1539.81
-        },
-        "D047": {
-          "diff": -0.87,
-          "name": "경유",
-          "price": 1800.12
-        },
-        "K015": {
-          "diff": -0.08,
-          "name": "LPG(부탄)",
-          "price": 1178.0
-        }
-      }
-    },
-    "image_credit": null,
-    "continuation_of_id": null,
-    "summary_3lines_en": null,
-    "investment_idea_en": null,
-    "noindex": true
   }
 ]
