@@ -43,3 +43,11 @@ _t="회외 외부가 피해, 첨단 소 소재, 이전 투에 이어, 이번 행
 for _rx,_ko in _a._NAME_FIXES: _t=_rx.sub(_ko,_t)
 assert _t=="회사 외부가 피해, 첨단 소재, 이전 투자에 이어, 이번 행사에서는",_t
 print("ok7")
+# 2026-12-24 346986 건라(Gundla→Gunra)·덴마크어 잔존 문장
+_t="건라(Gundla)가 공격"
+for _rx,_ko in _a._NAME_FIXES: _t=_rx.sub(_ko,_t)
+assert _t=="건라(Gunra)가 공격",_t
+_b="회사는 차단했다. 경영진은 시스템의 uretmæssige adgang을 즉각 차단하고 berørte medarbejdere에게 당부했다. Płock 공장이 멈췄다."
+_o=_a.strip_untranslated_sentences(_b)
+assert "uretmæssige" not in _o and "Płock 공장이 멈췄다." in _o and "회사는 차단했다." in _o,_o
+print("ok8")
