@@ -34,3 +34,10 @@ assert "[없는회사]" not in body and len(log) == 2, (body, log)  # 어느 원
 b2, t2, l2 = d.verify_source_tags("[X 투자]\n- 5억 달러, 250억 달러.", {"[X 투자]": [1]}, {}, cands)
 assert t2["[X 투자]"] == [2], (t2, l2)
 print("ok tags")
+
+# 한국어 원문을 인용한 소제목은 영문 이름 대조로 지우지 않는다(2026-12-23 한국신용카드결제·2026-12-22 한화솔루션 등 삭제 사고)
+kc = [{"title_en": "한국신용카드결제 정산 시스템 침해... 결제 관련 정보 등 유출", "full_text": "카드번호 유출", "url": "k1"}]
+b3, t3, l3 = d.verify_source_tags("[한국신용카드결제 해킹]\n- 카드번호가 유출됐다.", {"[한국신용카드결제 해킹]": [1]},
+                                  {"[한국신용카드결제 해킹]": "Korea Credit Card Settlement"}, kc)
+assert "[한국신용카드결제 해킹]" in b3 and not l3, (b3, l3)
+print("ok ko-source name")
