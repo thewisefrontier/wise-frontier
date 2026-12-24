@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 20:23",
+  "updated_at": "2026-12-24 20:59",
   "indices": [
     {
       "name": "S&P 500",
@@ -46,9 +46,9 @@
     {
       "name": "EGX30 (이집트)",
       "symbol": "^CASE30",
-      "price": 50762.1,
-      "change_pct": -0.09,
-      "up": false
+      "price": 50831.5,
+      "change_pct": 0.05,
+      "up": true
     },
     {
       "name": "SET (태국)",
@@ -74,7 +74,7 @@
     {
       "name": "USD/NGN",
       "symbol": "USDNGN=X",
-      "price": 1397.72,
+      "price": 1397.69,
       "change_pct": 0.1,
       "up": true
     },
@@ -88,8 +88,8 @@
     {
       "name": "USD/ZAR",
       "symbol": "USDZAR=X",
-      "price": 17.76,
-      "change_pct": -0.19,
+      "price": 17.77,
+      "change_pct": -0.14,
       "up": false
     }
   ],
@@ -144,9 +144,9 @@
       {
         "name": "EGX30 (이집트)",
         "symbol": "^CASE30",
-        "price": 50762.1,
-        "change_pct": -0.09,
-        "up": false
+        "price": 50831.5,
+        "change_pct": 0.05,
+        "up": true
       },
       {
         "name": "SET (태국)",
@@ -174,7 +174,7 @@
       {
         "name": "USD/NGN",
         "symbol": "USDNGN=X",
-        "price": 1397.72,
+        "price": 1397.69,
         "change_pct": 0.1,
         "up": true
       },
@@ -188,8 +188,8 @@
       {
         "name": "USD/ZAR",
         "symbol": "USDZAR=X",
-        "price": 17.76,
-        "change_pct": -0.19,
+        "price": 17.77,
+        "change_pct": -0.14,
         "up": false
       }
     ]
