@@ -118,10 +118,13 @@ def cleanup_stale_unpublished_articles():
     대체). 사용자 지시: 미발행은 3일치만 두고 나머지는 삭제. 적체(2026-10-01 실측 4,117건)는 한 번에
     지우지 않고 하루 UNPUBLISHED_DELETE_DAILY_CAP건까지만 지운다(사용자 요청: "천천히", "한달치 기준").
     대상 조건: is_published=false AND source != DomesticKR-Synth(다국어 내부검증용) AND created_at < now-KEEP_DAYS.
-    발행 기사(is_published=true)는 어떤 경우에도 대상이 아니다."""
+    발행 기사(is_published=true)는 어떤 경우에도 대상이 아니다.
+    2026-12-25 사용자 지시("한번 올라간 뉴스는 특별한 이유 없이 지우면 안 된다"): 나중에 미발행으로 바뀌었어도
+    first_published_at이 있는 행은 지우지 않는다. 그 전에 지워진 사본(article_revisions)도 남긴다."""
     days = int(os.getenv("UNPUBLISHED_KEEP_DAYS", "3"))
     cutoff = (now_kst() - timedelta(days=days)).strftime("%Y-%m-%d %H:%M")
-    filters = {"is_published": "eq.false", "source": "neq.DomesticKR-Synth", "created_at": f"lt.{cutoff}"}
+    filters = {"is_published": "eq.false", "first_published_at": "is.null",
+               "source": "neq.DomesticKR-Synth", "created_at": f"lt.{cutoff}"}
 
     deleted = _batched(
         filters,
@@ -142,7 +145,7 @@ def cleanup_stale_unpublished_articles():
     # 삭제 이력(op=DELETE) 중 보관 기간이 지난 것 — 복구 기회는 REVISION_KEEP_DAYS일이면 충분하고, 안 지우면 용량이 그대로다.
     rev_cutoff = (now_kst() - timedelta(days=REVISION_KEEP_DAYS)).strftime("%Y-%m-%d %H:%M:%S+09:00")
     purged = _batched(
-        {"op": "eq.DELETE", "changed_at": f"lt.{rev_cutoff}"},
+        {"op": "eq.DELETE", "changed_at": f"lt.{rev_cutoff}", "old_values->>first_published_at": "is.null"},
         lambda url, ids: requests.delete(url, headers=_headers(), params={"id": ids}, timeout=60),
         table="article_revisions",
     )
