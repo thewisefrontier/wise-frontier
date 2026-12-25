@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 16:37",
+  "updated_at": "2026-12-25 17:15",
   "indices": [
     {
       "name": "S&P 500",
@@ -18,7 +18,7 @@
     {
       "name": "다우존스",
       "symbol": "^DJI",
-      "price": 50539.15,
+      "price": 50539.1,
       "change_pct": 1.52,
       "up": true
     },
@@ -53,9 +53,9 @@
     {
       "name": "SET (태국)",
       "symbol": "^SET.BK",
-      "price": 1464.86,
-      "change_pct": 0.03,
-      "up": true
+      "price": 1463.26,
+      "change_pct": -0.08,
+      "up": false
     },
     {
       "name": "IDX (인도네시아)",
@@ -112,7 +112,7 @@
       {
         "name": "다우존스",
         "symbol": "^DJI",
-        "price": 50539.15,
+        "price": 50539.1,
         "change_pct": 1.52,
         "up": true
       }
@@ -151,9 +151,9 @@
       {
         "name": "SET (태국)",
         "symbol": "^SET.BK",
-        "price": 1464.86,
-        "change_pct": 0.03,
-        "up": true
+        "price": 1463.26,
+        "change_pct": -0.08,
+        "up": false
       },
       {
         "name": "IDX (인도네시아)",
