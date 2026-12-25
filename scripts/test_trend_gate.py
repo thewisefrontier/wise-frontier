@@ -91,6 +91,34 @@ def test_other_source_untouched():
     assert gate(payload(source="Reuters", body=SHORT))["is_published"] is True
 
 
+def test_supersede_only_when_new_article_is_indexable():
+    """보류(미발행)·noindex로 저장된 새 기사는 이전 기사를 검색에서 내리지 않는다(2026-12-25: 85개 주제가 사라졌던 버그)."""
+    names = ("sb_url", "sb_headers", "_warn_bare_us_presidential", "_tag_crypto", "_gate_thin_trend",
+             "_supersede_older_trends", "_mark_enriched_held_trends", "_mirror_final_article")
+    saved = {n: getattr(store, n) for n in names}
+    saved_post = store.requests.post
+    called = []
+    try:
+        for n in names:
+            setattr(store, n, lambda *a, **k: {})
+        store._supersede_older_trends = lambda payload, new_id: called.append(new_id)
+        for row, expected in (({"is_published": False, "noindex": False}, []),
+                              ({"is_published": True, "noindex": True}, []),
+                              ({"is_published": True, "noindex": False}, [10])):
+            class Res:
+                status_code = 201
+                def json(self, row=row):
+                    return [{"id": 10, **row}]
+            store.requests.post = lambda *a, **k: Res()
+            called.clear()
+            store.insert_final_article({"summary_ko": "", "created_at": "2026-12-25 10:00"})
+            assert called == expected, (row, called)
+    finally:
+        store.requests.post = saved_post
+        for n, f in saved.items():
+            setattr(store, n, f)
+
+
 if __name__ == "__main__":
     tests = [v for k, v in sorted(globals().items()) if k.startswith("test_")]
     for t in tests:
