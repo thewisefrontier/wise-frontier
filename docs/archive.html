@@ -374,7 +374,7 @@ function cleanBody(text) {
     const category = document.getElementById('category').value;
 
     const params = new URLSearchParams();
-    params.set('select', '*');
+    params.set('select', 'id,title_ko,title_en,summary_ko,category,region,country,countries,created_at');
     params.set('source', 'eq.NewsFinal');
     params.set('is_published', 'eq.true');
     params.set('order', 'created_at.desc');

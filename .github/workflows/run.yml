@@ -583,7 +583,8 @@ jobs:
           SUPABASE_DB_PASSWORD: ${{ secrets.SUPABASE_DB_PASSWORD }}
 
       - name: 다국어 채널 데이터 내보내기 (2026-09-08 신설)
-        if: steps.guard.outputs.skip != 'true'
+        # 다국어 채널 중단 중이고 이 JSON 을 읽는 화면이 없어 끔. 채널 재개 때 조건을 되돌린다
+        if: false
         continue-on-error: true
         run: python scripts/export_global.py
         env:
