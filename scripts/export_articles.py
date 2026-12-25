@@ -83,6 +83,8 @@ EXPORT_EXCLUDE_FIELDS = (
     # 너무 많이 쓰이면 모바일로 들어오는 사람이 없어져").
     "investment_idea",
     "summary_3lines",
+    # 공개 JSON 을 읽는 화면 중 이 필드를 쓰는 곳이 없다(admin 은 DB 를 직접 조회)
+    "source_data",
 )
 
 # 목록용 카드 미리보기(120~180자)와 로컬 인스턴트 검색에 쓸 길이. 500자에서
@@ -177,7 +179,7 @@ def _fetch_all(select, base_params, timeout=30):
     return rows
 
 
-EXPORT_FORMAT = 2   # 2: updated_at(마지막 내용 업데이트 시각) 추가
+EXPORT_FORMAT = 3   # 3: source_data 제외 (2: updated_at 추가)
 
 
 def _watermark_of(rows):
@@ -258,7 +260,7 @@ def export_articles(limit=9999):
     final = all_articles
 
     with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
-        json.dump(final[:limit], f, ensure_ascii=False, indent=2)
+        json.dump(final[:limit], f, ensure_ascii=False, indent=0)
 
     if light_rows is not None:
         with open(WATERMARK_FILE, "w", encoding="utf-8") as f:
@@ -270,7 +272,7 @@ def export_articles(limit=9999):
                      - timedelta(hours=LATEST_WINDOW_HOURS)).strftime("%Y-%m-%d %H:%M")
     latest = [a for a in final if (a.get("created_at") or "") >= latest_since]
     with open(LATEST_OUTPUT_FILE, "w", encoding="utf-8") as f:
-        json.dump(latest, f, ensure_ascii=False, indent=2)
+        json.dump(latest, f, ensure_ascii=False, indent=0)
     print(f"[EXPORT] {len(latest)}개 기사(최근 {LATEST_WINDOW_HOURS}시간) → {LATEST_OUTPUT_FILE}")
 
     return final[:limit]
