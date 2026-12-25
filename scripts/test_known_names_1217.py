@@ -56,3 +56,8 @@ _t="페트리코가 투자, 페트리코르는 유지, 폴 헌레이드"
 for _rx,_ko in _a._NAME_FIXES: _t=_rx.sub(_ko,_t)
 assert _t=="페트리코르가 투자, 페트리코르는 유지, 폴 헨리드",_t
 print("ok9")
+# 2026-12-25 347452 Allan Ramsay 알랭->앨런
+_t="알랭 램지의 제자"
+for _rx,_ko in _a._NAME_FIXES: _t=_rx.sub(_ko,_t)
+assert _t=="앨런 램지의 제자",_t
+print("ok10")
