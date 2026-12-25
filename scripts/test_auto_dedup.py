@@ -55,6 +55,13 @@ assert d._parse_merge_output("```json\n" + j + "\n```", "옛 제목")[:2] == wan
 assert d._parse_merge_output("제목: 라벨 제목\n본문: 라벨 본문\n업데이트요약: 요약", "옛 제목") == ("라벨 제목", "라벨 본문", "요약")
 assert d._parse_merge_output('{"title": "x", "body": "깨진', "옛 제목")[1] == ""   # 복구 불가 JSON → 빈 본문 → 통합 실패 처리
 
+# 70% 이상 자동 통합: 앞 쌍에서 내린 기사(2)·이미 미발행인 기사(5)와는 합치지 않는다
+calls.update({"merge": [], "reviewed": [], "unpub": []}); results.clear()
+d.fetch_duplicate_pairs = lambda **k: [pair(1, 2, .8), pair(2, 3, .8), pair(4, 5, .8), pair(5, 6, .8)]
+d.fetch_categories = lambda ids: {i: ("정치·외교", "cluster_x", i != 5) for i in ids}
+d.run()
+assert [m[:2] for m in calls["merge"]] == [(1, 2)], calls
+
 print("ok")
 
 
