@@ -167,3 +167,8 @@ assert d.fix_known_names("eVTOL protótipo 양력") == "eVTOL 프로토타입 �
 assert d.fix_known_names("1시 36분 기준 8.6% 내린 7.90% 하락을 기록하며 이틀") == "1시 36분 기준 8.6% 하락하며 이틀"
 assert d.fix_known_names("3월 1년부터 전면 적용") == "3월 1일부터 전면 적용" and d.fix_known_names("2026년 3월 1일부터") == "2026년 3월 1일부터"
 print("known names 1223 ok")
+
+# 12/26 348085: 삼성소리샘복지관 소제목 아래 현대카드 본문 → 블록 삭제, 정상 블록은 유지
+_o, _d = d.drop_mismatched_sections("[삼성소리샘복지관 랜섬웨어]\n- 현대카드는 해킹을 신고했다.\n[코인베이스 자금 탈취]\n- 코인베이스는 8000만 달러를 도난당했다.")
+assert _d == ["[삼성소리샘복지관 랜섬웨어]"] and "코인베이스는" in _o and "현대카드" not in _o, (_o, _d)
+print("mismatch gate ok")
