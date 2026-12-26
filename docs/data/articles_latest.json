@@ -1,9 +1,53 @@
 [
   {
+    "id": 348523,
+    "title_en": "중남미, 주말 아르헨티나·콜롬비아 등 곳곳 비 소식",
+    "title_ko": "중남미, 주말 아르헨티나·콜롬비아 등 곳곳 비 소식",
+    "summary_ko": "26일(현지시간) 중남미 주요국의 이번 주말 날씨는 국가별로 뚜렷한 기상 차이를 보일 것으로 전망된다. 이번 주말 중남미 지역의 기온은 최저 9°C에서 최고 34°C의 분포를 나타낼 것으로 예상되며, 아르헨티나, 콜롬비아, 페루, 쿠바, 도미니카공화국 등 일부 국가에는 비 소식이 예보되어 있다.\n\n수도별 주말 예보를 보면 브라질은 토요일에 흐리고 최고 32°C·최저 21°C, 강수 확률 25%를 기록할 것으로 보이며 일요일에는 대체로 맑고 최고 34°C·최저 21°C, 강수 확률 16%를 보일 것으로 예상된다. 멕시코는 토요일과 일",
+    "url": "internal://weather_group_중남미_weekend20261226",
+    "source": "NewsFinal",
+    "category": "날씨",
+    "subcategory": "weather_group_중남미_weekend20261226",
+    "region": "latin_america",
+    "country": "중남미",
+    "country_flag": "",
+    "score": 1,
+    "created_at": "2026-12-26 17:07",
+    "countries": [
+      "브라질",
+      "멕시코",
+      "아르헨티나",
+      "칠레",
+      "콜롬비아",
+      "페루",
+      "쿠바",
+      "도미니카공화국"
+    ],
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/weather_20261226_pid3145354_brazil.jpg",
+    "view_count": 0,
+    "first_published_at": "2026-12-26T17:07:00",
+    "update_log": [
+      {
+        "timestamp": "2026-12-26 17:07",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": null,
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": true
+  },
+  {
     "id": 348232,
     "title_en": "우크라이나 크리스마스 휴전 종료…수도 키이우서 폭발음 감지",
-    "title_ko": "우크라이나 크리스마스 휴전 종료 직후…키이우 미사일 공습으로 전력·수도 중단",
-    "summary_ko": "미국의 중재로 성사되어 48시간 동안 이어졌던 러시아와 우크라이나 간의 크리스마스 휴전이 25일 저녁 공식 종료된 가운데, 26일 우크라이나 수도 키이우를 비롯한 주요 도시가 미사일과 드론 공습을 받았다.\n\n이번 임시 휴전은 그리니치 평균시 기준 23일 오후 9분 1초에 시작되어 25일 저녁 같은 시각까지 이어졌으며, 전쟁 발발 이후 거의 5년 만에 진행된 조치였다. 미국 유럽 사령부(EUCOM)는 양측이 휴전 기간 동안 장거리 미사일과 드론 공격을 자제하며 상당한 자제력을 보였다고 평가했다. 그러나 최전선을 중심으로는 공방이 이어",
+    "title_ko": "러-우 크리스마스 휴전 종료…수도 키이우 등 공습 재개",
+    "summary_ko": "미국의 중재로 성사되어 48시간 동안 이어졌던 러시아와 우크라이나 간의 크리스마스 휴전이 25일 저녁 공식 종료된 가운데, 26일 우크라이나 수도 키이우를 비롯한 주요 도시가 미사일과 드론 공습을 받았다. 이번 임시 휴전은 그리니치 평균시(GMT) 기준 23일 오후 9분 1초에 시작되어 25일 저녁 같은 시각까지 이어졌으며, 전쟁 발발 이후 거의 5년 만에 진행된 조치였다.\n\n미국 유럽 사령부(EUCOM)는 양측이 휴전 기간 동안 장거리 미사일과 드론 공격을 자제하며 상당한 자제력을 보였다고 평가했다. 그러나 최전선을 중심으로는 공",
     "url": "internal://cluster_20261226_7dc770de",
     "source": "NewsFinal",
     "category": "정치·외교",
@@ -11,8 +55,8 @@
     "region": "global",
     "country": "우크라이나",
     "country_flag": "",
-    "score": 22,
-    "created_at": "2026-12-26 16:30",
+    "score": 23,
+    "created_at": "2026-12-26 16:59",
     "countries": [
       "우크라이나",
       "러시아",
@@ -66,6 +110,10 @@
       {
         "timestamp": "2026-12-26 16:30",
         "note": "내용 업데이트"
+      },
+      {
+        "timestamp": "2026-12-26 16:59",
+        "note": "내용 업데이트"
       }
     ],
     "byline": "뉴스파이널 편집국",
@@ -85,7 +133,7 @@
     "continuation_of_id": null,
     "summary_3lines_en": "",
     "investment_idea_en": "",
-    "noindex": true
+    "noindex": false
   },
   {
     "id": 348056,
@@ -2833,52 +2881,6 @@
     "noindex": false
   },
   {
-    "id": 347885,
-    "title_en": "영국 증시, 25일 '크리스마스'로 휴장",
-    "title_ko": "영국·독일·프랑스 증시, 크리스마스로 휴장",
-    "summary_ko": "영국 런던증권거래소와 독일 프랑크푸르트증권거래소, 프랑스 유로넥스트 파리가 크리스마스를 맞아 25일 하루 동안 휴장한다. 이에 따라 이날 유럽 주요국 주식시장의 거래는 일제히 진행되지 않는다.\n\n휴장을 앞둔 직전 거래일에서 영국 FTSE100 지수는 지난 24일 1만938.00으로 마감해 전장 대비 0.28% 상승했다. 독일 DAX 지수는 이보다 앞선 23일 2만6305.62로 마감하며 전장 대비 1.41% 오른 바 있다.\n\n프랑스의 경우 직전 장인 지난 24일 CAC40 지수가 8382.20으로 마감해 전장 대비 0.32% 상승한",
-    "url": "internal://uk_market_holiday_2026-12-25",
-    "source": "NewsFinal",
-    "category": "금융",
-    "subcategory": "영국증시휴장",
-    "region": "europe",
-    "country": "영국",
-    "country_flag": "🇬🇧",
-    "score": 1,
-    "created_at": "2026-12-25 17:02",
-    "countries": [
-      "영국"
-    ],
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/uk_market_holiday_2026_12_25_pid5288033.jpg",
-    "view_count": 0,
-    "first_published_at": "2026-12-25T17:02:00",
-    "update_log": [
-      {
-        "timestamp": "2026-12-25 17:02",
-        "note": "최초 게시"
-      },
-      {
-        "timestamp": "2026-12-25 17:22",
-        "note": "내용 업데이트"
-      },
-      {
-        "timestamp": "2026-12-25 17:22",
-        "note": "내용 업데이트"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": null,
-    "image_credit": null,
-    "continuation_of_id": null,
-    "summary_3lines_en": null,
-    "investment_idea_en": null,
-    "noindex": false,
-    "updated_at": "2026-12-25 17:22"
-  },
-  {
     "id": 347890,
     "title_en": "미 농업법에 유럽 치즈 명칭 포함… 브리·파마산 수출 길 열려 논란",
     "title_ko": "미 농업법에 유럽 치즈 명칭 포함… 브리·파마산 수출 길 열려 논란",
@@ -3063,44 +3065,5 @@
     "summary_3lines_en": "",
     "investment_idea_en": "",
     "noindex": true
-  },
-  {
-    "id": 347883,
-    "title_en": "미얀마 군사정권, 크리스마스 계기 36시간 일방적 휴전 선언… NUG \"불신\" 표명",
-    "title_ko": "미얀마 군사정권, 크리스마스 계기 36시간 일방적 휴전 선언… NUG \"불신\" 표명",
-    "summary_ko": "미얀마와 태국, 중국 등 인접국 간의 외교적 갈등과 내전 속에서 미얀마 군사정권은 23일(현지시간) 크리스마스 휴전을 발표하는 동시에 민간인에 대한 공습을 이어갔다.\n\n민 아웅 흘라잉(Min Aung Hlaing) 미얀마 군정 최고지도자는 23일 텔레비전 연설을 통해 24일 오후 6시부터 26일 오전 6시까지 36시간 동안 전국적인 일시 휴전을 실시한다고 밝혔다. 이번 휴전은 크리스마스 기간 기독교인과 소수민족의 평화로운 기념을 위한 조치이나, 국가 방어와 안보를 위협하는 행위에 대해서는 자위권을 행사한다는 예외 조항을 포함했다.\n",
-    "url": "internal://trend_미얀마_2026122516",
-    "source": "NewsFinal",
-    "category": "정치·외교",
-    "subcategory": "trend_미얀마",
-    "region": "southeast_asia",
-    "country": "미얀마",
-    "country_flag": "",
-    "score": 2,
-    "created_at": "2026-12-25 16:56",
-    "countries": [
-      "미얀마",
-      "태국",
-      "중국"
-    ],
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/wiki_min_aung_hlaing.jpg",
-    "view_count": 0,
-    "first_published_at": "2026-12-25T16:56:00",
-    "update_log": [
-      {
-        "timestamp": "2026-12-25 16:56",
-        "note": "최초 게시"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": null,
-    "image_credit": "사진: 민 아웅 흘라잉 · 촬영 Zawzawaungthwin (CC BY-SA 4.0, Wikimedia Commons)",
-    "continuation_of_id": null,
-    "summary_3lines_en": null,
-    "investment_idea_en": null,
-    "noindex": false
   }
 ]
