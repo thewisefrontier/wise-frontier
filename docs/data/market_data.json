@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 20:27",
+  "updated_at": "2026-12-27 20:58",
   "indices": [
     {
       "name": "S&P 500",
@@ -46,9 +46,9 @@
     {
       "name": "EGX30 (이집트)",
       "symbol": "^CASE30",
-      "price": 50831.4,
-      "change_pct": 0.05,
-      "up": true
+      "price": 50777.1,
+      "change_pct": -0.06,
+      "up": false
     },
     {
       "name": "SET (태국)",
@@ -144,9 +144,9 @@
       {
         "name": "EGX30 (이집트)",
         "symbol": "^CASE30",
-        "price": 50831.4,
-        "change_pct": 0.05,
-        "up": true
+        "price": 50777.1,
+        "change_pct": -0.06,
+        "up": false
       },
       {
         "name": "SET (태국)",
