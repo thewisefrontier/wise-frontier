@@ -1,5 +1,704 @@
 [
   {
+    "id": 349379,
+    "title_en": "[국내유가] 휘발유 리터당 1806원…전국 유가 약보세 지속",
+    "title_ko": "[국내유가] 휘발유 리터당 1806원…전국 유가 약보세 지속",
+    "summary_ko": "한국석유공사 오피넷이 28일 공개한 자료에 따르면 국내 주유소 휘발유 평균 판매가격은 리터당 1806원으로 집계됐다. 이번 공개 가격은 전일 판매분을 집계해 발표한 수치로, 직전 조사일 대비 소폭 내림세를 보였다.\n\n함께 집계된 경유와 LPG 부탄 가격도 전반적인 하락 흐름을 나타냈다. 경유는 리터당 1798.03원으로 전일 대비 0.34원 내려앉았으며, LPG 부탄 역시 리터당 1177.87원으로 전일 대비 0.10원 하락했다. 모든 주요 유종이 하락세를 기록하며 완만한 가격 조정 국면을 형성했다.\n\n최근의 유가 하락세는 국제유가",
+    "url": "internal://opinet_price_2026-12-28",
+    "source": "NewsFinal",
+    "category": "경제",
+    "subcategory": "국내유가",
+    "region": "global",
+    "country": "한국",
+    "country_flag": "🇰🇷",
+    "score": 1,
+    "created_at": "2026-12-28 05:11",
+    "countries": [
+      "한국"
+    ],
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/opinet_2026_12_28_pid331992.jpg",
+    "view_count": 0,
+    "first_published_at": "2026-12-28T05:11:00",
+    "update_log": [
+      {
+        "timestamp": "2026-12-28 05:11",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": {
+      "date": "2026-12-28",
+      "prices": {
+        "B027": {
+          "diff": -0.32,
+          "name": "휘발유",
+          "price": 1805.87
+        },
+        "B034": {
+          "diff": -0.4,
+          "name": "고급휘발유",
+          "price": 2226.13
+        },
+        "C004": {
+          "diff": -0.21,
+          "name": "실내등유",
+          "price": 1536.82
+        },
+        "D047": {
+          "diff": -0.34,
+          "name": "경유",
+          "price": 1798.03
+        },
+        "K015": {
+          "diff": -0.1,
+          "name": "LPG(부탄)",
+          "price": 1177.87
+        }
+      }
+    },
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": true
+  },
+  {
+    "id": 349380,
+    "title_en": "[오늘의 해킹] 삼성전자·토스 등 연쇄 정보 유출과 글로벌 사이버 공격 발생",
+    "title_ko": "[오늘의 해킹] 삼성전자·토스 등 연쇄 정보 유출과 글로벌 사이버 공격 발생",
+    "summary_ko": "[삼성전자 협력사 해킹으로 임직원 개인정보 유출]\n삼성전자 반도체 사업 부문의 외부 협력사가 해킹을 당하면서 임직원 개인정보가 외부로 유출됐다. 공격자는 협력사의 소스코드 저장소를 침해해 삼성전자 업무 시스템 접속에 필요한 인증서를 확보했다. 이들은 탈취한 인증정보를 이용해 삼성전자의 업무용 클라우드 문서 공유 플랫폼에 접근해 내부에 보관된 정보를 내려받았다.\n\n[보다폰 사이버 공격으로 고객 최대 2만5000명 정보 유출]\n통신 기업 보다폰이 크리스마스 직전 사이버 공격을 받아 최대 2만5000명의 고객 정보가 유출됐다. 이 업체는",
+    "url": "internal://hacking_digest_20261228",
+    "source": "NewsFinal",
+    "category": "IT·과학",
+    "subcategory": "hacking_digest_20261228",
+    "region": "global",
+    "country": "",
+    "country_flag": "",
+    "score": 33,
+    "created_at": "2026-12-28 05:11",
+    "countries": null,
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/hacking_digest_20261228_pid3480163.jpg",
+    "view_count": 0,
+    "first_published_at": null,
+    "update_log": [
+      {
+        "timestamp": "2026-12-28 05:11",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": {
+      "sources": [
+        {
+          "urls": [
+            "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5iTVVVdE1MOTg0NHhEYXNkc3BJY3l2NVZBOW1OVmd2RWRFQkFneGtGSzNWNGpTUUFwYnpfRk4tZ0J0aVRMVm9wQXNfLWxfNnZNYVZGVQ?oc=5",
+            "https://www.boannews.com/news/articleView.html?idxno=148255",
+            "https://www.boannews.com/news/articleView.html?idxno=148253",
+            "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5zUHRjeW5qS0hRZUQ2T3BjM2xBTWhYSmh6TlBWT0xWN0N4c2ItZ3ZSVEhnS2hlT2VNMmpoajhjbHNYb1dtUU9WWERrV09zT1ZlNFhXWjRLUjd2Z9IBX0FVX3lxTE05NzItSllReUVMTzZBa09nYkRjX1l6d2VRQ19vNmMxcDQzUlNWVVZtQnpIeExPMUY0dXZ3T0p4aTNIS1FwRV9mb0NLd3V0WklmNmtSVndoWjNMMHg2NkpZ?oc=5",
+            "https://news.google.com/rss/articles/CBMia0FVX3lxTE1TMjI1YnV0ZkppU2V5UFZ0Rjd1UFB5MnBabTVNcTZ5MW1XNWV1YXB2MWVKUEw1bWVpSzRpOXdMb1c5dzlhX0xOX0VSckNPc2lTWllYNjRsNVdsQ2pBbmJuU2FaVjRnM3RpNkdv?oc=5"
+          ],
+          "heading": "삼성전자 협력사 해킹으로 임직원 개인정보 유출"
+        },
+        {
+          "urls": [
+            "https://www.dailymail.com/news/article-16396097/Vodafone-hit-cyber-attack-days-Christmas.html",
+            "https://www.theglobeandmail.com/business/article-vodafone-cyberattack-uk-mobile-phone/",
+            "https://www.channelnewsasia.com/business/vodafone-says-it-was-hit-cyberattack-christmas-6738431",
+            "https://www.channelnewsasia.com/business/vodafone-hit-cyberattack-christmas-times-reports-6738431",
+            "https://www.newswire.lk/2026/12/27/vodafone-becomes-latest-corporate-giant-hit-by-cyberattack/"
+          ],
+          "heading": "보다폰 사이버 공격으로 고객 최대 2만5000명 정보 유출"
+        },
+        {
+          "urls": [
+            "https://www.boannews.com/news/articleView.html?idxno=148252",
+            "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zX29ZMEdwakszcEgyZk1lUkZacmFSaUdETGN1Y2FPQkZyUmE5UHE4cjhWckNLNVpYR1RSZXZwX21MSWNWRVVJOEZiNHB3VnVxc19tOGtqWFVhbEFwaGJfVkVZOWliWG8?oc=5",
+            "https://news.google.com/rss/articles/CBMia0FVX3lxTE1DTXJKckxjQ2NpZjFGQ0dsOTB6eDJYMUY3VmNBSGpaREttS25hU0NDZGJGWjBRbEF6ZzFRZXBveXdhemdTNWJYaGVrUGJaNDJYc0stUDVTbERCMW1ZeHFOa293Y3NaNVZNeEdv?oc=5",
+            "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85bWhxMFNOZkhjaVFJWDYtMFBCMFdpVno1VnBmWFdMYVZsVnlJenRHWElsajhOanJmdDA3bmZiMXFuazM2RXlqVFIxZzM0RTNJRFM1SWRFM2huamM?oc=5",
+            "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUMjB1eHlkSVlBUV9RNGtyZUF5dU0xNFJsY3BLWE5ITVhIU3pVRnUtQVgtM01UcG9PQUo3RWZIN2hQZGd2THNCZGROWFhoUk1obHltMlZlRE9keC1Qd3JRcDFiNVg?oc=5"
+          ],
+          "heading": "오리온 상생협력포털 해킹으로 개인정보 유출"
+        },
+        {
+          "urls": [
+            "https://www.nu.nl/tech/6421079/hackers-stelen-klein-bedrag-bij-cryptobeurs-coinbase-zou-gaan-om-miljoenen.html",
+            "https://www.nu.nl/tech/6421079/hackers-stelen-klein-bedrag-bij-cryptobeurs-coinbase-zou-om-miljoenen-gaan.html",
+            "https://www.repubblica.it/economia/2026/12/27/news/attacco_hacker_a_coinbase_global_big_della_criptovaluta_perdite_per_80_milioni-425828631/",
+            "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/krypto-hacker-erbeuten-firmengelder-bei-kryptoboerse-coinbase/100280358.html"
+          ],
+          "heading": "코인베이스 해킹으로 자금 탈취 피해 발생"
+        },
+        {
+          "urls": [
+            "https://www.boannews.com/news/articleView.html?idxno=148254",
+            "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYUmFrdFdub1ZaMG9GOVdjYXhjX19JZElScEtYUkNqTTY1N2tnd1l6b2dTZm1wbDhoVjVOTi1JQ2hpZjJJeDUtYlNTRUZ0VGxPSUVnQnFFZ1RvMXFlbzc4SThNYXRaYmZFUWZz?oc=5",
+            "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4wTVd5RUxWUHBQRkVGdmJrbEpNMURITGxqQ3RPdHVoTVVjZkxtcnd1Y3BzX0ljN3AxekgyT3JadGtCWlVmWnh3X21WWGFrWEVLV3lZR2owdy1rVGFaX2fSAWNBVV95cUxOMDhoSkRQWkVZSTZOdnVFYmpyeVFObVpLUUNaQUhXUTkyZ1lZdURqaFdKNHlGSmdOQ19vM1ZBMi11TnItTTc4TmpBa0RDY2NLbzlXVFF0MWRFY0hRd0I2QzRfcUk?oc=5",
+            "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1UMmxnbzlQcVZac2lPX1JHTmNxRGxlTElMNDl3Q2JzTTNZNUpYZzhCYzRtQXJITnp4dkVSazB3dktIaUVDZllsUUQ2QUZmelVQcE1Mb0tKM3hnNV9sRWRWTEQ1SHgwMGM?oc=5",
+            "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA4N0k5Qmd6ZFBIdHNFcnNmb2ZKTWRtTUlQLS1RZmpTb0QybWNEd3dDM19rb0tRaXR5aEh0c2FFdGtZMTV6dzRLeFF3eU94VjFDSmhtRzlJX3YxaGRGWVJJNlNFczdVVkU?oc=5"
+          ],
+          "heading": "연세대 대표 홈페이지 및 포털 해킹으로 개인정보 유출"
+        },
+        {
+          "urls": [
+            "https://securityaffairs.com/206545/hacking/ai-powered-cyberattacks-hit-more-than-50-chinese-payment-firms.html",
+            "https://www.channelnewsasia.com/east-asia/ai-hack-50-chinese-payment-firms-6738096",
+            "https://www.brecorder.com/news/40455486/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports"
+          ],
+          "heading": "중국 50여 개 결제 기업 대상 AI 기반 사이버 공격 발생"
+        },
+        {
+          "urls": [
+            "https://www.dailysecu.com/news/articleView.html?idxno=210519",
+            "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTktKU0UtT1JERWI4V2w3d0U5UWVseEJnU3NRQUVaZTZkamlnVWV2R3BuSUpTS0lKQVpTT1VZSEk0YXVXWWhoU1BIcFg1SVBrRVZMaEQ5a2xMbW1OUHl0bXlkX3RXTE9PNGc4eEI5LUswZ0lQNHY1dEpaWGw2N0JrM9IBlAFBVV95cUxQcWpWZ0lucVVfZ0xwZVQzSzYydm1UTnhnVTY3OTNud2xqeUhPYlNEUnVUeEJCMzVPT2NxM3RyTGo2OVE3QzVWQldpMy1KcWhuT1ZiZl9CQ0FYZ2xERHZHZVJuRF8xTW8xUWloSndoSTVhZkxSNEs4Nm9JbXZMbU5XcXd3Q3JSaUVrcGptbm81QkRNQ3At?oc=5",
+            "https://news.google.com/rss/articles/CBMibEFVX3lxTE9lYllkV3EzR1VlMm8zR0V1NjFhdWpzaUFTLXdud0NHQVl6b1pDLVZRc3BtOWRmWWJabTB4SzJzZGV3SUxvR2dmNkw3YXlrVVVtX3ZvSGtveFVubVJxeUdaS1BUTUlGUFZkOEtCYw?oc=5",
+            "https://news.google.com/rss/articles/CBMicEFVX3lxTFBYMGRBUjNWSENSWE0yV19hajBnS2lvYmVROUxBU1drTlE4YmZhOWtZVWV4SXlXbnJoRXJoU0ozd0F6SzA3NEFrbnpDRXBRcUlEOHpoVDRJbklKU1hvcHZSVWFEcF8tOTJvZGIxMy1VR3A?oc=5"
+          ],
+          "heading": "토스 외부 보안 솔루션 해킹으로 임직원 정보 유출"
+        },
+        {
+          "urls": [
+            "https://www.independent.co.uk/news/world/europe/russia-hacking-gps-locations-commercial-flights-b3108783.html",
+            "https://news.google.com/rss/articles/CBMioAFBVV95cUxPU3ZBWGE1REJPS1Boanhud2RraU1TMzdMWnQ0aGFzS1BRTkNBb2U3dTJxeHNmQkxGTl80dHFGdGYxNU8tUlF1aGsyclRuZWU4dUFtNmV6blBxNDd4OUgtRmI0WHYxS05rV3dpLTJYdjltS09NR1pkZGlRaDhLQ3dhSFJIa2R3Q2NaODZnU1BRRUd0WTRBYUZRcEw5MXA1clcy",
+            "https://www.libertatea.ro/stiri/mii-de-zboruri-comerciale-marea-britanie-locatii-gps-false-spoofing-rusia-15j9mbn",
+            "https://www.rainews.it/articoli/2026/12/londra-hackerati-i-gps-di-2mila-voli-sospetti-sulla-russia-35ba19c1-a18a-467c-a493-f89110b9099f.html"
+          ],
+          "heading": "러시아의 위장 GPS 신호 발송으로 수천 대 항공기 영향"
+        },
+        {
+          "urls": [
+            "https://www.dailysecu.com/news/articleView.html?idxno=210531",
+            "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfaHNDaFhTb0ZBNE9MQ002ZVJBcXZtN0VhelpxSk1hREM4SUFNX0lYZndwSFV3emtqSGgtdl8xcURJTWV4QzZyenQ3aXNuUHBWaTdvWmViczYzZTZrWlo3b0ZrVVBoVjBJaDNkcg?oc=5"
+          ],
+          "heading": "티맥스티베로 및 티맥스소프트 관계사 시스템 침해로 정보 유출"
+        },
+        {
+          "urls": [
+            "https://www.dailysecu.com/news/articleView.html?idxno=210529",
+            "https://news.google.com/rss/articles/CBMibEFVX3lxTE4yUlpOQjVGX0lQSUdrdEJiZkhoU3o0THpYWmxwTDlaRFJXYU5qRlZrWmJxZU1uUEg4NHBJRDBrekhVekNHQU5CeUVwczlaTWltWlBhYnlHb1pSdXFjR0JiTVlaMmhpMmdhbjdfWg?oc=5"
+          ],
+          "heading": "스펙트라 해킹 여파로 교원웰스 카카오 상담 고객 정보 유출"
+        },
+        {
+          "urls": [
+            "https://www.dailysecu.com/news/articleView.html?idxno=210527",
+            "https://news.google.com/rss/articles/CBMibEFVX3lxTE13cVVnNUxGTlRqdFd3SVF5WXliSW1ZMk1GZnpwQWpJdUx5OW9sYkttR0Fzc05iZG9oNlE2NlQ3UVkzb1ozakhFc0hka2F1SVVGUDRHaDJSSzVvdWRuUTJMc2d3dDRLUlRndklrOA?oc=5"
+          ],
+          "heading": "개인정보보호 서비스 기업 지키다 클라우드 시스템 해킹"
+        },
+        {
+          "urls": [
+            "https://www.dailysecu.com/news/articleView.html?idxno=210526",
+            "https://news.google.com/rss/articles/CBMibEFVX3lxTFBycVpNTHVfMnY5VVlGbFQ5SGJrcWpnMGthcEtvZDV6OHNmOTFRZEJCOVdqTGFwODA3QlBLZEdWUktFenZSMWhTUEx6QkJyMzB6Z1J2MUx1WWQ3WjFrUnFnbVF4RXRYZ2FGUWdIUQ?oc=5"
+          ],
+          "heading": "플릿튠 해킹 여파로 푸드케어 고객 배송지 정보 유출"
+        },
+        {
+          "urls": [
+            "https://www.dailysecu.com/news/articleView.html?idxno=210521",
+            "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pTGEwLWxxUWtfdGJKSmxjMEZySHFhbDY1aDJmd2wwMHB6MHppRXlTTEg3clU1Tmc0LXo5YVBmdXdDVmZ6amQ3MGxoY3BqMnh0NEdzTEhUSGgzb1VrWENXMXdPTmJlYVhoemdWMA?oc=5"
+          ],
+          "heading": "웅진그룹 지주사와 계열사 잇따른 개인정보 유출 및 고객지원 서버 악성코드 감염"
+        },
+        {
+          "urls": [
+            "https://www.dailysecu.com/news/articleView.html?idxno=210516",
+            "https://www.dailysecu.com/news/articleView.html?idxno=210515"
+          ],
+          "heading": "의료 플랫폼 굿닥 다크웹 데이터 탈취 및 해킹 조직 주장"
+        },
+        {
+          "urls": [
+            "https://www.straitstimes.com/singapore/maybank-singapore-hit-by-cyberattack-unauthorised-fund-transfers-total-227000"
+          ],
+          "heading": "메이뱅크 싱가포르 사이버공격으로 고객 138명 자금 탈취 피해"
+        },
+        {
+          "urls": [
+            "https://crypto.news/binance-employees-north-korea-facestealer-crypto-hack/"
+          ],
+          "heading": "바이낸스 직원 대상 페이스스틸러 캠페인으로 컴퓨터 침해"
+        },
+        {
+          "urls": [
+            "https://www.g4media.ro/bresa-identificata-de-hackeri-in-in-sistemele-care-conecteaza-companiile-la-banci-cu-ajutorul-inteligentei-artificiale.html"
+          ],
+          "heading": "인공지능 활용한 사이버공격으로 중국 기업 결제 시스템 취약점 노출"
+        },
+        {
+          "urls": [
+            "https://www.foxnews.com/tech/blood-test-giant-data-breach-exposes-2-45-million-patients"
+          ],
+          "heading": "퀘스트 디아그노스틱스 대규모 데이터 유출로 환자 정보 노출"
+        },
+        {
+          "urls": [
+            "https://securityaffairs.com/206556/ai/orlando-health-confirms-artex-ai-cyberattack-behind-hospital-it-outage.html"
+          ],
+          "heading": "올랜도 헬스 인공지능 기반 아르텍스 사이버공격으로 병원 IT 마비"
+        },
+        {
+          "urls": [
+            "https://www.1news.co.nz/2026/12/27/cards-leaked-in-electrolux-hack-in-australia/",
+            "https://www.channelnewsasia.com/business/electrolux-says-cyberattack-australian-online-stores-may-impact-18000-customers-6738151"
+          ],
+          "heading": "일렉트로룩스 오스트리아 온라인 스토어 해킹으로 신용카드 정보 유출"
+        },
+        {
+          "urls": [
+            "https://www.newswire.lk/2026/12/27/chinese-hacker-uses-ai-tools-to-breach-nine-south-korean-banks/"
+          ],
+          "heading": "중국인 해커 인공지능 도구 활용해 한국 주요 은행 9곳 보안 시스템 침해"
+        },
+        {
+          "urls": [
+            "https://malawi24.com/2026/12/27/nbs-bank-hit-by-cyberattack/"
+          ],
+          "heading": "엔비에스 은행 사이버공격 발생으로 디지털 뱅킹 서비스 일부 중단"
+        },
+        {
+          "urls": [
+            "https://www.rnz.co.nz/news/business/3372676/investigation-is-ongoing-hellofresh-confirms-cyberattack"
+          ],
+          "heading": "헬로프레시 그룹 인공지능 활용 방식 사이버공격 확인"
+        },
+        {
+          "urls": [
+            "https://www.thehindubusinessline.com/news/national/bescom-reports-lockbit-ransomware-attack-on-application-server/article71861292.ece"
+          ],
+          "heading": "방갈로르 전력공사, 록비트 랜섬웨어 공격으로 서버 마비"
+        },
+        {
+          "urls": [
+            "https://www.abc.net.au/news/2026-12-27/bunnings-data-breach-could-be-larger-than-first-thought-emails/107538944"
+          ],
+          "heading": "번닝스, 온라인 고객 정보 유출 규모 확대 가능성 경고"
+        },
+        {
+          "urls": [
+            "https://www.boannews.com/news/articleView.html?idxno=148218"
+          ],
+          "heading": "피델리티인터내셔널, 이메일 발송 플랫폼 통해 고객 정보 유출] (원문 27층은 없고 원문 27)"
+        },
+        {
+          "urls": [
+            "https://www.dailysecu.com/news/articleView.html?idxno=210528"
+          ],
+          "heading": "스테이매니지먼트, 외부 해킹으로 숙박 예약정보 유출 가능성"
+        },
+        {
+          "urls": [
+            "https://www.dailysecu.com/news/articleView.html?idxno=210525"
+          ],
+          "heading": "스카이랩스, 외부 비정상 접근으로 환자 리포트 유출"
+        },
+        {
+          "urls": [
+            "https://www.dailysecu.com/news/articleView.html?idxno=210518"
+          ],
+          "heading": "하이로컬, 해킹으로 내부 백업 파일 및 계정 정보 유출"
+        },
+        {
+          "urls": [
+            "https://news.google.com/rss/articles/CBMia0FVX3lxTFBaOUZCdFBLaThVZzA1amlhZkk1X282T2FoOTFmaXMyLVNNNTY2dUFoTjI4Z0dHNFZDaWdSSGJEZGg0MVlwRWd2SnpTZW5VVFdoNkhHdjU2MlJKSFhtMW1TRHNDR1IxOW95Z2dB?oc=5"
+          ],
+          "heading": "위라이드, 서울전차 운영 서버에서 파일 흔적 발견] ->"
+        },
+        {
+          "urls": [
+            "https://news.google.com/rss/articles/CBMia0FVX3lxTE5vTE5WVW10Vll3SUQwOHpHbnZlV2wzZ3lHcmotdVlsM1pmLWV5NW9yZzRYWVJvTjBLNHhxeXk2VU9PV2piMWJJQ2s3NGx0SlZacWFKWVdqblhoWGdIRHgzT1BjZWFrdWJnM3VV?oc=5"
+          ],
+          "heading": "크릭앤리버엔터테인먼트, 비밀번호와 주민번호 미암호화 상태로 유출"
+        },
+        {
+          "urls": [
+            "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/"
+          ],
+          "heading": "로저스 커뮤니케이션즈, 내부 시스템 침해로 가입자 정보 노출"
+        }
+      ],
+      "used_titles": [
+        "삼성전자, 협력사 해킹에 개인정보 1600여건 유출... 개인정보위 조사 착수",
+        "美 보안업체 해킹에 토스 불똥... 임직원·제휴사 직원 개인정보 유출",
+        "토스 계열사·제휴업체 임직원 개인정보 유출…외부 보안업체 해킹 여파",
+        "삼성전자 DS부문 임직원 개인정보 유출…협력사 해킹 여파",
+        "삼성전자, 협력사 보안 뚫려 임직원 개인정보 유출",
+        "삼성전자 반도체 협력사 해킹…개인정보 천6백여 건 유출",
+        "토스, 임직원 4500여명 개인정보 유출...美 보안기업 해킹 여파",
+        "토스, 외부 보안업체 해킹에 임직원 개인정보 유출",
+        "토스 '2차 해킹' 피해…임직원·제휴사 4507명 개인정보 유출",
+        "삼성전자도 뚫렸다…협력사 해킹에 임직원 개인정보 유출",
+        "토스·삼성전자 임직원 정보 유출…협력사 해킹에 뚫려",
+        "토스 보안업체 해킹 여파… 임직원 4507명 개인정보 유출",
+        "삼성전자, 협력사 해킹에 개인정보 1600여건 유출···개보위 조사 착수",
+        "[속보] 토스, 임직원 개인정보 유출⋯외부 보안업체 해킹 여파",
+        "토스, 임직원 4500여 명 개인정보 유출…美 보안업체 해킹 여파",
+        "삼성전자, 협력사 해킹으로 개인정보 1600건 이상 유출",
+        "삼성전자, 협력사 해킹에 임직원 개인정보 1600여건 유출",
+        "토스, 외부 보안업체 해킹에 임직원 4507명 개인정보 유출",
+        "삼성전자도 털렸다… 협력사 해킹에 임직원 정보 유출",
+        "토스·제휴사 임직원 4507명 개인정보 유출…보안업체 해킹 여파",
+        "삼성전자 협력사 해킹…임직원 개인정보 1600여건 유출",
+        "토스, 해킹 당했다…임직원 개인정보 유출",
+        "토스, 임직원 정보 유출…美 보안업체 해킹에 2차 피해",
+        "토스 \"계열사·임직원 4500여명 개인정보 유출\"",
+        "삼성전자, 외부 협력사 해킹으로 개인정보 1600건 이상 유출",
+        "[현장]토스 임직원·제휴사 4507명 정보 유출…표적 해킹 2차 위협 우려도",
+        "\"토스도 개인정보 유출\"…외부 보안업체 뚫려 임직원 정보 노출",
+        "토스, 외부 업체 해킹에 사내 시스템 뚫려…임직원 정보 유출",
+        "토스 임직원 4500여명 정보 유출…외부 보안업체 해킹 여파",
+        "토스, 임직원 4507명 개인정보 유출…美 보안업체 해킹 여파",
+        "토스, 외부 보안업체 해킹에 임직원·제휴사 직원 정보 유출",
+        "삼성전자 협력사 해킹에…반도체 부문 임직원 개인정보 유출",
+        "투썸플레이스, 전·현직 임직원 개인정보 유출…LG CNS 시스템 뚫려",
+        "삼성전자 반도체 협력사 해킹…임직원 개인정보 1,625건 유출",
+        "토스, 계열사·제휴업체 임직원 개인정보 유출…외부 보안 솔루션 침해 여파",
+        "믿었던 보안업체가 뚫렸다 … 토스 임직원 4500명 개인정보 유출",
+        "투썸플레이스 임직원 개인정보 유출…LG CNS 위탁 서비스 뚫려",
+        "토스 계열사·제휴업체 임직원 개인정보 유출",
+        "삼성전자 협력사 해킹에 개인정보 1625건 유출",
+        "삼성전자 DS부문 임직원 개인정보 유출…협력사 소스코드 저장소 해킹 여파",
+        "토스, 美 보안업체 해킹에 임직원 정보 유출…4507명 피해",
+        "토스 임직원 4500여명 개인정보 유출…보안업체 해킹 불똥",
+        "토스 외부 보안업체 해킹으로 '개인정보 유출'",
+        "토스·제휴사 4507명 정보 유출…美 보안업체 해킹",
+        "토스도 해킹 피해…계열사·제휴업체 임직원 개인정보 유출",
+        "토스도 뚫렸다…보안업체 해킹에 임직원 개인정보 유출",
+        "보안 솔루션 업체 해킹에 토스도 '불똥'…임직원 개인정보 유출",
+        "[단독] 삼성전자도 뚫렸다, 반도체 협력사 ‘해킹’ 여파…개인정보 1625건 유출",
+        "삼성전자 반도체 부문 개인정보 유출···개인정보위 조사 착수",
+        "U.K. telecom company Vodafone hit by cyberattack before Christmas",
+        "Vodafone says it was hit by cyberattack before Christmas",
+        "Vodafone hit by cyberattack before Christmas, Times reports",
+        "Vodafone becomes latest corporate giant hit by cyberattack",
+        "Vodafone cyber attack customers contacted five days after information accessed",
+        "Vodafone hit by cyber attack days before Christmas: Telecoms giant says 'unauthorised third party' accessed data of up to 25,000 customers",
+        "Vodafone hit by cyber attack days before Christmas",
+        "Vodafone customers in Ireland not impacted by cyberattack on its UK business",
+        "UK's biggest cellphone company Vodafone says digital business hit by a cyberattack",
+        "Vodafone cyber attack: What to do if your personal data is stolen by hackers",
+        "Rogers warns customers of cyberattack. What could hackers do with your account number?",
+        "L'opérateur VodafoneThree frappé par une cyberattaque au Royaume-Uni",
+        "VodafoneThree hit by cyberattack as UK faces record year for security breaches",
+        "오리온, 협력사 소통 포털 해킹으로 개인정보 2440건 유출",
+        "오리온 협력사 포털 등 해킹…개인정보 2,440건 유출",
+        "오리온 “협력사 소통 시스템 등 해킹…개인정보 2,440건 유출”",
+        "오리온 협력사 포털 해킹 피해…개인정보 2440건 유출",
+        "오리온도 해킹당했다…주민번호 등 2440건 유출",
+        "토스, 美 보안기업 ‘나이트폴 AI’ 해킹 여파로 개인정보 유출…보안 솔루션 공급망 침해",
+        "Russia 'hacked thousands of flights with false GPS locations'",
+        "Russia hacked GPS of 2,000 British flights - The Telegraph",
+        "2355 de zboruri, inclusiv unele ale Wizz Air și Ryanair, au fost ținta hackerilor ruși, care atacau sistemul GPS",
+        "Londra: hackerati i Gps di 2mila voli \"Sospetti sulla Russia\"",
+        "티맥스티베로·티맥스소프트 개인정보 유출 가능성…관계사 시스템 침해 여파 주목",
+        "스펙트라 해킹 여파 교원웰스까지…카카오 상담 고객 개인정보 유출 가능성",
+        "플릿튠 해킹 불똥…푸드케어 고객 배송지·공동현관 출입정보 유출",
+        "웅진, 임직원 개인정보 유출 이어 ERP 고객지원 서버도 악성코드 감염",
+        "[단독] 11월 해킹당한 굿닥, 12월 두번째 다크웹에 등장…해커 조직 EXFS Team “3.3GB 데이터 탈취” 주장",
+        "[단독] 24일 해킹당한 연세대, 다크웹 피해 명단에 등장…옵소프트 “420GB 데이터 탈취” 주장",
+        "Maybank Singapore hit by cyberattack; unauthorised fund transfers total $227,000",
+        "North Korean hackers breached Binance staff in $400M FaceStealer campaign: report",
+        "Breșă identificată de hackeri în sistemele care conectează companiile la bănci cu ajutorul inteligenței artificiale",
+        "Blood test giant's data breach exposes 2.45 million patients",
+        "Orlando Health Confirms Artex AI Cyberattack Behind Hospital IT Outage",
+        "Cards leaked in Electrolux hack in Australia",
+        "Electrolux says cyberattack on Australian online stores may impact 18,000 customers",
+        "Chinese hacker uses AI tools to breach nine South Korean banks",
+        "'Investigation is ongoing': HelloFresh confirms cyberattack",
+        "Bunnings data breach could be larger than first thought, email suggests",
+        "[단독] 네이버·야놀자·여기어때 연계 숙박관리업체 스테이매니지먼트 해킹…예약정보 유출 가능성",
+        "의료기기 기업 스카이랩스 해킹…환자 리포트 343건 유출",
+        "하이로컬 해킹, 내부 백업 파일 탈취…회원 메시지·비밀번호·페이팔 계정 정보 유출",
+        "위라이드, 서울전차 연락처·주소 등 개인정보 유출 우려",
+        "크릭앤리버엔터테인먼트, 개인정보 유출···비밀번호·주민번호 암호화 안해"
+      ]
+    },
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": false
+  },
+  {
+    "id": 349378,
+    "title_en": "[오늘의 신기술] 우주정거장 냉각 펌프 교체 위한 우주 유영 진행",
+    "title_ko": "[오늘의 신기술] 우주정거장 냉각 펌프 교체 위한 우주 유영 진행",
+    "summary_ko": "[우주정거장 냉각 펌프 교체 위한 우주 유영 진행]\n- 캐나다 우주비행사 조슈아 쿠트릭과 나사 우주비행사 아닐 메논이 국제우주정거장에서 고장 난 냉각 펌프를 교체하기 위한 작업에 나섰다.\n- 두 비행사는 12월 27일(일) 오전 7시 14분에 국제우주정거장 밖으로 나섰으며 이번이 사흘 동안 진행하는 두 번째 우주 유영이다.\n- 앞서 12월 24일(목) 진행한 우주 유영에서는 냉각 라인을 고정하는 끼우개 제거 과정에서 문제가 생겨 수리를 완료하지 못했다.\n- 국제우주정거장 외부 냉각 루프 중 하나가 예기치 않게 정지하면서 지상 팀은 ",
+    "url": "internal://newtech_digest_20261228",
+    "source": "NewsFinal",
+    "category": "IT·과학",
+    "subcategory": "newtech_digest_20261228",
+    "region": "global",
+    "country": "",
+    "country_flag": "",
+    "score": 8,
+    "created_at": "2026-12-28 05:08",
+    "countries": null,
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/newtech_digest_20261228_pid6886246.jpg",
+    "view_count": 0,
+    "first_published_at": null,
+    "update_log": [],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": {
+      "sources": [
+        {
+          "urls": [
+            "https://interestingengineering.com/space/china-carbon-fiber-methane-tank-reusable-rocket"
+          ],
+          "heading": "우주용 대형 탄소섬유 메탄탱크 개발 완료"
+        },
+        {
+          "urls": [
+            "https://torontosun.com/news/canada/canadian-astronaut-joshua-kutryk-conducts-another-spacewalk/"
+          ],
+          "heading": "우주정거장 냉각 펌프 교체 위한 우주 유영 진행"
+        },
+        {
+          "urls": [
+            "https://www.vg.no/nyheter/i/6PkRRO/nina-88-reddet-av-robot-fra-frontlinjen",
+            "https://www.cryptopolitan.com/ground-robot-88-year-old-ukraine-kill-zone/"
+          ],
+          "heading": "전선 지역 주민 대피에 원격 조종 지상 로봇 투입"
+        },
+        {
+          "urls": [
+            "https://www.thehindubusinessline.com/news/with-8-engines-in-hand-for-amca-prototypes-mod-moves-to-close-delayed-ge-f414-ins6-deal/article71862044.ece"
+          ],
+          "heading": "전투기 엔진 도입 위한 후속 절차 추진"
+        },
+        {
+          "urls": [
+            "https://www.cryptopolitan.com/north-korea-russia-surgical-robot-course/"
+          ],
+          "heading": "러시아 블라디보스토크서 북한 의사 대상 로봇 수술 교육 진행"
+        }
+      ],
+      "used_titles": [
+        "Canadian astronaut Joshua Kutryk conducts second spacewalk to replace space station cooling pump",
+        "With 8 engines in Hand for AMCA prototypes, MoD moves to close delayed GE F414-INS6 deal",
+        "Nina (88) reddet av robot fra frontlinjen",
+        "Russia trains North Korean doctors in robot surgery",
+        "Ukrainian soldiers send a remote robot 20 km to carry an 88-year-old out of Kalynove"
+      ]
+    },
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": false
+  },
+  {
+    "id": 349377,
+    "title_en": "[오늘의 스타트업] 인도 스타트업, 2025년 공개 시장서 4124억8000만 루피 조달",
+    "title_ko": "[오늘의 스타트업] 인도 스타트업, 2025년 공개 시장서 4124억8000만 루피 조달",
+    "summary_ko": "[인도 스타트업, 2025년 공개 시장서 4124억8000만 루피 조달]\n- 인도 스타트업 18개가 2025년에 증시에 상장하며 공개 시장에서 총 4124억8000만 루피를 조달했다\n- 거시경제적 순풍과 증권시장 규제 당국의 규제 개혁이 이러한 자금 조달 증가세를 이끌었다\n- 간소화된 DRHP 서류 제출 절차와 유연해진 스톡옵션(ESOP) 규칙이 창업자의 지분 유지를 도왔다\n- 데마트 계좌가 2억 개를 돌파하며 소액 투자자들의 참여가 확대됐다\n\n[퀀티브리, 총 1240만 달러 지분 투자 유치]\n- 미국 보스턴 소재 퀀티브리는 방사선",
+    "url": "internal://startup_digest_20261228",
+    "source": "NewsFinal",
+    "category": "산업·기업",
+    "subcategory": "startup_digest_20261228",
+    "region": "global",
+    "country": "",
+    "country_flag": "",
+    "score": 5,
+    "created_at": "2026-12-28 05:06",
+    "countries": null,
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/startup_digest_20261228_pid1340649.jpg",
+    "view_count": 0,
+    "first_published_at": null,
+    "update_log": [
+      {
+        "timestamp": "2026-12-28 05:06",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": {
+      "sources": [
+        {
+          "urls": [
+            "https://hotnews.ro/fonduri-europene-2027-nou-program-startup-cu-ajutoare-de-cate-50-000-300-000-eur-pe-firma-schema-publicata-in-monitorul-oficial-2443192"
+          ],
+          "heading": "루마니아, 2027년 스타트업 자금 지원 프로그램 시행"
+        },
+        {
+          "urls": [
+            "https://inc42.com/features/indian-startup-ipo-tracker-2026/"
+          ],
+          "heading": "인도 스타트업, 2025년 공개 시장서 4124억8000만 루피 조달"
+        },
+        {
+          "urls": [
+            "https://www.alleywatch.com/2026/12/the-weekly-notable-startup-funding-report-12-28-26/"
+          ],
+          "heading": "퀀티브리, 총 1240만 달러 지분 투자 유치"
+        },
+        {
+          "urls": [
+            "https://www.alleywatch.com/2026/12/the-weekly-notable-startup-funding-report-12-28-26/"
+          ],
+          "heading": "스노우 리그, 총 7520만 달러 지분 투자 확보"
+        },
+        {
+          "urls": [
+            "https://timesofoman.com//article/180857-ai-pushes-global-2026-venture-capital-mega-rounds-to-record-410-billion-sp-global"
+          ],
+          "heading": "전 세계 2026년 벤처캐피털 메가 라운드, 4102억 달러 기록"
+        }
+      ],
+      "used_titles": [
+        "Indian Startup IPO Tracker 2026",
+        "The Weekly Notable Startup Funding Report: 12/28/26"
+      ]
+    },
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": false
+  },
+  {
+    "id": 349376,
+    "title_en": "[오늘의 AI 소식] 중국 결제사 해킹 피해 및 캐나다 AI 투자의회 엇갈린 시선",
+    "title_ko": "[오늘의 AI 소식] 중국 결제사 해킹 피해 및 캐나다 AI 투자의회 엇갈린 시선",
+    "summary_ko": "[중국 3대 결제사 및 50여 곳 인공지능 해킹 피해 발생]\n- 12월 26일 중국 본토에서 인공지능 기술을 동원한 사이버 공격으로 최소 50여 곳의 제3자 결제사 결제 계정이 침해당했다.\n- 공격자들은 기업 내부 관리 시스템의 허점을 악용해 코드를 변경하고 은행에 송금 지시를 내렸다.\n- 피해 기업들은 킹디 인터내셔널 소프트웨어 그룹과 용유 네트워크 테크놀로지 등의 비즈니스 관리 소프트웨어를 사용했다.\n- 한 기업은 수백만 위안의 피해를 보았으며 9월 말 이후 금융 시스템을 겨냥한 인공지능 보조 공격의 첫 본토 사례로 기록됐다.\n",
+    "url": "internal://ai_digest_20261228",
+    "source": "NewsFinal",
+    "category": "IT·과학",
+    "subcategory": "ai_digest_20261228_crypto",
+    "region": "global",
+    "country": "",
+    "country_flag": "",
+    "score": 37,
+    "created_at": "2026-12-28 05:05",
+    "countries": null,
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/ai_digest_20261228_pid2320941.jpg",
+    "view_count": 0,
+    "first_published_at": null,
+    "update_log": [],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": {
+      "sources": [
+        {
+          "urls": [
+            "https://www.channelnewsasia.com/east-asia/ai-hack-50-chinese-payment-firms-6738096",
+            "https://www.brecorder.com/news/40455486/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports",
+            "https://securityaffairs.com/206545/hacking/ai-powered-cyberattacks-hit-more-than-50-chinese-payment-firms.html",
+            "https://www.moneyweb.co.za/news/international/singapore-courts-ai-firms-in-edge-over-rival-hong-kong/"
+          ],
+          "heading": "중국 3대 결제사 및 50여 곳 인공지능 해킹 피해 발생"
+        },
+        {
+          "urls": [
+            "https://globalnews.ca/news/12207628/canada-cohere-investment-concerns/"
+          ],
+          "heading": "캐나다 정부의 코어 투자에 대한 논란 제기"
+        },
+        {
+          "urls": [
+            "https://www.cryptoninjas.net/news/paribus-13-6m-crypto-heist-took-12-minutes-ceo-points-to-ai-and-third-party-flaw/",
+            "https://crypto.news/paribu-crypto-hack-13m-advanced-ai-investigation/"
+          ],
+          "heading": "튀르키예 암호화폐 거래소 파리부 해킹 사고 발생"
+        }
+      ],
+      "used_titles": [
+        "AI-powered hack hits over 50 Chinese payment firms: Report",
+        "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
+        "AI-Powered Cyberattacks Hit More Than 50 Chinese Payment Firms",
+        "Singapore courts AI firms in edge over rival Hong Kong",
+        "Paribu's $13.6M Crypto Heist Took 12 Minutes, CEO Points to AI and Third-Party Flaw",
+        "Paribu links $13.58M crypto hack to advanced AI that reduced months of analysis to minutes",
+        "Feds' bet on AI company Cohere raises red flags among some critics"
+      ]
+    },
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": false
+  },
+  {
+    "id": 349374,
+    "title_en": "Ruin by the Sea",
+    "title_ko": "[오늘의 그림] Arnold Böcklin의 《바닷가의 폐허》, 쓸쓸한 해변의 미스터리",
+    "summary_ko": "스위스의 상징주의 화가 아놀드 벡클린(Arnold Böcklin)이 1881년에 제작한 《바닷가의 폐허》(Ruin by the Sea)는 현재 클리블랜드 미술관에 소장되어 있다. 이 작품은 어둡고 황폐한 빌라와 바람에 흔들리는 기묘한 사이프러스 나무가 어우러져 독특한 신비로움을 자아낸다. 화면 전체에는 신경질적인 초록빛 빛줄기가 깜빡이며, 외딴 해변에 버려진 이 무너진 건물에 한때 누가 살았는지에 대한 궁금증을 불러일으킨다.\n\n과거의 기억에 사로잡힌 이 풍경은 동시에 다가올 위험에 대한 불길한 예감을 품고 있다.\n\n바젤에서 태어난 ",
+    "url": "internal://art_weekly_2026-12-28",
+    "source": "NewsFinal",
+    "category": "문화·예술",
+    "subcategory": "오늘의그림",
+    "region": "europe",
+    "country": "",
+    "country_flag": "",
+    "score": 1,
+    "created_at": "2026-12-28 05:02",
+    "countries": [
+      ""
+    ],
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/art_weekly_ruinbythesea.jpg",
+    "view_count": 0,
+    "first_published_at": "2026-12-28T05:02:00",
+    "update_log": [
+      {
+        "timestamp": "2026-12-28 05:02",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": null,
+    "image_credit": "이미지 출처: The Cleveland Museum of Art (CC0 퍼블릭 도메인)",
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": false
+  },
+  {
+    "id": 349375,
+    "title_en": "[데일리 다이제스트] 전 세계적 안보 위기 심화와 대규모 인명 사고 발생",
+    "title_ko": "[데일리 다이제스트] 전 세계적 안보 위기 심화와 대규모 인명 사고 발생",
+    "summary_ko": "[글로벌 안보 및 테러 위협의 고조]\n- 27일(현지시간) 이스라엘군은 레바논 베이루트 남부를 공습해 헤즈볼라의 최고 군사 지휘관 빌랄 아부 이사를 제거했으며, 이에 반발한 친위 시위대로 인해 베이루트 공항 도로가 마비되고 항공편 30여 편이 결항됐다.\n- 27일 예멘 후티 반군이 사우디아라비아 제다의 전력 변압기를 공격해 아랍연합군이 강경 대응을 예고했다.\n- 미국은 쿠바 침략 우려 속 플로리다로 군용기를 급파하며 카리브해 지역의 군사적 긴장을 고조시켰다.\n\n[아프리카 및 중남미 지역의 대규모 압사 및 화재 참사]\n- 25일 나이",
+    "url": "internal://digest_20261228",
+    "source": "NewsFinal",
+    "category": "다이제스트",
+    "subcategory": "digest_20261228",
+    "region": "global",
+    "country": "",
+    "country_flag": "",
+    "score": 45,
+    "created_at": "2026-12-28 05:02",
+    "countries": null,
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/digest_20261228_pid1911177.jpg",
+    "view_count": 0,
+    "first_published_at": null,
+    "update_log": [],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": null,
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": true
+  },
+  {
     "id": 349373,
     "title_en": "마라톤 사망 책임 의료진 중형 선고…아구스티나 코사초프 '완전히 불공정'",
     "title_ko": "마라톤 사망 책임 의료진 중형 선고…아구스티나 코사초프 '완전히 불공정'",
