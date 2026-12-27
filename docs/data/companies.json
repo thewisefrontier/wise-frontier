@@ -352,6 +352,38 @@
     "updated_at": "2026-12-09 14:48"
   },
   {
+    "id": "kailash_helicopter",
+    "name": "Kailash Helicopter Services",
+    "name_ko": "카일라시 헬리콥터",
+    "country": "네팔",
+    "country_flag": "🌍",
+    "exchange": "",
+    "ticker": "",
+    "sector": "항공운송",
+    "description": "네팔의 민간 헬리콥터 서비스 제공 업체로, 여객 수송, 화물 운송, 구조 헬기 운항 등을 주력으로 합니다. 네팔 전역의 오지 및 산악 지대에 필수적인 항공 교통편을 공급하고 있습니다. 해당 기업은 비상장 민간 기업입니다.",
+    "founded_year": 2018,
+    "headquarters": "카트만두, 네팔",
+    "website": null,
+    "is_published": true,
+    "updated_at": "2026-12-27 17:38"
+  },
+  {
+    "id": "simrik_air",
+    "name": "Simrik Air",
+    "name_ko": "심릭 에어",
+    "country": "네팔",
+    "country_flag": "🌍",
+    "exchange": "",
+    "ticker": "",
+    "sector": "항공운송",
+    "description": "네팔에 본사를 둔 민간 헬리콥터 항공사로, 주로 산악 지역의 화물 운송 및 응급 의료 구조(EMS) 서비스를 제공합니다. 네팔의 험준한 지형 특성에 특화된 항공 운송 서비스를 운영하고 있습니다. 해당 기업은 비상장 민간 기업입니다.",
+    "founded_year": 2001,
+    "headquarters": "카트만두, 네팔",
+    "website": null,
+    "is_published": true,
+    "updated_at": "2026-12-27 17:38"
+  },
+  {
     "id": "upper_trishuli_1_hydropower",
     "name": "Upper Trishuli-1 Hydropower Project",
     "name_ko": "상부 트리슐리-1 수력발전 프로젝트",
@@ -1600,22 +1632,6 @@
     "updated_at": "2026-07-30 14:14"
   },
   {
-    "id": "lic_india",
-    "name": "Life Insurance Corporation of India",
-    "name_ko": "인도 생명보험공사",
-    "country": "인도",
-    "country_flag": "🌍",
-    "exchange": "BSE",
-    "ticker": "543257",
-    "sector": "보험",
-    "description": "1956년에 설립된 인도 국영 생명보험회사입니다. 인도 보험 시장에서 독보적인 점유율을 차지하며 수많은 가입자를 보유한 최대의 기관투자자 중 하나입니다. 정부 소유의 높은 안정성을 바탕으로 다양한 생명보험 및 자산운용 서비스를 제공합니다.",
-    "founded_year": 1956,
-    "headquarters": "뭄바이, 인도",
-    "website": null,
-    "is_published": true,
-    "updated_at": "2026-08-20 15:32"
-  },
-  {
     "id": "lic",
     "name": "Life Insurance Corporation of India",
     "name_ko": "인도생명보험공사",
@@ -1630,6 +1646,22 @@
     "website": null,
     "is_published": true,
     "updated_at": "2026-08-04 16:21"
+  },
+  {
+    "id": "lic_india",
+    "name": "Life Insurance Corporation of India",
+    "name_ko": "인도 생명보험공사",
+    "country": "인도",
+    "country_flag": "🌍",
+    "exchange": "BSE",
+    "ticker": "543257",
+    "sector": "보험",
+    "description": "1956년에 설립된 인도 국영 생명보험회사입니다. 인도 보험 시장에서 독보적인 점유율을 차지하며 수많은 가입자를 보유한 최대의 기관투자자 중 하나입니다. 정부 소유의 높은 안정성을 바탕으로 다양한 생명보험 및 자산운용 서비스를 제공합니다.",
+    "founded_year": 1956,
+    "headquarters": "뭄바이, 인도",
+    "website": null,
+    "is_published": true,
+    "updated_at": "2026-08-20 15:32"
   },
   {
     "id": "lumitime_technologies",
@@ -4464,6 +4496,22 @@
     "updated_at": "2026-07-14 20:13"
   },
   {
+    "id": "mb_global",
+    "name": "MB Global",
+    "name_ko": "MB글로벌",
+    "country": "베트남",
+    "country_flag": "🇻🇳",
+    "exchange": "HOSE",
+    "ticker": "MBB",
+    "sector": "은행",
+    "description": "MB글로벌은 베트남 군대은행(MB)이 지분 100%를 소유한 자회사로 호찌민 국제금융센터의 첫 인가를 받았습니다. 국제 결제, 무역 금융, 국경 간 금융 솔루션을 중심으로 사업을 전개할 방침입니다. 베트남 금융 시장에서 모회사의 네트워크를 바탕으로 글로벌 진입을 지원하는 역할을 수행합니다.",
+    "founded_year": 2024,
+    "headquarters": "호찌민, 베트남",
+    "website": null,
+    "is_published": true,
+    "updated_at": "2026-12-27 17:35"
+  },
+  {
     "id": "muong_thanh_group",
     "name": "Muong Thanh Group",
     "name_ko": "무엉타인 그룹",
@@ -4622,6 +4670,22 @@
     "website": null,
     "is_published": true,
     "updated_at": "2026-08-06 19:33"
+  },
+  {
+    "id": "techcombank_international",
+    "name": "Techcombank International",
+    "name_ko": "테콤뱅크인터내셔널",
+    "country": "베트남",
+    "country_flag": "🇻🇳",
+    "exchange": "HOSE",
+    "ticker": "TCB",
+    "sector": "은행",
+    "description": "테콤뱅크인터내셔널은 베트남 호찌민 국제금융센터에서 운영 허가를 취득한 최초의 은행 중 하나입니다. 싱가포르의 유니온오버시즈은행(UOB) 등과의 협력을 통해 대규모 자본 조달을 추진하고 있습니다. 국내 기업의 글로벌 진출을 돕고 해외 자본을 유치하는 가교 역할을 수행할 예정입니다.",
+    "founded_year": 2024,
+    "headquarters": "호찌민, 베트남",
+    "website": null,
+    "is_published": true,
+    "updated_at": "2026-12-27 17:35"
   },
   {
     "id": "traphaco",
@@ -5520,22 +5584,6 @@
     "updated_at": "2026-11-22 16:15"
   },
   {
-    "id": "stone_co",
-    "name": "StoneCo Ltd.",
-    "name_ko": "스톤",
-    "country": "브라질",
-    "country_flag": "🌍",
-    "exchange": "NASDAQ",
-    "ticker": "STNE",
-    "sector": "핀테크",
-    "description": "2012년에 설립된 브라질의 대표적인 핀테크 기업으로, 소상공인을 위한 결제 처리 및 금융 관리 소프트웨어를 제공합니다. 결제 단말기뿐만 아니라 가맹점 관리 시스템과 금융 서비스를 통합하여 중소기업의 디지털 전환을 지원합니다. 브라질 결제 시장에서 혁신적인 기술력과 서비스로 강력한 점유율을 확보하고 있습니다.",
-    "founded_year": 2012,
-    "headquarters": "상파울루, 브라질",
-    "website": null,
-    "is_published": true,
-    "updated_at": "2026-07-22 23:37"
-  },
-  {
     "id": "stoneco",
     "name": "StoneCo Ltd.",
     "name_ko": "스톤코",
@@ -5550,6 +5598,22 @@
     "website": null,
     "is_published": true,
     "updated_at": "2026-07-29 20:49"
+  },
+  {
+    "id": "stone_co",
+    "name": "StoneCo Ltd.",
+    "name_ko": "스톤",
+    "country": "브라질",
+    "country_flag": "🌍",
+    "exchange": "NASDAQ",
+    "ticker": "STNE",
+    "sector": "핀테크",
+    "description": "2012년에 설립된 브라질의 대표적인 핀테크 기업으로, 소상공인을 위한 결제 처리 및 금융 관리 소프트웨어를 제공합니다. 결제 단말기뿐만 아니라 가맹점 관리 시스템과 금융 서비스를 통합하여 중소기업의 디지털 전환을 지원합니다. 브라질 결제 시장에서 혁신적인 기술력과 서비스로 강력한 점유율을 확보하고 있습니다.",
+    "founded_year": 2012,
+    "headquarters": "상파울루, 브라질",
+    "website": null,
+    "is_published": true,
+    "updated_at": "2026-07-22 23:37"
   },
   {
     "id": "usina_central_do_parana",
