@@ -1,5 +1,803 @@
 [
   {
+    "id": 349559,
+    "title_en": "[국내유가] 휘발유 리터당 1805원…전국 유가 약보세 지속",
+    "title_ko": "[국내유가] 휘발유 리터당 1805원…전국 유가 약보세 지속",
+    "summary_ko": "한국석유공사 오피넷이 29일 공개한 자료에 따르면 국내 주유소 휘발유 평균 판매가격은 리터당 1805원으로 집계됐다. 이번에 공개된 전국 평균가는 전일 판매가격을 집계한 결과로, 실제 주유소에서의 판매 시점은 발표일보다 하루 전일 수 있다.\n\n이날 함께 공개된 다른 유종의 가격도 전반적인 내림세를 나타냈다. 경유 평균 판매가격은 리터당 1796.85원으로 전일 대비 1.08원 하락했으며, LPG 부탄은 리터당 1177.85원으로 전일보다 0.09원 내렸다. 휘발유 역시 전일 대비 0.59원 하락한 1804.74원을 기록하며 모든 주",
+    "url": "internal://opinet_price_2026-12-29",
+    "source": "NewsFinal",
+    "category": "경제",
+    "subcategory": "국내유가",
+    "region": "global",
+    "country": "한국",
+    "country_flag": "🇰🇷",
+    "score": 1,
+    "created_at": "2026-12-29 05:12",
+    "countries": [
+      "한국"
+    ],
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/opinet_2026_12_29_pid727165.jpg",
+    "view_count": 0,
+    "first_published_at": "2026-12-29T05:12:00",
+    "update_log": [
+      {
+        "timestamp": "2026-12-29 05:12",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": {
+      "date": "2026-12-29",
+      "prices": {
+        "B027": {
+          "diff": -0.59,
+          "name": "휘발유",
+          "price": 1804.74
+        },
+        "B034": {
+          "diff": -1.03,
+          "name": "고급휘발유",
+          "price": 2224.25
+        },
+        "C004": {
+          "diff": -0.41,
+          "name": "실내등유",
+          "price": 1536.14
+        },
+        "D047": {
+          "diff": -1.08,
+          "name": "경유",
+          "price": 1796.85
+        },
+        "K015": {
+          "diff": -0.09,
+          "name": "LPG(부탄)",
+          "price": 1177.85
+        }
+      }
+    },
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": true
+  },
+  {
+    "id": 349558,
+    "title_en": "[오늘의 해킹] 교보증권·CU·동원F&B 등 국내외 기업 해킹 및 정보 유출 사고 잇따라 발생",
+    "title_ko": "[오늘의 해킹] 교보증권·CU·동원F&B 등 국내외 기업 해킹 및 정보 유출 사고 잇따라 발생",
+    "summary_ko": "[교보증권, 해킹으로 고객 및 임직원 992명 개인정보 유출]\n교보증권은 25일 오전 1시 54분 외부 인터넷주소의 반복적인 접속으로 홈페이지 내 조회 서비스를 통해 개인정보가 유출되는 피해를 입었다. 유출 대상은 고객 857명과 임직원 135명을 합쳐 총 992명이다. 고객의 경우 아이디, 전화번호, 암호화된 고유식별번호, 고객명, 계좌명, 주소, 이메일 등이 유출됐고 임직원은 성명, 부서명, 사번, 이메일 등이 빠져나갔다.\n\n이 업체는 사고 발생 14시간 29분 만인 당일 오후 4시 23분 유출 사실을 인지했으며 26일 금융위원",
+    "url": "internal://hacking_digest_20261229",
+    "source": "NewsFinal",
+    "category": "IT·과학",
+    "subcategory": "hacking_digest_20261229",
+    "region": "global",
+    "country": "",
+    "country_flag": "",
+    "score": 49,
+    "created_at": "2026-12-29 05:11",
+    "countries": null,
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/hacking_digest_20261229_pid2851201.jpg",
+    "view_count": 0,
+    "first_published_at": null,
+    "update_log": [
+      {
+        "timestamp": "2026-12-29 05:11",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": {
+      "sources": [
+        {
+          "urls": [
+            "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4ySUI3cy01b1ZnRjZ4eWpkUC1vRHIwc1YzN3VCN0FEeWMxbFNka09BZHlmbnQ2T0Z6NXR0S3Jkb1JsXzk5TW5qOTdyUmxvM1ZIaXd1YWRVZ3E2LVBNbmF2QkNheFI2clk?oc=5",
+            "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSndtMEh1ZlozSXBJT1RhcDdFU3lmT3NNaF93bmtmdXJReVNKSnZUSnpPRWgwZWRaTVJkMzVfU3I5blliTG9WLXlGdkVHbkVUWU81aXg5dzJmRXhyZ2lQY1FQdXRNZXVCelU2ZU1EN0xVaUs5MWZ5VDRob2ItMmxzX2ktVFBtWVls0gGcAUFVX3lxTE5aTGRhYUZ4akdxSDhYM244RGJ4V2lSa2FScFh3M0hIdm16cEtWUnZtNm5OY2szQ2F4ck81RHB1dVBOVDdCelEzd253V1FWUnc4OFJONWZCZ0NoTnhIdjJuamxVZXFDb1l1WVRILW9SbXZrWDdGbXVBckVwUi00YTVEZHc3R3RvQmI5b3FhTW91M21CRlhzRVJidkpXXw?oc=5",
+            "https://news.google.com/rss/articles/CBMicEFVX3lxTFBldTZVcHYwWG1rMU1VMnFXSGFXcDRpbTBfYzE5YTlfLXF3aV83ckFMV2RYTVZtYXhrLW1TUkpwemQ4akNvb3h2YTNjU3ZjZk9wMEtNRWJhR0NsQXVkay14eGRtdDU1MXFETHJHNWhyNHQ?oc=5",
+            "https://news.google.com/rss/articles/CBMicEFVX3lxTE5PSnlPcDFoUkFhR1Q4b01oNUlSdEx0Z21DaldsQ1AtTXE4SmM1N3Jybi1jVGxza0ZXZFB1bWt2bTR0MnNxNktpeFN0OURlRDFjNWhFRWhfVGVKaXYwR2o3WjNmV195ZGEzdUQzMXk4Z2E?oc=5",
+            "https://news.google.com/rss/articles/CBMidkFVX3lxTE5TYkxpRUNIblU5UjFEVUhQT0NFVXFBc1hlR2xNQ2gyS3ZQT0dtMzJ3NDFOQUpielNueHdBTHNFQmR6TGd0Yzk5aE5BYTJQWEhncFNCR083QXJBR2pIUy1SVGVoRzhUbTNfcUVHckNsc2J6aE1venfSAXZBVV95cUxNVnhYN1JHZnBvc2M5WkVMY2Y2aE1kdHJhRHVXVUFPczVrNEJJZmpERWVINWZjZzRURW85N0lhR21Kbzc5dVRXU2Faa3dXRm9xZGQ2eU5rTEthOWpfM3ZwZWFRbE1WMm1FR0VsTTN3VGpsWjZOaEJ3?oc=5"
+          ],
+          "heading": "교보증권, 해킹으로 고객 및 임직원 992명 개인정보 유출"
+        },
+        {
+          "urls": [
+            "https://news.google.com/rss/articles/CBMiaEFVX3lxTFByUXdZTFpYVW0xdTZqd2RVQ3JaS1UzX2FrSzZXQ0ZEcUIzX0d1bkVpMW1mTkE0cnJxT0dWTHJHTlJFVmxESXhJdmhZc1ltVF9Ic0dLMHR2VGJLbTZlRkd3Vm4wdHZ2RlRL?oc=5",
+            "https://www.boannews.com/news/articleView.html?idxno=148285",
+            "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1kWEpudEFKWWpFaW1nSE1YUTBBRjVkRWQzQ3ZIYTJNQmcya2tyYUZ5Tngxc3VlbkJHRThFLVJYOFJxcXpFZW51bzNhUWd6dzhwRmJxNFh0b21CV2vSAWBBVV95cUxQTDFXX3FPZ3FOdi10QU11MGFiTEFEUTJCelUxYmJTNDNBM3FoMGdYQk5YTURLWW9PZmxNeXh5cklRbjc4SkxVTDhWSVVoOU9ndHdNODFfYUVlSmU4TTA3eU0?oc=5",
+            "https://news.google.com/rss/articles/CBMia0FVX3lxTE1QOWZOMDRBX3J3WHBGMFAyMlVlQl9McXZjMVJRa1FLVS1aMW42dnhycjJPSGs3VEphUi1zdGRPMUVQSHJWcFlidzN5NVZ1Q1NTdmlKeW9oNzh3ZlhrVHZWeTk4ZWtUUXlLUXlv?oc=5",
+            "https://news.google.com/rss/articles/CBMidkFVX3lxTE5iUjVvblBXVnptSkwwSWNOMnlldmdibzJKTlNxREJWSGF5ajlpbE1aRllpbTQ1dlRybEFsaXBfR2xlS2c2Y1JieUhMS1RJQ2R0a0RPZXU3d0JuM2h2U2hYMktwNjl2ZmtsdWVJdVBYRFZIMlFiSXfSAXZBVV95cUxQY2VkYUxtV0Nac0tWRFdzMHVPVi0xejFoYXkxUl9pWVplUzNaSzJTUXZXeXBnd0FhaFVRdFFtN3ZnUTZiRkw3SGxBTk1jTldZaUFZR3lRcUxzWms2Mi1aSkZocWdvSUdGeEprVzRPbTNmd2VrUzB3?oc=5"
+          ],
+          "heading": "CU, 점포 관리 앱 서버 외부 침입으로 4만8469명 정보 유출"
+        },
+        {
+          "urls": [
+            "https://news.google.com/rss/articles/CBMiTkFVX3lxTE10ZjQxNWR3ekw2TzdSc21KTVZFOGF5cExNOVNqekItRGtYZ1Q3OUc1SkhmMlp1S3kzbzhEc05QYWs4LS1qLTctMEZTRnJMQQ?oc=5",
+            "https://www.dailysecu.com/news/articleView.html?idxno=210564",
+            "https://news.google.com/rss/articles/CBMicEFVX3lxTE90azFsSDRBYS1Gd1ZJTEV5emtvelBNWXVfNmpoU3pmSjhNbHFES3BIdkpJaWZZMngxV0ZOSEwyZFBaZmNnZlItUUxtNTVObnk1OUpsbGlNY0JXY0dDMTR5d2p5LXBKU0JPaHd5a25ia2M?oc=5",
+            "https://news.google.com/rss/articles/CBMib0FVX3lxTE5zWHNJa21ZUlhUZWRCS0ItcG5KV2s0YWZObC1kSGlxWUF2N1EzME05TEJVVnhsSmhUMHEyN3h5QkJiUWdlYjB3Zm0ySm9EUXlsYkJvVllXTGd5VUJDSGQyejZyVUZCdldNaUxteGU2c9IBc0FVX3lxTFBwTUNLOE5ETGNIRmFZUDVfUGcyQXk1WmQ3VTdZaXd0OGxOZUMwVDlHdXpsRTBPbHZvQ3FuRDVyX0k4NFJfMU0tMlFfWDc3NVFQX0FyM29JSmJtcktrc0VrTDlEOVd6b2d2VGJ6SUFqX05iWkk?oc=5",
+            "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5WU1NJeXJadTVCRjI2YkVoSS1hUXQtV0dOamNMYlJrV2VucUJOTmFUS0lMdHd6eTBxTkRjQXU5c19fcl9Bc09vWHIwWm5yNE1VZVFtVjJ3?oc=5"
+          ],
+          "heading": "동원F&B 콜센터 위탁업체 해킹으로 고객 전화번호 유출"
+        },
+        {
+          "urls": [
+            "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9aVlh5b05yMFpnNklyMmdJdnZwWnBrWnVySmRsdGJTcDNxZFp6TEx5bFFacWpFUlJBMzVweGRUbm0yTlVSVHFQazkwZllTZkNTX0RseDRfYUtHQQ?oc=5",
+            "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9kX2FYd2hQV1ZXcVNrZGdaekNKQXdTTE1kRVZwUHRzaldNUV9XZktqbzFTRzA0bU03LWttM3g0ZktNbkFjVUhoSnFiSktodEpiQnlRUFBn?oc=5",
+            "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zVXllN2lRcDhFbmhhcmlPaDZIcFhsX1cxenBjdUpPSWI5U1l6YW1Na0VsVW1jNGlSXzNXZ285cVA3aWtUQlFMakR3WW1BVUFRRU5lQ253?oc=5",
+            "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9PUjRDeHVoRUZDYWlfY1FWaDFDeHFYanJlZEN5TVI3S0hBVUwwanlYV1QxX0hCdGZFZmVwQ2Fwd3l3U2M4QlA2QjNwZ1FkREpkTzUzVFJvX3lzbzZodjMyVnRB?oc=5",
+            "https://news.google.com/rss/articles/CBMicEFVX3lxTFBLUnNtS2k0ZFE1VnNrMGxvZjNvRVE2SU9NR1VlNGRtZWdIQnFlRFZGUWtoOUVPUGRRLTZ3aVBmRGpKU00xQU9mQjJtZURucUIyNWhsajRuQzdWQ0pYSDJtUktFQUJvU2pzNkhWQzR1Vjc?oc=5"
+          ],
+          "heading": "대한의사협회 홈페이지 해킹으로 회원정보 유출"
+        },
+        {
+          "urls": [
+            "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Hd0U5eGtudmJ6X0owdVhoQ29RTE5YWXR3cUg2ZEtwakkzcDBPQ3N0Tjk1b2MzY2p4NVZMYk5zM3JBOGhaVWdGYXdjTU1pQWR2YUxPM0thMkY3cUnSAWBBVV95cUxNcFlFOVVLYnNxcHJLYVltUTNSYUlVMHMybHpFNk5SamFQT3ZTckJ2QjBfM0xKZ2JTTUNSdUFOTzZQZWVCVXpyOGtqR3dUdUN6UUNKNlg3Z25ZTmNKRGRPVjU?oc=5",
+            "https://www.boannews.com/news/articleView.html?idxno=148259",
+            "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBaR1h1LUZORnJoR0NVQ3dJeTUycjU1OVFoY1ZMN2pVYWxLZmI3VlJ1RDBuYkVmaDRsX0FPRjRBdm9CbnFzaXZkSGRiOGlINldoandDY21yaWYyQWtaWkNpZVlMQ3g?oc=5",
+            "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9kQk91VjNVbHV3WVcwVUIzMHZyaUFsc3NZYmcwemhJaUk1aUFVeVhZNGk5YXlIN29rZXZvb0lJa3VDVWkxNGpBMUtFTzlhLW9DTDZnUzh5T3A0N1d3S3hJaFpDbUE?oc=5",
+            "https://news.google.com/rss/articles/CBMiWkFVX3lxTE15ZjBPajhEdXFDRVhJd1h4TFdUMFAzWHlHcjR3MVg5U25qWF9Yemd4dml1ajI5QjVlRFA3SXZLZ0dWTEp5U1lMbUlNa05CYXRXdTdYSEpFVWQ0Zw?oc=5"
+          ],
+          "heading": "카카오클라우드 관리자 계정 탈취로 개인정보 및 인증정보 유출"
+        },
+        {
+          "urls": [
+            "https://www.dailysecu.com/news/articleView.html?idxno=210552",
+            "https://www.boannews.com/news/articleView.html?idxno=148270",
+            "https://news.google.com/rss/articles/CBMibkFVX3lxTE5BcTVrVEpHNGFXTW1aajA5M3lMUUprUDhQTDhjRnpiam0wQzdnTDFLZkJPZzU4a0VfN016VHVZT2Jya0p4ckoySmJybjRBSDVsYlFtdWcxOXJLUDNtLWZ2eGVnZ2xYTWJGUHR2WFJB?oc=5",
+            "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5Y3UzZDllLURTc3BLRmtRcGQwaXk0ZEQxR3hkMm84YVhmXzIzUURtTnVSUzNmQjloMTFlUXduTzRFZ2RUZ0VYYXBZMUx6ZUVYN1l3ZDgxNDZEZw?oc=5",
+            "https://news.google.com/rss/articles/CBMibEFVX3lxTE5yT3E0alBwM0prdmxzektFSC1JdExHb3JRaGpXaTRia1dyZHFCM3IxVlFtNHVRbnNQeVlwempVZlU1azV0Z3EzRk9hZkNPMHQzelRRZWJBWVA0VWdrZ0tUd19URFF3NFAwVmQzNw?oc=5"
+          ],
+          "heading": "GC녹십자 해킹으로 신약 개발 및 제조 관련 내부 문서 유출"
+        },
+        {
+          "urls": [
+            "https://interestingengineering.com/space/musks-starlink-hacked-by-students",
+            "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
+            "https://www.trendingtopics.eu/starlink-gehackt-tu-wien-studierende/",
+            "https://www.trendingtopics.eu/starlink-hacked-vienna-students/"
+          ],
+          "heading": "오스트리아 대학생 2명, 원격으로 스페이스엑스 스타링크 접시 해킹 성공] (원문 8 · SpaceX)"
+        },
+        {
+          "urls": [
+            "https://www.rts.ch/info/regions/vaud/2026/article/lausanne-et-le-temps-vises-par-une-cyberattaque-29460689.html",
+            "https://www.letemps.ch/cyber/cybersecurite/la-ville-de-lausanne-visee-a-son-tour-par-une-cyberattaque",
+            "https://www.letemps.ch/cyber/cybersecurite/le-temps-a-aussi-ete-victime-d-une-cyberattaque"
+          ],
+          "heading": "스위스 로잔시 정보화 서비스 사이버 공격으로 홈페이지 마비] (원문 9 · Lausanne)"
+        },
+        {
+          "urls": [
+            "https://www.nzherald.co.nz/nz/spark-data-breach-exposes-personal-information-of-about-85000-customers/P6VN4HRXRNB35PA7BKPS5FECBU/"
+          ],
+          "heading": "뉴질랜드 스파크, 사이버 공격으로 고객 8만5000명 개인정보 유출] (원문 10 · Spark)"
+        },
+        {
+          "urls": [
+            "https://www.lalibre.be/economie/entreprises-startup/2026/12/28/les-banques-face-aux-cyberattaques-cest-une-menace-serieuse-2O6I2YE66NEHZLPKOPG5OBVQ5A/"
+          ],
+          "heading": "벨기에 은행들, 사이버 공격 위협에 직면해 온라인 서비스 일시 중단] (원문 11 · DegroofPetercam)"
+        },
+        {
+          "urls": [
+            "https://www.cryptopolitan.com/china-biggest-banks-brace-for-ai-hackers/",
+            "https://e.vnexpress.net/news/business/companies/ai-powered-hack-hits-over-50-chinese-payment-firms-5160819.html"
+          ],
+          "heading": "중국 결제 기업 50여 곳 AI 활용 해킹 피해"
+        },
+        {
+          "urls": [
+            "https://www.dailysecu.com/news/articleView.html?idxno=210538",
+            "https://news.google.com/rss/articles/CBMie0FVX3lxTE5wekpMOXBwbkkxcFQ4dENpYUJRSVdnd1NUNHhUNU5LYm9lMTgtNDlKZTN1Q1BrSlJjRUFPSTM1U0xMNDIwQ1JaRlpCaG8waGg4V3M3V3lhVVMtcnBpeElSdGU1aGZSN3d0cXNpbTdNbU10VVhTZGVVS05UY9IBgAFBVV95cUxNM1FiLXZ6ZWlZVllmWng5eEYzRTBDN3d1Rzk2TFdJekVtbklmTHFaWGkxTHV2UmJ3OC1iWFVvNDF4TFRNUEh3Ml94WmV3ZmVJSGxIN1ZDcWlZd2hBQWNjeW1FMnpjOE1SdGpwZlp0TFlrMExMRUpncHR5NUcwSFNUdw?oc=5",
+            "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdXd6b19Od1FkbTVwUkdPX2EwRWJXbEJGQml0YWE3UnJoZm1WdkNJejJWOUMzME13Tkwzb3VPTkRIV3ctUEhfU2I1Q1o4emVWX2JkSGpDUnJ6VExuSjVpUE9qSEgzNWpSVUxycU9McUxrUjVTTGtJXzgtcGhrQ01ZbDVB0gGWAUFVX3lxTE9sekRMZl9EUFpma1JzWU5RclpaVWJDVlhIckpyZnJueFNBZ3ZlMTFZbllCbU9LdVFxeGdrNDlHWXN1U0VwMGUxNTlxUF91Nkk0b2padUxPeXdOZHJkcElEcWYwcUlSaVd3TTlRbWt2U3JjZ2VSdk1jRmh1bGdYMnJWVDZPalpVazRVSjV6eGpOZm5qdTdBQQ?oc=5"
+          ],
+          "heading": "게임사 웹젠 '뮤 온라인' 외부 해킹으로 계정 정보 유출"
+        },
+        {
+          "urls": [
+            "https://99bitcoins.com/news/scams-theft/antarctic-wallet-reopens-crypto-withdrawals-off/",
+            "https://99bitcoins.com/news/scams-theft/antarctic-wallet-hack-reopening-balances/"
+          ],
+          "heading": "앤서틱 월렛 해킹 피해 후 자산 인출 일부 재개"
+        },
+        {
+          "urls": [
+            "https://www.dailysecu.com/news/articleView.html?idxno=210558"
+          ],
+          "heading": "마인드로직 생성형 인공지능 플랫폼 네이버클라우드 해킹 피해"
+        },
+        {
+          "urls": [
+            "https://www.dailysecu.com/news/articleView.html?idxno=210536"
+          ],
+          "heading": "촬영 소품 렌탈기업 더프롭 해킹으로 개인정보 및 업무정보 유출"
+        },
+        {
+          "urls": [
+            "https://www.elcomercio.com/actualidad/negocios/banco-central-suspende-tramites-de-firma-electronica-tras-ciberataque-a-registro-civil/",
+            "https://www.prensa-latina.cu/2026/12/27/registro-civil-de-ecuador-suspende-servicios-por-ciberataque/"
+          ],
+          "heading": "에콰도르 중앙은행, 민간 전자서명 업무 제한"
+        },
+        {
+          "urls": [
+            "https://www.alwihdainfo.com/cyberattaque-et-fuite-de-donnees-confirmees-a-la-banque-ouest-africaine-de-developpement/",
+            "https://www.jeuneafrique.com/1874214/economie-entreprises/la-vague-de-cyberattaques-touche-aussi-la-banque-ouest-africaine-de-developpement/"
+          ],
+          "heading": "서아프리카개발은행, 록비트 랜섬웨어 공격 및 데이터 유출 확인"
+        },
+        {
+          "urls": [
+            "https://cyprus-mail.com/2026/12/28/cypriot-banking-strongly-shielded-against-cyberattacks"
+          ],
+          "heading": "키프로스 은행 협회, 사이버 공격 대응 태세 강조"
+        },
+        {
+          "urls": [
+            "https://cyprus-mail.com/2026/12/28/bank-of-cyprus-restores-services-after-suspected-cyberattack",
+            "https://orf.at/stories/3452161/"
+          ],
+          "heading": "키프로스 은행, 의심스러운 사이버 공격 이후 서비스 복구"
+        },
+        {
+          "urls": [
+            "https://nairametrics.com/2026/12/28/hackers-breach-samsung-electronics-through-vendor-expose-employee-names-phone-numbers/",
+            "https://interaksyon.philstar.com/trends-spotlights/2026/12/28/324088/hackers-breached-samsung-electronics-systems-by-infiltrating-vendor-mp-says/"
+          ],
+          "heading": "삼성전자 협력사 해킹으로 임직원 정보 유출"
+        },
+        {
+          "urls": [
+            "https://www.livemint.com/market/stock-market-news/bank-of-india-share-price-fall-10-in-10-days-after-3rd-cyber-attack-disclosure-this-month-should-you-buy-sell-or-hold-11798440075203.html",
+            "https://www.dw.com/en/india-news-banks-face-cyberattacks-saraswat-bank-latest-hit/live-80302572"
+          ],
+          "heading": "인도 은행, 이달 들어 세 차례 사이버 사고로 주가 하락"
+        },
+        {
+          "urls": [
+            "https://www.lusakatimes.com/2026/12/28/zcsa-traces-hackers-ip-addresses-as-government-websites-return/",
+            "https://www.lusakatimes.com/2026/12/28/cyber-agency-traces-ip-addresses-of-term-limit-hackers-as-it-restores-government-websites/"
+          ],
+          "heading": "잠비아 정부 웹사이트 해킹으로 대통령 임기 연장 반대 메시지 게시"
+        },
+        {
+          "urls": [
+            "https://www.dailysecu.com/news/articleView.html?idxno=210573",
+            "https://news.google.com/rss/articles/CBMibEFVX3lxTE1tRG9KRlZsSlF0WkhFT3J2U21YSjNmdDJhakx2R29oWVBRSjk5TnJuX08weW1kMjRjaHVfbk1GSWIzZHpmU3pweGFoUnhUZkFYOE9QckV4Q0RTMW9aNlBfZ0RwYjRzVXRnSDc1WA?oc=5"
+          ],
+          "heading": "매트릭스클라우드 해킹으로 고객사 개인정보 유출"
+        },
+        {
+          "urls": [
+            "https://www.dailysecu.com/news/articleView.html?idxno=210560",
+            "https://news.google.com/rss/articles/CBMibEFVX3lxTE92em5QdDVZcWVwWjhqSURmQktVaDQ0NDE0Q2hjd1hDSFRKMFB0dVVnaE93dEltREtxaDI3Yks4cnNZcV9jZE1aZlkySjFrLVQwT2V6QktVeWM2cnJLOTF2eDRSQ0lGaGNPSVhHUA?oc=5"
+          ],
+          "heading": "일본무역진흥기구 위탁업체 서버 해킹으로 2만9,122명 개인정보 및 6,358개 기업 응답 자료 유출"
+        },
+        {
+          "urls": [
+            "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8ycTJfNG5pWWp5clMzbGNYWGIyZkItTmo5c3ZqcWxUOFRyRUFmSlNCVXQzVHVValRMYUMtUFdyTE9SQkdfdEpsM0VjVER4amVhRWtyaEw4cmtzOFR4cGhMRzJRbk8?oc=5",
+            "https://news.google.com/rss/articles/CBMiVkFVX3lxTE02ZlNfajRzYXNqb1V5bEZTandhSFJmaUNmdlhfSGJzVUJsQXlrcHVCX2sxeHZ4Mk5vZUJmd3ZGUVlZT0ZOVTFINnY3WXJnOHNuazZjZlh3?oc=5",
+            "https://news.google.com/rss/articles/CBMigwFBVV95cUxOb19jVk9KSzM2S1NsQ2VGZHJBNXhiNmREOFJCZzNROV8yLVVDbEY0TXpJdmxOY2FZLWc4YXVveDJZUWhKQ1M4TEZaLUtYUWRLaVR5ZjZTa3hqV3JjRGpDMTlkMlk4RDhkN203eWY2V29zUnZVYzFxdzV6bWZXQ1lFbUs3SQ?oc=5",
+            "https://news.google.com/rss/articles/CBMiT0FVX3lxTE94alVVZWVpUmhjYm04ZUtCdjBfYzFnRndfODhUUU13MjZNdnlOZlQ3NFBYQlc1dllxOE5udFhSbXNNM1VaRDRRZXFHd2w1TGs?oc=5",
+            "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVnRZUUFacGNtMzNSa2RodVhZSHRNclJ2SUE0NzhDYjlrRVdEMjF6al9ValNiaWY2SEtKZGpuV1FfU1pxc3NNZm1ha2F1Wmg2TzgzdGNGaGlKWXh5ZmVYRTlZYndPa1RiVmZibEhVRWxLUFI2dlNsS0RCTEliY1JSeg?oc=5"
+          ],
+          "heading": "LG CNS 기술지원 시스템 비인가 접근으로 투썸플레이스 등 고객사 임직원 개인정보 유출"
+        },
+        {
+          "urls": [
+            "https://www.thejournal.ie/cyber-attack-accountancy-school-7270551-Dec2026/"
+          ],
+          "heading": "아일랜드 더블린 금융서비스 교육기관 LIA 사이버 공격으로 회원 정보 유출"
+        },
+        {
+          "urls": [
+            "https://crypto.news/bitcoin-extortion-100m-zachxbt-hacker-hz/"
+          ],
+          "heading": "블록체인 분석가 잭엑스비티, 100만 달러 규모 비트코인 갈취 연루 해커 지목"
+        },
+        {
+          "urls": [
+            "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/banken-hackerangriffe-auf-finanzfirmen-sorgen-weiter-fuer-stoerungen/100280638.html"
+          ],
+          "heading": "독일 금융기관들 크리스마스 기간 사이버 공격으로 결제 및 온라인 접근 제한"
+        },
+        {
+          "urls": [
+            "https://www.lefigaro.fr/secteur/high-tech/un-homme-de-22-ans-juge-le-8-janvier-pour-une-cyberattaque-contre-le-grand-orient-de-france-20261228"
+          ],
+          "heading": "그랑 오리앙 드 프랑스 사이버 공격 피의자 22세 남성 1월 8일 재판 회부"
+        },
+        {
+          "urls": [
+            "https://www.abc.es/motor/web-dgt-sigue-caida-semana-despues-ciberataque-20261228144523-nt.html"
+          ],
+          "heading": "스페인 교통국 웹사이트 사이버 공격 일주일째 접속 장애 발생"
+        },
+        {
+          "urls": [
+            "https://www.channelnewsasia.com/business/rosstat-delays-key-economic-data-publication-again-after-october-cyberattack-6739876"
+          ],
+          "heading": "러시아 국가통계청, 10월 사이버 공격 여파로 주요 경제 데이터 발표 연기"
+        },
+        {
+          "urls": [
+            "https://www.tagesspiegel.de/gesellschaft/medien/dpa-attacke-auf-kryptoborse-kryptowerte-unter-druck-hackerangriff-auf-coinbase-16458678.html"
+          ],
+          "heading": "코인베이스 크리스마스 날 소프트웨어 취약점 악용으로 자금 탈취 피해 발생"
+        },
+        {
+          "urls": [
+            "https://www.cryptopolitan.com/gopax-resumes-transfers-after-hacking-threat/",
+            "https://www.dailysecu.com/news/articleView.html?idxno=210569"
+          ],
+          "heading": "고팍스 해킹 협박 여파로 일부 자산 입출금 및 매매 서비스 재개"
+        },
+        {
+          "urls": [
+            "https://www.livemint.com/market/stock-market-news/us-markets-today-will-santa-rally-continue-in-xerox-kodak-shares-amid-ai-powered-cyberattacks-experts-views-targets-11798446562583.html"
+          ],
+          "heading": "제록스와 코닥 인공지능 기반 사이버공격 여파로 주가 급등"
+        },
+        {
+          "urls": [
+            "https://securityaffairs.com/206695/hacking/eztv-hacked-hundreds-of-tv-downloads-swapped-for-windows-malware.html"
+          ],
+          "heading": "이지티브이 해킹으로 다운로드 링크의 대다수가 윈도우 악성코드로 변조"
+        },
+        {
+          "urls": [
+            "https://www.thejournal.ie/myhome-data-breach-cyberattack-7270198-Dec2026/"
+          ],
+          "heading": "마이홈아이이 개인정보 무단 유출 확인으로 웹사이트 잠정 폐쇄"
+        },
+        {
+          "urls": [
+            "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWEc4aWF5YUE5X1lSWnRpcDJGeENKbG5YaWs3Y0t5a3RUQzh1eDJBYnppMndQZjZCUWdqRFl3STVOcnZYOHBFQ3lTZmlqMmt1Q0VjWjdGTExKUXhka3JmTnZWMVdQZG9FaVBJOThBb2dVVVVJYlVCVEZ1YnBPdE10T2xCaHFaVG1vRGZXWXVBWDlUXzJldDBIVVJEM3lYcFI3VUdndFFqdXQ"
+          ],
+          "heading": "룩셈부르크 중앙은행 외부 협력사 사이버공격으로 온라인몰 중단"
+        },
+        {
+          "urls": [
+            "https://www.straitstimes.com/business/concerned-customers-head-to-maybank-branches-to-check-on-accounts-following-cyberattack"
+          ],
+          "heading": "메이뱅크 싱가포르 지점 사이버공격으로 무단 이체 및 접속 장애 발생"
+        },
+        {
+          "urls": [
+            "https://www.boannews.com/news/articleView.html?idxno=148265"
+          ],
+          "heading": "뉴질랜드 경찰 협력사 시스템 해킹으로 일부 정보 유출 발생"
+        },
+        {
+          "urls": [
+            "https://www.dailysecu.com/news/articleView.html?idxno=210561"
+          ],
+          "heading": "올랜도헬스 인공지능 기반 아르텍스 공격 통제 선언 및 전자의무기록 복구"
+        },
+        {
+          "urls": [
+            "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9JVGp3aWVZVm1aTE51eEdxa3ZyMWctYUJpMXp5WXUyNmlta0hyQWdSTnZNZmVyM2Y1ZnIzb1NWZ1JVc3daT055VFA1ajFOYkJ5YlZfa01HOV9qZ9IBX0FVX3lxTE5BMWhuQjNfNUo5X1d5d0dwNktCWUVpMFJyQ1U1ZDk4aWNrdUdXN2l1WDhTbEZwLW9VR3RvNWMtcE5wWFQwcENKeWdZanVDWjJmRHNLWTdsSnhQYzhTN2dF?oc=5",
+            "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0tLUtTaFpHc25DdkpmNmZOSjZQU2pBazBTd2xXblFPZVN1Qjl3Um1jb0JBYThQSVYzMi1Oa0J0dEd6TnJ3djg0aVhEQmh5cWU0NzNvbXpFZXNhenc2amJJQk85ZkU?oc=5"
+          ],
+          "heading": "투썸플레이스와 오리온 협력사 해킹으로 임직원 및 신청자 개인정보 유출"
+        },
+        {
+          "urls": [
+            "https://therecord.media/cyberattack-targets-hamburg-hacker-conference"
+          ],
+          "heading": "카이오스 컴퓨터 클럽 통신 시스템 해킹으로 가짜 보안 경고 전송"
+        },
+        {
+          "urls": [
+            "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8ycTJfNG5pWWp5clMzbGNYWGIyZkItTmo5c3ZqcWxUOFRyRUFmSlNCVXQzVHVValRMYUMtUFdyTE9SQkdfdEpsM0VjVER4amVhRWtyaEw4cmtzOFR4cGhMRzJRbk8?oc=5",
+            "https://news.google.com/rss/articles/CBMiVkFVX3lxTE02ZlNfajRzYXNqb1V5bEZTandhSFJmaUNmdlhfSGJzVUJsQXlrcHVCX2sxeHZ4Mk5vZUJmd3ZGUVlZT0ZOVTFINnY3WXJnOHNuazZjZlh3?oc=5",
+            "https://news.google.com/rss/articles/CBMigwFBVV95cUxOb19jVk9KSzM2S1NsQ2VGZHJBNXhiNmREOFJCZzNROV8yLVVDbEY0TXpJdmxOY2FZLWc4YXVveDJZUWhKQ1M4TEZaLUtYUWRLaVR5ZjZTa3hqV3JjRGpDMTlkMlk4RDhkN203eWY2V29zUnZVYzFxdzV6bWZXQ1lFbUs3SQ?oc=5",
+            "https://news.google.com/rss/articles/CBMiT0FVX3lxTE94alVVZWVpUmhjYm04ZUtCdjBfYzFnRndfODhUUU13MjZNdnlOZlQ3NFBYQlc1dllxOE5udFhSbXNNM1VaRDRRZXFHd2w1TGs?oc=5",
+            "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVnRZUUFacGNtMzNSa2RodVhZSHRNclJ2SUE0NzhDYjlrRVdEMjF6al9ValNiaWY2SEtKZGpuV1FfU1pxc3NNZm1ha2F1Wmg2TzgzdGNGaGlKWXh5ZmVYRTlZYndPa1RiVmZibEhVRWxLUFI2dlNsS0RCTEliY1JSeg?oc=5"
+          ],
+          "heading": "카카오클라우드 해킹으로 개인정보 및 인증정보 유출"
+        },
+        {
+          "urls": [
+            "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1NU0MzaDUzbUN2bF9iYk5fRkxQRG5LZHByQ0Q5YUJIb1FzNTY2akFJUGppVEZwbkFIdWZFeHRUR2RRUGhxZ0g3LVhpSDBwQjg?oc=5",
+            "https://news.google.com/rss/articles/CBMicEFVX3lxTFBXTTNMTklnT0ZjSlIwVHdRdmpZNUFEcDlsN3plQUR1QWJ5V1VLNnczVGtQYXZuSUs4UWYwTGhrLV9mUkdQZ1daLUMyZzc0d1IwRFFMM0xwR01PalcxenU3dGRlZnRIaFVSMW5pNEZ1bXU?oc=5"
+          ],
+          "heading": "LG CNS 기술지원 시스템 침해로 고객사 개인정보 유출"
+        }
+      ],
+      "used_titles": [
+        "교보증권도 해킹 피해…고객·임직원 992명 개인정보 유출",
+        "교보증권도 개인정보 유출…고객·임직원 992명",
+        "교보증권, 성탄절 해킹 피해…고객·임직원 992명 정보 유출",
+        "교보증권도 해킹 피해‥고객·임직원 992명 정보 유출",
+        "교보증권서 고객·임직원 992명 개인정보 유출…“보안 체계 전면 재점검”",
+        "교보증권도 해킹...고객·임직원 992명 정보 유출",
+        "교보증권도 해킹 사고…고객·임직원 992명 개인정보 유출",
+        "교보증권도 해킹 피해…고객·임직원 992명 정보 유출",
+        "교보증권 홈페이지 해킹…고객·임직원 992명 개인정보 유출",
+        "교보증권도 개인정보 유출...고객·임직원 992명 피해",
+        "교보증권도 해킹 공격…고객·임직원 992명 정보 유출",
+        "교보증권, 992명 개인정보 유출",
+        "교보증권, 해킹 피해⋯고객·임직원 992명 정보 유출",
+        "교보증권도 뚫렸다… 고객·임직원 992명 개인정보 유출",
+        "교보증권 해킹피해…고객·임직원 992명 개인정보 유출",
+        "교보증권, 고객·임직원 992명 개인정보 유출",
+        "교보증권, 외부 IP 비정상 접근으로 고객 857명 정보 유출",
+        "교보증권 해킹 피해 발생…고객 857명 개인정보 유출",
+        "교보증권도 해킹 피해…고객 857명 개인정보 유출",
+        "교보증권도 뚫렸다…고객 857명 개인정보 유출",
+        "CU 점주·근무자 4만8000명 개인정보 유출",
+        "CU 점주·근무자 4만8천명 개인정보 유출…이달 들어 두 번째(종합)",
+        "CU 점주·근무자 4만8천명 개인정보 유출‥이달 들어 두 번째",
+        "편의점 CU ‘점주·근무자’ 4만 8천여 명 개인정보 유출",
+        "CU, 점주·근무자 4만8000여명 개인정보 유출…이달 들어 두 번째",
+        "CU, 또 개인정보 유출…점주·근무자 4만 8천 명",
+        "CU 점주·알바까지...4만8469명 개인정보 유출",
+        "CU, 점주·근무자 4만 8000여명 개인정보 유출",
+        "CU 점주·근무자 등 4만8469명 개인정보 유출…급여액까지 노출",
+        "CU, 점주·근무자 4만8000명 개인정보 유출…이달만 두 번째",
+        "CU, 이달 들어 두 번재 개인정보 유출…점주·근무자 4만8000명",
+        "CU, 점주·근무자 4만8469명 개인정보 유출…이달 들어 두 번째",
+        "BGF리테일, 점포 관리 앱 'CU스쿨' 개인정보유출…점주·근무자 4만8469명",
+        "`CU 스쿨` 4.8만명 개인정보 유출…BGF리테일 \"전사 보안 정책 재검토\"",
+        "동원F&B, 고객센터 위탁업체 해킹으로 고객 전화번호 5,168개 유출",
+        "동원F&B, 고객 전화번호 5천여개 등 개인정보 유출",
+        "동원F&B, 고객 전화번호 5168개 유출…해킹 사흘 뒤 파악",
+        "동원F&B, 콜센터 위탁업체 해킹…고객 전화번호 5168개 유출",
+        "동원F&B 고객 전화번호 5168개 유출…콜센터 대행사 해킹",
+        "동원F&B, 콜센터 대행사 해킹에 고객정보 유출…“깊이 사과”",
+        "동원F&B, 콜센터 위탁업체 개인정보 유출 사고…보안 관리 강화",
+        "동원F&B도 개인정보 유출…식품업계 '비상'",
+        "동원F&B, 외부 업체 서버 해킹으로 일부 고객 개인정보 유출",
+        "의협 홈페이지 해킹…근무처·출신 의대 등 개인정보 유출",
+        "대한의사협회 홈페이지 해킹…의사 면허·학력·근무처·징계 여부 등 유출",
+        "[단독] 대한의사협회 개인정보 유출…성명·면허번호·출신 의대 등 털렸다",
+        "[사이버 보안] 대한의사협회 해킹에 의료인 개인정보 유출…면허번호·자택주소까지 털렸다",
+        "'회원 14만명' 의협 털렸다…의사 개인정보 유출",
+        "의협 누리집 해킹…의사 면허번호·자택주소·징계 여부 유출",
+        "랜섬웨어 인크랜섬, “GC녹십자 내부 문서 1.72TB 탈취” 주장",
+        "GC녹십자 해킹으로 내부 문서 유출…인크랜섬 “신약 개발·제조 관련 자료 1.72TB 탈취” 주장",
+        "GC녹십자, 해킹으로 내부 문서 유출…“핵심 기술 유출 정황 없어”",
+        "GC녹십자 해킹 피해…랜섬웨어 조직 \"6300억 기술수출 신약 데이터 탈취\" 주장",
+        "GC녹십자 해킹 피해…내부 업무 문서 유출",
+        "GC녹십자, 사이버 해킹 당해…핵심 기술 유출 여부 조사",
+        "카카오클라우드, 이용자 개인정보 유출…K-클라우드 해킹 '비상'",
+        "카카오클라우드도 해킹 피해…관리자 계정 탈취·개인정보 유출",
+        "잇따라 뚫리는 국내 클라우드… 이번엔 카카오클라우드서 개인정보 유출",
+        "카카오클라우드 해킹에 개인정보 유출…비밀번호 일부 해독 정황",
+        "카카오클라우드 뚫렸다…관리자 계정 탈취에 개인정보 유출",
+        "Two students hack Elon Musk's Starlink dish without touching it, prompt SpaceX to fix flaw",
+        "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+        "Starlink gehackt: Wiener Studierende knacken Elon Musks Satellitenantenne",
+        "Starlink Hacked: Vienna Students Crack Elon Musk's Satellite Dish",
+        "Hackers using AI hit 50+ China payment firms through homegrown software",
+        "'Unplug the internet': Chinese firms scramble to halt cyberattacks on bank payment links",
+        "AI-powered hack hits over 50 Chinese payment firms",
+        "[단독] 네이버클라우드 해킹에 대학 AI 플랫폼 공급사 마인드로직도 피해…전국 100여 개 대학 공급망 보안 비상",
+        "한국결제네트웍스 해킹…카드번호·유효기간 포함 거래정보 35만4537건 유출",
+        "금융보안원, 침해사고 조사 2개 팀으로 확대…금융권 위협 대응·보안평가 분리",
+        "영화·드라마 소품 렌탈업체 더프롭 해킹…고객정보에 근무자 출근기록·근무표까지 유출",
+        "LG CNS, 기업용 챗GPT·스마트팩토리 기술지원 시스템 해킹…개인정보 유출 우려",
+        "잇단 개인정보 유출 사태…의협도?",
+        "Banco Central suspende trámites de firma electrónica tras ciberataque a Registro Civil",
+        "Registro Civil de Ecuador suspende servicios por ciberataque",
+        "Cyberattaque et fuite de données confirmées à la Banque ouest-africaine de développement",
+        "La vague de cyberattaques touche aussi la Banque ouest-africaine de développement",
+        "Bank of Cyprus restores services after suspected cyberattack",
+        "Möglicher Cyberangriff: Bank of Cyprus schaltet Dienste ab",
+        "Bank of India shares fall 10% in 10 days after 3rd cyber attack disclosure this month; should you buy, sell or hold?",
+        "India news: Banks face cyberattacks, Saraswat Bank latest hit",
+        "ZCSA Traces Hackers' IP Addresses as Government Websites Return",
+        "Cyber Agency Traces IP Addresses Of Term Limit Hackers As It Restores Government Websites",
+        "콜센터 솔루션 기업 매트릭스클라우드 해킹…금융·공공기관 등 고객사 추가 피해 우려",
+        "LG CNS, 기술지원 시스템도 침해…고객사 개인정보 유출",
+        "이랜드월드, 개인정보 유출 의심…정황 파악 위해 조사 진행",
+        "Financial services school in Dublin latest victim of cyberattack",
+        "Un homme de 22 ans jugé le 8 janvier pour une cyberattaque contre le Grand Orient de France",
+        "La web de la DGT sigue caída una semana después del ciberataque: estos son los trámites afectados y lo que puedes hacer",
+        "Rosstat delays key economic data publication again after October cyberattack",
+        "EZTV Hacked: Hundreds of TV Downloads Swapped for Windows Malware",
+        "Property site MyHome.ie taken offline after users' personal data accessed in cyberattack",
+        "Cyberattaque: La Banque centrale de Luxembourg suspend sa boutique en ligne - L'essentiel",
+        "성탄절 전날 뚫린 협력사 시스템... 뉴질랜드 경찰, 일부 정보 유출 추정",
+        "Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees"
+      ]
+    },
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": false
+  },
+  {
+    "id": 349557,
+    "title_en": "Wandeuk",
+    "title_ko": "[오늘의 책] 김려령의 『완득이』, 소외된 이웃의 삶을 따뜻하게 포용한 청소년문학의 결실",
+    "summary_ko": "2008년에 출간된 김려령의 소설 『완득이』는 제1회 창비청소년문학상을 받으며 청소년뿐만 아니라 성인 독자층까지 아우르는 넓은 사랑을 받았다. 이 작품은 출간 이후 영화로도 제작되어 많은 관객의 호평을 얻으며 대중적인 호응을 이어갔다. 세상을 향해 벽을 치던 소년이 주변 인물들과 얽히며 성장해 가는 과정은 많은 이들에게 감동을 전하며 현재까지도 지속해서 읽히고 있다.\n\n이야기는 선천적인 질병으로 키가 자라지 않는 아버지, 지적장애를 앓는 가짜 삼촌과 함께 옥탑방에서 살아가며 세상을 향해 마음을 닫았던 소년 도완득을 중심으로 펼쳐진다",
+    "url": "internal://literature_Q17564652",
+    "source": "NewsFinal",
+    "category": "문화·예술",
+    "subcategory": "오늘의책",
+    "region": "asia",
+    "country": "한국",
+    "country_flag": "🇰🇷",
+    "score": 1,
+    "created_at": "2026-12-29 05:09",
+    "countries": [
+      "한국"
+    ],
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/literature_q17564652_pid1659717.jpg",
+    "view_count": 0,
+    "first_published_at": "2026-12-29T05:09:00",
+    "update_log": [
+      {
+        "timestamp": "2026-12-29 05:09",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": {
+      "enwiki": null,
+      "kowiki": "완득이 (소설)",
+      "source": "curated",
+      "wikidata": "Q17564652"
+    },
+    "image_credit": "",
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": false
+  },
+  {
+    "id": 349556,
+    "title_en": "[오늘의 스타트업] 드론 방어 스타트업 UNMANND, 500만 달러 시드 투자 유치 외 3건",
+    "title_ko": "[오늘의 스타트업] 드론 방어 스타트업 UNMANND, 500만 달러 시드 투자 유치 외 3건",
+    "summary_ko": "[방위기술 스타트업 UNMANND, 500만 달러 시드 투자 유치]\n- 자율주행 대드론 요격기와 전술 고고도 중량물 적재 플랫폼을 개발하는 방위기술 스타트업 UNMANND가 Accel과 Speciale Invest가 주도한 시드 투자 라운드에서 500만 달러를 유치했다.\n- 이번 투자에는 기존 투자사인 Accel이 리드하고 Speciale Invest가 참여했다.\n- 조달된 자본은 FURY의 개념 증명을 인도 및 국제 시장 고객 대상 배치 단계로 전환하는 데 주로 사용된다.\n- 회사는 엔지니어링 및 연구개발 팀 규모를 두 배로 늘리",
+    "url": "internal://startup_digest_20261229",
+    "source": "NewsFinal",
+    "category": "산업·기업",
+    "subcategory": "startup_digest_20261229",
+    "region": "global",
+    "country": "",
+    "country_flag": "",
+    "score": 13,
+    "created_at": "2026-12-29 05:05",
+    "countries": null,
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/startup_digest_20261229_pid2974131.jpg",
+    "view_count": 0,
+    "first_published_at": null,
+    "update_log": [
+      {
+        "timestamp": "2026-12-29 05:05",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": {
+      "sources": [
+        {
+          "urls": [
+            "https://www.thehindubusinessline.com/markets/defencetech-startup-unmannd-raises-5-million-in-seed-funding-led-by-accel-and-speciale-invest/article71864515.ece"
+          ],
+          "heading": "방위기술 스타트업 UNMANND, 500만 달러 시드 투자 유치"
+        },
+        {
+          "urls": [
+            "https://www.diepresse.com/41579550/start-ups-in-oesterreich-erholen-sich-und-sammeln-566-mio-euro-ein",
+            "https://www.trendingtopics.eu/ey-startup-barometer-2026-fonio/"
+          ],
+          "heading": "오스트리아 스타트업 시장, 투자 볼륨 5억 6600만 유로로 반등"
+        },
+        {
+          "urls": [
+            "https://www.venturesquare.net/1140472/"
+          ],
+          "heading": "K-패션 스타트업 컬쳐커넥트랩, 씨엔티테크로부터 투자 유치"
+        },
+        {
+          "urls": [
+            "https://www.venturesquare.net/1140263/"
+          ],
+          "heading": "UKF, '82 온 스테이지' 통해 샌프란시스코 IR 피칭 참가할 5개사 선발"
+        }
+      ],
+      "used_titles": [
+        "Cypher Games Raises $75 Million To Chase Three Top 50 Global Mobile Games in 2027",
+        "Jiazhao Raises $44.9 Million To Increase AI Chip Testing Capacity for Cars, Robots",
+        "Michael Saylor's Strategy Raises $300 Million, Buys Zero Bitcoin",
+        "DefenceTech Startup UNMANND raises $5 million in seed funding led by Accel and Speciale Invest",
+        "Startup-Funding in Österreich verdoppelt: Mit fonio fast 600 Mio. Euro",
+        "Austrian Start-Up Funding Doubles, Nearing 600 Million Euros With Fonio",
+        "[Weekly funding roundup Dec 19-26] VC inflow Indian startup dip on lower number of deals",
+        "원단의 결점을 디자인으로…컬쳐커넥트랩, 씨엔티테크 투자 유치",
+        "로봇에 '반사신경' 구현한 에이드올, MYSC서 10억 원 투자 유치",
+        "샌프란시스코 투자자 앞에 설 한국 스타트업은? UKF, '82 온 스테이지'서 5개사 선발"
+      ]
+    },
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": false
+  },
+  {
+    "id": 349555,
+    "title_en": "[오늘의 AI 소식] 미국 AI 칩 수출 제한 법안 발효 및 싱가포르 불법 반출 기소",
+    "title_ko": "[오늘의 AI 소식] 미국 AI 칩 수출 제한 법안 발효 및 싱가포르 불법 반출 기소",
+    "summary_ko": "[도널드 트럼프 미국 대통령, AI 칩 수출 제한 법안 서명 거부]\n- 도널드 트럼프 미국 대통령은 중국을 겨냥한 첨단 인공지능 칩 수출 제한 법안에 서명하지 않겠다고 12월 27일에 밝혔다.\n- 트럼프 대통령은 해당 법안을 거부하면서도 거부권을 행사하는 대신 서명 없이 법률로 발효되도록 허용했다.\n- 이 법안은 미국이 만든 첨단 인공지능 칩과 반도체 제조 기술의 중국, 러시아, 이란, 쿠바, 북한 등 안보 위협 국가로의 판매 및 이전을 엄격히 제한하는 내용을 담고 있다.\n- 미 의회는 양원에서 만장일치로 해당 법안을 통과시켰으나 ",
+    "url": "internal://ai_digest_20261229",
+    "source": "NewsFinal",
+    "category": "IT·과학",
+    "subcategory": "ai_digest_20261229",
+    "region": "global",
+    "country": "",
+    "country_flag": "",
+    "score": 36,
+    "created_at": "2026-12-29 05:04",
+    "countries": null,
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/ai_digest_20261229_pid3092486.jpg",
+    "view_count": 0,
+    "first_published_at": null,
+    "update_log": [
+      {
+        "timestamp": "2026-12-29 05:04",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": {
+      "sources": [
+        {
+          "urls": [
+            "https://currentph.com/2026/12/28/trump-backs-awat-from-signing-ai-chip-export-bill-allows-measure-targeting-china-to-become-law/",
+            "https://www.thenationalnews.com/future/technology/2026/12/28/china-chip-export-laws-trump-taiwan/",
+            "https://hardware.slashdot.org/story/26/12/28/1546259/trump-will-not-sign-china-ai-chip-bill-but-will-let-it-become-law",
+            "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+            "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZkZVdEFYWlBfQ2FBRnRxRUo1bEJWcDFybjhWR1dWYmVSV1pOcnp3WmIxVnhlNURuX2JoSy1EZ3Bxb0E2SUM1VUFUMUl1QnZHemxpSVBpY2FHWU1HTVRaWDdqN2U4aXctQ3Q4el9GR2U5Rm5pM0w5YmJnekNXelVubEpEQUZRSDM3NUxIRFplTEFkWkw5N1VPVU5FRzBWcmNIMmk2eHlvdjlYMkFRVVYxNDM2aFhQS3BaOS14Z3dB"
+          ],
+          "heading": "도널드 트럼프 미국 대통령, AI 칩 수출 제한 법안 서명 거부"
+        },
+        {
+          "urls": [
+            "https://yro.slashdot.org/story/26/12/28/1837237/singapore-charges-megaspeed-over-alleged-illegal-transfers-of-nvidia-ai-chips",
+            "https://www.dailysabah.com/business/economy/turkiye-says-necessary-steps-to-be-taken-over-eu-industrial-policies-258644",
+            "https://www.npr.org/2026/12/28/nx-s1-6092782/singapore-charges-megaspeed-for-alleged-transfers-of-nvidia-ai-chips",
+            "https://www.cbsnews.com/news/singapore-megapseed-nvidia-charged-ai-chips/",
+            "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips"
+          ],
+          "heading": "싱가포르, 엔비디아 AI 칩 불법 이전 혐의로 메가스피드 기소"
+        },
+        {
+          "urls": [
+            "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
+          ],
+          "heading": "미스트랄 AI, 11월 발생한 Vibe 샌드박스 보안 침해 사고 공개"
+        },
+        {
+          "urls": [
+            "https://variety.com/2026/film/news/sony-pictures-takes-down-demon-slayer-ai-fan-movie-1236985222/"
+          ],
+          "heading": "소니 뮤직 엔터테인먼트 일본, 인공지능 생성 '귀멸의 칼날' 팬 무비 삭제"
+        }
+      ],
+      "used_titles": [
+        "China says stronger US chip and AI export laws would be 'detrimental' to bilateral ties",
+        "Trump Will Not Sign China AI Chip Bill But Will Let It Become Law",
+        "Trump refuses to sign tougher AI export control bill - but will let it become law",
+        "Trump refuses to sign AI chip export bill - as he calls Taiwan part of China - Sky News",
+        "Trump will not sign China AI chip bill, but will let it become law",
+        "Trump calls Taiwan part of China in social media post about AI chips",
+        "China warns of crypto mining malware targeting AI developers",
+        "Trump says he will not sign bill that puts tight limits on AI chip exports - BBC",
+        "Trump will not sign China AI chip bill but will let it become law - Reuters",
+        "Trump says he will not sign bill that puts tight limits on AI chip exports",
+        "US: Trump rejects export controls bill on AI chips, but allows passage",
+        "Trump Backs Away from Signing AI Chip Export Bill, Allows Measure Targeting China to become law",
+        "Trump benarkan sekatan cip AI ke China tanpa tandatangannya",
+        "Trump won't sign China AI chip bill but will let it become law - Reuters",
+        "Trump to allow China AI chip export bill to become law",
+        "Trump says he won't sign AI chips export control bill but it can become law without him",
+        "Trump says he will not sign bill tightening AI chip export restrictions",
+        "Casa Bianca ai repubblicani: \"Legge su restrizioni a export chip rende attacco della Cina a Taiwan inevitabile\"",
+        "Singapore Charges Megaspeed Over Alleged Illegal Transfers of Nvidia AI Chips",
+        "Megaspeed charged in Singapore over alleged Nvidia AI chip transfers",
+        "Singapore charges Megaspeed for alleged transfers of Nvidia AI chips",
+        "Megaspeed charged with alleged illegal transfers of Nvidia AI chips",
+        "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+        "Sony Pictures Takes Down 'Demon Slayer' AI-Generated Fan Movie Due to Copyright Infringement",
+        "Mistral AI discloses breach, asks users to rotate credentials"
+      ]
+    },
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": false
+  },
+  {
+    "id": 349554,
+    "title_en": "[데일리 다이제스트] 지정학적 리스크 확산과 전 세계적 재난·사고 급증",
+    "title_ko": "[데일리 다이제스트] 지정학적 리스크 확산과 전 세계적 재난·사고 급증",
+    "summary_ko": "[글로벌 송금 제한 및 이주·정치적 갈등 심화]\n- 도널드 트럼프 미국 대통령은 27일(현지시간) 미국에서 소말리아로 향하는 송금을 전면 금지하는 행정명령을 추진하겠다고 발표했다.\n- 2024년 대규모 학생 시위로 15년 집권이 막을 내린 뒤 인도에 체류 중이던 셰이크 하시나 전 방글라데시 총리가 육로를 통한 자국 귀국을 시도했으나 입국이 거부되면서, 방글라데시 전역에서 유혈 충돌로 28일 기준 최소 7명이 사망했다.\n- 아이티 임시선거관리위원회는 28일 선거일 전 5년 연속 국내 거주 요건 미충족과 범죄 경력 등을 이유로 미셸 마",
+    "url": "internal://digest_20261229",
+    "source": "NewsFinal",
+    "category": "다이제스트",
+    "subcategory": "digest_20261229",
+    "region": "global",
+    "country": "",
+    "country_flag": "",
+    "score": 51,
+    "created_at": "2026-12-29 05:02",
+    "countries": null,
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/digest_20261229_pid1853330.jpg",
+    "view_count": 0,
+    "first_published_at": null,
+    "update_log": [],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": null,
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": true
+  },
+  {
+    "id": 349553,
+    "title_en": "Anders Zorn Alhambra",
+    "title_ko": "[오늘의 그림] 스웨덴의 화가 안데르스 소른의 작품 《안데르스 조른 알함브라》",
+    "summary_ko": "1860년 2월 18일에 태어난 스웨덴의 화가, 조각가, 판화가인 안데르스 소른(Anders Zorn)은 달라르나 지방에 위치한 모라 출신으로 위바르덴 교구에 위치한 농장을 경영하던 할아버지 밑에서 성장했다. 12세 시절까지 모라에 위치한 학교에 재학했으며 1872년 가을에 엔셰핑에 위치한 중등 문법 학교에 입학했다. 1875년부터 1880년까지 스톡홀름에 위치한 스웨덴 왕립 예술 아카데미에 재학하는 동안 미술에 뛰어난 재능을 보이면서 교사들을 놀라게 했다.\n\n스톡홀름에 거주하던 사회 구성원들과 만나면서 인지도를 높였고 1881년 ",
+    "url": "internal://art_weekly_2026-12-29",
+    "source": "NewsFinal",
+    "category": "문화·예술",
+    "subcategory": "오늘의그림",
+    "region": "europe",
+    "country": "스웨덴",
+    "country_flag": "🇸🇪",
+    "score": 1,
+    "created_at": "2026-12-29 05:01",
+    "countries": [
+      "스웨덴"
+    ],
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/art_weekly_anderszornalhambra.jpg",
+    "view_count": 0,
+    "first_published_at": "2026-12-29T05:01:00",
+    "update_log": [
+      {
+        "timestamp": "2026-12-29 05:01",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": null,
+    "image_credit": "이미지 출처: Wikimedia Commons (퍼블릭 도메인)",
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": false
+  },
+  {
     "id": 349049,
     "title_en": "미국 군사적 긴장 고조…디아스카네엘 \"쿠바는 절대 항복하지 않는다\"",
     "title_ko": "미국, 하바나 정밀 공습 단행…쿠바 외교 단절 선언 속 긴장 고조",
