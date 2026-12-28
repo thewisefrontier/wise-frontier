@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 11:36",
+  "updated_at": "2026-12-28 12:13",
   "indices": [
     {
       "name": "S&P 500",
@@ -25,15 +25,15 @@
     {
       "name": "코스피",
       "symbol": "^KS11",
-      "price": 5184.31,
-      "change_pct": -0.75,
+      "price": 5192.68,
+      "change_pct": -0.59,
       "up": false
     },
     {
       "name": "코스닥",
       "symbol": "^KQ11",
-      "price": 741.86,
-      "change_pct": 0.18,
+      "price": 743.1,
+      "change_pct": 0.35,
       "up": true
     },
     {
@@ -53,22 +53,22 @@
     {
       "name": "SET (태국)",
       "symbol": "^SET.BK",
-      "price": 1467.69,
-      "change_pct": 0.23,
-      "up": true
+      "price": 1464.25,
+      "change_pct": -0.01,
+      "up": false
     },
     {
       "name": "IDX (인도네시아)",
       "symbol": "^JKSE",
-      "price": 5191.58,
-      "change_pct": 0.05,
+      "price": 5194.7,
+      "change_pct": 0.11,
       "up": true
     },
     {
       "name": "PSEi (필리핀)",
       "symbol": "PSEI.PS",
-      "price": 5651.81,
-      "change_pct": -0.19,
+      "price": 5655.77,
+      "change_pct": -0.12,
       "up": false
     },
     {
@@ -121,15 +121,15 @@
       {
         "name": "코스피",
         "symbol": "^KS11",
-        "price": 5184.31,
-        "change_pct": -0.75,
+        "price": 5192.68,
+        "change_pct": -0.59,
         "up": false
       },
       {
         "name": "코스닥",
         "symbol": "^KQ11",
-        "price": 741.86,
-        "change_pct": 0.18,
+        "price": 743.1,
+        "change_pct": 0.35,
         "up": true
       }
     ],
@@ -151,22 +151,22 @@
       {
         "name": "SET (태국)",
         "symbol": "^SET.BK",
-        "price": 1467.69,
-        "change_pct": 0.23,
-        "up": true
+        "price": 1464.25,
+        "change_pct": -0.01,
+        "up": false
       },
       {
         "name": "IDX (인도네시아)",
         "symbol": "^JKSE",
-        "price": 5191.58,
-        "change_pct": 0.05,
+        "price": 5194.7,
+        "change_pct": 0.11,
         "up": true
       },
       {
         "name": "PSEi (필리핀)",
         "symbol": "PSEI.PS",
-        "price": 5651.81,
-        "change_pct": -0.19,
+        "price": 5655.77,
+        "change_pct": -0.12,
         "up": false
       }
     ],
@@ -198,8 +198,8 @@
     "ANTM": {
       "name": "Aneka Tambang Tbk",
       "symbol": "ANTM.JK",
-      "price": 2540.0,
-      "change_pct": 0.4,
+      "price": 2530.0,
+      "change_pct": 0.0,
       "up": true
     }
   }
