@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 09:11",
+  "updated_at": "2026-12-28 09:39",
   "indices": [
     {
       "name": "S&P 500",
@@ -25,15 +25,15 @@
     {
       "name": "코스피",
       "symbol": "^KS11",
-      "price": 5246.43,
-      "change_pct": 0.44,
-      "up": true
+      "price": 5183.72,
+      "change_pct": -0.76,
+      "up": false
     },
     {
       "name": "코스닥",
       "symbol": "^KQ11",
-      "price": 737.23,
-      "change_pct": -0.45,
+      "price": 734.6,
+      "change_pct": -0.8,
       "up": false
     },
     {
@@ -74,9 +74,9 @@
     {
       "name": "USD/NGN",
       "symbol": "USDNGN=X",
-      "price": 1393.75,
-      "change_pct": -0.09,
-      "up": false
+      "price": 1394.95,
+      "change_pct": 0.0,
+      "up": true
     },
     {
       "name": "USD/KES",
@@ -121,15 +121,15 @@
       {
         "name": "코스피",
         "symbol": "^KS11",
-        "price": 5246.43,
-        "change_pct": 0.44,
-        "up": true
+        "price": 5183.72,
+        "change_pct": -0.76,
+        "up": false
       },
       {
         "name": "코스닥",
         "symbol": "^KQ11",
-        "price": 737.23,
-        "change_pct": -0.45,
+        "price": 734.6,
+        "change_pct": -0.8,
         "up": false
       }
     ],
@@ -174,9 +174,9 @@
       {
         "name": "USD/NGN",
         "symbol": "USDNGN=X",
-        "price": 1393.75,
-        "change_pct": -0.09,
-        "up": false
+        "price": 1394.95,
+        "change_pct": 0.0,
+        "up": true
       },
       {
         "name": "USD/KES",
