@@ -1,57 +1,47 @@
 [
   {
-    "id": 349625,
-    "title_en": "멕시코 국가대표 스트라이커 훌리안 키뇨네스의 아내 안나 가브리엘라 아마토 별세",
-    "title_ko": "멕시코 국가대표 스트라이커 훌리안 키뇨네스의 아내 안나 가브리엘라 아마토 별세",
-    "summary_ko": "사우디아라비아 클럽 알아드시야(Al-Qadsiah)에서 활약 중인 멕시코 축구 국가대표팀 공격수 훌리안 키뇨네스(Julián Quiñones)의 아내 안나 가브리엘라 아마토가 28일(현지시간) 별세했다고 외신들이 보도했다. 본명은 안나 가브리엘라 에스파르사 플로레스(Ana Gabriela Esparza Flores)인 고인은 인스타그램에서 50만 명이 넘는 팔로워를 보유한 인플루언서이자 모델, 사진작가로 활동해 왔다.\n\n콜롬비아 나리뇨주 출신으로 2023년 멕시코 국적을 취득한 훌리안 키뇨네스와 안나 가브리엘라는 약 6년 전 키뇨네",
-    "url": "internal://cluster_20261229_b40737e4",
+    "id": 349636,
+    "title_en": "중남미, 브라질리아 33도 펄펄…곳곳 비와 뇌우",
+    "title_ko": "중남미, 브라질리아 33도 펄펄…곳곳 비와 뇌우",
+    "summary_ko": "29일(현지시간) 중남미 주요국 수도는 최저기온 8°C에서 최고기온 33°C의 분포를 보일 것으로 예상된다. 브라질의 수도 브라질리아가 최고기온 33°C로 가장 더운 지역으로 꼽혔으며, 이 가운데 상파울루는 최고기온 36°C와 체감온도 40°C를, 리우데자네이루는 최고기온 33°C와 체감온도 41°C를 기록하며 폭염이 이어질 전망이다. 반면 멕시코시티는 최고기온 21°C, 최저기온 8°C로 중남미 주요국 수도 중 가장 선선한 날씨를 보일 것으로 보인다.\n\n콜롬비아 보고타, 페루 리마, 도미니카공화국 산토도밍고에는 비 소식이 예보된 ",
+    "url": "internal://weather_group_중남미_today20261229",
     "source": "NewsFinal",
-    "category": "스포츠",
-    "subcategory": "cluster_20261229_b40737e4",
+    "category": "날씨",
+    "subcategory": "weather_group_중남미_today20261229",
     "region": "latin_america",
-    "country": "멕시코",
+    "country": "중남미",
     "country_flag": "",
     "score": 1,
-    "created_at": "2026-12-29 15:08",
+    "created_at": "2026-12-29 17:10",
     "countries": [
+      "브라질",
       "멕시코",
+      "아르헨티나",
+      "칠레",
       "콜롬비아",
-      "사우디아라비아"
+      "페루",
+      "쿠바",
+      "도미니카공화국"
     ],
     "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/article_pixabay_5180297.jpg",
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/weather_20261229_pid979750_brazil.jpg",
     "view_count": 0,
-    "first_published_at": "2026-12-29T15:08:00",
+    "first_published_at": "2026-12-29T17:10:00",
     "update_log": [
       {
-        "timestamp": "2026-12-29 15:08",
+        "timestamp": "2026-12-29 17:10",
         "note": "최초 게시"
       }
     ],
     "byline": "뉴스파이널 편집국",
     "is_travel": false,
     "source_published_at": null,
-    "source_data": {
-      "src_ids": [
-        5181965,
-        5181965,
-        5181564,
-        5181172,
-        5180888,
-        5180814,
-        5180674,
-        5180300,
-        5180105,
-        5179870,
-        5179795,
-        5179533
-      ]
-    },
-    "image_credit": "이미지 출처: Pixabay (기사 내용과 직접 관련 없는 예시 이미지)",
+    "source_data": null,
+    "image_credit": null,
     "continuation_of_id": null,
-    "summary_3lines_en": "",
-    "investment_idea_en": "",
-    "noindex": false
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": true
   },
   {
     "id": 349560,
@@ -70,7 +60,7 @@
     "countries": null,
     "is_published": true,
     "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/topnews_digest_20261229_pid9660343.jpg",
-    "view_count": 0,
+    "view_count": 3,
     "first_published_at": null,
     "update_log": [
       {
@@ -104,6 +94,10 @@
       {
         "timestamp": "2026-12-29 15:06",
         "note": "쿠바, 미국과 외교 관계 공식 단절 선언"
+      },
+      {
+        "timestamp": "2026-12-29 17:05",
+        "note": "미 공습 이후 쿠바 정부가 미국과 단교함"
       }
     ],
     "byline": "뉴스파이널 편집국",
@@ -231,7 +225,61 @@
     "summary_3lines_en": null,
     "investment_idea_en": null,
     "noindex": false,
-    "updated_at": "2026-12-29 15:06"
+    "updated_at": "2026-12-29 17:05"
+  },
+  {
+    "id": 349625,
+    "title_en": "멕시코 국가대표 스트라이커 훌리안 키뇨네스의 아내 안나 가브리엘라 아마토 별세",
+    "title_ko": "멕시코 국가대표 스트라이커 훌리안 키뇨네스의 아내 안나 가브리엘라 아마토 별세",
+    "summary_ko": "사우디아라비아 클럽 알아드시야(Al-Qadsiah)에서 활약 중인 멕시코 축구 국가대표팀 공격수 훌리안 키뇨네스(Julián Quiñones)의 아내 안나 가브리엘라 아마토가 28일(현지시간) 별세했다고 외신들이 보도했다. 본명은 안나 가브리엘라 에스파르사 플로레스(Ana Gabriela Esparza Flores)인 고인은 인스타그램에서 50만 명이 넘는 팔로워를 보유한 인플루언서이자 모델, 사진작가로 활동해 왔다.\n\n콜롬비아 나리뇨주 출신으로 2023년 멕시코 국적을 취득한 훌리안 키뇨네스와 안나 가브리엘라는 약 6년 전 키뇨네",
+    "url": "internal://cluster_20261229_b40737e4",
+    "source": "NewsFinal",
+    "category": "스포츠",
+    "subcategory": "cluster_20261229_b40737e4",
+    "region": "latin_america",
+    "country": "멕시코",
+    "country_flag": "",
+    "score": 1,
+    "created_at": "2026-12-29 15:08",
+    "countries": [
+      "멕시코",
+      "콜롬비아",
+      "사우디아라비아"
+    ],
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/article_pixabay_5180297.jpg",
+    "view_count": 0,
+    "first_published_at": "2026-12-29T15:08:00",
+    "update_log": [
+      {
+        "timestamp": "2026-12-29 15:08",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": {
+      "src_ids": [
+        5181965,
+        5181965,
+        5181564,
+        5181172,
+        5180888,
+        5180814,
+        5180674,
+        5180300,
+        5180105,
+        5179870,
+        5179795,
+        5179533
+      ]
+    },
+    "image_credit": "이미지 출처: Pixabay (기사 내용과 직접 관련 없는 예시 이미지)",
+    "continuation_of_id": null,
+    "summary_3lines_en": "",
+    "investment_idea_en": "",
+    "noindex": false
   },
   {
     "id": 349587,
@@ -959,7 +1007,7 @@
     ],
     "is_published": true,
     "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/art_weekly_anderszornalhambra.jpg",
-    "view_count": 0,
+    "view_count": 1,
     "first_published_at": "2026-12-29T05:01:00",
     "update_log": [
       {
@@ -1592,7 +1640,7 @@
     ],
     "is_published": true,
     "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/movie_q133654.jpg",
-    "view_count": 0,
+    "view_count": 1,
     "first_published_at": "2026-12-29T05:16:00",
     "update_log": [
       {
@@ -2514,7 +2562,7 @@
     "countries": null,
     "is_published": true,
     "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/hacking_digest_20261229_pid2851201.jpg",
-    "view_count": 0,
+    "view_count": 1,
     "first_published_at": null,
     "update_log": [
       {
@@ -2971,7 +3019,7 @@
     ],
     "is_published": true,
     "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/literature_q17564652_pid1659717.jpg",
-    "view_count": 0,
+    "view_count": 1,
     "first_published_at": "2026-12-29T05:09:00",
     "update_log": [
       {
@@ -6671,7 +6719,7 @@
     "countries": null,
     "is_published": true,
     "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/hacking_digest_20261228_pid3480163.jpg",
-    "view_count": 1,
+    "view_count": 3,
     "first_published_at": null,
     "update_log": [
       {
