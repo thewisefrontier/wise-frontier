@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 17:18",
+  "updated_at": "2026-12-29 17:20",
   "indices": [
     {
       "name": "S&P 500",
@@ -39,29 +39,29 @@
     {
       "name": "JSE (남아공)",
       "symbol": "^J203.JO",
-      "price": 111452.31,
+      "price": 111447.23,
       "change_pct": 0.6,
       "up": true
     },
     {
       "name": "EGX30 (이집트)",
       "symbol": "^CASE30",
-      "price": 50671.3,
-      "change_pct": 0.0,
+      "price": 50674.1,
+      "change_pct": 0.01,
       "up": true
     },
     {
       "name": "SET (태국)",
       "symbol": "^SET.BK",
-      "price": 1487.09,
-      "change_pct": 1.24,
+      "price": 1488.12,
+      "change_pct": 1.31,
       "up": true
     },
     {
       "name": "IDX (인도네시아)",
       "symbol": "^JKSE",
-      "price": 5114.33,
-      "change_pct": -1.15,
+      "price": 5112.71,
+      "change_pct": -1.18,
       "up": false
     },
     {
@@ -137,29 +137,29 @@
       {
         "name": "JSE (남아공)",
         "symbol": "^J203.JO",
-        "price": 111452.31,
+        "price": 111447.23,
         "change_pct": 0.6,
         "up": true
       },
       {
         "name": "EGX30 (이집트)",
         "symbol": "^CASE30",
-        "price": 50671.3,
-        "change_pct": 0.0,
+        "price": 50674.1,
+        "change_pct": 0.01,
         "up": true
       },
       {
         "name": "SET (태국)",
         "symbol": "^SET.BK",
-        "price": 1487.09,
-        "change_pct": 1.24,
+        "price": 1488.12,
+        "change_pct": 1.31,
         "up": true
       },
       {
         "name": "IDX (인도네시아)",
         "symbol": "^JKSE",
-        "price": 5114.33,
-        "change_pct": -1.15,
+        "price": 5112.71,
+        "change_pct": -1.18,
         "up": false
       },
       {
@@ -198,8 +198,8 @@
     "ANTM": {
       "name": "Aneka Tambang Tbk",
       "symbol": "ANTM.JK",
-      "price": 2460.0,
-      "change_pct": -3.53,
+      "price": 2470.0,
+      "change_pct": -3.14,
       "up": false
     }
   }
