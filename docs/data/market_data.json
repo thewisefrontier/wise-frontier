@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 12:25",
+  "updated_at": "2026-12-29 12:31",
   "indices": [
     {
       "name": "S&P 500",
@@ -25,15 +25,15 @@
     {
       "name": "코스피",
       "symbol": "^KS11",
-      "price": 5219.01,
-      "change_pct": -0.52,
+      "price": 5216.52,
+      "change_pct": -0.57,
       "up": false
     },
     {
       "name": "코스닥",
       "symbol": "^KQ11",
-      "price": 751.1,
-      "change_pct": 1.88,
+      "price": 751.66,
+      "change_pct": 1.96,
       "up": true
     },
     {
@@ -53,22 +53,22 @@
     {
       "name": "SET (태국)",
       "symbol": "^SET.BK",
-      "price": 1479.45,
-      "change_pct": 0.72,
+      "price": 1480.1,
+      "change_pct": 0.76,
       "up": true
     },
     {
       "name": "IDX (인도네시아)",
       "symbol": "^JKSE",
-      "price": 5095.03,
-      "change_pct": -1.52,
+      "price": 5091.47,
+      "change_pct": -1.59,
       "up": false
     },
     {
       "name": "PSEi (필리핀)",
       "symbol": "PSEI.PS",
-      "price": 5714.49,
-      "change_pct": 0.32,
+      "price": 5715.47,
+      "change_pct": 0.34,
       "up": true
     },
     {
@@ -88,8 +88,8 @@
     {
       "name": "USD/ZAR",
       "symbol": "USDZAR=X",
-      "price": 17.85,
-      "change_pct": 0.81,
+      "price": 17.86,
+      "change_pct": 0.86,
       "up": true
     }
   ],
@@ -121,15 +121,15 @@
       {
         "name": "코스피",
         "symbol": "^KS11",
-        "price": 5219.01,
-        "change_pct": -0.52,
+        "price": 5216.52,
+        "change_pct": -0.57,
         "up": false
       },
       {
         "name": "코스닥",
         "symbol": "^KQ11",
-        "price": 751.1,
-        "change_pct": 1.88,
+        "price": 751.66,
+        "change_pct": 1.96,
         "up": true
       }
     ],
@@ -151,22 +151,22 @@
       {
         "name": "SET (태국)",
         "symbol": "^SET.BK",
-        "price": 1479.45,
-        "change_pct": 0.72,
+        "price": 1480.1,
+        "change_pct": 0.76,
         "up": true
       },
       {
         "name": "IDX (인도네시아)",
         "symbol": "^JKSE",
-        "price": 5095.03,
-        "change_pct": -1.52,
+        "price": 5091.47,
+        "change_pct": -1.59,
         "up": false
       },
       {
         "name": "PSEi (필리핀)",
         "symbol": "PSEI.PS",
-        "price": 5714.49,
-        "change_pct": 0.32,
+        "price": 5715.47,
+        "change_pct": 0.34,
         "up": true
       }
     ],
@@ -188,8 +188,8 @@
       {
         "name": "USD/ZAR",
         "symbol": "USDZAR=X",
-        "price": 17.85,
-        "change_pct": 0.81,
+        "price": 17.86,
+        "change_pct": 0.86,
         "up": true
       }
     ]
