@@ -1,5 +1,110 @@
 [
   {
+    "id": 349690,
+    "title_en": "[국제금값] 금 온스당 3556달러…달러 강세와 연방준비제도 의사록 주시 속 하락",
+    "title_ko": "[국제금값] 금 온스당 3556달러…달러 강세와 연방준비제도 의사록 주시 속 하락",
+    "summary_ko": "국제 금값이 29일(현지시간) 하락했다. 시장 집계에 따르면 뉴욕 시장에서 금 선물은 온스당 3556.00달러에 거래를 마쳤다. 이는 전일 종가(3603.10달러) 대비 1.31% 하락한 수치이며, 하락폭은 47.10달러를 기록했다.\n\n이날 장중 거래 범위는 3550.20달러에서 3637.70달러 사이에서 형성됐다. 최근 5거래일 동안의 흐름을 보면, 22일 종가 3607.30달러 대비 1.42% 하락한 것으로 나타났다. 또한 현재 가격은 52주 고점인 5586.20달러 대비 36.34% 낮은 수준에 머물러 있다.\n\n이날 금값 하락",
+    "url": "internal://gold_price_2026-12-29",
+    "source": "NewsFinal",
+    "category": "경제",
+    "subcategory": "국제금값",
+    "region": "글로벌",
+    "country": "국제",
+    "country_flag": "🪙",
+    "score": 1,
+    "created_at": "2026-12-30 07:08",
+    "countries": [
+      "미국"
+    ],
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/gold_2026_12_29_pid4784636.jpg",
+    "view_count": 0,
+    "first_published_at": "2026-12-30T07:08:00",
+    "update_log": [
+      {
+        "timestamp": "2026-12-30 07:08",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": {
+      "pct": -1.307210357183464,
+      "date": "2026-12-29",
+      "prev": 3603.10009765625,
+      "price": 3556.0,
+      "change": -47.10009765625,
+      "source": "시장 집계",
+      "day_low": 3550.199951171875,
+      "day_high": 3637.699951171875,
+      "high_52w": 5586.2,
+      "week_pct": -1.4221175985843053,
+      "week_start": 3607.300048828125,
+      "from_high_pct": -36.343131287816405,
+      "week_start_date": "2026-12-22"
+    },
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": false
+  },
+  {
+    "id": 349689,
+    "title_en": "[국제유가] WTI 배럴당 79달러…걸프만 탱커 피습 속 하락",
+    "title_ko": "[국제유가] WTI 배럴당 79달러…걸프만 탱커 피습 속 하락",
+    "summary_ko": "국제유가가 29일(현지시간) 하락했다. 시장 집계에 따르면 WTI 원유 선물은 뉴욕상업거래소(NYMEX)에서 배럴당 78.78달러에 거래를 마쳤다. 전일 종가(79.89달러) 대비 1.39%(1.11달러) 하락했다.\n\n브렌트유는 배럴당 86.88달러를 기록했다. 전일 종가(90.15달러) 대비 3.63%(3.27달러) 하락했다.\n\n최근 걸프만 해역에서 유조선 피습 사건이 발생해 호르무즈 해협을 둘러싼 지정학적 긴장이 고조되었음에도 불구하고 유가는 오히려 하락세를 나타냈다. 시장 일각에서는 향후 글로벌 원유 공급 과잉과 함께 아시아 ",
+    "url": "internal://oil_price_2026-12-29",
+    "source": "NewsFinal",
+    "category": "경제",
+    "subcategory": "국제유가",
+    "region": "글로벌",
+    "country": "국제",
+    "country_flag": "🛢️",
+    "score": 1,
+    "created_at": "2026-12-30 07:07",
+    "countries": [
+      "미국",
+      "사우디아라비아",
+      "러시아"
+    ],
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/oil_2026_12_29_pid3484307.jpg",
+    "view_count": 0,
+    "first_published_at": "2026-12-30T07:07:00",
+    "update_log": [
+      {
+        "timestamp": "2026-12-30 07:07",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": {
+      "wti": {
+        "pct": -1.3894096859791214,
+        "prev": 79.88999938964844,
+        "price": 78.78,
+        "change": -1.1099993896484364
+      },
+      "date": "2026-12-29",
+      "brent": {
+        "pct": -3.6272894847818806,
+        "prev": 90.1500015258789,
+        "price": 86.88,
+        "change": -3.270001525878911
+      },
+      "source": "Yahoo Finance"
+    },
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": true
+  },
+  {
     "id": 349688,
     "title_en": "[가상자산 동향] 비트코인 4만7956.53달러 기록하며 1.29% 하락",
     "title_ko": "[가상자산 동향] 비트코인 4만7956.53달러 기록하며 1.29% 하락",
@@ -2826,146 +2931,6 @@
     "update_log": [
       {
         "timestamp": "2026-12-29 07:28",
-        "note": "최초 게시"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": null,
-    "image_credit": null,
-    "continuation_of_id": null,
-    "summary_3lines_en": null,
-    "investment_idea_en": null,
-    "noindex": false
-  },
-  {
-    "id": 349575,
-    "title_en": "[국제유가] WTI 배럴당 80달러…중동 정세 완화 영향",
-    "title_ko": "[국제유가] WTI 배럴당 80달러…중동 정세 완화 영향",
-    "summary_ko": "국제유가가 28일(현지시간) 하락했다. 시장 집계에 따르면 WTI 원유 선물은 뉴욕상업거래소(NYMEX)에서 배럴당 80.10달러에 거래를 마쳤으며, 전일 종가(80.93달러) 대비 1.03%(0.83달러) 하락했다.\n\n브렌트유는 배럴당 88.00달러를 기록했으며, 전일 종가(90.80달러) 대비 3.08%(2.80달러) 하락했다.\n\n이번 유가 하락은 중동 지역의 군사적 긴장감이 완화된 데 따른 영향이다. 주요 외신 보도에 따르면 당국이 이란을 상대로 즉각적인 군사 행동에 나서지 않기로 가닥을 잡으면서 원유 시장에 반영되었던 지정학",
-    "url": "internal://oil_price_2026-12-28",
-    "source": "NewsFinal",
-    "category": "경제",
-    "subcategory": "국제유가",
-    "region": "글로벌",
-    "country": "국제",
-    "country_flag": "🛢️",
-    "score": 1,
-    "created_at": "2026-12-29 07:07",
-    "countries": [
-      "미국",
-      "사우디아라비아",
-      "러시아"
-    ],
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/oil_2026_12_28_pid2954372.jpg",
-    "view_count": 0,
-    "first_published_at": "2026-12-29T07:07:00",
-    "update_log": [
-      {
-        "timestamp": "2026-12-29 07:07",
-        "note": "최초 게시"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": {
-      "wti": {
-        "pct": -1.0255780329247142,
-        "prev": 80.93000030517578,
-        "price": 80.1,
-        "change": -0.8300003051757869
-      },
-      "date": "2026-12-28",
-      "brent": {
-        "pct": -3.083703697853132,
-        "prev": 90.80000305175781,
-        "price": 88.0,
-        "change": -2.8000030517578125
-      },
-      "source": "Yahoo Finance"
-    },
-    "image_credit": null,
-    "continuation_of_id": null,
-    "summary_3lines_en": null,
-    "investment_idea_en": null,
-    "noindex": true
-  },
-  {
-    "id": 349576,
-    "title_en": "[국제금값] 금 온스당 3608달러…달러 강세와 금리 인상 전망에 하락",
-    "title_ko": "[국제금값] 금 온스당 3608달러…달러 강세와 금리 인상 전망에 하락",
-    "summary_ko": "국제 금값이 28일(현지시간) 하락했다. 뉴욕 시장에서 금 선물은 온스당 3607.80달러에 거래를 마쳤다. 시장 집계에 따르면 이는 전일 종가(3646.70달러) 대비 1.07% 하락, 하락폭 38.90달러를 기록한 수치다.\n\n최근 5거래일 동안 금 선물은 21일 종가 3635.90달러 대비 0.77% 하락했다. 이날 장중 범위는 3594.10달러에서 3659.90달러 사이를 기록했다. 52주 고점 5586.20달러와 비교하면 35.42% 낮은 수준에서 움직이고 있다.\n\n이날 외신 보도에 따르면 강한 달러와 연방준비제도의 금리 인",
-    "url": "internal://gold_price_2026-12-28",
-    "source": "NewsFinal",
-    "category": "경제",
-    "subcategory": "국제금값",
-    "region": "글로벌",
-    "country": "국제",
-    "country_flag": "🪙",
-    "score": 1,
-    "created_at": "2026-12-29 07:07",
-    "countries": [
-      "미국"
-    ],
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/gold_2026_12_28_pid2048295.jpg",
-    "view_count": 0,
-    "first_published_at": "2026-12-29T07:07:00",
-    "update_log": [
-      {
-        "timestamp": "2026-12-29 07:07",
-        "note": "최초 게시"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": {
-      "pct": -1.0667151908467114,
-      "date": "2026-12-28",
-      "prev": 3646.699951171875,
-      "price": 3607.800048828125,
-      "change": -38.89990234375,
-      "source": "시장 집계",
-      "day_low": 3594.10009765625,
-      "day_high": 3659.89990234375,
-      "high_52w": 5586.2,
-      "week_pct": -0.772844530112379,
-      "week_start": 3635.89990234375,
-      "from_high_pct": -35.415845318317906,
-      "week_start_date": "2026-12-21"
-    },
-    "image_credit": null,
-    "continuation_of_id": null,
-    "summary_3lines_en": null,
-    "investment_idea_en": null,
-    "noindex": false
-  },
-  {
-    "id": 349574,
-    "title_en": "[가상자산 동향] 리플 3.75% 하락…0.77달러 기록",
-    "title_ko": "[가상자산 동향] 리플 3.75% 하락…0.77달러 기록",
-    "summary_ko": "◆ 가격 동향\n\n29일 06:26(한국시간) 야후 파이낸스에 따르면 리플 가격은 0.77달러로 전일 대비 3.75퍼센트 하락했다. 야후 파이낸스는 리플이 올해 초 랠리와 미국 상품 지위 획득 이후 1달러 아래로 밀려나는 등 변동성을 겪었다고 보도했다. 인공지능 분석을 통해 리플이더리움을 추월할 가능성 등이 거론되기도 했다.\n\n아제르바이잔의 가상자산 지급 금지 법안 통과와 규제 시장 개설 등 글로벌 규제 환경 변화도 이어졌다. 베트남이 에스씨이엑스에 첫 가상자산 거래소 라이선스를 발급하는 등 국가별 제도권 편입 움직임이 나타났다. 미",
-    "url": "internal://crypto_news_2026-12-29",
-    "source": "NewsFinal",
-    "category": "금융",
-    "subcategory": "가상자산동향_crypto",
-    "region": "global",
-    "country": "글로벌",
-    "country_flag": "🌐",
-    "score": 1,
-    "created_at": "2026-12-29 06:27",
-    "countries": [],
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/crypto_news_2026_12_29_pid7201378.jpg",
-    "view_count": 0,
-    "first_published_at": "2026-12-29T06:27:00",
-    "update_log": [
-      {
-        "timestamp": "2026-12-29 06:27",
         "note": "최초 게시"
       }
     ],
