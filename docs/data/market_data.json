@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 22:26",
+  "updated_at": "2026-12-29 22:31",
   "indices": [
     {
       "name": "S&P 500",
@@ -39,8 +39,8 @@
     {
       "name": "JSE (남아공)",
       "symbol": "^J203.JO",
-      "price": 111204.76,
-      "change_pct": 0.38,
+      "price": 111196.27,
+      "change_pct": 0.37,
       "up": true
     },
     {
@@ -74,9 +74,9 @@
     {
       "name": "USD/NGN",
       "symbol": "USDNGN=X",
-      "price": 1393.82,
-      "change_pct": 0.07,
-      "up": true
+      "price": 1385.95,
+      "change_pct": -0.5,
+      "up": false
     },
     {
       "name": "USD/KES",
@@ -88,8 +88,8 @@
     {
       "name": "USD/ZAR",
       "symbol": "USDZAR=X",
-      "price": 17.86,
-      "change_pct": 0.87,
+      "price": 17.87,
+      "change_pct": 0.89,
       "up": true
     }
   ],
@@ -137,8 +137,8 @@
       {
         "name": "JSE (남아공)",
         "symbol": "^J203.JO",
-        "price": 111204.76,
-        "change_pct": 0.38,
+        "price": 111196.27,
+        "change_pct": 0.37,
         "up": true
       },
       {
@@ -174,9 +174,9 @@
       {
         "name": "USD/NGN",
         "symbol": "USDNGN=X",
-        "price": 1393.82,
-        "change_pct": 0.07,
-        "up": true
+        "price": 1385.95,
+        "change_pct": -0.5,
+        "up": false
       },
       {
         "name": "USD/KES",
@@ -188,8 +188,8 @@
       {
         "name": "USD/ZAR",
         "symbol": "USDZAR=X",
-        "price": 17.86,
-        "change_pct": 0.87,
+        "price": 17.87,
+        "change_pct": 0.89,
         "up": true
       }
     ]
