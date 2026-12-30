@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 11:42",
+  "updated_at": "2026-12-30 11:56",
   "indices": [
     {
       "name": "S&P 500",
@@ -25,15 +25,15 @@
     {
       "name": "코스피",
       "symbol": "^KS11",
-      "price": 5154.06,
-      "change_pct": 0.29,
+      "price": 5162.23,
+      "change_pct": 0.45,
       "up": true
     },
     {
       "name": "코스닥",
       "symbol": "^KQ11",
-      "price": 769.7,
-      "change_pct": 4.34,
+      "price": 771.05,
+      "change_pct": 4.52,
       "up": true
     },
     {
@@ -60,8 +60,8 @@
     {
       "name": "IDX (인도네시아)",
       "symbol": "^JKSE",
-      "price": 5124.58,
-      "change_pct": 0.08,
+      "price": 5126.27,
+      "change_pct": 0.11,
       "up": true
     },
     {
@@ -121,15 +121,15 @@
       {
         "name": "코스피",
         "symbol": "^KS11",
-        "price": 5154.06,
-        "change_pct": 0.29,
+        "price": 5162.23,
+        "change_pct": 0.45,
         "up": true
       },
       {
         "name": "코스닥",
         "symbol": "^KQ11",
-        "price": 769.7,
-        "change_pct": 4.34,
+        "price": 771.05,
+        "change_pct": 4.52,
         "up": true
       }
     ],
@@ -158,8 +158,8 @@
       {
         "name": "IDX (인도네시아)",
         "symbol": "^JKSE",
-        "price": 5124.58,
-        "change_pct": 0.08,
+        "price": 5126.27,
+        "change_pct": 0.11,
         "up": true
       },
       {
@@ -198,8 +198,8 @@
     "ANTM": {
       "name": "Aneka Tambang Tbk",
       "symbol": "ANTM.JK",
-      "price": 2450.0,
-      "change_pct": -0.81,
+      "price": 2460.0,
+      "change_pct": -0.4,
       "up": false
     }
   }
