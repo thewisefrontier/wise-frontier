@@ -41,3 +41,18 @@ b3, t3, l3 = d.verify_source_tags("[한국신용카드결제 해킹]\n- 카드�
                                   {"[한국신용카드결제 해킹]": "Korea Credit Card Settlement"}, kc)
 assert "[한국신용카드결제 해킹]" in b3 and not l3, (b3, l3)
 print("ok ko-source name")
+
+
+def _test_same_day_dup():
+    import ai_digest as d
+    t = d.TOPICS["hacking"] if hasattr(d, "TOPICS") else {}
+    body = ("[토스증권 사내 시스템 오류로 임직원 등 997명 개인정보 유출]\n가\n\n"
+            "[토스증권 설문 공개 오류로 업무 대금 지급 대상자 명단 노출]\n나\n\n"
+            "[GS25 교육 플랫폼 겟스마트 해킹으로 가맹점주 정보 유출]\n다")
+    out, dr = d.drop_same_day_dups(t, body)
+    assert len(dr) == 1 and "GS25" in out and "설문" not in out, dr
+    assert "(원문 29일 발행)" not in d._BAD_SRC_TAG_RE.sub("", "[a] (원문 29일 발행)")
+    print("ok same-day dup")
+
+
+_test_same_day_dup()
