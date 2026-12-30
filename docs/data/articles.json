@@ -1,5 +1,481 @@
 [
   {
+    "id": 349680,
+    "title_en": "[오늘의 해킹] 법무부 출입국 홈페이지 및 해외 거래소 등 사이버 공격과 개인정보 유출 잇따라 발생",
+    "title_ko": "[오늘의 해킹] 법무부 출입국 홈페이지 및 해외 거래소 등 사이버 공격과 개인정보 유출 잇따라 발생",
+    "summary_ko": "[법무부 출입국 관련 홈페이지 해킹으로 외국인 개인정보 39만8000건 유출]\n법무부가 운영하는 전자여행허가제(K-ETA)와 비자포털, 하이코리아 홈페이지 등 출입국 관련 시스템 3곳이 외부 공격을 받아 총 39만8000건의 개인정보가 유출됐다. 시스템별 유출 규모는 비자포털 사증 신청정보 35만2000건, 하이코리아 체류정보 3만4000건, 전자여행허가 신청정보 1만2000건이다. 지난 13일 전자여행허가 홈페이지가 첫 공격을 받았고 14일 비자포털과 하이코리아에 이어 19일 하이코리아가 추가 공격을 당했다.\n\n하이코리아 추가 유",
+    "url": "internal://hacking_digest_20261230",
+    "source": "NewsFinal",
+    "category": "IT·과학",
+    "subcategory": "hacking_digest_20261230_crypto",
+    "region": "global",
+    "country": "",
+    "country_flag": "",
+    "score": 57,
+    "created_at": "2026-12-30 05:11",
+    "countries": null,
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/hacking_digest_20261230_pid3342696.jpg",
+    "view_count": 1,
+    "first_published_at": null,
+    "update_log": [
+      {
+        "timestamp": "2026-12-30 05:11",
+        "note": "최초 게시"
+      },
+      {
+        "timestamp": "2026-12-30 09:13",
+        "note": "내용 업데이트"
+      },
+      {
+        "timestamp": "2026-12-30 22:06",
+        "note": "내용 업데이트"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": {
+      "sources": [
+        {
+          "urls": [
+            "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9VbzJjNUtscHhqTklOazY0NUNqd29xQVEzT2oyb1pWdjVmc2VmQVNESlZWRVo5MHlDNTkzT1c0dzMzT1R6UmcxUGYzelExWTFodWR5NQ?oc=5",
+            "https://www.dailysecu.com/news/articleView.html?idxno=210591",
+            "https://news.google.com/rss/articles/CBMieEFVX3lxTE9LOW9JNGpPQjI0eFlKUXFkWGJmTXNuTFZ1TnRWRkYyTlVOWG9sQ0xycnVxS2ZrMFdJVUJHQUk2TmpOdm9HRTd1cjZucU1JQjRGUHp0ZlJtSDVZb2pYdTF2YldvQkZyUjAtNm5hbTh5UGhNR0d0MmRZM9IBeEFVX3lxTE1SeEZyQ05VZ21ZVkJ1WWdlN3p3M2lYcVlhU1F3ODl3cE5FSEo1RjctT3RYejFzZ3lkNWo5eUdDc0xmalFMMGsxelF5TS1qNm9HalJGTk93LVJieU83cm5uc0FkYmI3aE5vVmFoUVBKZVczY3A0THhNTg?oc=5",
+            "https://news.google.com/rss/articles/CBMib0FVX3lxTE5iOU9rMEFWbUhSQVFNVXlaUVN2TnNPNUc2LXR1ZDVZU0Zhb1o0aHcxYkZVNzhtT1dVU2pkd3NTbDB6MTIxY2ZfeFRwM1ptZlE3ekw5UFFuMHdYRDF3Y2E2NlFyWWdhbUhNSnBOUVpSaw?oc=5",
+            "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzcG5ubzF6eXdGRFl3VU9qVlNaVHU2eW92MEFNSnlMVVhqQ2k4UmV2Z0ZzallZejRRZVRha1NCSGFKc0tDYW40VktQaWJMWEY5VGhNejcwZ00tcDDSAWBBVV95cUxPSVJhV3pjcXJoZDdGSkdEclduWGJ1TWxxVzhLaHk0Z2dIS041M05xc0lhdV9oMXBvS3NwWEY5cVdmM0pHQl9qR1ZrTzRQbDRsdE1vY0pkUW5JRjVKSGVDSlo?oc=5"
+          ],
+          "heading": "법무부 출입국 관련 홈페이지 해킹으로 외국인 개인정보 39만8000건 유출"
+        },
+        {
+          "urls": [
+            "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBMcVp5N0tSM1UyUS1rTlVESzhDV1E3QVVXZTZSal9FOFY1cEotaHZnbUZLUVlsZTRMVzhhTzA3ZzdWSHg4U2VuMWNlN0JBRV9zdU5NcDQtY1Y2Rjkwc2pUOV8yV08?oc=5",
+            "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSG1Dak4tbGYtUGxXQlNFZnZGVmhSQ3Q5S1NkRW9DeHhweFB6eFZYWk5sMXJoUnM0VUszbTQ3MzZQRldLeFZzWG1OWGhKbWpzcXRTY3ZRcWJFMFdmbnc3bkptam9qaXM5UzZ4UElGandIa0FHWk5DbTV0ZERvMWdNQXNYcUtEZw?oc=5",
+            "https://news.google.com/rss/articles/CBMibkFVX3lxTE4zOUt2WUxGMU42N3RuNmVMdm5oTHdERUtyLVVpTmpoNWE3bFpOV3pzUks2bVM5SmJ2MDBKcUJuQlppTlR6aF9IMGxZSXN4MWdCRjhhSnJkLWJTLXV6UHRkX0h4QzdJNE11NTMwckJ3?oc=5",
+            "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ISkVvYUx4WTV4cGdLM2NHTC04RlBkZW1QU01tMmxJX21ZVnJhR0NVaWdzSGtsTHNXanF6eXZyUlVLWExBb3dhQTRlWEp3QQ?oc=5",
+            "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUUY5aTIxUjVLWHZWSndMaHBYU29BcDlpc1NJbFNxZFRmVDZmcnkyM21FY1Y4QXpCZ2NySlF4YktfZDI2RFlfSXI3Ym9WQUlaUnRpZl9vbHJFUGctM1FDa1Q3VDVTLWRYTDR2UGpaYWxqYnpZZU9pOFJBTnFlaV9qT0xId0Q?oc=5"
+          ],
+          "heading": "토스증권 사내 시스템 오류로 임직원 등 997명 개인정보 유출"
+        },
+        {
+          "urls": [
+            "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9jNlprOWwtQ0FxYUhaTUp6ajljTkUzTm5hRXhDelk5Uk9HSmhfejh2ZnZjems2Yy1zZTYwTDE1UnkxMVJhZE9Xc2RmSQ?oc=5",
+            "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTURtT25XWjg2eG1BYkI4ZG5XSVJWOVhMbHZOeTJlWHBhXzQ4TV9mUUN5RF9xMC1fYVdCanQ2aGw4c3cyZXVVS1diZlBFTGlvZ1J1NFJoeXdUWVRTQTBuaVRBT2lJeUh0R0JkQ0VTSGRYVTQ0THQwRnV5VHc3SGJTcllwOHRNdE1DQnfSAZ4BQVVfeXFMT0hXLWhsd0x3YlZ0eHB4cEYwWTNoWnBzcHM3UUVFaTVNTU9YNUtKcjVlNjR5WXhtYXIzeHZhcktQVmdreFBrNDVTeG5ORVQ1YlgyT2Q1U3VQX0lCeERXeEh5cFB1WDlmTnozYlFMOG1kR0dYVFRRSW93TnM1cjhnd1BYZDNoSHZFU3NzZU9uV3BYQnplbDNJVDY5VXFsMUE?oc=5",
+            "https://news.google.com/rss/articles/CBMibkFVX3lxTFB4aEg5YmkyVUp2Tk9CaVczNF85Z2dhRFVRYTlMenh1aklFZ0hHNmphamhpVWNEdkJHMjFYMk0zZ1pabzhLdTV5Mi12YVJ3N00zQlNJeE45M0llQ2ZTYWV6N2I0dzJ0RGE4cU0wUVVn?oc=5",
+            "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hVUhubllCNGZFWHgtRmx3N2hNWUlkUzA3YnVocVhWcm9MWnM3XzVzRGt4MGpOLUVZMlVZQXZnUHBBQm83SGNWLXc5MkdQWnlkbElYMVNzYms1LUHSAWBBVV95cUxPUzEwMjFSbFBTUkNBZWttdkxZS0c4MVZwRjdIT00wMVczYkZZTjJVUEI5N182M0dZZ3VUaFRNcmNCX1ZxMk10ZWFYMlFxX0JjcFJjLUpRSFllVG9oNHB6bUM?oc=5",
+            "https://news.google.com/rss/articles/CBMiTkFVX3lxTE15SmxtYWpHenEyV0ZhTWZYa3o3U2FtM0VldUV2R0dNcUwtSnppMFhTaG03OVRmZDRZb0RpNnIwRFd5ay1MSU82bGpFdHoxdw?oc=5"
+          ],
+          "heading": "에이피알 고객상담 서비스 인증정보 유출로 6개 브랜드몰 개인정보 노출 가능성"
+        },
+        {
+          "urls": [
+            "https://www.cryptopolitan.com/hack-brasil-bitcoin-after-mercado-bitcoin/",
+            "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack"
+          ],
+          "heading": "브라질 가상화폐 거래소 브라질 비트코인 핫월렛에서 400만 달러 규모 자금 유출"
+        },
+        {
+          "urls": [
+            "https://www.businesstimes.com.sg/singapore/singapore-pools-endowus-among-others-hit-cyberattacks-week",
+            "https://www.businesstimes.com.sg/singapore/singapore-pools-endowus-among-others-hit-cyber-attacks-week"
+          ],
+          "heading": "싱가포르 풀스 본인확인 시스템 침해로 고객 49만4000명 데이터 노출"
+        },
+        {
+          "urls": [
+            "https://www.pravda.sk/spravy/ekonomika/clanok/2106003-hackeri-zautocili-na-banky-jedna-vypla-aplikaciu-druha-prisla-o-pol-miliona-pominuli-uz-hrozby",
+            "https://www.pravda.sk/spravy/domace/clanok/2106931-urad-vlady-kyberneticky-utok",
+            "https://www.pravda.sk/spravy/svet/clanok/2106685-severna-korea-si-prisla-na-rekordny-balik-penazi-hackeri-ukradli-miliardy-juzna-korea-varuje-pred-novou-hrozbou",
+            "https://www.lemonde.fr/pixels/article/2026/12/28/bercy-annonce-avoir-ete-victime-d-un-nouveau-vol-de-donnees-apres-une-intrusion-sur-son-service-de-consultation-du-plan-cadastral_6826092_4408996.html",
+            "https://www.lefigaro.fr/conjoncture/bercy-accorde-un-delai-de-tolerance-pour-payer-les-amendes-en-ligne-apres-une-suspicion-de-cyberattaque-20261229"
+          ],
+          "heading": "프랑스 칸 프리미엄 가입자 정보 유출 및 체코 Fio banka 사이버 공격 발생"
+        },
+        {
+          "urls": [
+            "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GY25ybWpNbFd3aDBWel9tRTZfcVBZSDFBRTJ1cFJSeUpIcDRRZ251VWNScjIxaG1uNy1mc2lFXy1meUUzamd6MHdpRm1rUXVzRTBNZU01bzVKMmvSAWBBVV95cUxQYl9yazVnQVdFN2V6ZU9LVTNYNGUyRnhXdUlrUk5qZDdrOGJOUHltN2FPTVRDN3o2T0dGcDlTd3VwZ0NCNVQwSzYzYlRPaEpxa2RjWWNzYzlZUkF6ZWg1d3o?oc=5",
+            "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yajh5YTI3MXh1ZkU3OTlPLVMtZUdweWVKaDJIUjAzdm1tR3NWYWtkanlMSTNTVjRveEx4VURFbTNLNlZvVmVxV3hGcmgxVV9mbEJzM0xwcHR1VGfSAWBBVV95cUxPZGt1bk15RFJfWFhsMHEyLUtRelVNWXJIMl9TdDZzT3prY19YakhYbHdycmtGWUZwM3AxaWdqYlJuMU5NUTdlUENPZi1XdHpBVjAydkoxMnpISlRJdkJVbDA?oc=5",
+            "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeVpYdUxnamx5LW9JNEpxek5STlU2WnVaVUZ0LUVQX2Y2Z2I3aThLYVVvSlc3SGxhMkctY2ZuOFR5N0tFLVJoQTVPZ2F6R0p3LXFWLTlEMkJqQUk5SFAxSTdiU3liRjBBeW1Pcm9wTEpfeGRPWXowZmJid3V6eE9JQ3hsbDRabVFUR1k1Rkh3MA?oc=5"
+          ],
+          "heading": "한국교육학술정보원 연구정보서비스 RISS 해킹으로 회원 정보 유출"
+        },
+        {
+          "urls": [
+            "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Dak9vTXlXcUI4TWVjYUJrZzljNkkwbW1UbzRFWnlBdnp3NlBPQy13anIzbDZoRDVQRDlUd2gwbzh1MnF2Y0xndms3bTBDYXNzQW5UVHhSbFlZQXg5bG1lLVpRcERQNVFaOUE?oc=5",
+            "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PS1JOMVJ0bkhjRnA4VF92bTZvenJzdFM2NWtmOXlQdmNVZVZEWGExbjNuUlNLNGZmTW81RjJiNGVqbkNQS2F5LV9xenY0dmVjT20wTGRWVFdneTQ?oc=5",
+            "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9tLUQ3a1VXb3VRMy05Q3Y2MkR5OU16aFR1NU93dWN2TF9odUZrdjJOc05aUnVZZlZCT09uVE80TEEwZzA1MUY2SkdxWVVnNHlk?oc=5",
+            "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NQTZXVk5adUFtQnpMdWNjb2psY1FPNmx6S19QaEYtWF9ROTMyZGp0ZnNoRmtZZW83T0IzOTNnWjctOTBUcmdHQnEwNTZMZEZzWE1ZYjZoLW9qMFHSAWBBVV95cUxNLURJN21YeFhhQVM5UDh1Skx4dW1Nd05HUGUxLTNtWWpkdl9MdkNfdm96MkhpY050NWhvYktXRUMtZ013dFh4RG5IbmlYRm1PX3ZsdmdmQ2otZGpBZzJPcDE?oc=5",
+            "https://news.google.com/rss/articles/CBMiZEFVX3lxTE96SzlvOTBqQkVGVVV0T2FuamllZTBoV1NodHdTTGprWHlCR1ZPNm4yUENZQVZ4RUU1VW1SSXpDWmN4N3h0a1BMWW5CU1hvQXk0Yk05eEJUY01iZHpGaXdybVRqRHg?oc=5"
+          ],
+          "heading": "오뚜기와 매일유업 등 콜센터 외주업체 서버 해킹으로 고객 정보 유출 확산"
+        },
+        {
+          "urls": [
+            "https://www.straitstimes.com/singapore/test-results-sexual-history-potentially-extracted-in-data-breach-says-action-for-aids-singapore",
+            "https://www.channelnewsasia.com/singapore/action-aids-singapore-receives-ransom-demand-over-alleged-data-breach-6741216"
+          ],
+          "heading": "싱가포르 에이즈 퇴치 단체 해킹으로 HIV 검사 예약 정보 유출"
+        },
+        {
+          "urls": [
+            "https://www.thestar.com/news/world/united-states/personal-data-compromised-in-recent-cyberattacks-on-wyoming-s-state-servers/article_d13932ae-4d30-5eb2-a52f-6be83ff4924b.html",
+            "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/"
+          ],
+          "heading": "미국 와이오밍주 정부 서버 잇따른 해킹으로 개인정보 유출"
+        },
+        {
+          "urls": [
+            "https://www.boannews.com/news/articleView.html?idxno=148333",
+            "https://news.google.com/rss/articles/CBMia0FVX3lxTE1PUWFqYWxNbFJEVVNjWWJnTEVHbVRiOG9LQ2xrQ2F0ZUFpUTkxcG4zdFlIeVFSX1pjZERveXduTlpwWDlXR1hiaHZfWFFrVjlkU3FuZjJEOHlWemhGRGhOY3hHV1JNLTRoNEpj?oc=5"
+          ],
+          "heading": "네오위즈 피망 클라우드 접근 키 악용으로 이용자 개인정보 유출"
+        },
+        {
+          "urls": [
+            "https://www.boannews.com/news/articleView.html?idxno=148325",
+            "https://news.google.com/rss/articles/CBMia0FVX3lxTE1Uc196ZEotVW9jNmRKak96N1hmZ1oyUnhmX1lrNnRNQU03eVRURVlYWS0tRnBvVndqelVaVzZ4MzlURXRsbm9SRmV2ZjNvaktzVDVid3BBS3RtMkZTM2JIMUJBdlZrQUJ1MDFN?oc=5"
+          ],
+          "heading": "핫시즈너 웹 서버 파일 업로드 공격으로 엽떡 회원 개인정보 유출 가능성"
+        },
+        {
+          "urls": [
+            "https://www.boannews.com/news/articleView.html?idxno=148324",
+            "https://news.google.com/rss/articles/CBMia0FVX3lxTE13cWhvcTJZeVQxNnRMVkcwOFNiSE9FZHY4OWxSZUJmM3I4b1lQZ2t4N2twTHJSLXFmeTJ4aFpORGg5bWZ2SWlaRXpqUGhhLWMwTmJaV2Q5ZDBBdzRQcERRTGprX1l2RDJMUjNR?oc=5"
+          ],
+          "heading": "한국교육학술정보원 학술연구정보서비스 악성코드 삽입으로 회원 정보 유출"
+        },
+        {
+          "urls": [
+            "https://www.boannews.com/news/articleView.html?idxno=148320",
+            "https://news.google.com/rss/articles/CBMia0FVX3lxTE1oQ2stNzhGeDc2NTRHeXY1R1p3RWhKY19Mc1l1UWFTVzhMT3FKOG5JWHZ1d2hBVTViTFQ4TkROTkJmTC1KS2ZnbS1VU3lRdWNfV19XRVA5NVoza1VqQm94dHpFMFRaR0Zwc3Fv?oc=5"
+          ],
+          "heading": "매트릭스클라우드 해킹 여파로 오뚜기 고객 전화번호 유출"
+        },
+        {
+          "urls": [
+            "https://www.boannews.com/news/articleView.html?idxno=148318",
+            "https://news.google.com/rss/articles/CBMia0FVX3lxTE9wT3U1aHVQTmtYRVlScnYyVWdaN3F4STVHRllfWC10LTlPYXNrVXYxTEdDZDhaX2pjdTZiQU1oOHdlVmRiZ0Y4U3Nrd214QURSdlJ2ME1nZVM1SDRIQk8yVFNCeUlKcnlDYWZN?oc=5"
+          ],
+          "heading": "의료인 커뮤니티 플랫폼 메디스태프 외부 공격으로 대량 회원 정보 유출"
+        },
+        {
+          "urls": [
+            "https://www.boannews.com/news/articleView.html?idxno=148316",
+            "https://news.google.com/rss/articles/CBMia0FVX3lxTFBCd0ZYTDAxTnpqLWUySG5SQVZDS1RLUTh0aU42QXpBOHdYcTZaeHp1LVd0UExGU1lSc01MVFZvZ19kYWpuSUtBUkRaUUZfXzRzR21YZXg4RG5ZSnlRXzJBUklqeGpSWFRuVkdF?oc=5"
+          ],
+          "heading": "토스증권 설문 공개 오류로 업무 대금 지급 대상자 명단 노출] (원문 29일 발행)"
+        },
+        {
+          "urls": [
+            "https://www.boannews.com/news/articleView.html?idxno=148306",
+            "https://news.google.com/rss/articles/CBMia0FVX3lxTE44Y1BHQ3o1c0dBQzBPTkNRNDQtU1hfbUpKLVNBS3hVR1dWWWpHNHdfOHpUUk5GZ3dQNjlIUmdsa2J4R05MNEhTRWZLQ1ZVSmlGRzNSd0N6cVpiekhqM25qbk1od1drUVBWMWxr?oc=5"
+          ],
+          "heading": "GS25 교육 플랫폼 운영사 겟스마트 해킹으로 가맹점주 개인정보 유출"
+        },
+        {
+          "urls": [
+            "https://news.google.com/rss/articles/CBMib0FVX3lxTE13Rkd4WFRqbDEzbHNlX01PX1RyS0QyUWN5TWk5T3J4blU4QUM1OVhqeEhkdENZeW9KQnRaUGRydnpsQWFaN191cXJqSWc3VEczWVZMYks1TkVWVkJiT1lsbktYUG94dkoxZkVDM3BUOA?oc=5",
+            "https://news.google.com/rss/articles/CBMibEFVX3lxTE81a2VzWU5IUnJPVWUxUTU3X25WNHFnLVdfZzZsMUNfc3NNSTBTS25QZlZfTjctSHhCQ3llZTRSREhZd3hmT0dSZ3pYdUJlYzhlbkNDUWVfWllIUUNHV1p2Sk9HdWRndU5VLWY1SQ?oc=5"
+          ],
+          "heading": "대한의사협회 및 의료 플랫폼 잇따른 해킹으로 대규모 회원 정보 유출"
+        },
+        {
+          "urls": [
+            "https://news.google.com/rss/articles/CBMic0FVX3lxTFBKb3hacWxyM3N5cVN0Z1JFWjA1UHBLeTFESjZFS3Z1LXl0VXBBNHdzQ2JRX1I3a2M4NU8ySnZrazU5M3Q2cGMwYnJrWHZ5Nmt2cEdMdnpJVG9mczQ2bmJaWUFzWG9wRGJ0aHpuRzhNOElBeTQ?oc=5",
+            "https://news.google.com/rss/articles/CBMicEFVX3lxTE0weDc4ZG01YnBPUm5ESk9GM3Q0b1otVTNQWkhCUVl4bWNqREtuck8zNThEU1V6ZlZtZVlFMm5aMjZYd0E4UmQwVDQ3NXVQQkNxVndNVnkyY2xwbVdUNTJjREFDRm1kUW83Y0dGUzdVNVc?oc=5"
+          ],
+          "heading": "카카오클라우드 관리자 계정 탈취로 이메일 및 인증키 유출"
+        },
+        {
+          "urls": [
+            "https://news.google.com/rss/articles/CBMiZEFVX3lxTE90UnJ2ZUl4RXNWeFhKc29VTHZQZmpPRVlkdnlLdTNzeHRQVk5GZ01rOWlzMnhFYWlpTnJLVjlGNUkxNEtHYkQ2UjhOSE5EYjlXcV9tNUpuejlMbWhBa3lDc25jdW0?oc=5",
+            "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VMGpJa2g1d2IwU2FNMEdleG1BVVFZVW9lQmYyN01rN1hPMW9JbzNYVHZrc081OGZiajlaNkpFV1JfcFVNQUIxUEQwYlZYV2JWdW1fVXljbWRxbnpR?oc=5"
+          ],
+          "heading": "에이피알 고객상담 시스템 비정상 접근으로 개인정보 유출 조사"
+        },
+        {
+          "urls": [
+            "https://www.irishmirror.ie/news/irish-news/dunnes-stores-hit-cyber-attack-38021740"
+          ],
+          "heading": "던스 스토어스 웹사이트 해킹으로 고객 개인정보 유출"
+        },
+        {
+          "urls": [
+            "https://meduza.io/en/news/2026/12/29/hackers-begin-leaking-data-from-french-law-firm-that-defended-telegram-founder-pavel-durov-and-former-president-nicolas-sarkozy"
+          ],
+          "heading": "다로이스 빌레이 마이요 브로시에르 로펌 데이터베이스 해킹 및 기밀 유출"
+        },
+        {
+          "urls": [
+            "https://www.newswire.lk/2026/12/29/south-korea-immigration-websites-hacked-nearly-400000-foreigners-personal-records-exposed/"
+          ],
+          "heading": "대한민국 출입국 관리 웹사이트 해킹으로 외국인 개인정보 노출"
+        },
+        {
+          "urls": [
+            "https://inc42.com/buzz/data-breach-at-indian-express-exposes-email-ids-phone-numbers/"
+          ],
+          "heading": "디지털 인디언 익스프레스 API 취약점 노출로 개인정보 유출"
+        },
+        {
+          "urls": [
+            "https://www.abc.es/economia/agencia-tributaria-informa-segundo-ciberataque-accedieron-datos-20261229182228-nt.html"
+          ],
+          "heading": "스페인 국세청 전자 본부 비정상 접근으로 납세자 개인정보 노출"
+        },
+        {
+          "urls": [
+            "https://www.perfil.com/cordoba/hackeo-de-mails-fracaso-el-intento-de-los-abogados-de-martin-hevia-para-que-el-caso-pase-a-la-justicia-federal-aOJtu9x1uOa9"
+          ],
+          "heading": "아르헨티나 코르도바 대학생 이메일 해킹 사건 연방 법원 이전 기각"
+        },
+        {
+          "urls": [
+            "https://www.breakingbelizenews.com/2026/12/29/international-news-hackers-steal-card-information-from-42000-transactions-in-nexi-data-breach/"
+          ],
+          "heading": "이탈리아 결제 기업 넥시 데이터 침해로 결제 카드 정보 탈취"
+        },
+        {
+          "urls": [
+            "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+          ],
+          "heading": "구글 제미나이 클라우드 테스트 환경 침해로 AI 모델 코드 유출"
+        },
+        {
+          "urls": [
+            "https://www.channelnewsasia.com/singapore/maybank-cyberattack-risks-beyond-typical-scams-experts-6741351"
+          ],
+          "heading": "말레이시아 메이뱅크 싱가포르 웹뱅킹 취약점 악용으로 자금 탈취 피해"
+        },
+        {
+          "urls": [
+            "https://www.nu.nl/economie/6421235/ook-belgische-banken-offline-uit-vrees-voor-cyberaanvallen.html"
+          ],
+          "heading": "벨기에 및 네덜란드 은행권 잇따른 사이버 위협으로 서비스 중단"
+        },
+        {
+          "urls": [
+            "https://www.perfil.com/actualidad/el-ministerio-de-defensa-denuncio-un-presunto-ciberataque-donde-fue-vulnerado-el-correo-del-ministro-carlos-presti-aJlOc3P0efWi"
+          ],
+          "heading": "아르헨티나 국방부 및 군 고위 간부 이메일 계정 해킹"
+        },
+        {
+          "urls": [
+            "https://www.1news.co.nz/2026/12/29/kiwi-tenants-payments-targeted-in-rental-platform-cyber-attack/"
+          ],
+          "heading": "뉴질랜드 온라인 임대 플랫폼 렌티 해킹으로 사용자 정보 유출"
+        },
+        {
+          "urls": [
+            "https://realitatea.md/atac-cibernetic-la-samsung-hackerii-au-furat-datele-personale-a-peste-1-700-de-angajati/"
+          ],
+          "heading": "삼성전자 공급업체 해킹으로 임직원 개인정보 유출"
+        },
+        {
+          "urls": [
+            "https://www.cryptopolitan.com/springer-nature-cyber-incident-takes-open-access-journals-offline/"
+          ],
+          "heading": "글로벌 학술 출판사 스프링거 네이처 사이버 공격으로 플랫폼 중단"
+        },
+        {
+          "urls": [
+            "https://globalnews.ca/news/12208438/canadian-blood-services-walk-in-donors-needed-cybersecurity-incident/"
+          ],
+          "heading": "캐나다 혈액 서비스 온라인 예약 시스템 해킹으로 중단"
+        },
+        {
+          "urls": [
+            "https://www.boannews.com/news/articleView.html?idxno=148305"
+          ],
+          "heading": "미국 와이오밍주 정부 사이버 공격으로 비상사태 선포"
+        },
+        {
+          "urls": [
+            "https://www.dailysecu.com/news/articleView.html?idxno=210587"
+          ],
+          "heading": "스타벅스 상품권 사칭 피싱 앱을 통한 스마트폰 해킹"
+        },
+        {
+          "urls": [
+            "https://www.dailysecu.com/news/articleView.html?idxno=210579"
+          ],
+          "heading": "전북 지역 공공기관 메신저 서버 해킹으로 개인정보 유출"
+        },
+        {
+          "urls": [
+            "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPSVJ0RWI0VnhKOUd6b3puN0FVRUtka0R3TFA3cldlVnRrVGZOeFJIa2FhdE5oLWYzSmwxdDVXQnVkSi1MTElDc0xQS2t2Y08zOHNWSzdBRUxrUTFBeGJaU0oxTjgyNlRILWg1UUZ6VmU3YnM1dTRnWEYydXdVU0l4N2E5NjFiRGF3dDhlVXdDR1gwcEEwZXRXTFdzVFMydjVfM1JqTlIya01zNlJDUmlOWWFCbTN1bDkyY0tMUGFKNWtmcFNtcFVGSnp6M0I5OHdxLWROX0t3QlIzR2wyVlE1RzJRN2w2dHBJLXk3YnVvR09xa3g1?oc=5"
+          ],
+          "heading": "뉴질랜드 스파크 통신사 및 부스터 고객 개인정보 유출"
+        },
+        {
+          "urls": [
+            "https://news.google.com/rss/articles/CBMia0FVX3lxTE5xTmkzTGJQVWt5eGZDTlRVLVFlY3c3VjNQWWtMcTFHTnQyZXpFc2FjT1ZZU0lHNUJ0YUlvMVpDQ1BaenktRER2UF85MUd3VnNpYmhaS2FpeWlGZDB3X1FWR1lvbk9YVk9YQjVJ?oc=5"
+          ],
+          "heading": "랜섬웨어 조직 건라, 커리어넷 공격해 내부 데이터 공개"
+        },
+        {
+          "urls": [
+            "https://cyprus-mail.com/2026/12/29/cyprus-supermarkets-seek-technical-advice-on-protection-against-cyberattacks"
+          ],
+          "heading": "키프로스 디지털 보안 당국, 슈퍼마켓 대상 보안 권고"
+        },
+        {
+          "urls": [
+            "https://www.abc.net.au/news/2026-12-29/woolworths-pauses-facial-recognition-technology-in-canberra/107543470"
+          ],
+          "heading": "호주 울버호스 매장, 사이버 공격 여파로 안면 인식 일시 중단"
+        },
+        {
+          "urls": [
+            "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6RjVVQV9sUmt5Z3hHMHBCTFNtNS1zT2tJNHp2Vkw0QTJ1ZXFFVE9kZnA0akxuOVNUZmtBMzBVMEthNU1yNnVyU205VDltOWR6Y19aenBPSzFOa28?oc=5"
+          ],
+          "heading": "원주시청, 단구지구 주민의견서 누락으로 1957건 개인정보 유출"
+        },
+        {
+          "urls": [
+            "https://news.google.com/rss/articles/CBMiakFVX3lxTE5kQ2lnT2pBZENhRHB0UGRURGxkOERqeTdMSEJZZEJOSndOVGVJckVMUTZsWGJyamh3Q0xILVNHaWlsVjBWNkd3dzcwTzloOEhtR1k1b1dtemlodU10NFl1R09obFpqNDRtTkE?oc=5"
+          ],
+          "heading": "스마일게이트, 외부 비인가 접근으로 이용자 개인정보 6953건 유출"
+        },
+        {
+          "urls": [
+            "https://news.google.com/rss/articles/CBMie0FVX3lxTFAxVHg4alFSZUQtaVA3eC16TjJUQWxCM1MyUFVVOExURWdrUERlakhZSG1OMGRsLUY4VXk3VzhYc29ycXJVZHdQVHpnVm41S3dQOEQ3U2JvVmFVUmdHUjJ3bUdieWtQZWxWVmE4YUNzMmY0NWNGSWZOaWxzSdIBgAFBVV95cUxNU0RkdmlmSXZNeWNwVTNWRFdvNV9aZWw1MXFNekZZMXVvMThkVUk1cjV3WUc4eHd0Q25iYnNYT0h4SmJGejBZZnlXcG5yU3V0eWNSaHJ3b3o2WGNjaTB0TW5MUVB2ck5kSklic1RIVk9SeVJPZUVXNWNFSDJkWHVmag?oc=5",
+            "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1wY2Rsc3V2dkVZNWxyLUpsNFk1RjB2RzViS0dBNDhfYzhfZXI0ZGJWYkJIS2FOOHNCbFZqM3c3WVNBODk0TUN1TjZWMV9yejJmODQ3aXBkdGFtbnfSAWBBVV95cUxOTVMwZGoyS0w3X0U2WVRvMWY0MEJ3TndPNk9acXFFaFJXQ3BSN0hUWmNpMkN6MVdWcEdqY2RCU3BMWWlXT0F2cFlQek1pVHpTdUZ2U3pLd2JvaDVBX19ZeDQ?oc=5"
+          ],
+          "heading": "팔도·오뚜기·동원F&B, 매트릭스클라우드 해킹으로 고객 개인정보 유출"
+        },
+        {
+          "urls": [
+            "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5TR2UxMVVfNVZMcHVualVyN2VpTDNnTmRYZlBSSWt6YkxDeHNLZFBDMlNtN0NDS0xVSWdRQ0lxRmt1bkkzWDNtcWxpRkV0Ulk?oc=5"
+          ],
+          "heading": "아이네임즈, 파일 업로드 취약점으로 개인정보 유출 및 디도스 서비스 장애 발생"
+        },
+        {
+          "urls": [
+            "https://news.google.com/rss/articles/CBMiUEFVX3lxTE55U004cFFfb3B4eTFZUWNLUFRzbnVpVjBiRjVLbUd4eVFzY1dvNF9XQkU5RzlnaURGLXZKSmhpejUzZkRZbHpQNERhWFN2eUtn?oc=5"
+          ],
+          "heading": "연세대, 두 달 만에 포털 해킹으로 주민번호와 계좌번호 등 개인정보 유출"
+        },
+        {
+          "urls": [
+            "https://news.google.com/rss/articles/CBMifEFVX3lxTFA1aE1KeUxqd0dqUVkxSm1JdklCc2pWQ0pIUU9YM3ZzeXQyNDV5ZUZLOEw1c2ZNX0pQbW5SakxBdk92R0VNRzJ3V3BDVGlKYUJ5SWlQSzlDdl8tNlBiOU90Sm1uTDNHTHdQSF9Janh6cWpBZWNXbFRiWUlPekU?oc=5"
+          ],
+          "heading": "카카오클라우드, 관리자 계정 탈취 및 개인정보·인증정보 유출 발생"
+        },
+        {
+          "urls": [
+            "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBQV19XQzQ2cFFZVUV3ajdvVE80dTgzQW9yamhLQU9MWTU4WXc1NWg1ZWwzQ0VLS0kwV3FWMGtPNmVVQ1JvRVdVaWVQV3BEZ1YzQUhacnh4dVk?oc=5"
+          ],
+          "heading": "브라질비트코인, 해킹으로 400만 달러 이상 디지털자산 무단 유출"
+        },
+        {
+          "urls": [
+            "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/"
+          ],
+          "heading": "피닉스 콘택트, 랜섬웨어 정황 포착된 사이버 공격으로 데이터 도난 및 운영 차단"
+        },
+        {
+          "urls": [
+            "https://www.dailysecu.com/news/articleView.html?idxno=210590",
+            "https://news.google.com/rss/articles/CBMibEFVX3lxTE5jTDRSOWtkeHdLZXI2N0Fub29qUGVuZTNFNEgyR1JEdDZad0dxUFdSTElMZ01sQVVGSGNKQ09QNm53bDN4SG9UMUhDOXJfV01nbjZTdWs5NnV3NVRCQWdWNEE4LVYxcVYwektXbw?oc=5"
+          ],
+          "heading": "글로우픽 추가 개인정보 유출로 8만3858명 정보 노출"
+        },
+        {
+          "urls": [
+            "https://vrtnws.be/p.0YpL3K5xe"
+          ],
+          "heading": "벨기에 조류 및 야생동물 보호 센터 웹사이트 사이버 공격으로 마비"
+        }
+      ],
+      "used_titles": [
+        "법무부 K-ETA·비자포털·하이코리아 잇단 해킹…외국인 개인정보 39만8000건 유출 추정",
+        "법무부 출입국 홈페이지 해킹… 외국인 개인정보 40만건 유출",
+        "법무부 출입국 홈페이지 해킹‥외국인 개인정보 39만8천건 유출",
+        "(법무부 알림) 출입국 홈페이지 개인정보 유출 관련",
+        "법무부 출입국 관련 홈페이지 해킹…외국인 개인정보 39만8천건 유출",
+        "법무부 출입국 사이트 뚫렸다…외국인 40만명 개인정보 유출",
+        "법무부 출입국 사이트 해킹에 개인정보 약 40만건 유출",
+        "법무부 출입국 홈페이지 해킹…외국인 개인정보 39만 8천건 유출",
+        "법무부 출입국 홈페이지 해킹…외국인 개인정보 39만8000건 유출 추정",
+        "법무부 출입국 홈페이지 해킹… 외국인 개인정보 40만 건 유출",
+        "법무부 출입국 정보시스템 해킹…외국인 개인정보 39만8000건 유출",
+        "법무부 출입국 홈페이지 잇단 해킹…외국인 개인정보 약 40만건 유출 추정",
+        "법무부 출입국 관련 홈페이지 해킹…“외국인 정보 39만 8천 건 유출”",
+        "법무부 출입국 포털 해킹 공격…외국인 개인정보 약 40만건 유출",
+        "법무부 출입국 홈페이지 해킹…외국인 개인정보 39만8000건 유출",
+        "법무부 출입국 누리집 해킹당해…외국인 개인정보 39만8천건 유출",
+        "법무부 출입국 홈페이지 3곳 해킹…외국인 개인정보 40만건 유출 추정",
+        "오뚜기 콜센터 운영사 서버 해킹… 고객 개인정보 1621건 유출",
+        "오뚜기·매일유업 등 식품업계 줄줄이 해킹…동일 콜센터 이용(종합)",
+        "오뚜기 콜센터 서버 해킹…이용자 개인정보 1621건 유출",
+        "오뚜기 고객 개인정보 1천621건 유출…콜센터 협력사 서버 해킹",
+        "오뚜기, 콜센터 운영업체 해킹…고객 개인정보 1621건 유출",
+        "’동일 콜센터’ 오뚜기·매일유업 등 식품업계 줄줄이 해킹",
+        "같은 콜센터 쓴 오뚜기·매일·삼양사 등 식품업체 줄줄 해킹",
+        "오뚜기·매일유업 등 식품업계 개인정보 유출…콜센터 해킹 여파",
+        "오뚜기도 뚫렸다… 콜센터 해킹으로 개인정보 1621건 유출",
+        "토스증권, 임직원 등 997명 개인정보 유출",
+        "토스증권, 사내 업무용 시스템서 997명 개인정보 유출",
+        "토스증권도 뚫렸다…임직원·거래처 관계자 997명 개인정보 유출",
+        "토스증권도 털렸다…임직원 등 997명 개인정보 유출",
+        "토스증권도 뚫렸다…임직원 등 997명 개인정보 유출",
+        "토스증권, 임직원 등 997명 개인정보 유출…“재발 방지책 마련”",
+        "토스증권, 997명 개인정보 유출…대부분 임직원",
+        "에이피알, 메디큐브 등 6개 공식몰 개인정보 유출 가능성",
+        "에이피알, 메디큐브 등 4개 브랜드몰 개인정보 유출 가능성 조사",
+        "에이피알 6개 브랜드몰서 개인정보 유출 가능성 제기",
+        "에이피알, 메디큐브 등 4개 브랜드서 고객 개인정보 유출 가능성",
+        "학술연구정보서비스도 해킹 피해…회원 개인정보 유출(종합)",
+        "학술연구정보서비스도 해킹 피해…회원 개인정보 유출",
+        "에이피알, 4개 브랜드몰 개인정보 유출 가능성 통지",
+        "[단독]여권번호에 체류자격까지 탈탈···외국인 종합포털 ‘하이코리아’ 또 개인정보 유출",
+        "팔도·매일유업도 개인정보 유출…콜센터 위탁사 해킹 피해 확산",
+        "팔도·매일유업도 개인정보 유출…콜센터 외주업체 해킹 여파 확산",
+        "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
+        "Brasil Bitcoin hit by suspected $4M hack weeks after Mercado Bitcoin's $49M breach",
+        "Test results, sexual history, potentially extracted in data breach, says Action for Aids Singapore",
+        "Action for AIDS Singapore receives ransom demand over alleged data breach",
+        "네오위즈 피망, 클라우드 접근 키 악용으로 개인정보 유출",
+        "매트릭스클라우드 해킹, 오뚜기로 번졌다... 고객 개인정보 1621건 유출",
+        "토스증권 개인정보 유출... 업무 대금 지급 대상자 명단 노출 탓",
+        "GS25 교육 플랫폼 운영사 ‘겟스마트’ 해킹에 GS25 가맹점주 개인정보 유출",
+        "글로우픽, 기존 해킹과 별개로 8만3858명 개인정보 추가 유출…2021년부터 외부 수집 확인",
+        "네이버·NHN 이어 카카오클라우드도 해킹 당해…정보 유출",
+        "네이버 이어 카카오클라우드도 해킹…개인정보 유출",
+        "Dunnes Stores latest retailer to be hit by cyber attack",
+        "Hackers begin leaking data from French law firm that defended Telegram founder Pavel Durov and former President Nicolas Sarkozy",
+        "South Korea immigration websites hacked: Nearly 400,000 foreigners' personal records exposed",
+        "Hackeo de mails: Fracasó el intento de los abogados de Martín Hevia para que el caso pase a la Justicia Federal",
+        "International News: Hackers steal card information from 42,000 transactions in Nexi data breach",
+        "Unauthorized exfiltration from a testing environment",
+        "Cyberaanval legt website vogelopvangcentrum Malderen plat: \"Blijkbaar zijn zelfs wij niet meer veilig\"",
+        "Ook Belgische banken offline uit vrees voor cyberaanvallen",
+        "Cyprus supermarkets seek technical advice on protection against cyberattacks",
+        "El Ministerio de Defensa denunció un presunto ciberataque donde fue vulnerado el correo del ministro Carlos Presti",
+        "Kiwi tenants' payments targeted in rental platform cyber-attack",
+        "pringer Nature cyberattack exposes vulnerabilities in global academic publishing",
+        "Canadian Blood Services urges walk-ins amid cyberattack online bookings outage",
+        "미국 와이오밍 주지사, 주 정부 겨냥 사이버 공격에 비상사태 선포",
+        "누리랩 “스타벅스 5천원권 받으려다 스마트폰 해킹”…암호화폐 지갑까지 위협",
+        "[이슈 체크] 카카오클라우드 기반 전북 공공기관 9곳 업무시스템 해킹...카카오클라우드 침해 정황 확인보다 6일 앞서 발생",
+        "스파크 고객 8만5,000명 개인정보 유출",
+        "랜섬웨어 ‘건라’, 커리어넷 내부 데이터 공개... 개인 회원 정보 포함",
+        "동원·오뚜기 이어 팔도도 뚫렸다 … 매트릭스클라우드發 개인정보 유출 일파만파",
+        "해킹으로 고객 개인정보 유출한 아이네임즈, 이번엔 디도스로 서비스 장애",
+        "연세대 두 달 만에 또 개인정보 유출… 이번엔 주민번호·계좌번호까지",
+        "식품 넘어 뷰티업계까지…콜센터 해킹에 유통가 '비상'",
+        "Industrial Automation Giant Phoenix Contact Hit by Cyberattack"
+      ]
+    },
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": false,
+    "updated_at": "2026-12-30 22:06"
+  },
+  {
     "id": 349499,
     "title_en": "브라질 보건당국, 연말연시와 카니발 앞두고 엠폭스 방역 및 공항 안내 강화",
     "title_ko": "브라질·파라과이 엠폭스 방역 비상…신속 진단 칩 개발 속 백신 부족 혼란",
@@ -3212,477 +3688,6 @@
     "summary_3lines_en": null,
     "investment_idea_en": null,
     "noindex": true
-  },
-  {
-    "id": 349680,
-    "title_en": "[오늘의 해킹] 법무부 출입국 홈페이지 및 해외 거래소 등 사이버 공격과 개인정보 유출 잇따라 발생",
-    "title_ko": "[오늘의 해킹] 법무부 출입국 홈페이지 및 해외 거래소 등 사이버 공격과 개인정보 유출 잇따라 발생",
-    "summary_ko": "[법무부 출입국 관련 홈페이지 해킹으로 외국인 개인정보 39만8000건 유출]\n법무부가 운영하는 전자여행허가제(K-ETA)와 비자포털, 하이코리아 홈페이지 등 출입국 관련 시스템 3곳이 외부 공격을 받아 총 39만8000건의 개인정보가 유출됐다. 시스템별 유출 규모는 비자포털 사증 신청정보 35만2000건, 하이코리아 체류정보 3만4000건, 전자여행허가 신청정보 1만2000건이다. 지난 13일 전자여행허가 홈페이지가 첫 공격을 받았고 14일 비자포털과 하이코리아에 이어 19일 하이코리아가 추가 공격을 당했다.\n\n하이코리아 추가 유",
-    "url": "internal://hacking_digest_20261230",
-    "source": "NewsFinal",
-    "category": "IT·과학",
-    "subcategory": "hacking_digest_20261230_crypto",
-    "region": "global",
-    "country": "",
-    "country_flag": "",
-    "score": 57,
-    "created_at": "2026-12-30 05:11",
-    "countries": null,
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/hacking_digest_20261230_pid3342696.jpg",
-    "view_count": 1,
-    "first_published_at": null,
-    "update_log": [
-      {
-        "timestamp": "2026-12-30 05:11",
-        "note": "최초 게시"
-      },
-      {
-        "timestamp": "2026-12-30 09:13",
-        "note": "내용 업데이트"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": {
-      "sources": [
-        {
-          "urls": [
-            "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9VbzJjNUtscHhqTklOazY0NUNqd29xQVEzT2oyb1pWdjVmc2VmQVNESlZWRVo5MHlDNTkzT1c0dzMzT1R6UmcxUGYzelExWTFodWR5NQ?oc=5",
-            "https://www.dailysecu.com/news/articleView.html?idxno=210591",
-            "https://news.google.com/rss/articles/CBMieEFVX3lxTE9LOW9JNGpPQjI0eFlKUXFkWGJmTXNuTFZ1TnRWRkYyTlVOWG9sQ0xycnVxS2ZrMFdJVUJHQUk2TmpOdm9HRTd1cjZucU1JQjRGUHp0ZlJtSDVZb2pYdTF2YldvQkZyUjAtNm5hbTh5UGhNR0d0MmRZM9IBeEFVX3lxTE1SeEZyQ05VZ21ZVkJ1WWdlN3p3M2lYcVlhU1F3ODl3cE5FSEo1RjctT3RYejFzZ3lkNWo5eUdDc0xmalFMMGsxelF5TS1qNm9HalJGTk93LVJieU83cm5uc0FkYmI3aE5vVmFoUVBKZVczY3A0THhNTg?oc=5",
-            "https://news.google.com/rss/articles/CBMib0FVX3lxTE5iOU9rMEFWbUhSQVFNVXlaUVN2TnNPNUc2LXR1ZDVZU0Zhb1o0aHcxYkZVNzhtT1dVU2pkd3NTbDB6MTIxY2ZfeFRwM1ptZlE3ekw5UFFuMHdYRDF3Y2E2NlFyWWdhbUhNSnBOUVpSaw?oc=5",
-            "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzcG5ubzF6eXdGRFl3VU9qVlNaVHU2eW92MEFNSnlMVVhqQ2k4UmV2Z0ZzallZejRRZVRha1NCSGFKc0tDYW40VktQaWJMWEY5VGhNejcwZ00tcDDSAWBBVV95cUxPSVJhV3pjcXJoZDdGSkdEclduWGJ1TWxxVzhLaHk0Z2dIS041M05xc0lhdV9oMXBvS3NwWEY5cVdmM0pHQl9qR1ZrTzRQbDRsdE1vY0pkUW5JRjVKSGVDSlo?oc=5"
-          ],
-          "heading": "법무부 출입국 관련 홈페이지 해킹으로 외국인 개인정보 39만8000건 유출"
-        },
-        {
-          "urls": [
-            "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBMcVp5N0tSM1UyUS1rTlVESzhDV1E3QVVXZTZSal9FOFY1cEotaHZnbUZLUVlsZTRMVzhhTzA3ZzdWSHg4U2VuMWNlN0JBRV9zdU5NcDQtY1Y2Rjkwc2pUOV8yV08?oc=5",
-            "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSG1Dak4tbGYtUGxXQlNFZnZGVmhSQ3Q5S1NkRW9DeHhweFB6eFZYWk5sMXJoUnM0VUszbTQ3MzZQRldLeFZzWG1OWGhKbWpzcXRTY3ZRcWJFMFdmbnc3bkptam9qaXM5UzZ4UElGandIa0FHWk5DbTV0ZERvMWdNQXNYcUtEZw?oc=5",
-            "https://news.google.com/rss/articles/CBMibkFVX3lxTE4zOUt2WUxGMU42N3RuNmVMdm5oTHdERUtyLVVpTmpoNWE3bFpOV3pzUks2bVM5SmJ2MDBKcUJuQlppTlR6aF9IMGxZSXN4MWdCRjhhSnJkLWJTLXV6UHRkX0h4QzdJNE11NTMwckJ3?oc=5",
-            "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ISkVvYUx4WTV4cGdLM2NHTC04RlBkZW1QU01tMmxJX21ZVnJhR0NVaWdzSGtsTHNXanF6eXZyUlVLWExBb3dhQTRlWEp3QQ?oc=5",
-            "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUUY5aTIxUjVLWHZWSndMaHBYU29BcDlpc1NJbFNxZFRmVDZmcnkyM21FY1Y4QXpCZ2NySlF4YktfZDI2RFlfSXI3Ym9WQUlaUnRpZl9vbHJFUGctM1FDa1Q3VDVTLWRYTDR2UGpaYWxqYnpZZU9pOFJBTnFlaV9qT0xId0Q?oc=5"
-          ],
-          "heading": "토스증권 사내 시스템 오류로 임직원 등 997명 개인정보 유출"
-        },
-        {
-          "urls": [
-            "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9jNlprOWwtQ0FxYUhaTUp6ajljTkUzTm5hRXhDelk5Uk9HSmhfejh2ZnZjems2Yy1zZTYwTDE1UnkxMVJhZE9Xc2RmSQ?oc=5",
-            "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTURtT25XWjg2eG1BYkI4ZG5XSVJWOVhMbHZOeTJlWHBhXzQ4TV9mUUN5RF9xMC1fYVdCanQ2aGw4c3cyZXVVS1diZlBFTGlvZ1J1NFJoeXdUWVRTQTBuaVRBT2lJeUh0R0JkQ0VTSGRYVTQ0THQwRnV5VHc3SGJTcllwOHRNdE1DQnfSAZ4BQVVfeXFMT0hXLWhsd0x3YlZ0eHB4cEYwWTNoWnBzcHM3UUVFaTVNTU9YNUtKcjVlNjR5WXhtYXIzeHZhcktQVmdreFBrNDVTeG5ORVQ1YlgyT2Q1U3VQX0lCeERXeEh5cFB1WDlmTnozYlFMOG1kR0dYVFRRSW93TnM1cjhnd1BYZDNoSHZFU3NzZU9uV3BYQnplbDNJVDY5VXFsMUE?oc=5",
-            "https://news.google.com/rss/articles/CBMibkFVX3lxTFB4aEg5YmkyVUp2Tk9CaVczNF85Z2dhRFVRYTlMenh1aklFZ0hHNmphamhpVWNEdkJHMjFYMk0zZ1pabzhLdTV5Mi12YVJ3N00zQlNJeE45M0llQ2ZTYWV6N2I0dzJ0RGE4cU0wUVVn?oc=5",
-            "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hVUhubllCNGZFWHgtRmx3N2hNWUlkUzA3YnVocVhWcm9MWnM3XzVzRGt4MGpOLUVZMlVZQXZnUHBBQm83SGNWLXc5MkdQWnlkbElYMVNzYms1LUHSAWBBVV95cUxPUzEwMjFSbFBTUkNBZWttdkxZS0c4MVZwRjdIT00wMVczYkZZTjJVUEI5N182M0dZZ3VUaFRNcmNCX1ZxMk10ZWFYMlFxX0JjcFJjLUpRSFllVG9oNHB6bUM?oc=5",
-            "https://news.google.com/rss/articles/CBMiTkFVX3lxTE15SmxtYWpHenEyV0ZhTWZYa3o3U2FtM0VldUV2R0dNcUwtSnppMFhTaG03OVRmZDRZb0RpNnIwRFd5ay1MSU82bGpFdHoxdw?oc=5"
-          ],
-          "heading": "에이피알 고객상담 서비스 인증정보 유출로 6개 브랜드몰 개인정보 노출 가능성"
-        },
-        {
-          "urls": [
-            "https://www.cryptopolitan.com/hack-brasil-bitcoin-after-mercado-bitcoin/",
-            "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack"
-          ],
-          "heading": "브라질 가상화폐 거래소 브라질 비트코인 핫월렛에서 400만 달러 규모 자금 유출"
-        },
-        {
-          "urls": [
-            "https://www.businesstimes.com.sg/singapore/singapore-pools-endowus-among-others-hit-cyberattacks-week",
-            "https://www.businesstimes.com.sg/singapore/singapore-pools-endowus-among-others-hit-cyber-attacks-week"
-          ],
-          "heading": "싱가포르 풀스 본인확인 시스템 침해로 고객 49만4000명 데이터 노출"
-        },
-        {
-          "urls": [
-            "https://www.pravda.sk/spravy/ekonomika/clanok/2106003-hackeri-zautocili-na-banky-jedna-vypla-aplikaciu-druha-prisla-o-pol-miliona-pominuli-uz-hrozby",
-            "https://www.pravda.sk/spravy/domace/clanok/2106931-urad-vlady-kyberneticky-utok",
-            "https://www.pravda.sk/spravy/svet/clanok/2106685-severna-korea-si-prisla-na-rekordny-balik-penazi-hackeri-ukradli-miliardy-juzna-korea-varuje-pred-novou-hrozbou",
-            "https://www.lemonde.fr/pixels/article/2026/12/28/bercy-annonce-avoir-ete-victime-d-un-nouveau-vol-de-donnees-apres-une-intrusion-sur-son-service-de-consultation-du-plan-cadastral_6826092_4408996.html",
-            "https://www.lefigaro.fr/conjoncture/bercy-accorde-un-delai-de-tolerance-pour-payer-les-amendes-en-ligne-apres-une-suspicion-de-cyberattaque-20261229"
-          ],
-          "heading": "프랑스 칸 프리미엄 가입자 정보 유출 및 체코 Fio banka 사이버 공격 발생"
-        },
-        {
-          "urls": [
-            "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GY25ybWpNbFd3aDBWel9tRTZfcVBZSDFBRTJ1cFJSeUpIcDRRZ251VWNScjIxaG1uNy1mc2lFXy1meUUzamd6MHdpRm1rUXVzRTBNZU01bzVKMmvSAWBBVV95cUxQYl9yazVnQVdFN2V6ZU9LVTNYNGUyRnhXdUlrUk5qZDdrOGJOUHltN2FPTVRDN3o2T0dGcDlTd3VwZ0NCNVQwSzYzYlRPaEpxa2RjWWNzYzlZUkF6ZWg1d3o?oc=5",
-            "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yajh5YTI3MXh1ZkU3OTlPLVMtZUdweWVKaDJIUjAzdm1tR3NWYWtkanlMSTNTVjRveEx4VURFbTNLNlZvVmVxV3hGcmgxVV9mbEJzM0xwcHR1VGfSAWBBVV95cUxPZGt1bk15RFJfWFhsMHEyLUtRelVNWXJIMl9TdDZzT3prY19YakhYbHdycmtGWUZwM3AxaWdqYlJuMU5NUTdlUENPZi1XdHpBVjAydkoxMnpISlRJdkJVbDA?oc=5",
-            "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeVpYdUxnamx5LW9JNEpxek5STlU2WnVaVUZ0LUVQX2Y2Z2I3aThLYVVvSlc3SGxhMkctY2ZuOFR5N0tFLVJoQTVPZ2F6R0p3LXFWLTlEMkJqQUk5SFAxSTdiU3liRjBBeW1Pcm9wTEpfeGRPWXowZmJid3V6eE9JQ3hsbDRabVFUR1k1Rkh3MA?oc=5"
-          ],
-          "heading": "한국교육학술정보원 연구정보서비스 RISS 해킹으로 회원 정보 유출"
-        },
-        {
-          "urls": [
-            "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Dak9vTXlXcUI4TWVjYUJrZzljNkkwbW1UbzRFWnlBdnp3NlBPQy13anIzbDZoRDVQRDlUd2gwbzh1MnF2Y0xndms3bTBDYXNzQW5UVHhSbFlZQXg5bG1lLVpRcERQNVFaOUE?oc=5",
-            "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PS1JOMVJ0bkhjRnA4VF92bTZvenJzdFM2NWtmOXlQdmNVZVZEWGExbjNuUlNLNGZmTW81RjJiNGVqbkNQS2F5LV9xenY0dmVjT20wTGRWVFdneTQ?oc=5",
-            "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9tLUQ3a1VXb3VRMy05Q3Y2MkR5OU16aFR1NU93dWN2TF9odUZrdjJOc05aUnVZZlZCT09uVE80TEEwZzA1MUY2SkdxWVVnNHlk?oc=5",
-            "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NQTZXVk5adUFtQnpMdWNjb2psY1FPNmx6S19QaEYtWF9ROTMyZGp0ZnNoRmtZZW83T0IzOTNnWjctOTBUcmdHQnEwNTZMZEZzWE1ZYjZoLW9qMFHSAWBBVV95cUxNLURJN21YeFhhQVM5UDh1Skx4dW1Nd05HUGUxLTNtWWpkdl9MdkNfdm96MkhpY050NWhvYktXRUMtZ013dFh4RG5IbmlYRm1PX3ZsdmdmQ2otZGpBZzJPcDE?oc=5",
-            "https://news.google.com/rss/articles/CBMiZEFVX3lxTE96SzlvOTBqQkVGVVV0T2FuamllZTBoV1NodHdTTGprWHlCR1ZPNm4yUENZQVZ4RUU1VW1SSXpDWmN4N3h0a1BMWW5CU1hvQXk0Yk05eEJUY01iZHpGaXdybVRqRHg?oc=5"
-          ],
-          "heading": "오뚜기와 매일유업 등 콜센터 외주업체 서버 해킹으로 고객 정보 유출 확산"
-        },
-        {
-          "urls": [
-            "https://www.straitstimes.com/singapore/test-results-sexual-history-potentially-extracted-in-data-breach-says-action-for-aids-singapore",
-            "https://www.channelnewsasia.com/singapore/action-aids-singapore-receives-ransom-demand-over-alleged-data-breach-6741216"
-          ],
-          "heading": "싱가포르 에이즈 퇴치 단체 해킹으로 HIV 검사 예약 정보 유출"
-        },
-        {
-          "urls": [
-            "https://www.thestar.com/news/world/united-states/personal-data-compromised-in-recent-cyberattacks-on-wyoming-s-state-servers/article_d13932ae-4d30-5eb2-a52f-6be83ff4924b.html",
-            "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/"
-          ],
-          "heading": "미국 와이오밍주 정부 서버 잇따른 해킹으로 개인정보 유출"
-        },
-        {
-          "urls": [
-            "https://www.boannews.com/news/articleView.html?idxno=148333",
-            "https://news.google.com/rss/articles/CBMia0FVX3lxTE1PUWFqYWxNbFJEVVNjWWJnTEVHbVRiOG9LQ2xrQ2F0ZUFpUTkxcG4zdFlIeVFSX1pjZERveXduTlpwWDlXR1hiaHZfWFFrVjlkU3FuZjJEOHlWemhGRGhOY3hHV1JNLTRoNEpj?oc=5"
-          ],
-          "heading": "네오위즈 피망 클라우드 접근 키 악용으로 이용자 개인정보 유출"
-        },
-        {
-          "urls": [
-            "https://www.boannews.com/news/articleView.html?idxno=148325",
-            "https://news.google.com/rss/articles/CBMia0FVX3lxTE1Uc196ZEotVW9jNmRKak96N1hmZ1oyUnhmX1lrNnRNQU03eVRURVlYWS0tRnBvVndqelVaVzZ4MzlURXRsbm9SRmV2ZjNvaktzVDVid3BBS3RtMkZTM2JIMUJBdlZrQUJ1MDFN?oc=5"
-          ],
-          "heading": "핫시즈너 웹 서버 파일 업로드 공격으로 엽떡 회원 개인정보 유출 가능성"
-        },
-        {
-          "urls": [
-            "https://www.boannews.com/news/articleView.html?idxno=148324",
-            "https://news.google.com/rss/articles/CBMia0FVX3lxTE13cWhvcTJZeVQxNnRMVkcwOFNiSE9FZHY4OWxSZUJmM3I4b1lQZ2t4N2twTHJSLXFmeTJ4aFpORGg5bWZ2SWlaRXpqUGhhLWMwTmJaV2Q5ZDBBdzRQcERRTGprX1l2RDJMUjNR?oc=5"
-          ],
-          "heading": "한국교육학술정보원 학술연구정보서비스 악성코드 삽입으로 회원 정보 유출"
-        },
-        {
-          "urls": [
-            "https://www.boannews.com/news/articleView.html?idxno=148320",
-            "https://news.google.com/rss/articles/CBMia0FVX3lxTE1oQ2stNzhGeDc2NTRHeXY1R1p3RWhKY19Mc1l1UWFTVzhMT3FKOG5JWHZ1d2hBVTViTFQ4TkROTkJmTC1KS2ZnbS1VU3lRdWNfV19XRVA5NVoza1VqQm94dHpFMFRaR0Zwc3Fv?oc=5"
-          ],
-          "heading": "매트릭스클라우드 해킹 여파로 오뚜기 고객 전화번호 유출"
-        },
-        {
-          "urls": [
-            "https://www.boannews.com/news/articleView.html?idxno=148318",
-            "https://news.google.com/rss/articles/CBMia0FVX3lxTE9wT3U1aHVQTmtYRVlScnYyVWdaN3F4STVHRllfWC10LTlPYXNrVXYxTEdDZDhaX2pjdTZiQU1oOHdlVmRiZ0Y4U3Nrd214QURSdlJ2ME1nZVM1SDRIQk8yVFNCeUlKcnlDYWZN?oc=5"
-          ],
-          "heading": "의료인 커뮤니티 플랫폼 메디스태프 외부 공격으로 대량 회원 정보 유출"
-        },
-        {
-          "urls": [
-            "https://www.boannews.com/news/articleView.html?idxno=148316",
-            "https://news.google.com/rss/articles/CBMia0FVX3lxTFBCd0ZYTDAxTnpqLWUySG5SQVZDS1RLUTh0aU42QXpBOHdYcTZaeHp1LVd0UExGU1lSc01MVFZvZ19kYWpuSUtBUkRaUUZfXzRzR21YZXg4RG5ZSnlRXzJBUklqeGpSWFRuVkdF?oc=5"
-          ],
-          "heading": "토스증권 설문 공개 오류로 업무 대금 지급 대상자 명단 노출] (원문 29일 발행)"
-        },
-        {
-          "urls": [
-            "https://www.boannews.com/news/articleView.html?idxno=148306",
-            "https://news.google.com/rss/articles/CBMia0FVX3lxTE44Y1BHQ3o1c0dBQzBPTkNRNDQtU1hfbUpKLVNBS3hVR1dWWWpHNHdfOHpUUk5GZ3dQNjlIUmdsa2J4R05MNEhTRWZLQ1ZVSmlGRzNSd0N6cVpiekhqM25qbk1od1drUVBWMWxr?oc=5"
-          ],
-          "heading": "GS25 교육 플랫폼 운영사 겟스마트 해킹으로 가맹점주 개인정보 유출"
-        },
-        {
-          "urls": [
-            "https://news.google.com/rss/articles/CBMib0FVX3lxTE13Rkd4WFRqbDEzbHNlX01PX1RyS0QyUWN5TWk5T3J4blU4QUM1OVhqeEhkdENZeW9KQnRaUGRydnpsQWFaN191cXJqSWc3VEczWVZMYks1TkVWVkJiT1lsbktYUG94dkoxZkVDM3BUOA?oc=5",
-            "https://news.google.com/rss/articles/CBMibEFVX3lxTE81a2VzWU5IUnJPVWUxUTU3X25WNHFnLVdfZzZsMUNfc3NNSTBTS25QZlZfTjctSHhCQ3llZTRSREhZd3hmT0dSZ3pYdUJlYzhlbkNDUWVfWllIUUNHV1p2Sk9HdWRndU5VLWY1SQ?oc=5"
-          ],
-          "heading": "대한의사협회 및 의료 플랫폼 잇따른 해킹으로 대규모 회원 정보 유출"
-        },
-        {
-          "urls": [
-            "https://news.google.com/rss/articles/CBMic0FVX3lxTFBKb3hacWxyM3N5cVN0Z1JFWjA1UHBLeTFESjZFS3Z1LXl0VXBBNHdzQ2JRX1I3a2M4NU8ySnZrazU5M3Q2cGMwYnJrWHZ5Nmt2cEdMdnpJVG9mczQ2bmJaWUFzWG9wRGJ0aHpuRzhNOElBeTQ?oc=5",
-            "https://news.google.com/rss/articles/CBMicEFVX3lxTE0weDc4ZG01YnBPUm5ESk9GM3Q0b1otVTNQWkhCUVl4bWNqREtuck8zNThEU1V6ZlZtZVlFMm5aMjZYd0E4UmQwVDQ3NXVQQkNxVndNVnkyY2xwbVdUNTJjREFDRm1kUW83Y0dGUzdVNVc?oc=5"
-          ],
-          "heading": "카카오클라우드 관리자 계정 탈취로 이메일 및 인증키 유출"
-        },
-        {
-          "urls": [
-            "https://news.google.com/rss/articles/CBMiZEFVX3lxTE90UnJ2ZUl4RXNWeFhKc29VTHZQZmpPRVlkdnlLdTNzeHRQVk5GZ01rOWlzMnhFYWlpTnJLVjlGNUkxNEtHYkQ2UjhOSE5EYjlXcV9tNUpuejlMbWhBa3lDc25jdW0?oc=5",
-            "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VMGpJa2g1d2IwU2FNMEdleG1BVVFZVW9lQmYyN01rN1hPMW9JbzNYVHZrc081OGZiajlaNkpFV1JfcFVNQUIxUEQwYlZYV2JWdW1fVXljbWRxbnpR?oc=5"
-          ],
-          "heading": "에이피알 고객상담 시스템 비정상 접근으로 개인정보 유출 조사"
-        },
-        {
-          "urls": [
-            "https://www.irishmirror.ie/news/irish-news/dunnes-stores-hit-cyber-attack-38021740"
-          ],
-          "heading": "던스 스토어스 웹사이트 해킹으로 고객 개인정보 유출"
-        },
-        {
-          "urls": [
-            "https://meduza.io/en/news/2026/12/29/hackers-begin-leaking-data-from-french-law-firm-that-defended-telegram-founder-pavel-durov-and-former-president-nicolas-sarkozy"
-          ],
-          "heading": "다로이스 빌레이 마이요 브로시에르 로펌 데이터베이스 해킹 및 기밀 유출"
-        },
-        {
-          "urls": [
-            "https://www.newswire.lk/2026/12/29/south-korea-immigration-websites-hacked-nearly-400000-foreigners-personal-records-exposed/"
-          ],
-          "heading": "대한민국 출입국 관리 웹사이트 해킹으로 외국인 개인정보 노출"
-        },
-        {
-          "urls": [
-            "https://inc42.com/buzz/data-breach-at-indian-express-exposes-email-ids-phone-numbers/"
-          ],
-          "heading": "디지털 인디언 익스프레스 API 취약점 노출로 개인정보 유출"
-        },
-        {
-          "urls": [
-            "https://www.abc.es/economia/agencia-tributaria-informa-segundo-ciberataque-accedieron-datos-20261229182228-nt.html"
-          ],
-          "heading": "스페인 국세청 전자 본부 비정상 접근으로 납세자 개인정보 노출"
-        },
-        {
-          "urls": [
-            "https://www.perfil.com/cordoba/hackeo-de-mails-fracaso-el-intento-de-los-abogados-de-martin-hevia-para-que-el-caso-pase-a-la-justicia-federal-aOJtu9x1uOa9"
-          ],
-          "heading": "아르헨티나 코르도바 대학생 이메일 해킹 사건 연방 법원 이전 기각"
-        },
-        {
-          "urls": [
-            "https://www.breakingbelizenews.com/2026/12/29/international-news-hackers-steal-card-information-from-42000-transactions-in-nexi-data-breach/"
-          ],
-          "heading": "이탈리아 결제 기업 넥시 데이터 침해로 결제 카드 정보 탈취"
-        },
-        {
-          "urls": [
-            "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
-          ],
-          "heading": "구글 제미나이 클라우드 테스트 환경 침해로 AI 모델 코드 유출"
-        },
-        {
-          "urls": [
-            "https://www.channelnewsasia.com/singapore/maybank-cyberattack-risks-beyond-typical-scams-experts-6741351"
-          ],
-          "heading": "말레이시아 메이뱅크 싱가포르 웹뱅킹 취약점 악용으로 자금 탈취 피해"
-        },
-        {
-          "urls": [
-            "https://www.nu.nl/economie/6421235/ook-belgische-banken-offline-uit-vrees-voor-cyberaanvallen.html"
-          ],
-          "heading": "벨기에 및 네덜란드 은행권 잇따른 사이버 위협으로 서비스 중단"
-        },
-        {
-          "urls": [
-            "https://www.perfil.com/actualidad/el-ministerio-de-defensa-denuncio-un-presunto-ciberataque-donde-fue-vulnerado-el-correo-del-ministro-carlos-presti-aJlOc3P0efWi"
-          ],
-          "heading": "아르헨티나 국방부 및 군 고위 간부 이메일 계정 해킹"
-        },
-        {
-          "urls": [
-            "https://www.1news.co.nz/2026/12/29/kiwi-tenants-payments-targeted-in-rental-platform-cyber-attack/"
-          ],
-          "heading": "뉴질랜드 온라인 임대 플랫폼 렌티 해킹으로 사용자 정보 유출"
-        },
-        {
-          "urls": [
-            "https://realitatea.md/atac-cibernetic-la-samsung-hackerii-au-furat-datele-personale-a-peste-1-700-de-angajati/"
-          ],
-          "heading": "삼성전자 공급업체 해킹으로 임직원 개인정보 유출"
-        },
-        {
-          "urls": [
-            "https://www.cryptopolitan.com/springer-nature-cyber-incident-takes-open-access-journals-offline/"
-          ],
-          "heading": "글로벌 학술 출판사 스프링거 네이처 사이버 공격으로 플랫폼 중단"
-        },
-        {
-          "urls": [
-            "https://globalnews.ca/news/12208438/canadian-blood-services-walk-in-donors-needed-cybersecurity-incident/"
-          ],
-          "heading": "캐나다 혈액 서비스 온라인 예약 시스템 해킹으로 중단"
-        },
-        {
-          "urls": [
-            "https://www.boannews.com/news/articleView.html?idxno=148305"
-          ],
-          "heading": "미국 와이오밍주 정부 사이버 공격으로 비상사태 선포"
-        },
-        {
-          "urls": [
-            "https://www.dailysecu.com/news/articleView.html?idxno=210587"
-          ],
-          "heading": "스타벅스 상품권 사칭 피싱 앱을 통한 스마트폰 해킹"
-        },
-        {
-          "urls": [
-            "https://www.dailysecu.com/news/articleView.html?idxno=210579"
-          ],
-          "heading": "전북 지역 공공기관 메신저 서버 해킹으로 개인정보 유출"
-        },
-        {
-          "urls": [
-            "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPSVJ0RWI0VnhKOUd6b3puN0FVRUtka0R3TFA3cldlVnRrVGZOeFJIa2FhdE5oLWYzSmwxdDVXQnVkSi1MTElDc0xQS2t2Y08zOHNWSzdBRUxrUTFBeGJaU0oxTjgyNlRILWg1UUZ6VmU3YnM1dTRnWEYydXdVU0l4N2E5NjFiRGF3dDhlVXdDR1gwcEEwZXRXTFdzVFMydjVfM1JqTlIya01zNlJDUmlOWWFCbTN1bDkyY0tMUGFKNWtmcFNtcFVGSnp6M0I5OHdxLWROX0t3QlIzR2wyVlE1RzJRN2w2dHBJLXk3YnVvR09xa3g1?oc=5"
-          ],
-          "heading": "뉴질랜드 스파크 통신사 및 부스터 고객 개인정보 유출"
-        },
-        {
-          "urls": [
-            "https://news.google.com/rss/articles/CBMia0FVX3lxTE5xTmkzTGJQVWt5eGZDTlRVLVFlY3c3VjNQWWtMcTFHTnQyZXpFc2FjT1ZZU0lHNUJ0YUlvMVpDQ1BaenktRER2UF85MUd3VnNpYmhaS2FpeWlGZDB3X1FWR1lvbk9YVk9YQjVJ?oc=5"
-          ],
-          "heading": "랜섬웨어 조직 건라, 커리어넷 공격해 내부 데이터 공개"
-        },
-        {
-          "urls": [
-            "https://cyprus-mail.com/2026/12/29/cyprus-supermarkets-seek-technical-advice-on-protection-against-cyberattacks"
-          ],
-          "heading": "키프로스 디지털 보안 당국, 슈퍼마켓 대상 보안 권고"
-        },
-        {
-          "urls": [
-            "https://www.abc.net.au/news/2026-12-29/woolworths-pauses-facial-recognition-technology-in-canberra/107543470"
-          ],
-          "heading": "호주 울버호스 매장, 사이버 공격 여파로 안면 인식 일시 중단"
-        },
-        {
-          "urls": [
-            "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6RjVVQV9sUmt5Z3hHMHBCTFNtNS1zT2tJNHp2Vkw0QTJ1ZXFFVE9kZnA0akxuOVNUZmtBMzBVMEthNU1yNnVyU205VDltOWR6Y19aenBPSzFOa28?oc=5"
-          ],
-          "heading": "원주시청, 단구지구 주민의견서 누락으로 1957건 개인정보 유출"
-        },
-        {
-          "urls": [
-            "https://news.google.com/rss/articles/CBMiakFVX3lxTE5kQ2lnT2pBZENhRHB0UGRURGxkOERqeTdMSEJZZEJOSndOVGVJckVMUTZsWGJyamh3Q0xILVNHaWlsVjBWNkd3dzcwTzloOEhtR1k1b1dtemlodU10NFl1R09obFpqNDRtTkE?oc=5"
-          ],
-          "heading": "스마일게이트, 외부 비인가 접근으로 이용자 개인정보 6953건 유출"
-        },
-        {
-          "urls": [
-            "https://news.google.com/rss/articles/CBMie0FVX3lxTFAxVHg4alFSZUQtaVA3eC16TjJUQWxCM1MyUFVVOExURWdrUERlakhZSG1OMGRsLUY4VXk3VzhYc29ycXJVZHdQVHpnVm41S3dQOEQ3U2JvVmFVUmdHUjJ3bUdieWtQZWxWVmE4YUNzMmY0NWNGSWZOaWxzSdIBgAFBVV95cUxNU0RkdmlmSXZNeWNwVTNWRFdvNV9aZWw1MXFNekZZMXVvMThkVUk1cjV3WUc4eHd0Q25iYnNYT0h4SmJGejBZZnlXcG5yU3V0eWNSaHJ3b3o2WGNjaTB0TW5MUVB2ck5kSklic1RIVk9SeVJPZUVXNWNFSDJkWHVmag?oc=5",
-            "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1wY2Rsc3V2dkVZNWxyLUpsNFk1RjB2RzViS0dBNDhfYzhfZXI0ZGJWYkJIS2FOOHNCbFZqM3c3WVNBODk0TUN1TjZWMV9yejJmODQ3aXBkdGFtbnfSAWBBVV95cUxOTVMwZGoyS0w3X0U2WVRvMWY0MEJ3TndPNk9acXFFaFJXQ3BSN0hUWmNpMkN6MVdWcEdqY2RCU3BMWWlXT0F2cFlQek1pVHpTdUZ2U3pLd2JvaDVBX19ZeDQ?oc=5"
-          ],
-          "heading": "팔도·오뚜기·동원F&B, 매트릭스클라우드 해킹으로 고객 개인정보 유출"
-        },
-        {
-          "urls": [
-            "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5TR2UxMVVfNVZMcHVualVyN2VpTDNnTmRYZlBSSWt6YkxDeHNLZFBDMlNtN0NDS0xVSWdRQ0lxRmt1bkkzWDNtcWxpRkV0Ulk?oc=5"
-          ],
-          "heading": "아이네임즈, 파일 업로드 취약점으로 개인정보 유출 및 디도스 서비스 장애 발생"
-        },
-        {
-          "urls": [
-            "https://news.google.com/rss/articles/CBMiUEFVX3lxTE55U004cFFfb3B4eTFZUWNLUFRzbnVpVjBiRjVLbUd4eVFzY1dvNF9XQkU5RzlnaURGLXZKSmhpejUzZkRZbHpQNERhWFN2eUtn?oc=5"
-          ],
-          "heading": "연세대, 두 달 만에 포털 해킹으로 주민번호와 계좌번호 등 개인정보 유출"
-        },
-        {
-          "urls": [
-            "https://news.google.com/rss/articles/CBMifEFVX3lxTFA1aE1KeUxqd0dqUVkxSm1JdklCc2pWQ0pIUU9YM3ZzeXQyNDV5ZUZLOEw1c2ZNX0pQbW5SakxBdk92R0VNRzJ3V3BDVGlKYUJ5SWlQSzlDdl8tNlBiOU90Sm1uTDNHTHdQSF9Janh6cWpBZWNXbFRiWUlPekU?oc=5"
-          ],
-          "heading": "카카오클라우드, 관리자 계정 탈취 및 개인정보·인증정보 유출 발생"
-        },
-        {
-          "urls": [
-            "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBQV19XQzQ2cFFZVUV3ajdvVE80dTgzQW9yamhLQU9MWTU4WXc1NWg1ZWwzQ0VLS0kwV3FWMGtPNmVVQ1JvRVdVaWVQV3BEZ1YzQUhacnh4dVk?oc=5"
-          ],
-          "heading": "브라질비트코인, 해킹으로 400만 달러 이상 디지털자산 무단 유출"
-        },
-        {
-          "urls": [
-            "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/"
-          ],
-          "heading": "피닉스 콘택트, 랜섬웨어 정황 포착된 사이버 공격으로 데이터 도난 및 운영 차단"
-        },
-        {
-          "urls": [
-            "https://www.dailysecu.com/news/articleView.html?idxno=210590",
-            "https://news.google.com/rss/articles/CBMibEFVX3lxTE5jTDRSOWtkeHdLZXI2N0Fub29qUGVuZTNFNEgyR1JEdDZad0dxUFdSTElMZ01sQVVGSGNKQ09QNm53bDN4SG9UMUhDOXJfV01nbjZTdWs5NnV3NVRCQWdWNEE4LVYxcVYwektXbw?oc=5"
-          ],
-          "heading": "글로우픽 추가 개인정보 유출로 8만3858명 정보 노출"
-        },
-        {
-          "urls": [
-            "https://vrtnws.be/p.0YpL3K5xe"
-          ],
-          "heading": "벨기에 조류 및 야생동물 보호 센터 웹사이트 사이버 공격으로 마비"
-        }
-      ],
-      "used_titles": [
-        "법무부 K-ETA·비자포털·하이코리아 잇단 해킹…외국인 개인정보 39만8000건 유출 추정",
-        "법무부 출입국 홈페이지 해킹… 외국인 개인정보 40만건 유출",
-        "법무부 출입국 홈페이지 해킹‥외국인 개인정보 39만8천건 유출",
-        "(법무부 알림) 출입국 홈페이지 개인정보 유출 관련",
-        "법무부 출입국 관련 홈페이지 해킹…외국인 개인정보 39만8천건 유출",
-        "법무부 출입국 사이트 뚫렸다…외국인 40만명 개인정보 유출",
-        "법무부 출입국 사이트 해킹에 개인정보 약 40만건 유출",
-        "법무부 출입국 홈페이지 해킹…외국인 개인정보 39만 8천건 유출",
-        "법무부 출입국 홈페이지 해킹…외국인 개인정보 39만8000건 유출 추정",
-        "법무부 출입국 홈페이지 해킹… 외국인 개인정보 40만 건 유출",
-        "법무부 출입국 정보시스템 해킹…외국인 개인정보 39만8000건 유출",
-        "법무부 출입국 홈페이지 잇단 해킹…외국인 개인정보 약 40만건 유출 추정",
-        "법무부 출입국 관련 홈페이지 해킹…“외국인 정보 39만 8천 건 유출”",
-        "법무부 출입국 포털 해킹 공격…외국인 개인정보 약 40만건 유출",
-        "법무부 출입국 홈페이지 해킹…외국인 개인정보 39만8000건 유출",
-        "법무부 출입국 누리집 해킹당해…외국인 개인정보 39만8천건 유출",
-        "법무부 출입국 홈페이지 3곳 해킹…외국인 개인정보 40만건 유출 추정",
-        "오뚜기 콜센터 운영사 서버 해킹… 고객 개인정보 1621건 유출",
-        "오뚜기·매일유업 등 식품업계 줄줄이 해킹…동일 콜센터 이용(종합)",
-        "오뚜기 콜센터 서버 해킹…이용자 개인정보 1621건 유출",
-        "오뚜기 고객 개인정보 1천621건 유출…콜센터 협력사 서버 해킹",
-        "오뚜기, 콜센터 운영업체 해킹…고객 개인정보 1621건 유출",
-        "’동일 콜센터’ 오뚜기·매일유업 등 식품업계 줄줄이 해킹",
-        "같은 콜센터 쓴 오뚜기·매일·삼양사 등 식품업체 줄줄 해킹",
-        "오뚜기·매일유업 등 식품업계 개인정보 유출…콜센터 해킹 여파",
-        "오뚜기도 뚫렸다… 콜센터 해킹으로 개인정보 1621건 유출",
-        "토스증권, 임직원 등 997명 개인정보 유출",
-        "토스증권, 사내 업무용 시스템서 997명 개인정보 유출",
-        "토스증권도 뚫렸다…임직원·거래처 관계자 997명 개인정보 유출",
-        "토스증권도 털렸다…임직원 등 997명 개인정보 유출",
-        "토스증권도 뚫렸다…임직원 등 997명 개인정보 유출",
-        "토스증권, 임직원 등 997명 개인정보 유출…“재발 방지책 마련”",
-        "토스증권, 997명 개인정보 유출…대부분 임직원",
-        "에이피알, 메디큐브 등 6개 공식몰 개인정보 유출 가능성",
-        "에이피알, 메디큐브 등 4개 브랜드몰 개인정보 유출 가능성 조사",
-        "에이피알 6개 브랜드몰서 개인정보 유출 가능성 제기",
-        "에이피알, 메디큐브 등 4개 브랜드서 고객 개인정보 유출 가능성",
-        "학술연구정보서비스도 해킹 피해…회원 개인정보 유출(종합)",
-        "학술연구정보서비스도 해킹 피해…회원 개인정보 유출",
-        "에이피알, 4개 브랜드몰 개인정보 유출 가능성 통지",
-        "[단독]여권번호에 체류자격까지 탈탈···외국인 종합포털 ‘하이코리아’ 또 개인정보 유출",
-        "팔도·매일유업도 개인정보 유출…콜센터 위탁사 해킹 피해 확산",
-        "팔도·매일유업도 개인정보 유출…콜센터 외주업체 해킹 여파 확산",
-        "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
-        "Brasil Bitcoin hit by suspected $4M hack weeks after Mercado Bitcoin's $49M breach",
-        "Test results, sexual history, potentially extracted in data breach, says Action for Aids Singapore",
-        "Action for AIDS Singapore receives ransom demand over alleged data breach",
-        "네오위즈 피망, 클라우드 접근 키 악용으로 개인정보 유출",
-        "매트릭스클라우드 해킹, 오뚜기로 번졌다... 고객 개인정보 1621건 유출",
-        "토스증권 개인정보 유출... 업무 대금 지급 대상자 명단 노출 탓",
-        "GS25 교육 플랫폼 운영사 ‘겟스마트’ 해킹에 GS25 가맹점주 개인정보 유출",
-        "글로우픽, 기존 해킹과 별개로 8만3858명 개인정보 추가 유출…2021년부터 외부 수집 확인",
-        "네이버·NHN 이어 카카오클라우드도 해킹 당해…정보 유출",
-        "네이버 이어 카카오클라우드도 해킹…개인정보 유출",
-        "Dunnes Stores latest retailer to be hit by cyber attack",
-        "Hackers begin leaking data from French law firm that defended Telegram founder Pavel Durov and former President Nicolas Sarkozy",
-        "South Korea immigration websites hacked: Nearly 400,000 foreigners' personal records exposed",
-        "Hackeo de mails: Fracasó el intento de los abogados de Martín Hevia para que el caso pase a la Justicia Federal",
-        "International News: Hackers steal card information from 42,000 transactions in Nexi data breach",
-        "Unauthorized exfiltration from a testing environment",
-        "Cyberaanval legt website vogelopvangcentrum Malderen plat: \"Blijkbaar zijn zelfs wij niet meer veilig\"",
-        "Ook Belgische banken offline uit vrees voor cyberaanvallen",
-        "Cyprus supermarkets seek technical advice on protection against cyberattacks",
-        "El Ministerio de Defensa denunció un presunto ciberataque donde fue vulnerado el correo del ministro Carlos Presti",
-        "Kiwi tenants' payments targeted in rental platform cyber-attack",
-        "pringer Nature cyberattack exposes vulnerabilities in global academic publishing",
-        "Canadian Blood Services urges walk-ins amid cyberattack online bookings outage",
-        "미국 와이오밍 주지사, 주 정부 겨냥 사이버 공격에 비상사태 선포",
-        "누리랩 “스타벅스 5천원권 받으려다 스마트폰 해킹”…암호화폐 지갑까지 위협",
-        "[이슈 체크] 카카오클라우드 기반 전북 공공기관 9곳 업무시스템 해킹...카카오클라우드 침해 정황 확인보다 6일 앞서 발생",
-        "스파크 고객 8만5,000명 개인정보 유출",
-        "랜섬웨어 ‘건라’, 커리어넷 내부 데이터 공개... 개인 회원 정보 포함",
-        "동원·오뚜기 이어 팔도도 뚫렸다 … 매트릭스클라우드發 개인정보 유출 일파만파",
-        "해킹으로 고객 개인정보 유출한 아이네임즈, 이번엔 디도스로 서비스 장애",
-        "연세대 두 달 만에 또 개인정보 유출… 이번엔 주민번호·계좌번호까지",
-        "식품 넘어 뷰티업계까지…콜센터 해킹에 유통가 '비상'",
-        "Industrial Automation Giant Phoenix Contact Hit by Cyberattack"
-      ]
-    },
-    "image_credit": null,
-    "continuation_of_id": null,
-    "summary_3lines_en": null,
-    "investment_idea_en": null,
-    "noindex": false
   },
   {
     "id": 349677,
