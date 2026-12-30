@@ -211,6 +211,10 @@
       {
         "timestamp": "2026-12-30 09:40",
         "note": "미국, 쿠바의 무인기 위협 증거 제시"
+      },
+      {
+        "timestamp": "2026-12-30 11:19",
+        "note": "미 공습으로 쿠바 시설 타격 및 1명 부상"
       }
     ],
     "byline": "뉴스파이널 편집국",
@@ -234,7 +238,155 @@
     "summary_3lines_en": "",
     "investment_idea_en": "",
     "noindex": false,
-    "updated_at": "2026-12-30 09:40"
+    "updated_at": "2026-12-30 11:19"
+  },
+  {
+    "id": 349776,
+    "title_en": "미국, 하바나 군사시설 폭격…트럼프 \"자위권 행사 허락 안 구한다\"",
+    "title_ko": "미군, 쿠바 하바나 군사시설 폭격…트럼프 \"이란 드론 위협 방어\"",
+    "summary_ko": "도널드 트럼프 미국 대통령은 28일(현지시간) F-35 전투기를 동원해 쿠바 하바나 항구 지역의 군사시설과 조선소를 타격하는 정밀 공습을 단행했다고 밝혔다. 미 남부사령부가 수행한 이번 공습으로 4개의 창고가 파괴되었으며, 트럼프 대통령은 미국 시민을 보호하고 자국을 방어하기 위해 무력을 사용하는 것에 대해 결코 허락을 구하거나 사과하지 않을 것이라고 강조했다.\n\n백악관은 이번 공격이 쿠바 정부가 개발해 온 드론 및 미사일 프로그램을 파괴하기 위한 조치였다고 설명했다. 도널드 트럼프 미국 대통령은 중남미 지도자들과의 만찬에서 쿠바가",
+    "url": "internal://cluster_20261230_524d6b65",
+    "source": "NewsFinal",
+    "category": "정치·외교",
+    "subcategory": "cluster_20261230_524d6b65",
+    "region": "global",
+    "country": "미국",
+    "country_flag": "",
+    "score": 14,
+    "created_at": "2026-12-30 11:16",
+    "countries": [
+      "미국",
+      "쿠바",
+      "이란"
+    ],
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/wiki_cuba_airstrike.jpg",
+    "view_count": 0,
+    "first_published_at": "2026-12-30T11:12:00",
+    "update_log": [
+      {
+        "timestamp": "2026-12-30 11:12",
+        "note": "최초 게시"
+      },
+      {
+        "timestamp": "2026-12-30 11:16",
+        "note": "내용 업데이트"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": true,
+    "source_published_at": null,
+    "source_data": {
+      "src_ids": [
+        5199458,
+        5199317,
+        5199094,
+        5199011,
+        5198567,
+        5198530,
+        5196836,
+        5196879
+      ]
+    },
+    "image_credit": "사진: Cuba airstrike · 촬영 Tessa Bury (CC BY 4.0, Wikimedia Commons)",
+    "continuation_of_id": null,
+    "summary_3lines_en": "",
+    "investment_idea_en": "",
+    "noindex": false
+  },
+  {
+    "id": 349778,
+    "title_en": "중동, 쌀쌀한 앙카라부터 포근한 리야드까지…비 소식",
+    "title_ko": "중동, 쌀쌀한 앙카라부터 포근한 리야드까지…비 소식",
+    "summary_ko": "30일(현지시간) 중동 주요국 수도의 기온은 최저 -0°C에서 최고 26°C의 분포를 보일 전망이다. 사우디아라비아 리야드가 최고기온 26°C를 기록하며 가장 더운 곳으로 꼽힌 반면, 튀르키예 앙카라는 최고기온 4°C, 최저기온 -0°C로 가장 선선한 날씨를 보일 것으로 예상된다. 리야드는 앙카라보다 최고기온이 22도 높아 대조를 이룰 전망이다.\n\n이날 이스라엘, 이란, 이라크, 요르단 등 일부 국가에는 비 소식이 예고됐다. 이스라엘 예루살렘과 요르단 암만에는 각각 0.5mm와 0.7mm의 강수량이 예상되며, 강수확률은 85%에 달",
+    "url": "internal://weather_group_중동_today20261230",
+    "source": "NewsFinal",
+    "category": "날씨",
+    "subcategory": "weather_group_중동_today20261230",
+    "region": "middle_east",
+    "country": "중동",
+    "country_flag": "",
+    "score": 1,
+    "created_at": "2026-12-30 11:15",
+    "countries": [
+      "사우디아라비아",
+      "아랍에미리트",
+      "튀르키예",
+      "이스라엘",
+      "이란",
+      "이라크",
+      "카타르",
+      "요르단"
+    ],
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/weather_20261230_pid4881288_saudi_arabia.jpg",
+    "view_count": 0,
+    "first_published_at": "2026-12-30T11:15:00",
+    "update_log": [
+      {
+        "timestamp": "2026-12-30 11:15",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": null,
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": true
+  },
+  {
+    "id": 349777,
+    "title_en": "브라질 브리즈오스서 보트 전복 사고…산토스 골키퍼 디오게니스 실종 및 일가족 3명 사망",
+    "title_ko": "브라질 브리즈오스서 보트 전복 사고…산토스 골키퍼 디오게니스 실종 및 일가족 3명 사망",
+    "summary_ko": "29일(현지시간) 브라질 리우데자네이루주 라고스 지역의 휴양지 아르마상두스부지우스에서 보트가 전복되는 사고가 발생해 일가족 3명이 숨지고 브라질 프로축구 구단 산토스 소속 골키퍼가 실종됐다.\n\n이번 사고로 사망한 인물은 산토스 FC의 주전 골키퍼 디오게니스 비니시우스 다 실바의 어머니 빌마 마리아 실바, 11개월 된 아들 미겔 비니시우스, 그리고 가족의 유모 카티아 레기나 누네스로 확인됐다. 사고 당시 보트에 탑승했던 선수의 아내 마리아 클라라는 구조되어 병원으로 옮겨졌으나 큰 충격에 빠진 상태다. 올해 25세인 디오게니스는 사고 ",
+    "url": "internal://cluster_20261230_596a42a2",
+    "source": "NewsFinal",
+    "category": "스포츠",
+    "subcategory": "cluster_20261230_596a42a2",
+    "region": "latin_america",
+    "country": "브라질",
+    "country_flag": "",
+    "score": 1,
+    "created_at": "2026-12-30 11:13",
+    "countries": [
+      "브라질"
+    ],
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/article_pixabay_9784921.jpg",
+    "view_count": 0,
+    "first_published_at": "2026-12-30T11:13:00",
+    "update_log": [
+      {
+        "timestamp": "2026-12-30 11:13",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": true,
+    "source_published_at": null,
+    "source_data": {
+      "src_ids": [
+        5199319,
+        5199246,
+        5198995,
+        5198750,
+        5198792,
+        5198698,
+        5198599,
+        5198558,
+        5198563,
+        5198373
+      ]
+    },
+    "image_credit": "이미지 출처: Pixabay (기사 내용과 직접 관련 없는 예시 이미지)",
+    "continuation_of_id": null,
+    "summary_3lines_en": "",
+    "investment_idea_en": "",
+    "noindex": false
   },
   {
     "id": 349697,
