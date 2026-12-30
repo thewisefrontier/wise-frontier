@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 17:18",
+  "updated_at": "2026-12-30 17:45",
   "indices": [
     {
       "name": "S&P 500",
@@ -39,29 +39,29 @@
     {
       "name": "JSE (남아공)",
       "symbol": "^J203.JO",
-      "price": 111365.79,
-      "change_pct": 0.31,
+      "price": 111334.19,
+      "change_pct": 0.28,
       "up": true
     },
     {
       "name": "EGX30 (이집트)",
       "symbol": "^CASE30",
-      "price": 50833.2,
-      "change_pct": 0.03,
+      "price": 50896.6,
+      "change_pct": 0.15,
       "up": true
     },
     {
       "name": "SET (태국)",
       "symbol": "^SET.BK",
-      "price": 1483.67,
-      "change_pct": -0.15,
+      "price": 1484.5,
+      "change_pct": -0.09,
       "up": false
     },
     {
       "name": "IDX (인도네시아)",
       "symbol": "^JKSE",
-      "price": 5153.78,
-      "change_pct": 0.65,
+      "price": 5140.14,
+      "change_pct": 0.38,
       "up": true
     },
     {
@@ -137,29 +137,29 @@
       {
         "name": "JSE (남아공)",
         "symbol": "^J203.JO",
-        "price": 111365.79,
-        "change_pct": 0.31,
+        "price": 111334.19,
+        "change_pct": 0.28,
         "up": true
       },
       {
         "name": "EGX30 (이집트)",
         "symbol": "^CASE30",
-        "price": 50833.2,
-        "change_pct": 0.03,
+        "price": 50896.6,
+        "change_pct": 0.15,
         "up": true
       },
       {
         "name": "SET (태국)",
         "symbol": "^SET.BK",
-        "price": 1483.67,
-        "change_pct": -0.15,
+        "price": 1484.5,
+        "change_pct": -0.09,
         "up": false
       },
       {
         "name": "IDX (인도네시아)",
         "symbol": "^JKSE",
-        "price": 5153.78,
-        "change_pct": 0.65,
+        "price": 5140.14,
+        "change_pct": 0.38,
         "up": true
       },
       {
@@ -198,8 +198,8 @@
     "ANTM": {
       "name": "Aneka Tambang Tbk",
       "symbol": "ANTM.JK",
-      "price": 2490.0,
-      "change_pct": 0.81,
+      "price": 2480.0,
+      "change_pct": 0.4,
       "up": true
     }
   }
