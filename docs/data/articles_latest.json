@@ -1,5 +1,49 @@
 [
   {
+    "id": 349803,
+    "title_en": "중남미, 35도 폭염과 비…지역별 날씨 엇갈려",
+    "title_ko": "중남미, 35도 폭염과 비…지역별 날씨 엇갈려",
+    "summary_ko": "30일(현지시간) 중남미 주요국 수도는 최저기온 9°C에서 최고기온 35°C 사이의 기온 분포를 보일 것으로 예상된다. 이번 기상 상황에서 칠레 산티아고는 최고기온 35°C를 기록하며 가장 더운 곳이 될 것으로 보이며, 쿠바 아바나는 최고기온 22°C로 가장 선선한 곳에 머물 것으로 전망된다. 산티아고는 쿠바 아바나보다 최고기온이 13°C 높을 것으로 보인다.\n\n브라질 상파울루는 최고기온 36°C와 체감온도 39°C를 나타낼 것으로 예상되며, 브라질 리우데자네이루는 최고기온 35°C와 체감온도 42°C를 기록해 폭염이 이어질 것으로",
+    "url": "internal://weather_group_중남미_today20261230",
+    "source": "NewsFinal",
+    "category": "날씨",
+    "subcategory": "weather_group_중남미_today20261230",
+    "region": "latin_america",
+    "country": "중남미",
+    "country_flag": "",
+    "score": 1,
+    "created_at": "2026-12-30 17:10",
+    "countries": [
+      "브라질",
+      "멕시코",
+      "아르헨티나",
+      "칠레",
+      "콜롬비아",
+      "페루",
+      "쿠바",
+      "도미니카공화국"
+    ],
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/weather_20261230_pid1197081_brazil.jpg",
+    "view_count": 0,
+    "first_published_at": "2026-12-30T17:10:00",
+    "update_log": [
+      {
+        "timestamp": "2026-12-30 17:10",
+        "note": "최초 게시"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": null,
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": true
+  },
+  {
     "id": 349642,
     "title_en": "미국의 쿠바 공습…마이애미 환호와 유럽 각국 규탄 시위 잇따라",
     "title_ko": "미국의 쿠바 공습…마이애미 환호와 유럽 각국 규탄 시위 잇따라",
@@ -91,6 +135,10 @@
       {
         "timestamp": "2026-12-30 15:18",
         "note": "미 정보당국, 대미 공격 모의 증거 없어"
+      },
+      {
+        "timestamp": "2026-12-30 17:07",
+        "note": "미, 쿠바 영향력 다룬 100p 보고서 재조명"
       }
     ],
     "byline": "뉴스파이널 편집국",
@@ -114,7 +162,7 @@
     "summary_3lines_en": "",
     "investment_idea_en": "",
     "noindex": false,
-    "updated_at": "2026-12-30 15:18"
+    "updated_at": "2026-12-30 17:07"
   },
   {
     "id": 349795,
@@ -1466,7 +1514,7 @@
     "countries": null,
     "is_published": true,
     "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/topnews_digest_20261230_pid898931.jpg",
-    "view_count": 0,
+    "view_count": 1,
     "first_published_at": null,
     "update_log": [
       {
@@ -1631,7 +1679,7 @@
     ],
     "is_published": true,
     "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/movie_q40083273.jpg",
-    "view_count": 0,
+    "view_count": 1,
     "first_published_at": "2026-12-30T05:11:00",
     "update_log": [
       {
@@ -1740,7 +1788,7 @@
     "countries": null,
     "is_published": true,
     "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/hacking_digest_20261230_pid3342696.jpg",
-    "view_count": 0,
+    "view_count": 1,
     "first_published_at": null,
     "update_log": [
       {
@@ -2279,7 +2327,7 @@
     ],
     "is_published": true,
     "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/literature_cover_q140835084.jpg",
-    "view_count": 0,
+    "view_count": 2,
     "first_published_at": "2026-12-30T05:04:00",
     "update_log": [
       {
@@ -2455,7 +2503,7 @@
     ],
     "is_published": true,
     "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/art_weekly_womansleepinginalandscapewithaletter.jpg",
-    "view_count": 0,
+    "view_count": 2,
     "first_published_at": "2026-12-30T05:02:00",
     "update_log": [
       {
