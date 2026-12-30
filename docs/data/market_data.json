@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 17:17",
+  "updated_at": "2026-12-30 17:18",
   "indices": [
     {
       "name": "S&P 500",
@@ -32,36 +32,36 @@
     {
       "name": "코스닥",
       "symbol": "^KQ11",
-      "price": 761.8,
-      "change_pct": 3.27,
+      "price": 779.11,
+      "change_pct": 5.61,
       "up": true
     },
     {
       "name": "JSE (남아공)",
       "symbol": "^J203.JO",
-      "price": 111379.31,
-      "change_pct": 0.32,
+      "price": 111365.79,
+      "change_pct": 0.31,
       "up": true
     },
     {
       "name": "EGX30 (이집트)",
       "symbol": "^CASE30",
-      "price": 50836.0,
+      "price": 50833.2,
       "change_pct": 0.03,
       "up": true
     },
     {
       "name": "SET (태국)",
       "symbol": "^SET.BK",
-      "price": 1482.79,
-      "change_pct": -0.2,
+      "price": 1483.67,
+      "change_pct": -0.15,
       "up": false
     },
     {
       "name": "IDX (인도네시아)",
       "symbol": "^JKSE",
-      "price": 5153.6,
-      "change_pct": 0.64,
+      "price": 5153.78,
+      "change_pct": 0.65,
       "up": true
     },
     {
@@ -89,7 +89,7 @@
       "name": "USD/ZAR",
       "symbol": "USDZAR=X",
       "price": 17.94,
-      "change_pct": 0.61,
+      "change_pct": 0.64,
       "up": true
     }
   ],
@@ -128,8 +128,8 @@
       {
         "name": "코스닥",
         "symbol": "^KQ11",
-        "price": 761.8,
-        "change_pct": 3.27,
+        "price": 779.11,
+        "change_pct": 5.61,
         "up": true
       }
     ],
@@ -137,29 +137,29 @@
       {
         "name": "JSE (남아공)",
         "symbol": "^J203.JO",
-        "price": 111379.31,
-        "change_pct": 0.32,
+        "price": 111365.79,
+        "change_pct": 0.31,
         "up": true
       },
       {
         "name": "EGX30 (이집트)",
         "symbol": "^CASE30",
-        "price": 50836.0,
+        "price": 50833.2,
         "change_pct": 0.03,
         "up": true
       },
       {
         "name": "SET (태국)",
         "symbol": "^SET.BK",
-        "price": 1482.79,
-        "change_pct": -0.2,
+        "price": 1483.67,
+        "change_pct": -0.15,
         "up": false
       },
       {
         "name": "IDX (인도네시아)",
         "symbol": "^JKSE",
-        "price": 5153.6,
-        "change_pct": 0.64,
+        "price": 5153.78,
+        "change_pct": 0.65,
         "up": true
       },
       {
@@ -189,7 +189,7 @@
         "name": "USD/ZAR",
         "symbol": "USDZAR=X",
         "price": 17.94,
-        "change_pct": 0.61,
+        "change_pct": 0.64,
         "up": true
       }
     ]
