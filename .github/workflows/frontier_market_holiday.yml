@@ -60,7 +60,7 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: 남아공·인도네시아·말레이시아 증시 휴장 안내 기사 생성
-        run: python scripts/frontier_market_holiday_writer.py
+        run: python scripts/market_holiday_digest.py
         env:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}

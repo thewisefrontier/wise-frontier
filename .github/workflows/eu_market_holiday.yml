@@ -58,7 +58,7 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: 영국·독일·프랑스 증시 휴장 안내 기사 생성
-        run: python scripts/eu_market_holiday_writer.py
+        run: python scripts/market_holiday_digest.py
         env:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}

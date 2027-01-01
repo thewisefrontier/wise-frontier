@@ -58,7 +58,7 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: 미국 증시 휴장 안내 기사 생성
-        run: python scripts/us_market_holiday_writer.py
+        run: python scripts/market_holiday_digest.py
         env:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
