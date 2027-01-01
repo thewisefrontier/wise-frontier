@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 10:08",
+  "updated_at": "2027-01-01 10:26",
   "indices": [
     {
       "name": "S&P 500",
@@ -194,20 +194,5 @@
       }
     ]
   },
-  "company_prices": {
-    "AD": {
-      "name": "Albert Heijn",
-      "symbol": "AD",
-      "price": 36.72,
-      "change_pct": -0.51,
-      "up": false
-    },
-    "ANTM": {
-      "name": "Aneka Tambang Tbk",
-      "symbol": "ANTM.JK",
-      "price": 2500.0,
-      "change_pct": 1.21,
-      "up": true
-    }
-  }
+  "company_prices": {}
 }
