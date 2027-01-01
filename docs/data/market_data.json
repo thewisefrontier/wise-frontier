@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 08:49",
+  "updated_at": "2027-01-01 09:10",
   "indices": [
     {
       "name": "S&P 500",
@@ -75,21 +75,21 @@
       "name": "USD/NGN",
       "symbol": "USDNGN=X",
       "price": 1385.0,
-      "change_pct": -0.46,
+      "change_pct": -0.6,
       "up": false
     },
     {
       "name": "USD/KES",
       "symbol": "USDKES=X",
       "price": 129.95,
-      "change_pct": 0.74,
+      "change_pct": 0.75,
       "up": true
     },
     {
       "name": "USD/ZAR",
       "symbol": "USDZAR=X",
       "price": 18.03,
-      "change_pct": 0.8,
+      "change_pct": 0.29,
       "up": true
     }
   ],
@@ -175,21 +175,21 @@
         "name": "USD/NGN",
         "symbol": "USDNGN=X",
         "price": 1385.0,
-        "change_pct": -0.46,
+        "change_pct": -0.6,
         "up": false
       },
       {
         "name": "USD/KES",
         "symbol": "USDKES=X",
         "price": 129.95,
-        "change_pct": 0.74,
+        "change_pct": 0.75,
         "up": true
       },
       {
         "name": "USD/ZAR",
         "symbol": "USDZAR=X",
         "price": 18.03,
-        "change_pct": 0.8,
+        "change_pct": 0.29,
         "up": true
       }
     ]
