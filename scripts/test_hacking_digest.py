@@ -114,3 +114,31 @@ assert _a._matches(_t, {"title_en": "Rolex, dernière victime d'une vague de vol
 assert _a._matches(_t, {"title_en": "Cyberaanval bij FOD Financiën treft 600.000 Belgen", "title_ko": ""})
 assert not _a._matches(_t, {"title_en": "Solidarity wins election", "title_ko": ""})
 print("multilang kw ok")
+
+# 2027-01-01 팩트체크 재현
+# (4) 괄호가 겹친 내부 태그(344821·343726)
+body, tags = d.split_source_tags("[알디 해킹] (원문 18일(토) · Aldi)\n- a\n\n[법무부] (원문 16일(현지시간) · USDepartmentofJustice)\n- b\n\n[FIFA] (원문 3 · FIFA (Zurich))\n- c")
+assert "원문" not in body and "[알디 해킹]\n" in body and "[법무부]\n" in body and "[FIFA]\n" in body, body
+
+# (1)(2) 해커 주장 단정·원문에 없는 국가
+cs = [{"title_en": "SEC data breach affects 155 users", "full_text": "Thailand's SEC said 155 users were affected."},
+      {"title_en": "ShinyHunters claims theft of Roche patient records", "full_text": "Roche is investigating."},
+      {"title_en": "US SEC confirms breach", "full_text": "The U.S. agency said."}]
+b = "[미국 증권거래위원회 개인정보 노출]\n- 미국 증권거래위원회는 유출을 밝혔다.\n\n[로슈 환자 기록 290만건 유출]\n- 로슈의 기록이 유출됐다.\n\n[미국 증권거래위원회 해킹]\n- c"
+tg = {"[미국 증권거래위원회 개인정보 노출]": [1], "[로슈 환자 기록 290만건 유출]": [2], "[미국 증권거래위원회 해킹]": [3]}
+title, out, tg2, log = d.check_claims_and_countries("[오늘의 해킹] 미국 증권거래위원회 개인정보 노출", b, tg, cs)
+assert "[증권거래위원회 개인정보 노출]\n- 증권거래위원회는" in out and "[미국 증권거래위원회 해킹]" in out, out
+assert title == "[오늘의 해킹] 증권거래위원회 개인정보 노출", title
+assert "[로슈 환자 기록 290만건 유출 — 해커 주장]" in out and tg2["[로슈 환자 기록 290만건 유출 — 해커 주장]"] == [2], (out, tg2)
+assert d.add_claim_notes(out).count("해커 측 주장으로") == 1
+assert d.claim_only({"title_en": "해커 \"고객 정보 탈취\" 주장…사실 확인 안 돼"}) and not d.claim_only({"title_en": "Acme confirms breach after hacker claims"})
+
+# (3) 표기가 다른 같은 사건(349680)
+dup = "[법무부 출입국 홈페이지 해킹]\n- 외국인 39만8000건이 유출됐다.\n\n[대한민국 출입국 웹사이트 침해]\n- 39만8000건이다.\n\n[관리헬스 공격 용의자 체포]\n- a\n\n[매니지마이헬스 배후 용의자 검거]\n- b\n\n[현대카드 80만건 유출]\n- c\n\n[쿠팡 80만건 유출]\n- d"
+out, dropped = d.drop_same_day_dups(t, dup, {"[관리헬스 공격 용의자 체포]": "ManageMyHealth", "[매니지마이헬스 배후 용의자 검거]": "Manage My Health"})
+assert dropped == ["[대한민국 출입국 웹사이트 침해]", "[매니지마이헬스 배후 용의자 검거]"], dropped
+d._prev_cache[t["key"]] = [{"summary_ko": "[CJ올리브영 업무시스템 비인가 접근]\n고객 234만4549명, 6만1789건이 유출됐다."}]
+out, dropped = d.drop_previous_events(t, "[유통업계 잇따른 유출]\n- 234만4549명과 6만1789건이다.")
+assert len(dropped) == 1, out
+d._prev_cache.clear()
+print("OK8")
