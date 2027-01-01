@@ -1,5 +1,185 @@
 [
   {
+    "id": 350006,
+    "title_en": "[오늘의 해킹] hy·토스 등 연이은 개인정보 유출 및 보안 위협 발생",
+    "title_ko": "[오늘의 해킹] hy·토스 등 연이은 개인정보 유출 및 보안 위협 발생",
+    "summary_ko": "[hy 전자서명 시스템 해킹으로 임직원 및 프레시 매니저 2만4000명 개인정보 유출]\nhy(옛 한국야쿠르트)의 사내 전자서명 시스템에 11월 14~15일 외부에서 비정상적으로 접근해 임직원과 프레시 매니저 약 2만4000명의 개인정보가 유출됐다. 유출 정보는 이름과 임직원 사번, 프레시 매니저 코드, 주소, 휴대전화번호, 근로계약 정보, 암호화된 비밀번호 등이며 구체적인 범위는 대상자별로 다를 수 있다.\n\nhy는 사고 확인 후 비정상 접속 경로를 차단하고 보안 점검을 진행했으며 한국인터넷진흥원(KISA) 등 관계기관에 신고하고 대",
+    "url": "internal://hacking_digest_20270101",
+    "source": "NewsFinal",
+    "category": "IT·과학",
+    "subcategory": "hacking_digest_20270101",
+    "region": "global",
+    "country": "",
+    "country_flag": "",
+    "score": 16,
+    "created_at": "2027-01-01 05:07",
+    "countries": null,
+    "is_published": true,
+    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/hacking_digest_20270101_pid2851245.jpg",
+    "view_count": 4,
+    "first_published_at": null,
+    "update_log": [
+      {
+        "timestamp": "2027-01-01 05:07",
+        "note": "최초 게시"
+      },
+      {
+        "timestamp": "2027-01-01 09:15",
+        "note": "내용 업데이트"
+      },
+      {
+        "timestamp": "2027-01-01 22:22",
+        "note": "내용 업데이트"
+      }
+    ],
+    "byline": "뉴스파이널 편집국",
+    "is_travel": false,
+    "source_published_at": null,
+    "source_data": {
+      "sources": [
+        {
+          "urls": [
+            "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1DSVc2djhSTjNzdTVPbWxrTGg5RWRIcjZLaThPZjlPUTFSYjNHcGZQQllNd19UTF80X3M5UmwzSXl4XzQwS2ktN3FPNEM?oc=5"
+          ],
+          "heading": "hy 전자서명 시스템 해킹으로 임직원 및 프레시 매니저 2만4000명 개인정보 유출"
+        },
+        {
+          "urls": [
+            "https://expansion.mx/tecnologia/2026/12/31/actualizar-iphone-ios-vulnerabilidades-hackers"
+          ],
+          "heading": "아이폰 최신 미적용 시 비밀번호 없이 계정 접근 가능한 취약점 대두"
+        },
+        {
+          "urls": [
+            "https://www.dailysecu.com/news/articleView.html?idxno=210626"
+          ],
+          "heading": "한국교육학술정보원 학술연구정보서비스 RISS 해킹으로 회원 개인정보 유출"
+        },
+        {
+          "urls": [
+            "https://news.google.com/rss/articles/CBMibkFVX3lxTE81Qm1JYTZ2ek43ZW5OVjI0UDl4VUN6aUVrb1lkN2dxSVVxWGZtNGhhc1o3Z1JDVTNWcnJxc0JpVk1FNDRKY2NZWFBPWGZsY3NteDRHd0x1TkhXaTMtSDZiTnlKRWZiYXZUbEtyS1hR?oc=5"
+          ],
+          "heading": "토스 계열사 개인정보 유출 사고 관련 미국 보안업체 나이트폴 계약 해지 검토"
+        },
+        {
+          "urls": [
+            "https://www.bfmtv.com/tech/cybersecurite/nous-avons-eu-une-intrusion-dans-le-systeme-de-france-titres-le-site-de-traitement-des-permis-de-conduire-suspendu-preventivement-apres-une-suspicion-de-cyberattaque_AD-202612310225.html",
+            "https://www.bfmtv.com/police-justice/video-cyberattaque-le-site-france-titres-ex-ants-sera-ferme-pendant-les-trois-prochains-jours-annonce-laurent-nunez_VN-202612310410.html",
+            "https://www.lefigaro.fr/secteur/high-tech/cyberattaque-le-site-france-titres-suspendu-a-la-suite-d-un-vol-de-donnees-20261231",
+            "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-ministere-de-l-interieur-confirme-que-des-donnees-a-caractere-personnel-ont-pu-etre-derobees-apres-la-cyberattaque-de-france-titres_8351525.html",
+            "https://www.la-croix.com/societe/cyberattaque-le-site-france-titres-suspendu-a-la-suite-d-un-vol-de-donnees-20261231"
+          ],
+          "heading": "프랑스 내무부, 보안 사고로 국가 행정 포털 France Titres 서비스 전면 중단"
+        },
+        {
+          "urls": [
+            "https://thenextweb.com/news/woolworths-cyberattack-1-billion-lost-sales",
+            "https://www.hurriyetdailynews.com/woolworths-reveals-647-mln-sales-hit-after-cyberattack-231233",
+            "https://www.perthnow.com.au/news/technology/woolworths-reveals-1bn-sales-hit-after-december-cyber-attacks-cripple-online-stores-c-23355444",
+            "https://www.abc.net.au/news/2026-12-31/impact-woolworths-cyber-attack-1-billion-dollars/107547270",
+            "https://www.1news.co.nz/2026/12/31/woolworths-cyber-attack-90m-lost-in-nz-sales-no-date-for-online-return/"
+          ],
+          "heading": "울워스, 12월 사이버 공격 여파로 3주일간 10억 호주달러 매출 손실 발생"
+        },
+        {
+          "urls": [
+            "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+            "https://www.timeslive.co.za/news/business/2026-12-31-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach/",
+            "https://thenextweb.com/news/anthropic-hacking-attempts-google-gemini-theft-reuters",
+            "https://www.tgcom24.mediaset.it/mondo/anthropic-amodei-impedito-attacco-hacker_120713890-202602k.shtml",
+            "https://www.rainews.it/articoli/2026/12/anthropic-sventa-attacco-hacker-amodei-annuncia-piu-investimenti-in-sicurezza-f7a833a5-20ed-4c61-8649-882a5ed82e52.html"
+          ],
+          "heading": "앤스로픽, 구글 인공지능 해킹 시기 맞물려 사이버 공격 타겟 확인"
+        },
+        {
+          "urls": [
+            "https://www.dailysecu.com/news/articleView.html?idxno=210638",
+            "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aVF9TeC1Sa3JmWHgtalZxN2pPZ0UwWHFoeC1wajZNY1VSc01IcXFJVGQ3MkU5cU1vc2NiODREaERiWk45a21FUGpLYjE2RzRMSjhRWi1pVUJQUmRna2psU0xJZEdEeHJSVlowVg?oc=5"
+          ],
+          "heading": "에이클런, 파트너 포털 해킹으로 5.3TB 데이터 탈취 주장 제기"
+        },
+        {
+          "urls": [
+            "https://inc42.com/buzz/zoho-customer-records-copied-after-hackers-breach-employee-accounts/",
+            "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+            "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+            "https://www.thehindu.com/business/Industry/zoho-reports-data-breach-says-customer-passwords-not-exposed/article71875439.ece"
+          ],
+          "heading": "조호, 직원 계정 탈취 소셜네트워크 공격으로 고객 정보 유출 발생"
+        },
+        {
+          "urls": [
+            "https://www.channelnewsasia.com/business/hackers-breached-datadog-system-and-accessed-sensitive-data-information-reports-6745171",
+            "https://www.channelnewsasia.com/business/hackers-breached-datadog-system-and-accessed-partner-data-information-reports-6745171"
+          ],
+          "heading": "데이터도그, 파트너사 시스템 침해로 일부 계정 정보 접근 발생"
+        },
+        {
+          "urls": [
+            "https://www.dailysecu.com/news/articleView.html?idxno=210633",
+            "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xNmJoMDNmbDh5WDFuU1hiYWZ6VWk1RGVYcksxc2FJSzFPN01icmFuRHRqRF85MTc3ZGZRSzAwcEdUTkZBZGdhLTQ4aTJBaGxFbWlMajZ5VUE0Y2ZoTk44Q0Q3QzJDZU8wT1oweg?oc=5"
+          ],
+          "heading": "세아그룹 보안 포털 '시큐센터' 해킹으로 임직원 개인정보 유출"
+        },
+        {
+          "urls": [
+            "https://crypto.news/bittensor-hack-risc-zero-missed-security-patch/",
+            "https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents",
+            "https://www.cryptopolitan.com/chainalysis-links-bittensors-37m-tao-hack-to-at-least-six-defi-exploits/"
+          ],
+          "heading": "비텐서, 암호화폐 3700만 달러 탈취 사건 원인으로 패치 미적용 지적"
+        },
+        {
+          "urls": [
+            "https://www.dailysecu.com/news/articleView.html?idxno=210621"
+          ],
+          "heading": "이탈리아 금융 IT 위탁사 엑스체인징 해킹으로 금융사 약 30곳 영향"
+        }
+      ],
+      "used_titles": [
+        "Woolworths says cyberattacks cost it A$1B in sales in three weeks",
+        "Woolworths reveals $647 mln sales hit after cyberattack",
+        "Woolworths reveals $1bn sales hit after December cyber attacks cripple online stores",
+        "Woolworths reveals $1 billion cost of cyber attack",
+        "Woolworths cyber attack: $90m lost in NZ sales, no date for online return",
+        "Woolworths confirms $1 billion loss from cyberattack",
+        "Après une cyberattaque, pertes record pour le géant australien de la grande distribution Woolworths",
+        "Woolworths: Australian supermarket giant announces A$1bn losses after cyber-attack - BBC",
+        "Anthropic saw unsuccessful hacking attempts around same time as Google AI breach",
+        "Hackers also tried to break into Anthropic and failed, Reuters reports",
+        "Anthropic confirms failed cyberattacks amid Google AI breach",
+        "Anthropic: \"Abbiamo impedito un attacco hacker\"",
+        "Anthropic sventa attacco hacker: Amodei annuncia più investimenti in sicurezza",
+        "Anthropic odvrátil hackerský útok na své systémy",
+        "Anthropic says hack thwarted, pledges to improve security",
+        "Po Googlu čelil i Anthropic hackerskému útoku. Podle jeho šéfa se mu podařilo zabránit",
+        "구글 이어 앤트로픽도 해킹 표적... 아모데이 CEO “내년 보안을 최우선으로”",
+        "[단독] 현대차·기아 협력사, 다크웹에 등장…해커 “5.3TB 데이터 탈취” 주장",
+        "[단독] 구글 클라우드 국내 총판 에이클런 해킹…파트너사 정보 유출·포털 접속 전면 제한",
+        "Europol Seizes Over €3M in Crypto and Cash in Global Crackdown on Akira Ransomware",
+        "Zoho Customer Records Copied After Hackers Breach Employee Accounts",
+        "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+        "Zoho confirms data breach after hackers compromise employee accounts",
+        "Zoho reports data breach, says customer passwords not exposed",
+        "Hackers breached Datadog system and accessed sensitive data, The Information reports",
+        "Hackers breached Datadog system and accessed partner data, The Information reports",
+        "[美특징주]데이터도그, 내부 시스템 해킹에 고객 정보 유출 우려…주가 하락",
+        "이탈리아 금융권 IT 위탁사 해킹…금융사 약 30곳 영향 추정, 전 고객 신분증 정보도 노출 우려",
+        "이공계 취업교육 플랫폼 ‘렛유인’ 해킹…회원관리 기능 접근통제 미흡으로 개인정보 유출",
+        "[단독]볼보차코리아 해킹에 뚫렸다…고객 이름·연락처 유출 가능성",
+        "hy, 2만4000명 개인정보 유출⋯주소·비밀번호까지 털렸다",
+        "hy·KFC 잇단 해킹…급여·근로계약 정보까지 유출",
+        "토스, 개인정보 유출 美 보안업체와 계약 해지 검토…'사고 수습 우선'"
+      ]
+    },
+    "image_credit": null,
+    "continuation_of_id": null,
+    "summary_3lines_en": null,
+    "investment_idea_en": null,
+    "noindex": false,
+    "updated_at": "2027-01-01 22:22"
+  },
+  {
     "id": 350180,
     "title_en": "루마니아 EU 가입 20주년…마이아 산두 몰도바 대통령 \"유럽 통합의 이정표\"",
     "title_ko": "루마니아 EU 가입 20주년 조명…산두 몰도바 대통령 \"유럽 통합 성과 보여줘\"",
@@ -2483,181 +2663,6 @@
         "부산·인천, 복합돔구장 생긴다",
         "부산 북항·인천 문학경기장에 ‘복합형 돔구장’ 건립 추진",
         "부산 북항-인천 문학에 돔구장… 2034년 준공 목표"
-      ]
-    },
-    "image_credit": null,
-    "continuation_of_id": null,
-    "summary_3lines_en": null,
-    "investment_idea_en": null,
-    "noindex": false
-  },
-  {
-    "id": 350006,
-    "title_en": "[오늘의 해킹] hy·토스 등 연이은 개인정보 유출 및 보안 위협 발생",
-    "title_ko": "[오늘의 해킹] hy·토스 등 연이은 개인정보 유출 및 보안 위협 발생",
-    "summary_ko": "[hy 전자서명 시스템 해킹으로 임직원 및 프레시 매니저 2만4000명 개인정보 유출]\nhy(옛 한국야쿠르트)의 사내 전자서명 시스템에 11월 14~15일 외부에서 비정상적으로 접근해 임직원과 프레시 매니저 약 2만4000명의 개인정보가 유출됐다. 유출 정보는 이름과 임직원 사번, 프레시 매니저 코드, 주소, 휴대전화번호, 근로계약 정보, 암호화된 비밀번호 등이며 구체적인 범위는 대상자별로 다를 수 있다.\n\nhy는 사고 확인 후 비정상 접속 경로를 차단하고 보안 점검을 진행했으며 한국인터넷진흥원(KISA) 등 관계기관에 신고하고 대",
-    "url": "internal://hacking_digest_20270101",
-    "source": "NewsFinal",
-    "category": "IT·과학",
-    "subcategory": "hacking_digest_20270101",
-    "region": "global",
-    "country": "",
-    "country_flag": "",
-    "score": 16,
-    "created_at": "2027-01-01 05:07",
-    "countries": null,
-    "is_published": true,
-    "image_url": "https://pub-0ef24b5ed85d4cab8a8abfec810cc2af.r2.dev/articles/hacking_digest_20270101_pid2851245.jpg",
-    "view_count": 4,
-    "first_published_at": null,
-    "update_log": [
-      {
-        "timestamp": "2027-01-01 05:07",
-        "note": "최초 게시"
-      },
-      {
-        "timestamp": "2027-01-01 09:15",
-        "note": "내용 업데이트"
-      }
-    ],
-    "byline": "뉴스파이널 편집국",
-    "is_travel": false,
-    "source_published_at": null,
-    "source_data": {
-      "sources": [
-        {
-          "urls": [
-            "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1DSVc2djhSTjNzdTVPbWxrTGg5RWRIcjZLaThPZjlPUTFSYjNHcGZQQllNd19UTF80X3M5UmwzSXl4XzQwS2ktN3FPNEM?oc=5"
-          ],
-          "heading": "hy 전자서명 시스템 해킹으로 임직원 및 프레시 매니저 2만4000명 개인정보 유출"
-        },
-        {
-          "urls": [
-            "https://expansion.mx/tecnologia/2026/12/31/actualizar-iphone-ios-vulnerabilidades-hackers"
-          ],
-          "heading": "아이폰 최신 미적용 시 비밀번호 없이 계정 접근 가능한 취약점 대두"
-        },
-        {
-          "urls": [
-            "https://www.dailysecu.com/news/articleView.html?idxno=210626"
-          ],
-          "heading": "한국교육학술정보원 학술연구정보서비스 RISS 해킹으로 회원 개인정보 유출"
-        },
-        {
-          "urls": [
-            "https://news.google.com/rss/articles/CBMibkFVX3lxTE81Qm1JYTZ2ek43ZW5OVjI0UDl4VUN6aUVrb1lkN2dxSVVxWGZtNGhhc1o3Z1JDVTNWcnJxc0JpVk1FNDRKY2NZWFBPWGZsY3NteDRHd0x1TkhXaTMtSDZiTnlKRWZiYXZUbEtyS1hR?oc=5"
-          ],
-          "heading": "토스 계열사 개인정보 유출 사고 관련 미국 보안업체 나이트폴 계약 해지 검토"
-        },
-        {
-          "urls": [
-            "https://www.bfmtv.com/tech/cybersecurite/nous-avons-eu-une-intrusion-dans-le-systeme-de-france-titres-le-site-de-traitement-des-permis-de-conduire-suspendu-preventivement-apres-une-suspicion-de-cyberattaque_AD-202612310225.html",
-            "https://www.bfmtv.com/police-justice/video-cyberattaque-le-site-france-titres-ex-ants-sera-ferme-pendant-les-trois-prochains-jours-annonce-laurent-nunez_VN-202612310410.html",
-            "https://www.lefigaro.fr/secteur/high-tech/cyberattaque-le-site-france-titres-suspendu-a-la-suite-d-un-vol-de-donnees-20261231",
-            "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-ministere-de-l-interieur-confirme-que-des-donnees-a-caractere-personnel-ont-pu-etre-derobees-apres-la-cyberattaque-de-france-titres_8351525.html",
-            "https://www.la-croix.com/societe/cyberattaque-le-site-france-titres-suspendu-a-la-suite-d-un-vol-de-donnees-20261231"
-          ],
-          "heading": "프랑스 내무부, 보안 사고로 국가 행정 포털 France Titres 서비스 전면 중단"
-        },
-        {
-          "urls": [
-            "https://thenextweb.com/news/woolworths-cyberattack-1-billion-lost-sales",
-            "https://www.hurriyetdailynews.com/woolworths-reveals-647-mln-sales-hit-after-cyberattack-231233",
-            "https://www.perthnow.com.au/news/technology/woolworths-reveals-1bn-sales-hit-after-december-cyber-attacks-cripple-online-stores-c-23355444",
-            "https://www.abc.net.au/news/2026-12-31/impact-woolworths-cyber-attack-1-billion-dollars/107547270",
-            "https://www.1news.co.nz/2026/12/31/woolworths-cyber-attack-90m-lost-in-nz-sales-no-date-for-online-return/"
-          ],
-          "heading": "울워스, 12월 사이버 공격 여파로 3주일간 10억 호주달러 매출 손실 발생"
-        },
-        {
-          "urls": [
-            "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
-            "https://www.timeslive.co.za/news/business/2026-12-31-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach/",
-            "https://thenextweb.com/news/anthropic-hacking-attempts-google-gemini-theft-reuters",
-            "https://www.tgcom24.mediaset.it/mondo/anthropic-amodei-impedito-attacco-hacker_120713890-202602k.shtml",
-            "https://www.rainews.it/articoli/2026/12/anthropic-sventa-attacco-hacker-amodei-annuncia-piu-investimenti-in-sicurezza-f7a833a5-20ed-4c61-8649-882a5ed82e52.html"
-          ],
-          "heading": "앤스로픽, 구글 인공지능 해킹 시기 맞물려 사이버 공격 타겟 확인"
-        },
-        {
-          "urls": [
-            "https://www.dailysecu.com/news/articleView.html?idxno=210638",
-            "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aVF9TeC1Sa3JmWHgtalZxN2pPZ0UwWHFoeC1wajZNY1VSc01IcXFJVGQ3MkU5cU1vc2NiODREaERiWk45a21FUGpLYjE2RzRMSjhRWi1pVUJQUmRna2psU0xJZEdEeHJSVlowVg?oc=5"
-          ],
-          "heading": "에이클런, 파트너 포털 해킹으로 5.3TB 데이터 탈취 주장 제기"
-        },
-        {
-          "urls": [
-            "https://inc42.com/buzz/zoho-customer-records-copied-after-hackers-breach-employee-accounts/",
-            "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
-            "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
-            "https://www.thehindu.com/business/Industry/zoho-reports-data-breach-says-customer-passwords-not-exposed/article71875439.ece"
-          ],
-          "heading": "조호, 직원 계정 탈취 소셜네트워크 공격으로 고객 정보 유출 발생"
-        },
-        {
-          "urls": [
-            "https://www.channelnewsasia.com/business/hackers-breached-datadog-system-and-accessed-sensitive-data-information-reports-6745171",
-            "https://www.channelnewsasia.com/business/hackers-breached-datadog-system-and-accessed-partner-data-information-reports-6745171"
-          ],
-          "heading": "데이터도그, 파트너사 시스템 침해로 민감한 데이터 유출 발생"
-        },
-        {
-          "urls": [
-            "https://www.dailysecu.com/news/articleView.html?idxno=210633",
-            "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xNmJoMDNmbDh5WDFuU1hiYWZ6VWk1RGVYcksxc2FJSzFPN01icmFuRHRqRF85MTc3ZGZRSzAwcEdUTkZBZGdhLTQ4aTJBaGxFbWlMajZ5VUE0Y2ZoTk44Q0Q3QzJDZU8wT1oweg?oc=5"
-          ],
-          "heading": "세아그룹 보안 포털 '시큐센터' 해킹으로 임직원 개인정보 유출"
-        },
-        {
-          "urls": [
-            "https://crypto.news/bittensor-hack-risc-zero-missed-security-patch/",
-            "https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents",
-            "https://www.cryptopolitan.com/chainalysis-links-bittensors-37m-tao-hack-to-at-least-six-defi-exploits/"
-          ],
-          "heading": "비텐서, 암호화폐 3700만 달러 탈취 사건 원인으로 패치 미적용 지적"
-        },
-        {
-          "urls": [
-            "https://www.dailysecu.com/news/articleView.html?idxno=210621"
-          ],
-          "heading": "이탈리아 금융 IT 위탁사 엑스체인징 해킹으로 금융사 약 30곳 영향"
-        }
-      ],
-      "used_titles": [
-        "Woolworths says cyberattacks cost it A$1B in sales in three weeks",
-        "Woolworths reveals $647 mln sales hit after cyberattack",
-        "Woolworths reveals $1bn sales hit after December cyber attacks cripple online stores",
-        "Woolworths reveals $1 billion cost of cyber attack",
-        "Woolworths cyber attack: $90m lost in NZ sales, no date for online return",
-        "Woolworths confirms $1 billion loss from cyberattack",
-        "Après une cyberattaque, pertes record pour le géant australien de la grande distribution Woolworths",
-        "Woolworths: Australian supermarket giant announces A$1bn losses after cyber-attack - BBC",
-        "Anthropic saw unsuccessful hacking attempts around same time as Google AI breach",
-        "Hackers also tried to break into Anthropic and failed, Reuters reports",
-        "Anthropic confirms failed cyberattacks amid Google AI breach",
-        "Anthropic: \"Abbiamo impedito un attacco hacker\"",
-        "Anthropic sventa attacco hacker: Amodei annuncia più investimenti in sicurezza",
-        "Anthropic odvrátil hackerský útok na své systémy",
-        "Anthropic says hack thwarted, pledges to improve security",
-        "Po Googlu čelil i Anthropic hackerskému útoku. Podle jeho šéfa se mu podařilo zabránit",
-        "구글 이어 앤트로픽도 해킹 표적... 아모데이 CEO “내년 보안을 최우선으로”",
-        "[단독] 현대차·기아 협력사, 다크웹에 등장…해커 “5.3TB 데이터 탈취” 주장",
-        "[단독] 구글 클라우드 국내 총판 에이클런 해킹…파트너사 정보 유출·포털 접속 전면 제한",
-        "Europol Seizes Over €3M in Crypto and Cash in Global Crackdown on Akira Ransomware",
-        "Zoho Customer Records Copied After Hackers Breach Employee Accounts",
-        "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
-        "Zoho confirms data breach after hackers compromise employee accounts",
-        "Zoho reports data breach, says customer passwords not exposed",
-        "Hackers breached Datadog system and accessed sensitive data, The Information reports",
-        "Hackers breached Datadog system and accessed partner data, The Information reports",
-        "[美특징주]데이터도그, 내부 시스템 해킹에 고객 정보 유출 우려…주가 하락",
-        "이탈리아 금융권 IT 위탁사 해킹…금융사 약 30곳 영향 추정, 전 고객 신분증 정보도 노출 우려",
-        "이공계 취업교육 플랫폼 ‘렛유인’ 해킹…회원관리 기능 접근통제 미흡으로 개인정보 유출",
-        "[단독]볼보차코리아 해킹에 뚫렸다…고객 이름·연락처 유출 가능성",
-        "hy, 2만4000명 개인정보 유출⋯주소·비밀번호까지 털렸다",
-        "hy·KFC 잇단 해킹…급여·근로계약 정보까지 유출",
-        "토스, 개인정보 유출 美 보안업체와 계약 해지 검토…'사고 수습 우선'"
       ]
     },
     "image_credit": null,
