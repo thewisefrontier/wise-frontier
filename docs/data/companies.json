@@ -2400,22 +2400,6 @@
     "updated_at": "2026-08-14 23:23"
   },
   {
-    "id": "singareni_collieries_company",
-    "name": "The Singareni Collieries Company Limited",
-    "name_ko": "싱가레니 콜리어리스",
-    "country": "인도",
-    "country_flag": "🌍",
-    "exchange": "NSE",
-    "ticker": "",
-    "sector": "에너지",
-    "description": "싱가레니 콜리어리스는 1920년에 설립된 인도 텔랑가나주의 국영 석탄 채굴 기업입니다. 주로 인도 남부 지역의 전력 및 산업 수요를 충족하기 위해 석탄을 공급하며, 지역 경제에서 중요한 위치를 차지하고 있습니다. 토목 및 인프라 개발과 관련된 지역 사회 공헌 활동도 함께 수행하고 있습니다.",
-    "founded_year": 1920,
-    "headquarters": "코다구뎀, 인도",
-    "website": null,
-    "is_published": true,
-    "updated_at": "2026-08-08 01:12"
-  },
-  {
     "id": "singareni_collieries",
     "name": "The Singareni Collieries Company Limited",
     "name_ko": "싱가레니 콜리어리스",
@@ -2430,6 +2414,22 @@
     "website": null,
     "is_published": true,
     "updated_at": "2026-07-30 17:03"
+  },
+  {
+    "id": "singareni_collieries_company",
+    "name": "The Singareni Collieries Company Limited",
+    "name_ko": "싱가레니 콜리어리스",
+    "country": "인도",
+    "country_flag": "🌍",
+    "exchange": "NSE",
+    "ticker": "",
+    "sector": "에너지",
+    "description": "싱가레니 콜리어리스는 1920년에 설립된 인도 텔랑가나주의 국영 석탄 채굴 기업입니다. 주로 인도 남부 지역의 전력 및 산업 수요를 충족하기 위해 석탄을 공급하며, 지역 경제에서 중요한 위치를 차지하고 있습니다. 토목 및 인프라 개발과 관련된 지역 사회 공헌 활동도 함께 수행하고 있습니다.",
+    "founded_year": 1920,
+    "headquarters": "코다구뎀, 인도",
+    "website": null,
+    "is_published": true,
+    "updated_at": "2026-08-08 01:12"
   },
   {
     "id": "tata_power",
@@ -4512,22 +4512,6 @@
     "updated_at": "2026-07-15 12:37"
   },
   {
-    "id": "bidv",
-    "name": "Joint Stock Commercial Bank for Investment and Development of Vietnam",
-    "name_ko": "베트남투자개발은행",
-    "country": "베트남",
-    "country_flag": "🇻🇳",
-    "exchange": "HOSE",
-    "ticker": "BID",
-    "sector": "은행",
-    "description": "1957년에 설립된 베트남의 국영 상업은행으로, 자산 규모 기준 베트남 선도 은행 중 하나입니다. 기업 금융, 리테일 금융, 자산 관리 등 종합적인 금융 서비스를 제공하며 베트남 경제 전반에 큰 영향력을 행사하고 있습니다. 본 기사에서는 중국 위신페이와의 국경 간 QR 결제 서비스에서 청산 은행 역할을 맡아 거래를 처리합니다.",
-    "founded_year": 1957,
-    "headquarters": "하노이, 베트남",
-    "website": null,
-    "is_published": true,
-    "updated_at": "2026-08-06 19:34"
-  },
-  {
     "id": "vietnam_investment_and_development_bank",
     "name": "Joint Stock Commercial Bank for Investment and Development of Vietnam",
     "name_ko": "베트남투자개발은행",
@@ -4542,6 +4526,22 @@
     "website": null,
     "is_published": true,
     "updated_at": "2026-12-03 11:40"
+  },
+  {
+    "id": "bidv",
+    "name": "Joint Stock Commercial Bank for Investment and Development of Vietnam",
+    "name_ko": "베트남투자개발은행",
+    "country": "베트남",
+    "country_flag": "🇻🇳",
+    "exchange": "HOSE",
+    "ticker": "BID",
+    "sector": "은행",
+    "description": "1957년에 설립된 베트남의 국영 상업은행으로, 자산 규모 기준 베트남 선도 은행 중 하나입니다. 기업 금융, 리테일 금융, 자산 관리 등 종합적인 금융 서비스를 제공하며 베트남 경제 전반에 큰 영향력을 행사하고 있습니다. 본 기사에서는 중국 위신페이와의 국경 간 QR 결제 서비스에서 청산 은행 역할을 맡아 거래를 처리합니다.",
+    "founded_year": 1957,
+    "headquarters": "하노이, 베트남",
+    "website": null,
+    "is_published": true,
+    "updated_at": "2026-08-06 19:34"
   },
   {
     "id": "khanh_hoa_sanest",
@@ -5696,22 +5696,6 @@
     "updated_at": "2026-11-22 16:15"
   },
   {
-    "id": "stoneco",
-    "name": "StoneCo Ltd.",
-    "name_ko": "스톤코",
-    "country": "브라질",
-    "country_flag": "🌍",
-    "exchange": "NASDAQ",
-    "ticker": "STNE",
-    "sector": "핀테크",
-    "description": "2012년에 설립된 브라질의 대표적인 핀테크 및 디지털 결제 기업으로, 가맹점을 위한 결제 처리 및 금융 소프트웨어 솔루션을 제공합니다. 최근 디지털 결제 자회사인 파가르미를 단일 앱으로 통합하는 등 플랫폼 경쟁력을 강화하고 있습니다. 브라질 내에서 중소상공인을 위한 핵심 금융 인프라로 자리 잡고 있습니다.",
-    "founded_year": 2012,
-    "headquarters": "상파울루, 브라질",
-    "website": null,
-    "is_published": true,
-    "updated_at": "2026-07-29 20:49"
-  },
-  {
     "id": "stone_co",
     "name": "StoneCo Ltd.",
     "name_ko": "스톤",
@@ -5726,6 +5710,22 @@
     "website": null,
     "is_published": true,
     "updated_at": "2026-07-22 23:37"
+  },
+  {
+    "id": "stoneco",
+    "name": "StoneCo Ltd.",
+    "name_ko": "스톤코",
+    "country": "브라질",
+    "country_flag": "🌍",
+    "exchange": "NASDAQ",
+    "ticker": "STNE",
+    "sector": "핀테크",
+    "description": "2012년에 설립된 브라질의 대표적인 핀테크 및 디지털 결제 기업으로, 가맹점을 위한 결제 처리 및 금융 소프트웨어 솔루션을 제공합니다. 최근 디지털 결제 자회사인 파가르미를 단일 앱으로 통합하는 등 플랫폼 경쟁력을 강화하고 있습니다. 브라질 내에서 중소상공인을 위한 핵심 금융 인프라로 자리 잡고 있습니다.",
+    "founded_year": 2012,
+    "headquarters": "상파울루, 브라질",
+    "website": null,
+    "is_published": true,
+    "updated_at": "2026-07-29 20:49"
   },
   {
     "id": "usina_central_do_parana",
@@ -8030,6 +8030,22 @@
     "website": null,
     "is_published": true,
     "updated_at": "2026-10-16 22:47"
+  },
+  {
+    "id": "cellhub",
+    "name": "CellHub",
+    "name_ko": "셀허브",
+    "country": "나이지리아",
+    "country_flag": "🇳🇬",
+    "exchange": "",
+    "ticker": "",
+    "sector": "시장조사 및 데이터 분석",
+    "description": "나이지리아를 비롯한 아프리카 지역에서 여론조사, 데이터 분석 및 시장 리서치 서비스를 제공하는 기업이다. 정치, 경제, 사회적 이슈와 관련된 대중의 인식을 조사하여 주요 인사와 기관에 인사이트를 제공한다. 나이지리아 시장에서 선거 및 정책 관련 여론조사 활동으로 인지도를 높여가고 있다.",
+    "founded_year": null,
+    "headquarters": "라고스, 나이지리아",
+    "website": null,
+    "is_published": true,
+    "updated_at": "2027-01-02 03:19"
   },
   {
     "id": "dangote_cement",
